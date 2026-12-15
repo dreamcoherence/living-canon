@@ -90,3 +90,17 @@ Source: First Threshold Canon Handoff v1.0 (2026-10-23). Applied against the rep
 ### Superseded
 
 The 2026-07-02 decision "Founding Cohort target remains 10/10." The date has passed. Current launch state to be recorded after GitHub verification.
+
+## 2026-12-15: Canon update protocol
+
+Trigger: founder request (2026-12-15) for a protocol governing how the living canon is updated and refined as the work develops. Built into `operations/CANON_SYNC_PROTOCOL.md` rather than a new parallel file. All proposals below await founder ruling on the pull request; none is ratified until ruled.
+
+### Open
+
+- P1 · `operations/CANON_SYNC_PROTOCOL.md` · add Change tiers, What triggers a canon change, Proposals and rulings, Session capture; extend branch naming, pull request and merge steps, cadence, and drift alarms. All HEAD lines retained. Recommendation a, confidence high.
+- P2 · ruling letter **s** defined as "stress further: not applied, revised P# returned," per `MAKING_OS.md` Part I; `.claude/commands/canon-apply.md` step 2 aligned (it applied s). Counterargument: D2, D3, and D4 (2026-10-23) were ruled s and applied, so in practice s may have meant "accept the stressed version." Those rulings stand as merged either way. Recommendation a, confidence moderate.
+- P3 · `CLAUDE.md` · session read list repointed from nonexistent `00_START_HERE/`, `01_IDENTITY/`, `07_EXECUTION/`, `08_AI_SYSTEM/`, `09_INVITATION_AND_REVENUE/` paths to the files' real locations; `CRITICAL_PATH_TO_10_10.md` (archived as superseded) replaced by `CRITICAL_PATH_V2.md`, which `README.md` names as the plan; `CANON_SYNC_PROTOCOL.md` and `/canon-capture` added. Recommendation a, confidence high.
+- P4 · new `.claude/commands/canon-capture.md`, the end-of-session capture workflow. Recommendation a, confidence high.
+- P5 · Claude project threads and the frozen project files snapshot added to "Where the canon lives"; mirror refresh steps in this file, `/canon-apply`, and `/canon-weekly` made conditional on a claude.ai Project mirror still being in use. Recommendation a, confidence high.
+- P6 · Living tier: Claude may edit `operations/`, `strategy/`, state and plan files, drafts, and research notes on a branch without per-line P#; the pull request names every change and the founder's merge is the ruling. Counterargument: it relaxes the per-change ruling that the Continuity Protocol gives prose. Business decisions in those files still need a logged ruling. Recommendation a, confidence moderate.
+- Stale layer, flagged not fixed: `CLAUDE_READ_ME_FIRST.md` and `operations/CLAUDE_OPERATING_SYSTEM.md` still name the numbered `00_START_HERE/` style paths; `operations/REPO_GUIDE.md` still shows `WRITING_OS.md` in its folder map and mirror refresh as a routine step.
