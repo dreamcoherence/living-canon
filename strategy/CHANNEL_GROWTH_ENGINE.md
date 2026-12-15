@@ -143,7 +143,7 @@ A clip ships only if it passes all of:
 - Visual judgment is weaker. Claude samples frames, not continuous video, so a perfect facial reaction or a laugh that lands visually can be missed (high confidence). The first 4 to 6 episodes should get a founder or human-editor review pass to calibrate taste; after that, review can drop to spot checks.
 - File size: multi-hour 4K files are too large to pass through chat uploads reliably. The right path is a shared folder or a recording platform connector (next section).
 
-### Tooling (G6, delegated to Claude 2026-12-15: Riverside adopted)
+### Tooling (G6, founder-confirmed 2026-12-15: Riverside)
 
 - **Recommended: Riverside** for recording the conversation series. It records each participant locally in high quality on separate tracks, produces transcripts, and has a Claude connector that can read projects and apply an edit plan Claude writes. Claude selects; Riverside renders with speaker framing and layouts.
 - **Alternative: a connected folder on the founder's computer.** Drop recordings in a folder; Claude transcribes and cuts with open tools on that machine and writes finished clips back to the same folder. No extra subscription; less polished framing for two-person video.

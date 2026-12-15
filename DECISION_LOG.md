@@ -123,3 +123,4 @@ Grow Instagram, X, and YouTube to 100k+ followers each, and grow the email list 
 
 - **G9** · MAKING_OS B8: add a pointer to `strategy/FOUNDER_PRESENCE_PROTOCOL.md` v2.0 after "The trace is not the face." B8 already routes face and direct-address video to a founder ruling, which G1 is, so nothing is broken without it. Rec a, high.
 - Beehiiv: the founder doubts it grows the project. Recommendation in `strategy/CHANNEL_GROWTH_ENGINE.md` section 10: move Foundation to the site, keep Beehiiv as free list of record. Not yet ruled.
+- **G6 · a (founder-confirmed, 2026-12-15).** "Use Riverside for this." Riverside is the tool for the conversation series: recording, transcripts, and clipping, with Claude selecting segments through the Riverside connector. Replaces the "delegated" entry above.
