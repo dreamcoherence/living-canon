@@ -1,6 +1,6 @@
 # Channel Playbooks
 
-**Version 1.0. 2026-12-15. Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
+**Version 1.1. 2026-12-15 (section 6 rewritten the same day: four streams, binding volumes, weekly rhythm). Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
 
 ---
 
@@ -78,56 +78,79 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 
 ---
 
-## 6. The production system
+## 6. The plan: four streams, one week
 
-### Where the volume comes from
+**v1.1, 2026-12-15. Founder restated the streams on 2026-12-15. This section supersedes v1.0 section 6 and `strategy/CHANNEL_GROWTH_ENGINE.md` section 7 (weekly engine) and section 7a's time table. Volumes below are the binding ones.**
 
-| Source (weekly) | Founder time | Yields |
+### The four streams
+
+| Stream | What it is | Founder input | Yields a week |
+|---|---|---|---|
+| **1. Conversations** | One 60-minute Riverside conversation, published whole as the podcast and YouTube episode | 60 min recording plus 15 min setup and solo intro | 1 full episode, 3 to 10 vertical clips (founder's range; Claude ranks, founder keeps), 1 highlight cut for YouTube, 10 to 15 verbatim lines for the bank, 1 carousel, the Sunday letter |
+| **2. Transmissions** | Short pieces the founder records on the phone from interesting places: one recognition, spoken where it is alive | 2 to 3 recordings, about 10 min each including setup | 2 to 3 native vertical videos (each is already a Reel, Short, and TikTok), 2 to 3 bank lines |
+| **3. Custom Instagram** | Carousels and Stories made for Instagram, not cut from video | None beyond approval | 2 carousels (from bank lines, canon, and the week's recognitions; designed in Canva on the brand kit), daily Stories from outtakes |
+| **4. Custom X and replies** | Original X posts and the daily reply practice | 15 min a day on replies | 2 to 3 posts a day from the bank, 1 long post a week, 8 to 12 replies a day drafted by Claude and posted by the founder |
+
+### Transmissions: phone to published
+
+1. **Record** in the Riverside mobile app, Solo mode (iOS and Android). Vertical, eye level, the place visible behind; one recognition, 30 seconds to 3 minutes. If the native camera was used instead, open the Riverside app, tap Create, then Import file to edit. Turn off HDR video on the phone; Riverside converts HDR to SDR and colors shift.
+2. **Name** it with the place and one word of the idea, for example "Cotopaxi road, threshold". That is the only metadata needed.
+3. **Claude**, at the weekly run: reads the transcript through the Riverside connector, trims the head and tail, writes the on-screen hook and captions, adds burned-in captions and a light brand end frame in Riverside, writes captions per platform, and extracts the bank line.
+4. **Approve** in the weekly pass.
+5. **Publish** through Buffer: Instagram Reel, YouTube Short, TikTok, and a native clip on X.
+
+Fallback ingest when Riverside is not convenient: a Google Drive folder named `DC Transmissions`, which Claude reads through the Drive connector and imports to Riverside.
+
+### What goes out each week (binding)
+
+| Channel | Per week | From |
 |---|---|---|
-| Conversation, 75 min | 80 min with solo intro | 8 to 12 vertical clips, 1 highlight cut, 1 full episode, 15 to 25 verbatim lines for X, 2 carousels, 1 letter |
-| Solo session, 30 min | 30 min | 4 to 6 vertical clips, 1 teaching for YouTube, 5 to 10 verbatim lines |
-| **Total** | **about 2 hours** | **12 to 18 clips, 3 long-form, 20 to 35 lines** |
+| Instagram | 7 Reels, 2 carousels, Stories daily | 4 to 5 conversation clips, 2 to 3 transmissions; stream 3 |
+| YouTube | 2 long-form (full episode, highlight cut), 4 Shorts | stream 1; best clips and transmissions |
+| TikTok | 7 to 10 clips | every vertical clip and transmission |
+| X | 2 to 3 posts a day, 3 to 4 native clips, 1 long post, replies | bank, clips, stream 4 |
+| Threads | 1 a day | bank |
 
-### What goes out each week
+About 45 posts a week across the channels, 6 to 8 a day. Lower than v1.0's 60, because the founder set 3 to 10 clips per episode, and lower volume of stronger clips is the better trade (section 0). YouTube runs at about 67% Shorts, above the 25 to 40% range in the only large study (correlational); revisit at month 3.
 
-| Channel | Per week | Per day |
+### The weekly rhythm (Guayaquil time; recording day follows the first conversation, Wednesday 16 December)
+
+| When | Founder | Claude |
 |---|---|---|
-| Instagram | 7 Reels, 2 carousels, Stories | 1 to 2 |
-| YouTube | 3 long-form, 4 Shorts | 1 |
-| TikTok | 10 to 14 clips | 1 to 2 |
-| X | 21 to 28 posts, 3 to 4 native clips | 3 to 4 |
-| Threads | 7 to 14 lines | 1 to 2 |
-| **All channels** | **about 60** | **8 to 11** |
+| **Wednesday** | Record the conversation (75 min). Say "clips" in the thread after upload. | Prepares the guest kit |
+| **Thursday 9:41 AM** | | Weekly run (scheduled): conversation clips, the week's transmissions, carousels in Canva, X queue from the bank, letter draft. Sends one keep-or-cut list. |
+| **Thursday or Friday** | **One approval pass, 30 min**: keep or cut each clip, transmission edit, carousel, and the new bank lines | Renders in Riverside, loads 7 days into Buffer from Friday |
+| **Any day** | 2 to 3 transmissions when somewhere alive (30 min total) | |
+| **Daily** | X replies from the reply sheet (15 min); Instagram comments and DMs on weekdays (10 min) | Builds the reply sheet each morning; flags comments that need the founder |
+| **Monday** | | Reads the week's numbers; adjusts rubric and hooks |
+| **Sunday** | | Letter sends (approved in the Thursday pass) |
 
-One week of recording covers one week of posting with a small surplus. The surplus builds the buffer.
+### The founder's 5 hours
 
-### What the Recognition Seed Law allows
+| Block | Minutes a week |
+|---|---|
+| Conversation, setup, solo intro | 75 |
+| Transmissions | 30 |
+| Weekly approval pass | 30 |
+| X replies, 15 min × 7 | 105 |
+| Instagram comments and DMs, 10 min × 5 | 50 |
+| Guest outreach | 10 |
+| **Total** | **300** |
 
-- **May publish automatically, without per-post approval:**
-  - the founder's own words, verbatim, from published conversations and sessions;
-  - Locked lines in `canon/RECOGNITIONS.md` (ten today: a reserve for gaps, not a daily source).
-- **Approved weekly, in one pass:** every clip, its on-screen hook, caption, and title; carousels; any guest's words; anything paraphrased or newly composed.
-- **Never:** AI-composed lines presented as recognition; replies, likes, follows, or DMs by automation.
-- Guest lines never auto-post on X; a guest's words go out only inside an approved clip or with the guest credited.
+If the week runs short, cut in this order: one transmission, then weekend replies. Never the approval pass; nothing ships without it.
 
-### The weekly run
+### What the Recognition Seed Law allows (unchanged from v1.0)
 
-1. **Mon:** record. Riverside transcribes.
-2. **Mon to Tue:** Claude reads the transcript through the Riverside connector, ranks 12 to 18 clips against the rubric, writes hooks, captions, and titles, extracts the verbatim X pool, drafts carousels and the letter.
-3. **Tue, founder 20 to 30 minutes:** keep or cut each clip and caption in one list. Honest note: with this volume the pass is closer to 25 minutes than 10.
-4. **Tue to Wed:** Claude renders in Riverside (vertical, captions, brand layout) and loads 7 days into Buffer across all five channels at spaced times.
-5. **Daily, founder 30 minutes:** replies on X, comments on Instagram.
-6. **Fri:** Claude reads per-post numbers and adjusts the rubric and the hook styles.
-
-### Founder week
-
-Recording 110 min, approval 25 min, replies and comments 150 min, guest outreach 15 min: **about 5 hours.** Posting several times a day fits only because recording yields everything and replies are the one daily task. If replies slip, X growth stalls first.
+- **Auto-posts without per-post approval:** founder's verbatim recorded words (conversations and transmissions) and Locked canon lines, once `approved` in the bank (`content/bank/`).
+- **Approved weekly:** every clip, transmission edit, carousel, caption, and any composed or paraphrased line.
+- **Never automated:** replies, likes, follows, DMs. X requires written approval for AI reply bots (`operations/CONTENT_AUTOMATION.md`).
 
 ### Prerequisites
 
-- Riverside connector reachable in the working session (it loads when the founder writes in that thread).
-- Buffer with five channels connected, and the Buffer connector linked to Claude.
-- TikTok handle claimed. Instagram set to a Professional account.
+- Buffer with five channels, linked to Claude. Unblocks all automated publishing.
+- X API read token as environment secret `X_BEARER_TOKEN`, with `api.x.com` allowed. Unblocks the reply sheet.
+- Riverside mobile app installed and signed in. Unblocks transmissions.
+- The founder writes "clips" in the working thread after each recording, so the Riverside and Buffer tools load there.
 
 ---
 
@@ -137,5 +160,6 @@ Recording 110 min, approval 25 min, replies and comments 150 min, guest outreach
 - YouTube: air.io, AIR Media-Tech study of 18,000 channels; henify.com Shorts funnel figures (vendor, unaudited).
 - X: postinstantly.com reading of xai-org/x-algorithm; techtimes.com on the May 2026 release and redacted weights.
 - TikTok: metricool.com/tiktok-trends.
+- Riverside mobile: support.riverside.com articles 28255354424861 (Record solo) and 12728608106653 (Upload external files).
 
 ◯

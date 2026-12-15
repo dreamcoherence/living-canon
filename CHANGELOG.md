@@ -6,6 +6,10 @@
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
 
+### Strategy (2026-12-15, consolidated plan)
+
+- `strategy/CHANNEL_PLAYBOOKS.md` v1.1: section 6 rewritten as the single plan (conversations, phone transmissions, custom Instagram, custom X and replies), about 45 posts a week, one weekly rhythm, founder's 5 hours itemized. Supersedes the engine's section 7. Recording day Wednesday; weekly queue Thursday.
+
 ### Operations (2026-12-15)
 
 - Content automation: `content/bank/` (bank.jsonl seeded with the ten Locked recognitions, README schema), `operations/automation/bank.py` (validate, pick, mark-posted), `operations/CONTENT_AUTOMATION.md` (weekly queue, daily reply sheet, X automation rules checked). No automated replies: X requires written approval for AI reply bots.
