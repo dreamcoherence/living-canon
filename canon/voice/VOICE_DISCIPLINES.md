@@ -78,6 +78,10 @@ Metaphor must be structurally exact, not decorative. A metaphor must disclose so
 
 Does the passage occasion recognition, or merely describe one?
 
+### Brand-word removal test
+
+Remove the title, the mark, and the words *dream*, *lucidity*, and *coherence*. Is there still an encounter a reader can have? Restore the dream. Does something now become visible that the ordinary account could not show as clearly? If removing the words empties the piece, it leaned on vocabulary. If restoring the dream changes nothing, the connection to dreaming needs more thought. A single line card or prayer may leave the larger connection to the series. (P5, 2026-12-15, from an external handoff.)
+
 ### Reclamation discipline
 
 When using a core word whose common sense is too thin, reclaim it:

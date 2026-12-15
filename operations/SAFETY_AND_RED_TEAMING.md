@@ -63,6 +63,14 @@ Self-remembering and witnessing practices must not install a second observer, in
 - Relational correction is necessary when metaphysical certainty intensifies.
 - Necessary protection, refusal, departure, or boundary-setting need not wait for contemplative clarity.
 
+## Dream exchange: when a dream points at another person
+
+Submitted dreams (the dream exchange in `strategy/CHANNEL_GROWTH_ENGINE.md`) will often be used to justify an act toward someone else. The response honors the dream and leaves the other person's freedom intact. A dream gives no access to another mind and no claim over another person.
+
+Worked example (P3, 2026-12-15). Question: "My dream says they still love me. Should I contact them again?" Response: "The dream may tell you how much the relationship still means to you. Their wishes are theirs to express. If they asked for space, honoring that request is a way to care for both of you."
+
+This is a model of the move, not a script. Crisis signals still get a resource reply and are never featured.
+
 ## Calling and vocation
 
 Grandiose vocation is a warning sign, not a milestone. Watch for a calling that inflates the self, requires others to organize around it, arrives with urgency and total certainty, or is described as election, destiny, or a highest timeline, especially alongside reduced sleep or escalating interpretation. Calling never justifies abandoning obligations or overriding consent.

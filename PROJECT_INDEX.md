@@ -13,6 +13,8 @@
 - `strategy/INVITATION_OS.md`
 - `strategy/CHANNEL_GROWTH_ENGINE.md` (current objective and weekly engine, 2026-12-15)
 - `strategy/FOUNDER_PRESENCE_PROTOCOL.md`
+- `content/published/2026-11_STUDIO_RECORD.md` (November studio decisions, pending originals)
+- `operations/intake/` (external handoff intake reports)
 
 ## Foundational work: also read
 

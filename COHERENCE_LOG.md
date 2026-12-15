@@ -378,6 +378,12 @@ An external handoff (First Threshold Canon Handoff v1.0, 77 pp.) read in full an
 
 ---
 
+**[2026-12-15]** *Class: Voice (external proposal, not adopted).* — "The Next Note," a manifesto proposed by another AI (intake report `operations/intake/2026-12-15-external-ai-master-brief.md`), ruled not adopted (P6 · r). It fails the Recognition Seed Law (its images are not traced to any founder source), it never states the authorship move ("author it on purpose") and turns the culmination toward reception and co-creation, and it carries kill-list habits (single-line close, aphorism stacking, habitual triads). Telos note for future intake: watch for "authorship includes receiving" phrasing that softens the wedge. If an image in it rings true to the founder's own experience (for example, the conversation that has already happened before the other person arrives), it can enter `canon/RECOGNITIONS.md` Candidate in his words. Applies to: nothing until then.
+
+**[2026-12-15]** *Class: Inquiry (external origin, open).* — How far can lucidity travel? The second-setting question: an insight first met in a dream, music, or stillness has to work again where the original conditions are gone, and the outward form may have to change for the inward quality to survive. Working proposition: a change in conduct may witness the continuity of an insight better than a resemblance between two states. External AI origin; not a recognition. Ruled s (P7): test in one founder session before any further use. Touches Passages V and VIII and the dream exchange. Applies to: founder session prompts.
+
+**[2026-12-15]** *Class: Operations.* — The live site hero reads "There is a way reality wishes to live through you. Dream Coherence is the practice of realizing it." (checked 2026-12-15), which differs from the locked website hero in `canon/RECOGNITIONS.md` (Coherence Log 2026-06-04). Either the site drifted or a later ruling is unrecorded. Applies to: `canon/RECOGNITIONS.md`, site copy. Needs a founder ruling.
+
 ## Integrated entries
 
 [None yet.]
