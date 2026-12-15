@@ -10,7 +10,8 @@ Dream Coherence has not launched a paid offer. The 10/10 launch did not happen a
 
 - Instagram @dreamcoherence: 14 followers.
 - X @dreamcoherence: 7 followers. Pinned post links to the Foundation essay on Beehiiv.
-- YouTube: no channel at @dreamcoherence (handle returns 404). To claim.
+- YouTube: no channel at @dreamcoherence (handle returned 404). Claimed by the founder 2026-12-15.
+- Riverside Pro set up 2026-12-15 (recording, hosting, clipping; connector linked to Claude).
 - TikTok: not yet confirmed. To claim @dreamcoherence.
 - Site dreamcoherence.com: live, with Seven Nights signup. Seven Nights runs as the owned Resend drip; subscribers are copied to Beehiiv as list of record.
 - Email list size: not yet recorded. First weekly metrics read records it.
