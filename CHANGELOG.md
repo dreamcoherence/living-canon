@@ -6,6 +6,10 @@
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
 
+### Operations (2026-12-15)
+
+- Content automation: `content/bank/` (bank.jsonl seeded with the ten Locked recognitions, README schema), `operations/automation/bank.py` (validate, pick, mark-posted), `operations/CONTENT_AUTOMATION.md` (weekly queue, daily reply sheet, X automation rules checked). No automated replies: X requires written approval for AI reply bots.
+
 ### Strategy (2026-12-15, later)
 
 - `strategy/CHANNEL_PLAYBOOKS.md` added: evidence-checked playbooks for Instagram, YouTube, X, TikTok, Threads, and the production system yielding about 60 posts a week from one conversation and one solo session. `CURRENT_STATE.md`: YouTube handle claimed, Riverside set up.

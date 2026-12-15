@@ -1,0 +1,68 @@
+# Content Automation
+
+**Living tier. Version 1.0, 2026-12-15. How the posting system runs off the curated canon, what is automated, what stays human, and what X's rules allow. Sits under `strategy/CHANNEL_PLAYBOOKS.md` section 6.**
+
+## The strongest counterargument
+
+The founder asked for Claude to reply on X for him. X's automation rules (help.x.com, checked 2026-12-15) say that **AI reply bots require X's prior written approval**, that replies triggered by keyword searches are not permitted, and that automated replies go only to people who asked for contact first, one per interaction, with an opt-out. An unapproved reply bot risks the account, and replies are the one place the founder's real presence builds the relationship that grows X. So: **Claude drafts replies; the founder posts them.** (High confidence on the rule text; X can change it.)
+
+## What X allows, checked 2026-12-15
+
+| Action | Allowed automatically? |
+|---|---|
+| Scheduled original posts | Yes, if not duplicative or spammy, and not about trending topics |
+| Automated reposts and quote posts | Yes, if not bulk or aggressive (not used here) |
+| Automated replies to mentions | Only to people who asked for contact, one per interaction, with opt-out. AI-generated replies need X's written approval. **Not used.** |
+| Replies from keyword search | No |
+| Automated likes | No |
+| Bulk follow or unfollow | No |
+
+## The three parts
+
+### 1. The content bank
+
+`content/bank/bank.jsonl`, schema in `content/bank/README.md`. Seeded 2026-12-15 with the ten Locked recognitions. After each recording, Claude extracts the founder's quotable lines verbatim with timestamps as `candidate`; the weekly approval pass promotes them. The tool `operations/automation/bank.py` validates (schema, Seed Law, lint), picks the week's lines per channel (no reuse within 60 days, founder lines before the canon reserve), and marks what posted.
+
+### 2. The weekly queue (scheduled, Tuesday)
+
+A scheduled task wakes the working Claude session every Tuesday at 9:41 AM Guayaquil time. It:
+
+1. reads the newest Riverside transcripts through the Riverside connector;
+2. ranks 12 to 18 clips against the rubric (`strategy/CHANNEL_GROWTH_ENGINE.md` section 5) and drafts hooks, captions, titles;
+3. extracts candidate lines into the bank on a branch, and validates;
+4. builds the week: X and Threads from `bank.py pick`, clips for Instagram, YouTube Shorts, TikTok, plus carousels and the Sunday letter;
+5. sends the founder one keep-or-cut list in the project thread (about 25 minutes);
+6. after approval, renders in Riverside, loads Buffer at spaced times, marks bank items posted, and merges the bank update.
+
+X posting runs through Buffer, so it needs no X API access and costs nothing beyond the Buffer channel (moderate confidence that Buffer's X integration covers text, images, and video; verify at setup).
+
+### 3. The daily reply sheet (scheduled, once X API reads are set up)
+
+Every morning, a fresh scheduled session:
+
+1. reads the latest posts from a curated list of 50 to 100 accounts in the territory (consciousness, dreaming, contemplative practice, active inference, the guests), using X's API;
+2. picks 8 to 12 posts worth a real reply: recent (under 2 hours where possible), substantive, and in the wedge;
+3. drafts one reply for each in the founder's voice: specific to the post, no links, no self-promotion, lint-clean;
+4. publishes them to a private page as cards, each with a one-tap link (`x.com/intent/post?in_reply_to=…&text=…`) that opens X with the reply filled in. The founder edits if needed and presses Post. Target: 15 minutes.
+
+The target list starts as a proposal Claude builds from search and the guests, and the founder approves it once.
+
+**Cost.** X API is pay-per-use: about $0.005 per post read (2026). A daily read of about 150 posts is about $0.75 a day, roughly $20 to $25 a month, inside the budget. Posting through Buffer costs no API fees.
+
+## Never automated
+
+Replies, likes, follows, DMs, reposts of others, and any line not in the bank.
+
+## What needs the founder's hands
+
+1. Connect Buffer (five channels) and the Buffer connector to Claude. Unblocks part 2.
+2. For part 3: create an X developer account (console.x.com), add a small prepaid credit (about $10 to start), and create a read-only Bearer token.
+3. Store the token in the project's cloud environment as a secret named `X_BEARER_TOKEN`, and add `api.x.com` to the environment's allowed domains. Claude never sees or handles the token value.
+4. Approve the reply target list once.
+
+## Sources
+
+- X automation rules: help.x.com/en/rules-and-policies/x-automation (accessed 2026-12-15).
+- X API pricing: postproxy.dev/blog/x-api-pricing-2026 (accessed 2026-12-15).
+
+◯
