@@ -23,11 +23,11 @@ The founder asked for Claude to reply on X for him. X's automation rules (help.x
 
 `content/bank/bank.jsonl`, schema in `content/bank/README.md`. Seeded 2026-12-15 with the ten Locked recognitions. After each recording, Claude extracts the founder's quotable lines verbatim with timestamps as `candidate`; the weekly approval pass promotes them. The tool `operations/automation/bank.py` validates (schema, Seed Law, lint), picks the week's lines per channel (no reuse within 60 days, founder lines before the canon reserve), and marks what posted.
 
-### 2. The weekly queue (scheduled, Tuesday)
+### 2. The weekly queue (scheduled, Thursday)
 
-A scheduled task wakes the working Claude session every Tuesday at 9:41 AM Guayaquil time. It:
+A scheduled task wakes the working Claude session every Thursday at 9:41 AM Guayaquil time, the morning after the Wednesday conversation. It:
 
-1. reads the newest Riverside transcripts through the Riverside connector;
+1. reads the newest Riverside transcripts through the Riverside connector: the conversation and the week's transmissions (`strategy/CHANNEL_PLAYBOOKS.md` section 6);
 2. ranks 12 to 18 clips against the rubric (`strategy/CHANNEL_GROWTH_ENGINE.md` section 5) and drafts hooks, captions, titles;
 3. extracts candidate lines into the bank on a branch, and validates;
 4. builds the week: X and Threads from `bank.py pick`, clips for Instagram, YouTube Shorts, TikTok, plus carousels and the Sunday letter;

@@ -187,6 +187,8 @@ Buffer is already the ruled scheduler (`CRITICAL_PATH_V2`, standing decisions) a
 
 ## 7. The weekly engine
 
+**2026-12-15: superseded by `strategy/CHANNEL_PLAYBOOKS.md` section 6 (four streams, binding volumes, weekly rhythm, founder's 5 hours). Kept for the record.**
+
 Founder budget: 5 hours a week (ruled constraint).
 
 | Block | Founder time | Claude |
