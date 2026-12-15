@@ -80,6 +80,8 @@ Kept, at lower volume, for what they do well: saves, depth, and serving existing
 
 ## 4. Platform playbooks
 
+**2026-12-15: superseded in detail by `strategy/CHANNEL_PLAYBOOKS.md` (per-channel deep dive and the multi-post-a-day production system). Where the two differ, the playbooks win.**
+
 ### Instagram (reach engine; first priority with YouTube)
 
 - 5 Reels a week minimum, from conversation clips, founder sessions, and the dream exchange. 1 to 2 carousels. Stories daily from clip outtakes and replies.

@@ -6,6 +6,10 @@
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
 
+### Strategy (2026-12-15, later)
+
+- `strategy/CHANNEL_PLAYBOOKS.md` added: evidence-checked playbooks for Instagram, YouTube, X, TikTok, Threads, and the production system yielding about 60 posts a week from one conversation and one solo session. `CURRENT_STATE.md`: YouTube handle claimed, Riverside set up.
+
 ### Strategy (ruled 2026-12-15)
 
 - 10/10 launch retired. Objective is 100k+ on Instagram, X, YouTube, and TikTok, with the Threshold course at 100k. `CURRENT_STATE.md` updated with baseline numbers.

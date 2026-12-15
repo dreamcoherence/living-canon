@@ -13,6 +13,7 @@
 - `strategy/INVITATION_OS.md`
 - `strategy/CHANNEL_GROWTH_ENGINE.md` (current objective and weekly engine, 2026-12-15)
 - `strategy/FOUNDER_PRESENCE_PROTOCOL.md`
+- `strategy/CHANNEL_PLAYBOOKS.md` (per-channel playbooks and daily production system)
 - `content/published/2026-11_STUDIO_RECORD.md` (November carousels, verbatim from Instagram, design patterns)
 - `operations/intake/` (external handoff intake reports)
 
