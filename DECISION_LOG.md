@@ -104,3 +104,10 @@ Trigger: founder request (2026-12-15) for a protocol governing how the living ca
 - P5 · Claude project threads and the frozen project files snapshot added to "Where the canon lives"; mirror refresh steps in this file, `/canon-apply`, and `/canon-weekly` made conditional on a claude.ai Project mirror still being in use. Recommendation a, confidence high.
 - P6 · Living tier: Claude may edit `operations/`, `strategy/`, state and plan files, drafts, and research notes on a branch without per-line P#; the pull request names every change and the founder's merge is the ruling. Counterargument: it relaxes the per-change ruling that the Continuity Protocol gives prose. Business decisions in those files still need a logged ruling. Recommendation a, confidence moderate.
 - Stale layer, flagged not fixed: `CLAUDE_READ_ME_FIRST.md` and `operations/CLAUDE_OPERATING_SYSTEM.md` still name the numbered `00_START_HERE/` style paths; `operations/REPO_GUIDE.md` still shows `WRITING_OS.md` in its folder map and mirror refresh as a routine step.
+
+### Founder rulings (2026-12-15)
+
+Founder: "merge the updates automatically, make sure that doesn't get lost" (2026-12-15), accepting the recommendations above.
+
+- **P1 · a.** **P2 · a** (s means stress further, not applied, per MAKING_OS Part I). **P3 · a.** **P4 · a.** **P5 · a.** **P6 · a.**
+- **M1 · a (founder directive).** Claude merges canon pull requests to `main` itself once every P# is ruled and logged, the audit shows no BLOCK, and CI is green. Changes to Locked text still wait for the founder's Continuity Protocol letter. `operations/CANON_SYNC_PROTOCOL.md` change path step 8 amended.

@@ -103,7 +103,7 @@ Capture branches are named `capture/<YYYY-MM-DD>-<topic>`. Several captures on o
 5. `bash tools/canon_audit.sh` passes with no BLOCK. `dc_lint.py` passes on any public copy.
 6. Logs: Decision Log (ruling), Coherence Log (if an insight), Changelog (on release).
 7. Pull request against `main`. The body lists every P# with its ruling, the audit result, and the files touched. Proposals ruled r or still unruled (including s) are removed from the branch before merge, or the pull request stays open.
-8. The founder merges. Claude never merges to `main`. Then tag if releasing, and refresh the Project mirror if one is in use.
+8. Claude merges the pull request to `main` once every P# on it is ruled and logged in `DECISION_LOG.md`, `canon_audit.sh` shows no BLOCK, and CI is green; merging open pull requests in dependency order (founder ruling M1, 2026-12-15). Exception: a pull request that changes Locked text merges only after the founder's Continuity Protocol letter for each locked P#. Then tag if releasing, and refresh the Project mirror if one is in use.
 
 ## External handoff intake
 
