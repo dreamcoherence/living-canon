@@ -168,3 +168,7 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 
 - **M1 cascade.** `CLAUDE.md` canon rules still read "Claude never merges to `main`," and the Living tier in `operations/CANON_SYNC_PROTOCOL.md` still read "the founder's merge is the ruling." Both contradicted M1 after PR #10 merged. Reworded to match M1: Claude merges once rulings are logged, the audit is clean, and CI is green; Locked text waits for the founder's letter; for Living files the founder's approval, not the act of merging, is the ruling. Declared cascade, no new policy.
 - P1 to P6 above remain listed under Open in "2026-12-15: Canon update protocol" because the log is append-only; they are closed by the rulings recorded beneath them.
+
+### P4 completed (2026-12-15)
+
+- `content/published/2026-11_STUDIO_RECORD.md` rewritten from the live @dreamcoherence account at the founder's request ("take the carousel posts from the instagram directly"): four carousels verbatim with captions, sampled grounds, and observed design patterns. Card captures stored in project files `studio/instagram-2026-12-15/`.
