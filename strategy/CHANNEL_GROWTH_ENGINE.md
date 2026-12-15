@@ -1,6 +1,6 @@
 # Channel Growth Engine
 
-**Status: PROPOSED, 2026-12-15. Working register. Not yet ruled. Rulings G1 to G8 are open in `DECISION_LOG.md`. Until ruled, the files it would amend (`CURRENT_STATE.md`, `CRITICAL_PATH_V2.md`, `strategy/CONTENT_ENGINE.md`, `strategy/AUDIENCE_AND_SECRET_SAUCE.md` channel section, `archive/v1/28_FOUNDER_PRESENCE_PROTOCOL.md`) stand as written.**
+**Status: PROPOSED, 2026-12-15. Working register. Not yet ruled. G1 ruled a (2026-12-15); G2 to G8 open in `DECISION_LOG.md`. Until ruled, the files it would amend (`CURRENT_STATE.md`, `CRITICAL_PATH_V2.md`, `strategy/CONTENT_ENGINE.md`, `strategy/AUDIENCE_AND_SECRET_SAUCE.md` channel section, `archive/v1/28_FOUNDER_PRESENCE_PROTOCOL.md`) stand as written.**
 
 **Founder directive (2026-12-15):** grow Instagram, X, and YouTube to 100k+ followers each, and grow the email list those channels feed. The course launches and monetization begins after that. Build the content engine and system to make it real, automated as far as integrity allows.
 
@@ -33,7 +33,7 @@ The current canon locks the brand as faceless (`28_FOUNDER_PRESENCE_PROTOCOL`, M
 - YouTube growth for interview and teaching channels runs on a human voice and face over long watch time. There is no faceless route to a 100k conversation channel.
 - The Yung Pueblo proof that justified the faceless model was built in 2015 to 2020 text-on-image Instagram. The platform has since moved to video and sends.
 
-**Recommended ruling (G1):** founder-forward voice, brand-held frame. The founder appears on camera and in conversation as host and practitioner. The brand still holds the frame: the mark, the aesthetic, the lexicon, the one-recognition law, the safety discipline, and the privacy of the founder's family (names and specifics stay protected exactly as the protocol states). What changes is "no founder content stream" and "default decline" for podcasts. What stays is everything that protects the work from becoming a personality cult: no reactionary content, no sponsored content, no mass-market press, no biography for its own sake.
+**Ruled G1 · a (2026-12-15):** founder-forward voice, brand-held frame. The founder appears on camera and in conversation as host and practitioner. The brand still holds the frame: the mark, the aesthetic, the lexicon, the one-recognition law, the safety discipline, and the privacy of the founder's family (names and specifics stay protected exactly as the protocol states). What changes is "no founder content stream" and "default decline" for podcasts. What stays is everything that protects the work from becoming a personality cult: no reactionary content, no sponsored content, no mass-market press, no biography for its own sake.
 
 ---
 

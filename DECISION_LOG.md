@@ -107,3 +107,7 @@ Grow Instagram, X, and YouTube to 100k+ followers each, and grow the email list 
 - **G6** · Recording and clip tooling: Riverside for the conversation series with Claude selecting segments; connected folder as fallback. Rec a, moderate.
 - **G7** · Paid acquisition test to Seven Nights ($300 to $500). Rec a, moderate.
 - **G8** · Monetization timing: small founding cohort or paid community when the list reaches a few thousand, versus waiting for 100k on all three. Rec a, moderate.
+
+### Founder rulings (2026-12-15)
+
+- **G1 · a.** Founder-forward voice, brand-held frame. The founder appears on camera as host and practitioner. Mark, aesthetic, lexicon, one-recognition law, safety discipline, and family privacy unchanged; no reactionary, sponsored, or mass-market presence. Podcast invitations move from default decline to default yes when aligned. Supersedes the faceless lock in `archive/v1/28_FOUNDER_PRESENCE_PROTOCOL.md` and MAKING_OS B8 "The trace is not the face" to that extent; the protocol text is amended in the follow-up commit on this branch.
