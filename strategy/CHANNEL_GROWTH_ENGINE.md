@@ -1,6 +1,6 @@
 # Channel Growth Engine
 
-**Status: PROPOSED, 2026-12-15. Working register. Not yet ruled. G1 ruled a (2026-12-15); G2 to G8 open in `DECISION_LOG.md`. Until ruled, the files it would amend (`CURRENT_STATE.md`, `CRITICAL_PATH_V2.md`, `strategy/CONTENT_ENGINE.md`, `strategy/AUDIENCE_AND_SECRET_SAUCE.md` channel section, `archive/v1/28_FOUNDER_PRESENCE_PROTOCOL.md`) stand as written.**
+**Status: PROPOSED, 2026-12-15. Working register. Partly ruled: G1 ruled a (2026-12-15); G2 to G8 open in `DECISION_LOG.md`. Until ruled, the files it would amend (`CURRENT_STATE.md`, `CRITICAL_PATH_V2.md`, `strategy/CONTENT_ENGINE.md`, `strategy/AUDIENCE_AND_SECRET_SAUCE.md` channel section, `archive/v1/28_FOUNDER_PRESENCE_PROTOCOL.md`) stand as written.**
 
 **Founder directive (2026-12-15):** grow Instagram, X, and YouTube to 100k+ followers each, and grow the email list those channels feed. The course launches and monetization begins after that. Build the content engine and system to make it real, automated as far as integrity allows.
 
