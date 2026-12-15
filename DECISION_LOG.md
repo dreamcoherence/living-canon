@@ -111,3 +111,8 @@ Founder: "merge the updates automatically, make sure that doesn't get lost" (202
 
 - **P1 · a.** **P2 · a** (s means stress further, not applied, per MAKING_OS Part I). **P3 · a.** **P4 · a.** **P5 · a.** **P6 · a.**
 - **M1 · a (founder directive).** Claude merges canon pull requests to `main` itself once every P# is ruled and logged, the audit shows no BLOCK, and CI is green. Changes to Locked text still wait for the founder's Continuity Protocol letter. `operations/CANON_SYNC_PROTOCOL.md` change path step 8 amended.
+
+### Cascade of M1 (2026-12-15)
+
+- **M1 cascade.** `CLAUDE.md` canon rules still read "Claude never merges to `main`," and the Living tier in `operations/CANON_SYNC_PROTOCOL.md` still read "the founder's merge is the ruling." Both contradicted M1 after PR #10 merged. Reworded to match M1: Claude merges once rulings are logged, the audit is clean, and CI is green; Locked text waits for the founder's letter; for Living files the founder's approval, not the act of merging, is the ruling. Declared cascade, no new policy.
+- P1 to P6 above remain listed under Open in the 2026-12-15 section because the log is append-only; they are closed by the rulings recorded beneath them.
