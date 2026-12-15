@@ -90,3 +90,20 @@ Source: First Threshold Canon Handoff v1.0 (2026-10-23). Applied against the rep
 ### Superseded
 
 The 2026-07-02 decision "Founding Cohort target remains 10/10." The date has passed. Current launch state to be recorded after GitHub verification.
+
+## 2026-12-15: Channel growth directive
+
+### Founder directive (stated 2026-12-15, in project thread)
+
+Grow Instagram, X, and YouTube to 100k+ followers each, and grow the email list they feed. Course launch and monetization follow. Plan: `strategy/CHANNEL_GROWTH_ENGINE.md` (PROPOSED).
+
+### Open
+
+- **G1** · Founder presence: amend the faceless lock to "founder-forward voice, brand-held frame" (founder on camera as host and practitioner; family privacy, no reactionary, sponsored, or mass-market presence unchanged). Rec a, moderate-high. Counterargument: the faceless model is the brand's stated protection against personality drift.
+- **G2** · The 100k directive supersedes `CRITICAL_PATH_V2` sequencing and the 2027 automation gate; `CURRENT_STATE.md` rewritten to the new objective. Rec a, high.
+- **G3** · Conversation series name. Rec *Awake Within the Dream*; alternatives *The Dreaming Room*, *Lucid*.
+- **G4** · Channel weighting: Instagram and YouTube first, X third; email subscribers per week as north-star operating metric. Rec a, moderate.
+- **G5** · Automation: Claude drafts, founder approves weekly, Buffer publishes; no autonomous X bot; scope of pre-approved categories to set. Rec a, high.
+- **G6** · Recording and clip tooling: Riverside for the conversation series with Claude selecting segments; connected folder as fallback. Rec a, moderate.
+- **G7** · Paid acquisition test to Seven Nights ($300 to $500). Rec a, moderate.
+- **G8** · Monetization timing: small founding cohort or paid community when the list reaches a few thousand, versus waiting for 100k on all three. Rec a, moderate.
