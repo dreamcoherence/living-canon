@@ -230,6 +230,32 @@ Spend order: Riverside and Buffer now; the DM tool once Reels pass about 1,000 v
 
 **Learning rule (unchanged):** doors may change; truth may not. Formats, hooks, and cadence adapt to data. Voice, ontology, and safety do not.
 
+### Pace and decision rules (P1, 2026-12-15)
+
+Claude runs these in the Friday metrics read. The founder sees one line per channel. Adapted from an external handoff (`operations/intake/2026-12-15-external-ai-master-brief.md`).
+
+- **Per channel, never combined.** Instagram, X, YouTube, TikTok, and the email list each carry their own target. Four totals adding to 400k do not mean any one channel arrived.
+- **Gap and pace.** Gap = max(0, 100,000 minus the latest confirmed total). Required pace = gap divided by days remaining in the current review window. Trailing pace = net change over the last 7 days, and over 28 days once available, from dated account totals. A missing endpoint stays blank; it is never estimated.
+- **Distribution trigger.** If required pace is more than twice trailing pace at two successive weekly reviews, change distribution (a different entrance, a guest or Collab, a different audience), not volume. Thirty more of what is not travelling is a poor bet.
+- **Widening a format.** Run three comparable pairs (same channel, format, length band, and observation window) before widening a format. Widen if at least two of three favor it on the chosen measure. Small organic samples are directional only.
+- **Breakout sensitivity.** Recompute trailing pace with the single largest gain day removed and show both. This shows how much the forecast depends on repeating a breakout.
+- **Readings.** Log each release at about 24 hours and 7 days; long-form also at 28 days. Never sum reach across posts as if it counted unique people. Keep platform-attributed follows (gross) separate from account change (net). Mark paid, Collab, and trial distribution.
+- **What the numbers can change:** format, length, sequence, opening, distribution, timing, partner, invitation. **What they cannot:** a metaphysical claim, a safety boundary, or permission for an exploitative hook.
+- **Honest scale.** At an illustrative 5 net follows per 1,000 exposures, 100k from zero on Reels alone at three a week for fourteen weeks needs about 476,000 accounts reached per Reel. The yield is illustrative, not a benchmark; the point is that volume alone does not close the gap, which is why guests and Collabs carry the plan.
+
+### First review window (P2, 2026-12-15)
+
+2026-12-16 (Day 1) to 2027-03-25 (Day 100) is the first review window, not a deadline. The 100k goal keeps the timeline scenarios in section 9.
+
+| Day | Date | Review |
+|---|---|---|
+| 0 | 2026-12-15 | Baseline recorded above |
+| 14 | 2026-12-29 | First channel and format baselines from observed data |
+| 35 | 2027-01-19 | Honest trajectory check: say plainly whether the current course can reach each target, and where the distribution gap is |
+| 63 | 2027-02-16 | Expand only what keeps working on new material |
+| 100 | 2027-03-25 | Full readout per channel: totals, pace, practice evidence, cost, and what earns the next window |
+
+
 ---
 
 ## 9. Timeline scenarios

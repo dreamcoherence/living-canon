@@ -124,3 +124,21 @@ Grow Instagram, X, and YouTube to 100k+ followers each, and grow the email list 
 - **G9** · MAKING_OS B8: add a pointer to `strategy/FOUNDER_PRESENCE_PROTOCOL.md` v2.0 after "The trace is not the face." B8 already routes face and direct-address video to a founder ruling, which G1 is, so nothing is broken without it. Rec a, high.
 - Beehiiv: the founder doubts it grows the project. Recommendation in `strategy/CHANNEL_GROWTH_ENGINE.md` section 10: move Foundation to the site, keep Beehiiv as free list of record. Not yet ruled.
 - **G6 · a (founder-confirmed, 2026-12-15).** "Use Riverside for this." Riverside is the tool for the conversation series: recording, transcripts, and clipping, with Claude selecting segments through the Riverside connector. Replaces the "delegated" entry above.
+
+### Founder rulings on the external AI intake (2026-12-15)
+
+Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "let's update the canon according to the updates" (2026-12-15), accepting the recommendations.
+
+- **P1 · a.** Pace and decision rules added to `strategy/CHANNEL_GROWTH_ENGINE.md` section 8.
+- **P2 · a.** 2026-12-16 to 2027-03-25 is the first review window, not a deadline. Added to section 8.
+- **P3 · a.** Dream exchange worked example added to `operations/SAFETY_AND_RED_TEAMING.md`.
+- **P4 · a.** `content/published/2026-11_STUDIO_RECORD.md` created, pending the original files.
+- **P5 · a.** Brand-word removal test added to `canon/voice/VOICE_DISCIPLINES.md`.
+- **P6 · r.** "The Next Note" manifesto not adopted. Coherence Log entry only.
+- **P7 · s.** "How far can lucidity travel" logged in the Coherence Log as an open inquiry, to be tested in one founder session.
+- **A1 (verification, 2026-12-15).** Test signup at dreamcoherence.com: the Orientation email arrived within a minute with full text and a working unsubscribe link. Production sends text that is not in `site/netlify/functions/lib/emails.js` (placeholders at HEAD, and no Orientation letter), so the repository copy of the site is stale. Night One is due 2026-12-16; delivery of Nights One to Seven is being checked.
+
+### Open (added 2026-12-15, intake)
+
+- Live site hero differs from the locked website hero (Coherence Log 2026-12-15). Rule which stands.
+- Bring the deployed Seven Nights code and letters into `site/` so the repository matches production.
