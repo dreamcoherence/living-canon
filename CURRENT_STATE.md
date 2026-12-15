@@ -1,12 +1,24 @@
 # Current State
 
-## Status
+## Status (updated 2026-12-15)
 
-Dream Coherence has not launched publicly yet.
+Dream Coherence has not launched a paid offer. The 10/10 launch did not happen and is retired (founder ruling, 2026-12-15).
 
-The course target launch date is **10/10**.
+**Current objective: grow Instagram, X, YouTube, and TikTok to 100k+ followers each, and grow the email list they feed.** The Threshold course launches when the channels reach 100k. Until then the work is audience and list, not offer. Operating plan: `strategy/CHANNEL_GROWTH_ENGINE.md`. Founder presence: `strategy/FOUNDER_PRESENCE_PROTOCOL.md` (founder-forward voice, brand-held frame).
 
-The immediate objective is to move from private field-building into public emergence, audience development, waitlist growth, and first paid offer launch.
+### Baseline, 2026-12-15
+
+- Instagram @dreamcoherence: 14 followers.
+- X @dreamcoherence: 7 followers. Pinned post links to the Foundation essay on Beehiiv.
+- YouTube: no channel at @dreamcoherence (handle returns 404). To claim.
+- TikTok: not yet confirmed. To claim @dreamcoherence.
+- Site dreamcoherence.com: live, with Seven Nights signup. Seven Nights runs as the owned Resend drip; subscribers are copied to Beehiiv as list of record.
+- Email list size: not yet recorded. First weekly metrics read records it.
+- Founder capacity: 5 hours a week. Budget: $250 a month, spent only where it shows return; scales up on proven return.
+
+### Previous objective (superseded 2026-12-15)
+
+The course target launch date was **10/10**. The objective was to move from private field-building into public emergence, audience development, waitlist growth, and first paid offer launch.
 
 ## Current strategic clarity
 
@@ -16,7 +28,9 @@ It should launch as a living worldview and practice ecology. The first paid prod
 
 ## Active target
 
-Build toward $20k+/month through:
+Now: 100k+ followers on each of Instagram, X, YouTube, and TikTok, and email subscribers added per week as the operating north star.
+
+After the 100k milestone, build toward $20k+/month through:
 
 - a high-trust audience,
 - an email list,
@@ -29,7 +43,9 @@ Build toward $20k+/month through:
 
 Not ideas.
 
-Operational conversion.
+Distribution: a weekly engine of founder-forward video (conversation series, founder sessions, dream exchange) cut into clips and published on every channel without the founder's hours running out.
+
+Earlier framing (still true for the offer phase): operational conversion.
 
 The work must be turned into:
 
@@ -42,7 +58,14 @@ The work must be turned into:
 - a simple funnel,
 - a cadence the founder can sustain.
 
-## Next most important build
+## Next most important build (2026-12-15)
+
+1. First conversation recorded (2026-12-16) in Riverside; clips selected and packaged by Claude.
+2. Claim YouTube and TikTok handles; set up Buffer for all channels.
+3. Move the Foundation essay to dreamcoherence.com as its canonical home; repoint the X pinned link and bios to Seven Nights on the site.
+4. Run the weekly engine in `strategy/CHANNEL_GROWTH_ENGINE.md` section 7.
+
+### Earlier build list (July 2026, mostly done)
 
 1. Upload this repository to GitHub.
 2. Add the repository files to Claude Project.
@@ -54,14 +77,17 @@ The work must be turned into:
 
 ## Open founder decisions
 
+Decided 2026-12-15: primary channels are Instagram, X, YouTube, and TikTok; founder appears on camera; launch waits for 100k.
+
+- Conversation series name.
+- Paid acquisition test to Seven Nights.
 - Course name.
 - Offer format: live, self-paced, or hybrid.
 - Price.
-- Primary social channel.
 - Email platform.
 - Course platform.
 - How visible the founder appears in public before 10/10.
 
 ## Working assumption
 
-Use a hybrid Founding Cohort on 10/10, with First Threshold as the curriculum, priced at $497 unless later evidence suggests otherwise.
+Superseded 2026-12-15: no cohort before the 100k milestone. Kept for the offer phase: use a hybrid Founding Cohort on 10/10, with First Threshold as the curriculum, priced at $497 unless later evidence suggests otherwise.

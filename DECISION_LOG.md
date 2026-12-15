@@ -111,3 +111,37 @@ Founder: "merge the updates automatically, make sure that doesn't get lost" (202
 
 - **P1 · a.** **P2 · a** (s means stress further, not applied, per MAKING_OS Part I). **P3 · a.** **P4 · a.** **P5 · a.** **P6 · a.**
 - **M1 · a (founder directive).** Claude merges canon pull requests to `main` itself once every P# is ruled and logged, the audit shows no BLOCK, and CI is green. Changes to Locked text still wait for the founder's Continuity Protocol letter. `operations/CANON_SYNC_PROTOCOL.md` change path step 8 amended.
+
+## 2026-12-15: Channel growth directive
+
+### Founder directive (stated 2026-12-15, in project thread)
+
+Grow Instagram, X, and YouTube to 100k+ followers each, and grow the email list they feed. Course launch and monetization follow. Plan: `strategy/CHANNEL_GROWTH_ENGINE.md` (PROPOSED).
+
+### Open
+
+- **G1** · Founder presence: amend the faceless lock to "founder-forward voice, brand-held frame" (founder on camera as host and practitioner; family privacy, no reactionary, sponsored, or mass-market presence unchanged). Rec a, moderate-high. Counterargument: the faceless model is the brand's stated protection against personality drift.
+- **G2** · The 100k directive supersedes `CRITICAL_PATH_V2` sequencing and the 2027 automation gate; `CURRENT_STATE.md` rewritten to the new objective. Rec a, high.
+- **G3** · Conversation series name. Rec *Awake Within the Dream*; alternatives *The Dreaming Room*, *Lucid*.
+- **G4** · Channel weighting: Instagram and YouTube first, X third; email subscribers per week as north-star operating metric. Rec a, moderate.
+- **G5** · Automation: Claude drafts, founder approves weekly, Buffer publishes; no autonomous X bot; scope of pre-approved categories to set. Rec a, high.
+- **G6** · Recording and clip tooling: Riverside for the conversation series with Claude selecting segments; connected folder as fallback. Rec a, moderate.
+- **G7** · Paid acquisition test to Seven Nights ($300 to $500). Rec a, moderate.
+- **G8** · Monetization timing: small founding cohort or paid community when the list reaches a few thousand, versus waiting for 100k on all three. Rec a, moderate.
+
+### Founder rulings (2026-12-15)
+
+- **G1 · a.** Founder-forward voice, brand-held frame. The founder appears on camera as host and practitioner. Mark, aesthetic, lexicon, one-recognition law, safety discipline, and family privacy unchanged; no reactionary, sponsored, or mass-market presence. Podcast invitations move from default decline to default yes when aligned. Supersedes the faceless lock in `archive/v1/28_FOUNDER_PRESENCE_PROTOCOL.md` and MAKING_OS B8 "The trace is not the face" to that extent; the protocol text is amended in the follow-up commit on this branch.
+- **10/10 retired.** Nothing launched on 10/10. The 10/10 launch is no longer a target (founder, 2026-12-15). Moves "Current launch, offer, and operational state after 10/10" (Open, 2026-10-23) to settled.
+- **G2 · a.** The 100k directive supersedes `CRITICAL_PATH_V2` sequencing and the 2027 automation gate. `CURRENT_STATE.md` updated. Scope widened by the founder: TikTok added as a fourth channel.
+- **G5 · a, amended.** Founder opened X to more automation. Ruled design: X posts from two pre-approved pools (founder's verbatim on-record words; placed recognitions) publish without per-post approval; newly composed X copy and all other platforms go through weekly approval. Replies, likes, follows, reposts, and DMs are never automated. TikTok fully automated as a mirror of the vertical clips.
+- **G6 · delegated.** Founder asked Claude to choose the recording setup for virtual conversations. Riverside adopted (separate local tracks; Google Meet records only an active-speaker composite and only on paid plans). Founder rights: may switch after the trial.
+- **G8 · r.** Recommendation (paid offer at a few thousand subscribers) declined. The Threshold course launches at 100k followers. Revisit trigger in `strategy/CHANNEL_GROWTH_ENGINE.md` section 10.
+- **Constraints.** Founder time 5 hours a week. Budget $250 a month, spent only on items that show return; scales on proven return. Conversations hosted virtually for now.
+- **Founder presence.** `strategy/FOUNDER_PRESENCE_PROTOCOL.md` v2.0 added, implementing G1.
+
+### Open (added 2026-12-15)
+
+- **G9** · MAKING_OS B8: add a pointer to `strategy/FOUNDER_PRESENCE_PROTOCOL.md` v2.0 after "The trace is not the face." B8 already routes face and direct-address video to a founder ruling, which G1 is, so nothing is broken without it. Rec a, high.
+- Beehiiv: the founder doubts it grows the project. Recommendation in `strategy/CHANNEL_GROWTH_ENGINE.md` section 10: move Foundation to the site, keep Beehiiv as free list of record. Not yet ruled.
+- **G6 · a (founder-confirmed, 2026-12-15).** "Use Riverside for this." Riverside is the tool for the conversation series: recording, transcripts, and clipping, with Claude selecting segments through the Riverside connector. Replaces the "delegated" entry above.

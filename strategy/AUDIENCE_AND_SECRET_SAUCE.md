@@ -186,3 +186,14 @@ The audiences map to channels as follows, and the launch concentrates rather tha
 Yung Pueblo (Diego Perez) is the validated proof that a faceless/pen-name, brand-as-work model can build to massive scale (3M+ followers, NYT bestsellers) without the founder being the public object of attention. Dream Coherence adopts this partially: the faceless model and the aphorism-as-atomic-unit-of-reach, not the full pipeline. The founder is the lived proof (present in the prose, the case study, named on the book, surfacing at high-leverage moments) but never the brand's center of gravity. "Express from the platform, not the person."
 
 ◯
+
+---
+
+## v1.2 Note (2026-12-15): channel strategy and faceless model amended
+
+Founder rulings of 2026-12-15 change two parts of v1.1. The rest of this file stands.
+
+- **Channels.** Instagram, X, YouTube, and TikTok are all active now, each with a 100k+ follower goal; YouTube is no longer held for Phase 2. TikTok runs as an automated mirror. Pinterest stays a passive mirror if set up. Plan: `strategy/CHANNEL_GROWTH_ENGINE.md`.
+- **Faceless model.** "The faceless-but-not-founderless model" is replaced by founder-forward voice, brand-held frame (G1). The founder appears on camera as host and practitioner. Reason: under about 50k followers, short video drives reach and text-on-image does not grow accounts on 2026 Instagram; the Yung Pueblo proof dates from the text-image era. Protocol: `strategy/FOUNDER_PRESENCE_PROTOCOL.md`.
+- **Unchanged.** The wedge, the two audiences, the aphorism as unit of reach, depth as unit of conversion, and the site as canonical home for essays.
+
