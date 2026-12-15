@@ -1,5 +1,7 @@
 # Content Engine
 
+**2026-12-15: the weekly cadence below is superseded by `strategy/CHANNEL_GROWTH_ENGINE.md` (founder-forward video, conversation series, clip engine). The principle and core series still stand.**
+
 ## Principle
 
 Content is canon in motion.

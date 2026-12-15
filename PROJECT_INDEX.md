@@ -11,6 +11,8 @@
 - `archive/superseded/CRITICAL_PATH_TO_10_10.md`
 - `operations/CLAUDE_OPERATING_SYSTEM.md`
 - `strategy/INVITATION_OS.md`
+- `strategy/CHANNEL_GROWTH_ENGINE.md` (current objective and weekly engine, 2026-12-15)
+- `strategy/FOUNDER_PRESENCE_PROTOCOL.md`
 
 ## Foundational work: also read
 
