@@ -6,6 +6,13 @@
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
 
+### Strategy (ruled 2026-12-15)
+
+- 10/10 launch retired. Objective is 100k+ on Instagram, X, YouTube, and TikTok, with the Threshold course at 100k. `CURRENT_STATE.md` updated with baseline numbers.
+- `strategy/CHANNEL_GROWTH_ENGINE.md` made ACTIVE: 5 hour week, $250 budget table, TikTok automated mirror, X automation from pre-approved pools.
+- `strategy/FOUNDER_PRESENCE_PROTOCOL.md` v2.0 added (G1: founder-forward voice, brand-held frame).
+- Pointer notes added to `strategy/CONTENT_ENGINE.md` and `strategy/AUDIENCE_AND_SECRET_SAUCE.md` (v1.2 note).
+
 ## v2.1.0 (unreleased), 2026-10-23
 
 Status: staged. Finalize version number and date after GitHub HEAD reconciliation and founder rulings.

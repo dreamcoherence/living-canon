@@ -111,3 +111,15 @@ Grow Instagram, X, and YouTube to 100k+ followers each, and grow the email list 
 ### Founder rulings (2026-12-15)
 
 - **G1 · a.** Founder-forward voice, brand-held frame. The founder appears on camera as host and practitioner. Mark, aesthetic, lexicon, one-recognition law, safety discipline, and family privacy unchanged; no reactionary, sponsored, or mass-market presence. Podcast invitations move from default decline to default yes when aligned. Supersedes the faceless lock in `archive/v1/28_FOUNDER_PRESENCE_PROTOCOL.md` and MAKING_OS B8 "The trace is not the face" to that extent; the protocol text is amended in the follow-up commit on this branch.
+- **10/10 retired.** Nothing launched on 10/10. The 10/10 launch is no longer a target (founder, 2026-12-15). Moves "Current launch, offer, and operational state after 10/10" (Open, 2026-10-23) to settled.
+- **G2 · a.** The 100k directive supersedes `CRITICAL_PATH_V2` sequencing and the 2027 automation gate. `CURRENT_STATE.md` updated. Scope widened by the founder: TikTok added as a fourth channel.
+- **G5 · a, amended.** Founder opened X to more automation. Ruled design: X posts from two pre-approved pools (founder's verbatim on-record words; placed recognitions) publish without per-post approval; newly composed X copy and all other platforms go through weekly approval. Replies, likes, follows, reposts, and DMs are never automated. TikTok fully automated as a mirror of the vertical clips.
+- **G6 · delegated.** Founder asked Claude to choose the recording setup for virtual conversations. Riverside adopted (separate local tracks; Google Meet records only an active-speaker composite and only on paid plans). Founder rights: may switch after the trial.
+- **G8 · r.** Recommendation (paid offer at a few thousand subscribers) declined. The Threshold course launches at 100k followers. Revisit trigger in `strategy/CHANNEL_GROWTH_ENGINE.md` section 10.
+- **Constraints.** Founder time 5 hours a week. Budget $250 a month, spent only on items that show return; scales on proven return. Conversations hosted virtually for now.
+- **Founder presence.** `strategy/FOUNDER_PRESENCE_PROTOCOL.md` v2.0 added, implementing G1.
+
+### Open (added 2026-12-15)
+
+- **G9** · MAKING_OS B8: add a pointer to `strategy/FOUNDER_PRESENCE_PROTOCOL.md` v2.0 after "The trace is not the face." B8 already routes face and direct-address video to a founder ruling, which G1 is, so nothing is broken without it. Rec a, high.
+- Beehiiv: the founder doubts it grows the project. Recommendation in `strategy/CHANNEL_GROWTH_ENGINE.md` section 10: move Foundation to the site, keep Beehiiv as free list of record. Not yet ruled.
