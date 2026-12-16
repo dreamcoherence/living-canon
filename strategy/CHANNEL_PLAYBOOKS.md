@@ -1,6 +1,6 @@
 # Channel Playbooks
 
-**Version 1.1. 2026-12-15 (section 6 rewritten the same day: four streams, binding volumes, weekly rhythm). Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
+**Version 1.2. 2026-12-16 (X daily insight added to section 3; section 6 X volumes revised). v1.1 2026-12-15: section 6 rewritten as four streams, binding volumes, weekly rhythm. Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
 
 ---
 
@@ -60,11 +60,45 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 ### Playbook
 
 - **The growth lever is the reply, not the post (moderate-high).** 30 minutes a day replying with substance to a list of 50 to 100 accounts in the territory. The first two hours after their posts matter most. This cannot be automated.
-- **Posting:** 3 to 4 a day, spaced at least 3 hours apart, from the automated pools (section 6).
+- **Posting:** superseded 2026-12-16 by the daily insight below: 1 insight a day plus at most 1 bank line.
 - **Formats:** single lines (the aphorism is native here); one long post a week unfolding an idea; native clips 3 to 4 a week; quote-posts of guests.
 - **Avoid:** anything likely to be muted or reported. One mute outweighs many likes.
 - **Links:** Seven Nights in the bio and in a reply under the best post of the day.
 - **Premium:** not required. The open code shows no Premium multiplier in For You scoring per one reading (low); it does prioritize replies. Revisit at 1,000 followers if replies are the main engine.
+
+### The daily insight (v1.2, 2026-12-16)
+
+**Founder direction, 2026-12-16:** the X strategy follows Nikita Bier's advice (X head of product, post of 9 April 2025): pick one subject you know better than anyone, post one unexpected insight from your experience in it every day, under 5 sentences, for 6 months, and X will promote the account.
+
+**Strongest counterargument.** It is a product executive's encouragement, not a documented ranking rule; nothing in the published ranking code names a "consistency" promotion (moderate). It also asks for something hard to fake: an unexpected insight from lived experience, every day, for 180 days. Most accounts that try it run out of real insight by week three and start padding, and padding is what gets muted.
+
+**Why it still holds (moderate).** X's recommender places accounts in topic communities and serves their posts to people inside them. An account that posts on one subject every day gives that system a clean signal; an account that wanders does not. Short, surprising, sendable posts are what the ranking rewards (replies, quotes, shares). And the advice matches the canon's own law: one recognition per piece, the aphorism as unit of reach.
+
+**The one subject: lucidity in waking life.** What it means to know the dream while it is being dreamed, by day as well as by night, and what that changes in how a life is lived. Narrow enough to own; deep enough for six months; it is the brand's category, and it is the thing the founder has practiced longer and more closely than almost anyone posting on X. Dream practice, perception science, and the lineages enter only as they bear on it.
+
+**The rules for the daily insight**
+
+1. One post a day, every day, at a fixed time (9:15 AM Guayaquil). It is the anchor; everything else on X is secondary to it.
+2. Under 5 sentences. No links, no hashtags, no thread.
+3. Unexpected: it overturns a default assumption, or says a familiar thing from an angle no one uses. If it could appear on a generic mindfulness account, it is cut.
+4. From experience: every insight traces to a founder seed (Recognition Seed Law). Claude may shape a seed into the post; Claude may not originate the insight.
+5. Epistemic precision (Voice Axiom 8): practice claims say "tends to," not "always"; science claims are stated at the strength the evidence has.
+6. Never positions the reader inside a predicament (Level Axiom); never instructs from above.
+
+**Where 180 insights come from**
+
+| Source | Weekly yield |
+|---|---|
+| The conversation: the founder's own turns, shaped | 2 to 3 |
+| Transmissions | 1 to 2 |
+| **The seed walk**: one 10-minute Riverside Solo recording a week, saying aloud 7 things noticed that week about lucidity, dreams, or attention | 5 to 7 |
+| The canon (Foundation, practice files, Lexicon), re-said as insight | reserve for gaps |
+
+Claude drafts the week's 7 from these, the founder approves them in the weekly pass, and Buffer posts one a day. Verbatim lines that pass as-is can carry `auto_ok` in the bank; shaped insights are approved drafts, never `auto_ok`.
+
+**Starter drafts:** `content/drafts/X_DAILY_INSIGHT_01.md` (14 drafts derived from canon text, for founder flags; none posts until approved).
+
+**What changes on X:** the daily insight replaces the 2 to 3 bank posts a day. X now carries 1 insight a day, at most 1 further bank line a day spaced 6 hours away, 3 to 4 native clips a week, and the daily replies. Fewer posts, one subject, sharper signal.
 
 ## 4. TikTok (automated mirror)
 
@@ -89,7 +123,7 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 | **1. Conversations** | One 60-minute Riverside conversation, published whole as the podcast and YouTube episode | 60 min recording plus 15 min setup and solo intro | 1 full episode, 3 to 10 vertical clips (founder's range; Claude ranks, founder keeps), 1 highlight cut for YouTube, 10 to 15 verbatim lines for the bank, 1 carousel, the Sunday letter |
 | **2. Transmissions** | Short pieces the founder records on the phone from interesting places: one recognition, spoken where it is alive | 2 to 3 recordings, about 10 min each including setup | 2 to 3 native vertical videos (each is already a Reel, Short, and TikTok), 2 to 3 bank lines |
 | **3. Custom Instagram** | Carousels and Stories made for Instagram, not cut from video | None beyond approval | 2 carousels (from bank lines, canon, and the week's recognitions; designed in Canva on the brand kit), daily Stories from outtakes |
-| **4. Custom X and replies** | Original X posts and the daily reply practice | 15 min a day on replies | 2 to 3 posts a day from the bank, 1 long post a week, 8 to 12 replies a day drafted by Claude and posted by the founder |
+| **4. Custom X and replies** | Original X posts and the daily reply practice | 15 min a day on replies; the weekly 10-minute seed walk | 1 daily insight (section 3), at most 1 bank line a day, 8 to 12 replies a day drafted by Claude and posted by the founder |
 
 ### Transmissions: phone to published
 
@@ -108,10 +142,10 @@ Fallback ingest when Riverside is not convenient: a Google Drive folder named `D
 | Instagram | 7 Reels, 2 carousels, Stories daily | 4 to 5 conversation clips, 2 to 3 transmissions; stream 3 |
 | YouTube | 2 long-form (full episode, highlight cut), 4 Shorts | stream 1; best clips and transmissions |
 | TikTok | 7 to 10 clips | every vertical clip and transmission |
-| X | 2 to 3 posts a day, 3 to 4 native clips, 1 long post, replies | bank, clips, stream 4 |
+| X | 1 daily insight, up to 1 bank line a day, 3 to 4 native clips, replies | seed walk, conversation, transmissions, bank |
 | Threads | 1 a day | bank |
 
-About 45 posts a week across the channels, 6 to 8 a day. Lower than v1.0's 60, because the founder set 3 to 10 clips per episode, and lower volume of stronger clips is the better trade (section 0). YouTube runs at about 67% Shorts, above the 25 to 40% range in the only large study (correlational); revisit at month 3.
+About 40 posts a week across the channels, 5 to 7 a day (v1.2: X narrowed to the daily insight). Lower than v1.0's 60, because the founder set 3 to 10 clips per episode, and lower volume of stronger clips is the better trade (section 0). YouTube runs at about 67% Shorts, above the 25 to 40% range in the only large study (correlational); revisit at month 3.
 
 ### The weekly rhythm (Guayaquil time; recording day follows the first conversation, Wednesday 16 December)
 
@@ -119,8 +153,8 @@ About 45 posts a week across the channels, 6 to 8 a day. Lower than v1.0's 60, b
 |---|---|---|
 | **Wednesday** | Record the conversation (75 min). Say "clips" in the thread after upload. | Prepares the guest kit |
 | **Thursday 9:41 AM** | | Weekly run (scheduled): conversation clips, the week's transmissions, carousels in Canva, X queue from the bank, letter draft. Sends one keep-or-cut list. |
-| **Thursday or Friday** | **One approval pass, 30 min**: keep or cut each clip, transmission edit, carousel, and the new bank lines | Renders in Riverside, loads 7 days into Buffer from Friday |
-| **Any day** | 2 to 3 transmissions when somewhere alive (30 min total) | |
+| **Thursday or Friday** | **One approval pass, 35 min**: keep or cut each clip, transmission edit, carousel, the 7 daily insights, and the new bank lines | Renders in Riverside, loads 7 days into Buffer from Friday |
+| **Any day** | 2 transmissions when somewhere alive, and the 10-minute seed walk (30 min total) | |
 | **Daily** | X replies from the reply sheet (15 min); Instagram comments and DMs on weekdays (10 min) | Builds the reply sheet each morning; flags comments that need the founder |
 | **Monday** | | Reads the week's numbers; adjusts rubric and hooks |
 | **Sunday** | | Letter sends (approved in the Thursday pass) |
@@ -131,10 +165,10 @@ About 45 posts a week across the channels, 6 to 8 a day. Lower than v1.0's 60, b
 |---|---|
 | Conversation, setup, solo intro | 75 |
 | Transmissions | 30 |
-| Weekly approval pass | 30 |
+| Weekly approval pass | 35 |
 | X replies, 15 min × 7 | 105 |
 | Instagram comments and DMs, 10 min × 5 | 50 |
-| Guest outreach | 10 |
+| Guest outreach | 5 |
 | **Total** | **300** |
 
 If the week runs short, cut in this order: one transmission, then weekend replies. Never the approval pass; nothing ships without it.
