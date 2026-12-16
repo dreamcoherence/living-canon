@@ -6,6 +6,10 @@
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
 
+### Strategy (2026-12-16, clip curation)
+
+- `strategy/CHANNEL_PLAYBOOKS.md` v1.5 and the clip rubric in `strategy/CHANNEL_GROWTH_ENGINE.md`: YouTube and X publish any lucid, compelling clip, adjacent subjects included; Instagram keeps the tighter on-wedge test.
+
 ### Strategy (2026-12-16, posting plan)
 
 - `strategy/CHANNEL_PLAYBOOKS.md` v1.4 and `operations/CONTENT_AUTOMATION.md`: full episode on YouTube; Shorts on YouTube and X; Instagram starts the week of 21 December after the founder's solo posts. Weekly queue clip count aligned to 3 to 10.

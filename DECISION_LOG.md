@@ -195,3 +195,8 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **Founder ruling.** "The full episode goes out on YouTube. Shorts go out on YouTube and X. We'll post on Instagram next week after we post a few more of our solo posts to get our profile in a state we want it" (founder, 2026-12-16). Applied in `strategy/CHANNEL_PLAYBOOKS.md` v1.4 section 6 and the channel gate in `operations/CONTENT_AUTOMATION.md` part 2. Instagram queue starts the week of 21 December; episode 1's Instagram cuts are held for it.
 - **Reading, not ruled.** TikTok and Threads were not named, so they are not part of episode 1's first week; they wait for Buffer and the TikTok handle.
 - **Cascade.** The weekly queue's clip count corrected from 12 to 18 to 3 to 10, matching the founder's range already ruled in section 6.
+
+## 2026-12-16: Clip curation bar per channel
+
+- **Founder ruling.** "Yes we can put those out on X and YouTube no problem. For Instagram we'll curate it a bit more tightly, but anything that feels lucid and compelling should be published" (founder, 2026-12-16, on episode 1 clips about AI and consciousness that had been held as off-subject). Applied in `strategy/CHANNEL_PLAYBOOKS.md` v1.5 section 6 and the on-wedge line of the clip rubric in `strategy/CHANNEL_GROWTH_ENGINE.md` section 5.
+- **Scope, Claude's reading.** The wider bar covers clips on YouTube and X. The X daily insight keeps its one ruled subject (X1), since a single subject is what that format rests on.
