@@ -54,7 +54,7 @@ A long-form recorded conversation, published as a video podcast on YouTube and a
 - **Every guest is a distribution partner.** Each episode yields Instagram Collab posts (the reel appears on both accounts and both audiences), guest reposts, and an X thread tagged to the guest. Guest audiences are the fastest legitimate audience transfer available (high confidence).
 - **Guest ladder.** Start with guests at 5k to 50k followers who say yes easily, use those episodes as proof, and climb. One 500k guest outweighs months of solo posting.
 - **The question that defines the show.** Each conversation turns on one question in the wedge: how this person recognizes the dream, and how they author it. That keeps every episode on-category rather than a generic wellness interview.
-- **Name candidates** (G3): *Awake Within the Dream* (uses the lexicon's sanctioned phrase); *The Dreaming Room*; *Lucid*. Recommendation: *Awake Within the Dream*. "Threshold" stays out, given the existing collision.
+- **Name (G3, ruled 2026-12-16):** *Dream Coherence Conversations*.
 
 ### 3.2 Founder sessions (solo, 2 to 4 recordings a month)
 
