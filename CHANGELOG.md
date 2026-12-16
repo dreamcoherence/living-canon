@@ -6,6 +6,10 @@
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
 
+### Strategy (2026-12-16, rulings)
+
+- `strategy/CHANNEL_PLAYBOOKS.md` v1.3: X subject in the founder's words (X1), TikTok desktop-only condition, conversation rules (no full episode on X; first-name labels).
+
 ### Strategy (2026-12-16, X daily insight)
 
 - `strategy/CHANNEL_PLAYBOOKS.md` v1.2: X built around one daily insight on one subject (lucidity in waking life), under 5 sentences, from founder seeds; weekly seed walk added; X volume and founder time table revised. `content/drafts/X_DAILY_INSIGHT_01.md`: 14 starter drafts from canon text.
