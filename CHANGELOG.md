@@ -6,6 +6,10 @@
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
 
+### Strategy (2026-12-16, X daily insight)
+
+- `strategy/CHANNEL_PLAYBOOKS.md` v1.2: X built around one daily insight on one subject (lucidity in waking life), under 5 sentences, from founder seeds; weekly seed walk added; X volume and founder time table revised. `content/drafts/X_DAILY_INSIGHT_01.md`: 14 starter drafts from canon text.
+
 ### Strategy (2026-12-15, consolidated plan)
 
 - `strategy/CHANNEL_PLAYBOOKS.md` v1.1: section 6 rewritten as the single plan (conversations, phone transmissions, custom Instagram, custom X and replies), about 45 posts a week, one weekly rhythm, founder's 5 hours itemized. Supersedes the engine's section 7. Recording day Wednesday; weekly queue Thursday.

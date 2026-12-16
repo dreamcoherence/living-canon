@@ -172,3 +172,11 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 ### P4 completed (2026-12-15)
 
 - `content/published/2026-11_STUDIO_RECORD.md` rewritten from the live @dreamcoherence account at the founder's request ("take the carousel posts from the instagram directly"): four carousels verbatim with captions, sampled grounds, and observed design patterns. Card captures stored in project files `studio/instagram-2026-12-15/`.
+
+## 2026-12-16: X strategy, the daily insight
+
+- **Founder direction.** "This should be our X strategy" (founder, 2026-12-16, sharing Nikita Bier's post of 9 April 2025: one subject, one unexpected insight from experience every day, under 5 sentences, for 6 months). Applied in `strategy/CHANNEL_PLAYBOOKS.md` v1.2 section 3. Subject named by Claude: lucidity in waking life. The daily insight replaces the 2 to 3 bank posts a day on X; every insight traces to a founder seed, with a weekly 10-minute seed walk as the main source. Starter drafts in `content/drafts/X_DAILY_INSIGHT_01.md`, unapproved.
+
+### Open
+
+- **X1** · The one subject: "lucidity in waking life." Rec a, moderate. Alternative the founder may prefer: dreams and dream practice specifically (narrower, more searchable, less of the wedge).
