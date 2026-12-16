@@ -28,11 +28,13 @@ The founder asked for Claude to reply on X for him. X's automation rules (help.x
 A scheduled task wakes the working Claude session every Thursday at 9:41 AM Guayaquil time, the morning after the Wednesday conversation. It:
 
 1. reads the newest Riverside transcripts through the Riverside connector: the conversation and the week's transmissions (`strategy/CHANNEL_PLAYBOOKS.md` section 6);
-2. ranks 12 to 18 clips against the rubric (`strategy/CHANNEL_GROWTH_ENGINE.md` section 5) and drafts hooks, captions, titles;
+2. ranks 3 to 10 conversation clips (the founder's range) against the rubric (`strategy/CHANNEL_GROWTH_ENGINE.md` section 5) and drafts hooks, captions, titles;
 3. extracts candidate lines into the bank on a branch, and validates;
 4. builds the week: X and Threads from `bank.py pick`, clips for Instagram, YouTube Shorts, TikTok, plus carousels and the Sunday letter;
 5. sends the founder one keep-or-cut list in the project thread (about 25 minutes);
 6. after approval, renders in Riverside, loads Buffer at spaced times, marks bank items posted, and merges the bank update.
+
+Channel gate (founder, 2026-12-16): the run queues the full episode for YouTube and Shorts for YouTube and X. Instagram is held until the week of 21 December, when the founder's solo posts have shaped the profile; the held Instagram cuts go into that week's queue.
 
 X posting runs through Buffer, so it needs no X API access and costs nothing beyond the Buffer channel (moderate confidence that Buffer's X integration covers text, images, and video; verify at setup).
 
