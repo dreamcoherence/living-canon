@@ -189,3 +189,9 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **TikTok, conditional.** Stays only if it runs from the MacBook with no phone work. Met by Buffer's desktop publishing; dropped if that changes.
 - **Release.** Matthew Pirkowski confirmed the guest release for episode 1 (founder report, 2026-12-16).
 - **G3 · ruled.** The conversation series is named **Dream Coherence Conversations** (founder chose it on the decision card in the "Publish first episode with Matthew" thread, 2026-12-16). Recommendation *Awake Within the Dream* not taken.
+
+## 2026-12-16: Posting plan, episode 1
+
+- **Founder ruling.** "The full episode goes out on YouTube. Shorts go out on YouTube and X. We'll post on Instagram next week after we post a few more of our solo posts to get our profile in a state we want it" (founder, 2026-12-16). Applied in `strategy/CHANNEL_PLAYBOOKS.md` v1.4 section 6 and the channel gate in `operations/CONTENT_AUTOMATION.md` part 2. Instagram queue starts the week of 21 December; episode 1's Instagram cuts are held for it.
+- **Reading, not ruled.** TikTok and Threads were not named, so they are not part of episode 1's first week; they wait for Buffer and the TikTok handle.
+- **Cascade.** The weekly queue's clip count corrected from 12 to 18 to 3 to 10, matching the founder's range already ruled in section 6.
