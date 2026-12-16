@@ -137,6 +137,7 @@ A clip ships only if it passes all of:
 - **Payoff.** The last line lands; no trailing off.
 - **Sendable.** There is a specific kind of person someone would send it to.
 - **On-wedge.** It holds the dream and the authorship, or at least one cleanly.
+  *Per channel (founder, 2026-12-16):* for YouTube and X the bar is lucid and compelling; a clip on an adjacent subject (AI and consciousness, for example) ships when it is framed through lucidity. Instagram keeps the on-wedge test and is curated more tightly. See `strategy/CHANNEL_PLAYBOOKS.md` section 6.
 - **Voice gates.** No killed phrases, no inflated claims (Axiom 8), no register that sounds like the nondual or the self-help pole alone.
 
 ### Honest limits
