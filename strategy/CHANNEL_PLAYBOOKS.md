@@ -1,6 +1,6 @@
 # Channel Playbooks
 
-**Version 1.2. 2026-12-16 (X daily insight added to section 3; section 6 X volumes revised). v1.1 2026-12-15: section 6 rewritten as four streams, binding volumes, weekly rhythm. Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
+**Version 1.3. 2026-12-16 (X subject ruled X1; TikTok desktop condition; conversation rules for X and name labels). v1.2 2026-12-16: X daily insight added to section 3; section 6 X volumes revised. v1.1 2026-12-15: section 6 rewritten as four streams, binding volumes, weekly rhythm. Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
 
 ---
 
@@ -74,7 +74,7 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 
 **Why it still holds (moderate).** X's recommender places accounts in topic communities and serves their posts to people inside them. An account that posts on one subject every day gives that system a clean signal; an account that wanders does not. Short, surprising, sendable posts are what the ranking rewards (replies, quotes, shares). And the advice matches the canon's own law: one recognition per piece, the aphorism as unit of reach.
 
-**The one subject: lucidity in waking life.** What it means to know the dream while it is being dreamed, by day as well as by night, and what that changes in how a life is lived. Narrow enough to own; deep enough for six months; it is the brand's category, and it is the thing the founder has practiced longer and more closely than almost anyone posting on X. Dream practice, perception science, and the lineages enter only as they bear on it.
+**The one subject (founder ruling X1, 2026-12-16): waking up to the dream of life, to dream it well.** The founder's wording. It holds both halves of the wedge in one phrase: recognizing the dream, and living it well. Lexicon note: in public copy, "wake / awake" is reserved for the literal sleep contrast and "awake within the dream" (`strategy/AUDIENCE_AND_SECRET_SAUCE.md` v1.1), and the locked telos already says it: *the freedom to live this dream awake, and to dream it well.* So posts speak of lucidity and of living this dream awake, not of "waking up" from it. Superseded 2026-12-16: Claude's earlier wording "lucidity in waking life", which was a narrower version of the same territory.
 
 **The rules for the daily insight**
 
@@ -102,6 +102,8 @@ Claude drafts the week's 7 from these, the founder approves them in the weekly p
 
 ## 4. TikTok (automated mirror)
 
+**Founder condition, 2026-12-16:** TikTok stays only if it runs from the MacBook with no phone work. It does: Buffer publishes to TikTok from the desktop, and tiktok.com/upload accepts uploads from a browser. If Buffer's TikTok publishing ever requires finishing on the phone, TikTok is dropped.
+
 - Every vertical clip, 1 to 2 a day, with a TikTok-native caption and 3 to 5 topic hashtags (Metricool: hashtags about +5% views).
 - Ask a question in the caption (Metricool: +26% comments); never ask for likes (−60% interactions).
 - Honest limit: an untended mirror grows slower than a native account (moderate). A breakout clip there earns human time.
@@ -124,6 +126,8 @@ Claude drafts the week's 7 from these, the founder approves them in the weekly p
 | **2. Transmissions** | Short pieces the founder records on the phone from interesting places: one recognition, spoken where it is alive | 2 to 3 recordings, about 10 min each including setup | 2 to 3 native vertical videos (each is already a Reel, Short, and TikTok), 2 to 3 bank lines |
 | **3. Custom Instagram** | Carousels and Stories made for Instagram, not cut from video | None beyond approval | 2 carousels (from bank lines, canon, and the week's recognitions; designed in Canva on the brand kit), daily Stories from outtakes |
 | **4. Custom X and replies** | Original X posts and the daily reply practice | 15 min a day on replies; the weekly 10-minute seed walk | 1 daily insight (section 3), at most 1 bank line a day, 8 to 12 replies a day drafted by Claude and posted by the founder |
+
+**Conversation rules (founder, 2026-12-16):** the full episode does not post on X; the guest may post it there. Our X carries clips only. On-screen name labels show first names only ("Brian", "Matthew"), with no descriptor.
 
 ### Transmissions: phone to published
 

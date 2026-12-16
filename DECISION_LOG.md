@@ -180,3 +180,11 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 ### Open
 
 - **X1** · The one subject: "lucidity in waking life." Rec a, moderate. Alternative the founder may prefer: dreams and dream practice specifically (narrower, more searchable, less of the wedge).
+
+### Founder rulings (2026-12-16, later)
+
+- **X1 · ruled in the founder's words.** The X daily-insight subject is "waking up to the dream of life, to dream it well." Applied in `strategy/CHANNEL_PLAYBOOKS.md` section 3, with a lexicon note: public copy uses lucidity and "live this dream awake" (the locked telos), not "waking up."
+- **Full episode not on X.** Our X carries clips only; the guest may post the full episode.
+- **Name labels.** On-screen labels show first names only, no descriptor.
+- **TikTok, conditional.** Stays only if it runs from the MacBook with no phone work. Met by Buffer's desktop publishing; dropped if that changes.
+- **Release.** Matthew Pirkowski confirmed the guest release for episode 1 (founder report, 2026-12-16).
