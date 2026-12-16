@@ -188,3 +188,4 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **Name labels.** On-screen labels show first names only, no descriptor.
 - **TikTok, conditional.** Stays only if it runs from the MacBook with no phone work. Met by Buffer's desktop publishing; dropped if that changes.
 - **Release.** Matthew Pirkowski confirmed the guest release for episode 1 (founder report, 2026-12-16).
+- **G3 · ruled.** The conversation series is named **Dream Coherence Conversations** (founder chose it on the decision card in the "Publish first episode with Matthew" thread, 2026-12-16). Recommendation *Awake Within the Dream* not taken.
