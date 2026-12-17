@@ -222,3 +222,15 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 ### A1 correction (2026-12-17)
 
 - Night One reached the test address at 2026-12-17 20:01 UTC, about 47 hours after signup, with full text. The 2026-12-17 entry above ("not sending") was premature and is withdrawn as a blocker. Observed timing suggests a daily send near 20:00 UTC that waits a full 24 hours after signup, so a signup after 20:00 UTC gets Night One two evenings later, while Orientation says "tomorrow evening." Small copy or timing mismatch, not a blocker. Unexplained: the founder's 2026-07-29 signup never received Night One (possibly fixed since). Full-series check scheduled after Night Seven.
+
+## 2026-12-17: Content engine v2
+
+- **Founder request.** "Let's develop our content engine. I need you to develop this from all the resources and inputs we have so that we can just start creating a massive body of work. Ensure deep profound sage insight and vibe and attunement to the zeitgeist so our distinct voice can shine" (founder, 2026-12-17). Applied as `strategy/CONTENT_ENGINE.md` v2.0 (v1 retained below it), `content/drafts/ENGINE_BODY_01.md`, and 76 new bank candidates (`ep01-06` to `ep01-26`, `fnd-01` to `fnd-55`).
+- **Held to canon.** Volume comes from capturing and cutting the founder's own speech and Locked canon, never from Claude-written recognitions (`canon/RECOGNITIONS.md`, Axiom V, Recognition Seed Law). Claude writes questions, sequencing, and design only.
+- **Fact used.** The founder's calendar shows a Dark Room Retreat from 20 to 27 December 2026; he names it on tape in episode 1. No approvals or hand posting that week.
+
+### Open
+
+- **E1** · Seven territories and their weekly shares (`strategy/CONTENT_ENGINE.md` section 3). Rec a, moderate.
+- **E2** · One Question: three founder answers a week to deck questions, one sitting, inside the transmissions block. Rec a, moderate.
+- **E3** · Foundation series: the locked essay as 24 numbered verbatim carousels, one a week. Rec a, high on voice fit, moderate on reach.

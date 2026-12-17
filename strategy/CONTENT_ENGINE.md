@@ -1,5 +1,166 @@
 # Content Engine
 
+**Version 2.0, 2026-12-17. Living tier. Working register. Founder request (2026-12-17): "develop our content engine … from all the resources and inputs we have … so that we can just start creating a massive body of work … deep profound sage insight and vibe and attunement to the zeitgeist so our distinct voice can shine." This version is the editorial engine: what is said, where it comes from, and how a week of the founder's voice becomes a library. The production and posting system it feeds is `strategy/CHANNEL_PLAYBOOKS.md` section 6, `operations/CONTENT_AUTOMATION.md`, and `operations/PUBLICATION_QC.md`. Version 1 is kept below as written. Confidence tags: high, moderate, low.**
+
+---
+
+## 0. The strongest counterargument
+
+**A massive body of work and a distinct sage voice pull against each other, and the canon already chose.** `canon/RECOGNITIONS.md` says a recognition "is never fanned out into eleven formats by machine," Axiom V says the work "is not manufactured. It is stewarded," and the Recognition Seed Law makes AI-originated insight an invalid source. The 2026 market says the same thing from outside: "AI slop" mentions rose about ninefold in a year with negative sentiment peaking at 54% (Meltwater), the share of people who prefer AI creator content fell from 60% to 26% (Billion Dollar Boy, via Digiday, January 2026), and Instagram's head announced ranking changes that reward originality and verified authentic content (high, on the direction; moderate, on the figures). An engine that writes sage lines for the founder would be both a canon breach and the exact thing the audience has learned to scroll past.
+
+**So volume cannot come from Claude writing more. It comes from capturing more of the founder's own seeing, cheaply, and cutting it well.** The founder spoke about 6,300 words in episode 1 alone. The locked Foundation essay holds about 3,000 more. One week of the founder talking for about 100 minutes yields 40 to 60 pieces that are verifiably his. That is the engine.
+
+---
+
+## 1. The law of the engine
+
+1. **Every public sentence traces to the founder's voice or to Locked canon.** Spoken (conversations, transmissions, seed walks, answers) or written (Foundation, Locked recognitions, founder-authored canon). The source and timestamp travel with the piece in `content/bank/`.
+2. **Claude's work is the craft around the seeing, not the seeing.** Claude listens, finds, selects, trims, sequences, titles, designs, times, and asks better questions. Questions are allowed to come from Claude; answers never are.
+3. **Shaped lines are approved weekly.** A line that compresses or rephrases the founder's words is a draft until he keeps it. Only verbatim founder lines and verbatim Locked canon may auto-post once approved (unchanged from CHANNEL_PLAYBOOKS section 6).
+4. **Every piece passes the voice gates.** `canon/voice/VOICE_AXIOMS_LOCKED.md`, the lexicon decision (lucid, not "waking up", in public copy), `tools/dc_lint.py`, and the wedge test: it holds the dream, the authorship, or both, and sounds like neither the nondual pole nor the self-help pole alone.
+5. **Every video passes the triple check** in `operations/PUBLICATION_QC.md` before it posts.
+
+---
+
+## 2. The zeitgeist, and where the work meets it
+
+Read from late-2026 trend work (Matt Klein's META Trends 2026, Redscout's 2026 shifts, Meltwater and Digiday on AI fatigue, the "lamp is starting to look weird" dream-check format, IAI's "Reality is a dream, not a simulation," April 2026). Confidence moderate: these are trend reports and signals, not audience data. The first two months of our own sends-per-reach will replace them.
+
+| What the culture is living with | The question under it | Where Dream Coherence answers from |
+|---|---|---|
+| **Life Captcha**: fact and fantasy blur; people debate whether anything is real; simulation talk is mainstream; a TikTok sound uses a weird-looking lamp to reveal that a perfect scene was a dream | Is any of this real? | Foundation: a dream never feels like a dream, it feels like this; waking life loses nothing in the recognition, fire still warms and promises still bind. The answer is neither "it's fake" nor "wake up": it is lucidity. |
+| **Machine-first logic and AI anxiety**: thinking handed to machines; fear of a runaway future | What is left that is ours? What happens to us? | The founder's own position on tape: an S-curve, not a singularity; symbiosis, like mitochondria and the cell; and the faculties (attention, imagination, discernment, lucidity) that can be grown and cannot be outsourced. |
+| **Coping collapse and the attention economy**: collapsing trust, doomscrolling, crises with no playbook | How do I stay sane and still care? | The founder's "proper filter and an immune system" for media and technology; the field each person can actually act in (the dog and the morning news); attention as a loom, not a window. |
+| **Soothe, soul and soil**: overstimulated nervous systems, a downshift toward nature, darkness, sleep | Where do I rest? | Night practice: sleep and dreams as a third of life lived in another intensity; dark skies; the founder's seven nights in a dark room (20 to 27 December 2026). |
+| **Anti-lonely**: isolation answered by fandoms and AI companions | Who am I dreaming with? | "What happens when we're dreaming together?" Conversations as the format itself: two people being lucid together, on camera. |
+| **Re-skill or die**: pressure to find a human edge | What is my life for? | The golden thread: how does reality wish to become itself through this life, the one it will never live twice. |
+| **Goosebumps and the return of craft**: imperfect, embodied, handmade work valued against slop | Who made this, and did they mean it? | The founder's face and voice, in real places, with real light. Proof of a human is the format, not a claim. |
+
+---
+
+## 3. The seven territories
+
+Every piece lives in one territory. Territories are not series; they are the map that keeps the library balanced and lets the weekly run see what is under-served. Each territory names its founder sources so mining stays honest.
+
+| # | Territory | Zeitgeist doorway | Founder and canon sources | Share of weekly output |
+|---|---|---|---|---|
+| T1 | **The dream is the world** | Is any of this real? | Foundation ¶6 to ¶11; Locked recognitions; SEVEN_AXIOMS I and II | 20% |
+| T2 | **Attention is a loom** | Doomscroll, AI, the stolen hour | Foundation attention passages; ep01 filter and immune system; DAILY_PRACTICE | 15% |
+| T3 | **Night practice** | Sleep, dreams, rest, the dark | DREAM_YOGA_PROTOCOL; DAILY_PRACTICE evening; the dark-room retreat | 15% |
+| T4 | **Two intelligences** | AI anxiety | ep01 S-curve, symbiosis, machine intelligence; guest clips | 10% |
+| T5 | **The golden thread** | What is my life for? | Foundation calling passages; GOLDEN_THREAD; ep01 "greatest offering to life" | 15% |
+| T6 | **Inside out** | Coping collapse, trust | ep01 inside-out theory of change, trust in life, next best step | 15% |
+| T7 | **Dreaming together** | Loneliness | ep01 dreammates and co-dreaming; every conversation | 10% |
+
+T4 is capped at 10% across channels and stays off Instagram unless the clip holds the wedge (founder ruling, 2026-12-16).
+
+---
+
+## 4. How a sage insight is made here
+
+Sage insight is found, not generated. The method is a filter applied to the founder's own words.
+
+1. **Listen for a seeing.** A line where the founder sees something rather than reports, opines, or explains. Test: could it be said by anyone who has not looked? Then it is not a seeing.
+2. **Find the turn.** The line inverts the common frame of the zeitgeist question from inside the recognition. Not "AI will save or end us" but "every moment is a singularity, met with the right presence." Not "reality is fake" but "it feels like this."
+3. **Hold the level.** The camera is inside the dream with the reader, never pointed at the reader's predicament (Level Axiom). No "you feel lost"; the line speaks from where the seeing is.
+4. **Compress, do not decorate.** Cut to the fewest words that still carry the turn. No intensifiers, no rhythmic flourish that signals depth without carrying it (Axioms 13 and 14).
+5. **Check it is livable.** It can be verified in experience today, or it points to a practice that can (Axiom 8).
+
+**The sage rubric** (each kept piece scores yes on all five): one seeing; a turn against the common frame; plain words; verifiable in experience; holds the dream, the authorship, or both.
+
+---
+
+## 5. Inputs: the mine, ranked by yield per founder minute
+
+| Source | Founder time | Yield | Notes |
+|---|---|---|---|
+| **Locked canon (Foundation, Locked recognitions)** | 0, already written | 55 Foundation lines, 10 recognitions | Verbatim only. In the bank: `fnd-01` to `fnd-55` (candidates), `rec-locked-*` (approved). Carousels and quote cards. |
+| **Conversations** (weekly, 60 min) | 75 min | 3 to 10 clips, 20 to 30 bank lines, 1 full episode | Episode 1 mined: 26 founder lines with timestamps. |
+| **The question deck** (new) | 2 to 3 min per answer | 1 Reel and Short each, 1 to 2 insights | Claude writes the questions from the zeitgeist map; the founder answers on camera wherever he is. This is the multiplier. See section 6. |
+| **Transmissions** (phone, places) | 5 to 10 min each | 1 native vertical video each, 1 to 2 bank lines | Unchanged. |
+| **Seed walk** (weekly, 10 min audio) | 10 min | The 7 daily X insights | Unchanged. |
+| **Practice canon** (DAILY_PRACTICE, DREAM_YOGA_PROTOCOL) | 0 | Night Notes series | Near-verbatim; shaped lines need approval. |
+| **Archive V1, founder-authored** | 0 | Selective | Mine only files the founder wrote himself (for example `archive/v1/15_FOUNDERS_LIVED_INTENTIONS.md`); AI-drafted V1 text is not a source. |
+
+---
+
+## 6. The question deck: the multiplier
+
+The founder's 5 hours cannot grow, so the engine raises the yield of each minute he speaks. The deck is a standing list of questions the culture is asking, each tagged to a territory. When he has three minutes somewhere alive, he opens the deck, picks one, and answers to camera in one take, 45 to 90 seconds. Claude never scripts the answer.
+
+- **Why it works.** A question asked in the audience's own words is the hook; the founder's answer is the seeing. It fits the founder-forward ruling (G1), the proof-of-human moment, and Reels and Shorts, which reward a strong first line and watch time (CHANNEL_PLAYBOOKS sections 1 and 2; moderate).
+- **Cadence.** 3 answers a week, recorded in one 10-minute sitting, inside the transmissions block of the 5 hours.
+- **Deck.** `content/drafts/ENGINE_BODY_01.md` part B: 35 questions. Claude refreshes it monthly from the comments and the zeitgeist map.
+
+---
+
+## 7. Formats and series: building a library
+
+The founder asked for a library that is congruent over time and distinct piece by piece. Series give it both: one look and one naming pattern per series, a new title and frame each time. All visual rules are in `operations/PUBLICATION_QC.md`.
+
+| Series | Format | Source | Channels | Cadence |
+|---|---|---|---|---|
+| **Dream Coherence Conversations** | Full episode, 3 to 10 clips | Conversations | YouTube long and Shorts, X, Instagram (on-wedge) | Weekly |
+| **One Question** | Founder answers one deck question to camera | Question deck | Reels, Shorts, X video | 3 a week |
+| **Field Notes** | Transmission from a place, named by place and idea | Transmissions | Reels, Shorts, X video | 2 a week |
+| **Foundation** | Carousel: one Foundation passage in sequence, numbered, verbatim | Locked canon | Instagram carousel, X image | 1 a week (24 weeks for the whole essay) |
+| **Night Notes** | One small practice for sleep and dreams | Practice canon | Instagram carousel, Stories, X | 1 a week |
+| **The daily insight** | Under 5 sentences on one subject | Seed walk | X, Threads | Daily |
+| **The Sunday letter** | The week's best seeing, with the episode | All of the above | Email | Weekly |
+
+Numbering makes the library legible over years: "Conversations 01", "One Question 01", "Field Notes 01", "Foundation 1 of 24", "Night Notes 01".
+
+---
+
+## 8. The weekly yield, and the honest math
+
+| Founder minutes | Pieces |
+|---|---|
+| 75 conversation | 1 full episode, 3 to 10 clips (about 6 on average), about 25 bank lines |
+| 10 question deck (3 answers) | 3 videos, about 4 insights |
+| 20 transmissions (2) | 2 videos, about 3 bank lines |
+| 10 seed walk | 7 daily insights |
+| 0 canon | 1 Foundation carousel, 1 Night Notes carousel, quote cards |
+| **115** | **About 20 distinct pieces, published as about 45 to 55 posts across five channels** |
+
+About 1,000 distinct pieces a year and 2,500 posts, every one traceable to the founder (moderate: assumes weekly conversations hold and the yield matches episode 1). The remaining 185 minutes of the founder's week stay on approval, replies, and comments, as ruled.
+
+---
+
+## 9. The weekly run, extended
+
+The Thursday run in `operations/CONTENT_AUTOMATION.md` part 2 gains three steps:
+
+1. **Mine**: after transcripts, extract founder lines with timestamps into the bank and tag each with a territory.
+2. **Balance**: count the coming week by territory against section 3 and fill gaps from the bank, the deck answers, and canon series, never by writing new lines.
+3. **Refresh the deck**: add questions drawn from the week's comments and replies, in the audience's words.
+
+---
+
+## 10. Open for the founder
+
+- **E1 · Territories.** The seven territories and their shares (section 3). Rec a, moderate.
+- **E2 · One Question.** Three founder answers a week to deck questions, recorded in one sitting (section 6). Rec a, moderate.
+- **E3 · Foundation series.** The locked essay published in about 24 numbered carousels, verbatim, one a week. Rec a, high on voice fit, moderate on reach.
+- **Dark-room retreat, 20 to 27 December 2026** (founder calendar). Nothing can be approved or posted by hand that week. Anything for those days is approved by 19 December and pre-scheduled. One transmission before going in and one on coming out are the strongest pieces of the season (moderate), recorded only if he wants.
+
+---
+
+## Sources (accessed 2026-12-17)
+
+- zine.kleinkleinklein.com, "The META Trending Trends: 02026" (Matt Klein).
+- redscout.com, "From Craft to Catharsis: The Cultural Shifts That Will Drive 2026."
+- meltwater.com, "AI slop" consumer sentiment social listening analysis.
+- digiday.com, "After an oversaturation of AI-generated content, creators' authenticity and 'messiness' are in high demand," 14 January 2026.
+- dailydot.com, "But the lamp is starting to look weird."
+- iai.tv, Andrew T. Jaffe, "Reality is a dream, not a simulation," 28 April 2026.
+
+---
+---
+
+# Version 1 (retained as written)
+
+
 **2026-12-15: the weekly cadence below is superseded by `strategy/CHANNEL_GROWTH_ENGINE.md` (founder-forward video, conversation series, clip engine). The principle and core series still stand.**
 
 ## Principle
