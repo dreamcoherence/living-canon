@@ -1,6 +1,6 @@
 # Channel Playbooks
 
-**Version 1.5. 2026-12-16 (clip curation bar per channel). v1.4 2026-12-16 (posting plan for episode 1; Instagram starts the week of 21 December). v1.3 2026-12-16 (X subject ruled X1; TikTok desktop condition; conversation rules for X and name labels). v1.2 2026-12-16: X daily insight added to section 3; section 6 X volumes revised. v1.1 2026-12-15: section 6 rewritten as four streams, binding volumes, weekly rhythm. Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
+**Version 1.6. 2026-12-17 (Instagram included for episode 1 clips). v1.5 2026-12-16 (clip curation bar per channel). v1.4 2026-12-16 (posting plan for episode 1; Instagram starts the week of 21 December). v1.3 2026-12-16 (X subject ruled X1; TikTok desktop condition; conversation rules for X and name labels). v1.2 2026-12-16: X daily insight added to section 3; section 6 X volumes revised. v1.1 2026-12-15: section 6 rewritten as four streams, binding volumes, weekly rhythm. Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
 
 ---
 
@@ -131,6 +131,8 @@ Claude drafts the week's 7 from these, the founder approves them in the weekly p
 
 **Posting plan (founder, 2026-12-16):** the full episode goes out on YouTube. Shorts go out on YouTube and X. Instagram starts the week of 21 December, after the founder posts a few more solo posts so the profile reads the way he wants; until then nothing from the queue goes to Instagram, and episode 1's Instagram cuts are held for that week. TikTok and Threads were not named in the plan, so they wait for Buffer and the TikTok handle and are not part of episode 1's first week.
 
+**Instagram for clips (founder, 2026-12-17):** "Let's include Instagram as well for the clips." This supersedes the hold above: episode 1's clips go to Instagram as Reels from the first posting day, under the tighter Instagram curation below. The founder's solo posts still shape the profile alongside them. Carousels stay in stream 3. The posting order, covers, and thumbnails for episode 1 come from the episode production thread.
+
 **Clip curation (founder, 2026-12-16):** for YouTube and X, anything that feels lucid and compelling publishes, including clips on adjacent subjects such as AI and consciousness, framed through lucidity in the hook and caption. Instagram is curated more tightly: only clips that hold the wedge (the dream and the authorship) go there. The X daily insight (section 3) stays on its one subject; this wider bar covers clips, not the daily insight. Every clip still passes the rest of the rubric and the voice gates.
 
 ### Transmissions: phone to published
@@ -147,7 +149,7 @@ Fallback ingest when Riverside is not convenient: a Google Drive folder named `D
 
 | Channel | Per week | From |
 |---|---|---|
-| Instagram | 7 Reels, 2 carousels, Stories daily, from the week of 21 December (none before; the founder's solo posts shape the profile first) | 4 to 5 conversation clips, 2 to 3 transmissions; stream 3 |
+| Instagram | 7 Reels, 2 carousels, Stories daily; clips from episode 1 onward (founder, 2026-12-17), curated on-wedge | 4 to 5 conversation clips, 2 to 3 transmissions; stream 3 |
 | YouTube | 2 long-form (full episode, highlight cut), 4 Shorts | stream 1; best clips and transmissions. The full episode posts only here (and as the podcast) |
 | TikTok | 7 to 10 clips | every vertical clip and transmission |
 | X | 1 daily insight, up to 1 bank line a day, 3 to 4 native clips, replies | seed walk, conversation, transmissions, bank |

@@ -204,3 +204,9 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 ### A1 follow-up (2026-12-17)
 
 - Seven Nights test signup (2026-12-15 20:40 UTC): Orientation arrived; **Night One had not arrived by 2026-12-17 04:00 UTC**, about 31 hours after signup (Gmail checked, including Trash and Spam filters' reach). The founder's own signup on 2026-07-29 shows the same pattern: Orientation, then nothing. Moderate to high confidence that the drip after Orientation is not sending. Blocker for any traffic push to Seven Nights until fixed. Likely areas: the scheduled drip function in production (not the copy in `site/`, which is stale), its schedule, or the Resend send for Nights One to Seven. Needs Netlify function logs.
+
+## 2026-12-17: Instagram included for clips
+
+- **Founder ruling.** "Let's include Instagram as well for the clips" (founder, 2026-12-17, with the Visual Canon, logo, and banner). Supersedes the 2026-12-16 Instagram hold. Episode 1 clips go to Instagram as Reels under the tighter Instagram curation ruled 2026-12-16. Applied in `strategy/CHANNEL_PLAYBOOKS.md` v1.6 section 6 and `operations/CONTENT_AUTOMATION.md` part 2.
+- **Same message, routed.** The Visual Canon applied to every touch point, covers and thumbnails for every video, and a triple check (sound, light, captions, titles, placement) as standard procedure are handled by the episode production thread, in its own pull request.
+- **Superseded.** `content/drafts/QUEUE_2026-12-18.md` gives way to the episode thread's posting order for episode 1.
