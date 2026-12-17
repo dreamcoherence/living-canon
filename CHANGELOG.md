@@ -6,6 +6,10 @@
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
 
+### Strategy (2026-12-17, Instagram for clips)
+
+- `strategy/CHANNEL_PLAYBOOKS.md` v1.6 and `operations/CONTENT_AUTOMATION.md`: Instagram included for episode 1 clips, curated on-wedge. `content/drafts/QUEUE_2026-12-18.md` marked superseded by the episode thread's posting order.
+
 ### Content (2026-12-17, weekly run 1)
 
 - `content/drafts/QUEUE_2026-12-18.md`: first weekly queue (YouTube and X, Instagram held), Sunday letter draft. Five founder verbatim lines from episode 1 added to `content/bank/bank.jsonl` as candidates.

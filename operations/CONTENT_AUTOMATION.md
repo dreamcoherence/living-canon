@@ -36,6 +36,8 @@ A scheduled task wakes the working Claude session every Thursday at 9:41 AM Guay
 
 Channel gate (founder, 2026-12-16): the run queues the full episode for YouTube and Shorts for YouTube and X. Instagram is held until the week of 21 December, when the founder's solo posts have shaped the profile; the held Instagram cuts go into that week's queue.
 
+Update (founder, 2026-12-17): Instagram is included for clips from episode 1 onward, curated on-wedge (`strategy/CHANNEL_PLAYBOOKS.md` section 6). The Instagram hold above no longer applies.
+
 X posting runs through Buffer, so it needs no X API access and costs nothing beyond the Buffer channel (moderate confidence that Buffer's X integration covers text, images, and video; verify at setup).
 
 ### 3. The daily reply sheet (scheduled, once X API reads are set up)
