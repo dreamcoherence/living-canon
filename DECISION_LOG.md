@@ -200,3 +200,7 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 
 - **Founder ruling.** "Yes we can put those out on X and YouTube no problem. For Instagram we'll curate it a bit more tightly, but anything that feels lucid and compelling should be published" (founder, 2026-12-16, on episode 1 clips about AI and consciousness that had been held as off-subject). Applied in `strategy/CHANNEL_PLAYBOOKS.md` v1.5 section 6 and the on-wedge line of the clip rubric in `strategy/CHANNEL_GROWTH_ENGINE.md` section 5.
 - **Scope, Claude's reading.** The wider bar covers clips on YouTube and X. The X daily insight keeps its one ruled subject (X1), since a single subject is what that format rests on.
+
+### A1 follow-up (2026-12-17)
+
+- Seven Nights test signup (2026-12-15 20:40 UTC): Orientation arrived; **Night One had not arrived by 2026-12-17 04:00 UTC**, about 31 hours after signup (Gmail checked, including Trash and Spam filters' reach). The founder's own signup on 2026-07-29 shows the same pattern: Orientation, then nothing. Moderate to high confidence that the drip after Orientation is not sending. Blocker for any traffic push to Seven Nights until fixed. Likely areas: the scheduled drip function in production (not the copy in `site/`, which is stale), its schedule, or the Resend send for Nights One to Seven. Needs Netlify function logs.
