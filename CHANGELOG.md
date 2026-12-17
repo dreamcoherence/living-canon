@@ -2,6 +2,13 @@
 
 ## Unreleased, 2026-12-15
 
+### Strategy (2026-12-17, content engine v2)
+
+- `strategy/CONTENT_ENGINE.md` v2.0: the editorial engine (law, zeitgeist map, seven territories, sage method, inputs by yield, One Question deck, series library, weekly math). v1 kept below.
+- `content/drafts/ENGINE_BODY_01.md`: the first body of work (35-question deck, 24 Foundation carousels, 8 Night Notes, founder lines by territory).
+- `content/bank/bank.jsonl`: 21 more founder lines from episode 1 and 55 verbatim Foundation lines, all candidates; 91 items, 0 errors.
+- `operations/CONTENT_AUTOMATION.md`: weekly run gains the mine, balance, and deck steps.
+
 ### Strategy (proposed, not ruled)
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
