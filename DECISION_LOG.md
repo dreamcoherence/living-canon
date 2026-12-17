@@ -218,3 +218,7 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **Supersedes.** The 2026-12-16 "Name labels" line above: the founder ruled on 2026-12-16 and 2026-12-17 that no name labels and no clock appear on screen at all.
 - **Visual Canon, scope.** The Visual Canon studio manual, the metallic spiral logo, and the golden dusk banner the founder shared (2026-12-17, "design guidelines to pull from with discernment") are stored in `assets/visual-canon/` as reference, not canon. What the episode work adopts from them is listed in the procedure's visual table. The metallic spiral stays the avatar treatment; the master mark path is unchanged.
 - **Claude's call, decidable.** Captions are set by hand and burned in at render rather than styled in the editor, because the editor's caption track could not hold sentence capitals or typographic quotes. Vertical covers drop the mark, which reads as a dot at feed size.
+
+### A1 correction (2026-12-17)
+
+- Night One reached the test address at 2026-12-17 20:01 UTC, about 47 hours after signup, with full text. The 2026-12-17 entry above ("not sending") was premature and is withdrawn as a blocker. Observed timing suggests a daily send near 20:00 UTC that waits a full 24 hours after signup, so a signup after 20:00 UTC gets Night One two evenings later, while Orientation says "tomorrow evening." Small copy or timing mismatch, not a blocker. Unexplained: the founder's 2026-07-29 signup never received Night One (possibly fixed since). Full-series check scheduled after Night Seven.
