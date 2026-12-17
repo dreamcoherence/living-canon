@@ -6,6 +6,10 @@
 
 - `strategy/CHANNEL_GROWTH_ENGINE.md` added as PROPOSED: the 100k channel growth directive, conversation series, clip engine, automation design, weekly engine, metrics, and timeline scenarios. Rulings G1 to G8 open in `DECISION_LOG.md`.
 
+### Operations (2026-12-17, publication QC)
+
+- `operations/PUBLICATION_QC.md` added: the triple check (sound, picture, words and placement) as standard procedure for every video, clip, cover, and post, with the visual standard for captions, hooks, covers, and thumbnails. `assets/visual-canon/` holds the Visual Canon studio manual, the metallic spiral avatar, and the golden dusk banner as reference.
+
 ### Strategy (2026-12-17, Instagram for clips)
 
 - `strategy/CHANNEL_PLAYBOOKS.md` v1.6 and `operations/CONTENT_AUTOMATION.md`: Instagram included for episode 1 clips, curated on-wedge. `content/drafts/QUEUE_2026-12-18.md` marked superseded by the episode thread's posting order.
