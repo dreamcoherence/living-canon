@@ -31,8 +31,9 @@ A scheduled task wakes the working Claude session every Thursday at 9:41 AM Guay
 2. ranks 3 to 10 conversation clips (the founder's range) against the rubric (`strategy/CHANNEL_GROWTH_ENGINE.md` section 5) and drafts hooks, captions, titles;
 3. extracts candidate lines into the bank on a branch, and validates;
 4. builds the week: X and Threads from `bank.py pick`, clips for Instagram, YouTube Shorts, TikTok, plus carousels and the Sunday letter;
-5. sends the founder one keep-or-cut list in the project thread (about 25 minutes);
-6. after approval, renders in Riverside, loads Buffer at spaced times, marks bank items posted, and merges the bank update.
+5. makes covers and thumbnails and runs every video through the triple check in `operations/PUBLICATION_QC.md`;
+6. sends the founder one keep-or-cut list in the project thread (about 25 minutes);
+7. after approval, renders in Riverside, loads Buffer at spaced times, marks bank items posted, and merges the bank update.
 
 Channel gate (founder, 2026-12-16): the run queues the full episode for YouTube and Shorts for YouTube and X. Instagram is held until the week of 21 December, when the founder's solo posts have shaped the profile; the held Instagram cuts go into that week's queue.
 
