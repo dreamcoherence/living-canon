@@ -258,3 +258,10 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
   - P4 a: `practice/DREAM_YOGA_PROTOCOL.md` Stage 4 adds "Repeat the intention for as long as it stays settled. When repeating it turns into checking whether it took, stop repeating and rest in it."
   - P5 a: `strategy/CONTENT_ENGINE.md` section 2, zeitgeist row "Quantum manifestation."
 - **Same message, Living tier.** "update everything so we're continuing to develop our source codes and catalog" (founder, 2026-12-18). Applied here as a Discarded-with-keepers entry in `research/RESOURCE_CATALOG.md`. The founder's wider direction on synthesis is logged in `COHERENCE_LOG.md` (2026-12-18) and taken up in its own pull request.
+
+## 2026-12-18: The assimilation method
+
+- **Founder direction.** "I want us to develop our own discernment through our distinct and unique synthesis of ideas so we're formulating our own framework for developing dream coherence and assimilating perspectives based on our core essence and insight ... update everything so we're continuing to develop our source codes and catalog and means of articulating our greatest truths and discoveries" (founder, 2026-12-18).
+- **Living tier, merge on founder approval.** `operations/RESOURCE_PROTOCOL.md` gains "The assimilation method" (eight moves, the yields). New `research/CONCEPT_NOTES/TERM_COLLISIONS.md`. `PROJECT_INDEX.md` line.
+- **Governed, ruled.** **AM1** · `.claude/commands/canon-intake.md` step 3: "Compare it against the canon at HEAD." → "Apply the assimilation method in `operations/RESOURCE_PROTOCOL.md` (eight moves). Then compare it against the canon at HEAD." Rec a, high.
+- **Founder ruling.** "AM1 a" (founder, 2026-12-18, 18:41 UTC). The same reply approves the Living-tier changes in this pull request.
