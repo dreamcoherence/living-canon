@@ -70,6 +70,49 @@ This section is drawn from the Visual Canon studio manual (16 December 2026, `as
 
 Library rule: covers keep one grid, one palette, and one type system, so the profile reads as a single body of work. Each piece is made distinct by its own frame and its own title.
 
+## Faces: skin, light, and cover frames (founder rulings, 2026-12-17)
+
+- "No fakery no distortion": both speakers must look their best and still look like themselves.
+- The founder's standard for his own skin is "clear, non-shiny, blemish-free, luminous tan skin, with nothing unnatural." The approved treatment is C+, frequency separation that evens tone and eases shine into the skin's own colour. Its parameters are in `operations/automation/video/README.md`.
+- Rejected: a de-shine that darkens highlights (it reads grey). Any look a viewer could notice as a filter is also out.
+- Before any change to skin treatment, show a three-way still comparison (A/B/C) at face crop, plus a 20-second sample. Do not process a whole episode on an unapproved look.
+- Cover and thumbnail frames: a relaxed smile, relaxed brows (no forehead lines or raised-brow veins), both eyes open, level, and looking at the lens or close to it, and the head roughly square to camera.
+  - Score candidate frames with face blendshapes, then choose by eye from the top five.
+  - When a clip has no good frame, take one from the full episode near the clip's moment.
+  - Never use the same frame on two covers.
+
+## Post copy (founder rulings, 2026-12-17 and 2026-12-18)
+
+The bar the founder chose: "Hold life like a bird: firmly enough to carry it, gently enough that it stays." It works because it has one concrete image, one turn, and something the reader can practise, all in under 80 characters.
+
+- **One caption per clip, on every platform.** X adds the episode link, which counts as 23 characters, so keep the caption at 125 characters or less. Instagram adds two hashtags. The YouTube Short title is separate, and Matthew's Short titles end with " · Matthew Pirkowski".
+- **Content only.** No promos or links in clip copy: no Seven Nights, no "link in bio", no "watch the full conversation", and no credit or series tag lines. The series line appears once, in the full-episode description.
+- **Stand-alone transmission.** The line must land for someone who never plays the clip, and still point at what the clip says. Start from the speaker's own words in the clip (the transcript), then compress. Don't summarize the clip, and don't overfit to it.
+- **Cut every word that only pads.** Rejected patterns:
+  - abstraction and fluff ("the art is", "always", "from there");
+  - forced slang ("gonna wanna");
+  - disjointed two-idea lines;
+  - credit lines bolted on at the end;
+  - a question that only gestures ("what does that ask of us");
+  - premises the episode argues against (calling AI "minds" when the episode's point is that AI inverts natural intelligence).
+- **Process that worked.**
+  1. Show five distinct options per line, with one marked as the pick and an honest confidence level.
+  2. When the founder writes his own rough line, keep his words and tighten them. Don't replace them.
+  3. Re-read the clip transcript before each new round. Rounds made without it were the ones rejected.
+- **Announcement posts** for a full episode may carry the link and tag the guest's handle (Matthew: `@MattPirkowski` on X). The line still follows the bar above.
+- Shaped lines are drafts until the founder keeps them (`strategy/CONTENT_ENGINE.md`).
+
+## Publishing mechanics (Riverside, as of 2026-12-18)
+
+- Show a final summary before every post: platform, account handle, exact copy, privacy, and time. Get the founder's explicit go. A post that has gone out cannot be edited or deleted through Riverside; the founder deletes on the platform.
+- Riverside does these:
+  - X takes caption-only posts, image posts, and video posts.
+  - YouTube takes a custom thumbnail (JPEG or PNG, 2 MB or less).
+  - Large finished files go in as recording uploads, up to 10 GB, sent in parallel parts.
+- Riverside does not do these, so they happen in YouTube Studio: captions (SRT), playlists, end screens, category, and tags.
+- A scheduled 7.5 GB YouTube upload went live about 5 to 10 minutes after its slot. Confirm status shows COMPLETED before announcing.
+- Post only to @dreamcoherence. The founder's personal Instagram is connected too and is never a target.
+
 ## Record
 
 Each published piece gets a line in the episode's production record. The line holds:
