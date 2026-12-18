@@ -234,3 +234,17 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **E1** · Seven territories and their weekly shares (`strategy/CONTENT_ENGINE.md` section 3). Rec a, moderate.
 - **E2** · One Question: three founder answers a week to deck questions, one sitting, inside the transmissions block. Rec a, moderate.
 - **E3** · Foundation series: the locked essay as 24 numbered verbatim carousels, one a week. Rec a, high on voice fit, moderate on reach.
+
+## 2026-12-18: Episode 1 learnings into the standard
+
+- **Founder request.** "Are you learning from everything and updating our system / workflow / source codes accordingly?" (founder, 2026-12-18). Applied in `operations/PUBLICATION_QC.md`, which gains three sections: faces, post copy, and publishing mechanics. The working video scripts are archived in `operations/automation/video/`.
+- **Founder rulings recorded (2026-12-17 and 2026-12-18), already applied in episode 1.**
+  - The C+ skin treatment was approved ("c looks good"), and the highlight-darkening de-shine was rejected.
+  - Cover frames need a smile, relaxed brows, and level eyes.
+  - Clip copy is content only: no promos, links, or credit or series lines.
+  - One caption runs per clip on every platform.
+  - The bird line is the quality bar.
+  - Matthew's name appears in his Short titles.
+  - The full-episode X announcement tags `@MattPirkowski`.
+- **Facts.** The full episode went live on YouTube on 2026-12-18 (https://youtu.be/tKhh764XDtA). The X announcement is at https://x.com/dreamcoherence/status/2133978072764338319.
+- **Claude's call, decidable.** The scripts are archived as used, with hard-coded working paths, not rewritten into a general tool. Rewriting them is worth doing once a second episode proves the pipeline.
