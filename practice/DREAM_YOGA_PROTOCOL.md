@@ -36,6 +36,8 @@ May I recognize the dream as dream.
 May I remember what matters.
 May the night show what is ready to be seen.
 
+Repeat the intention for as long as it stays settled. When repeating it turns into checking whether it took, stop repeating and rest in it.
+
 ## Stage 5: Lucid Dream Practice
 
 When lucidity arises:

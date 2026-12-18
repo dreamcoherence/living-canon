@@ -61,7 +61,7 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Refined claim:** Participation is agency in relation, not control. Shared reality exceeds every single standpoint.
 - **Ethics and safety:** High. Without the excess clause it becomes victim-blaming.
 - **Permitted public language:** "Participates in," "helps give form."
-- **Prohibited inflation:** "Creates your reality," "the universe answers your thoughts."
+- **Prohibited inflation:** "Creates your reality," "the universe answers your thoughts," "the universe has no choice but to mirror you," "choose your timeline and collapse it."
 - **Route:** Canon (Ontology, Living Pattern). Seven Axioms II amended 2026-10-23 to "the world as it is lived" (D3s); Seven Axioms VII amended to "can become" (D4s).
 
 ## 5. Waking and dreaming share structural features
@@ -141,6 +141,19 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Permitted public language:** Freedom that remains present through ordinary life.
 - **Prohibited inflation:** "Become liberated in eight weeks."
 - **Route:** Canon (Epistemology), Passage VIII, Product files.
+
+## 11. Coherence is measurable
+
+- **Register:** Scientifically supported for a narrow physiological claim; category error when applied to the canon's coherence.
+- **Strongest counterargument:** Physiological coherence (a smooth, sine-like heart rate rhythm under slow paced breathing) is real and measurable, and practitioners feel steadier in it. If the work wants a body-level marker of coherence, this is the obvious candidate, and refusing it looks like refusing evidence.
+- **Support:** Slow paced breathing near six breaths a minute raises heart rate variability and can reduce stress and anxiety, with small to moderate effects. Quantum coherence is a property of physical systems and says nothing about minds.
+- **Where it breaks:** When the physiological pattern is equated with lucidity, or when physics is cited as evidence that inner states shape events.
+- **Confidence:** Moderate for the breathing claim. High that neither meaning is the canon's coherence.
+- **Refined claim:** A steadied body can support lucidity. Coherence in this work is lucidity integrated across a life; no instrument measures it.
+- **Ethics and safety:** Moderate. Borrowed science lends false authority and invites outcome promises.
+- **Permitted public language:** "Slow breathing can steady the body." "Coherence, as this work uses the word."
+- **Prohibited inflation:** "Coherence is a measurable brain state." "Quantum coherence shows your mind shapes reality." "Heart coherence proves ..."
+- **Route:** Canon (Rigor Map, Lexicon cross-reference). Practice (breath as preparation). Added 2026-12-18 from intake `operations/intake/2026-12-18-quantum-coherence-transcript.md` (P2).
 
 ---
 

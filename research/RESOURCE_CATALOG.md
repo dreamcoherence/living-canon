@@ -582,6 +582,18 @@ A second, independent filter also applies and is worth stating because the sourc
 
 **Date entered.** 2026-06-09.
 
+### "Quantum manifestation" coherence transcript (anonymous YouTube) · discarded, with reason
+
+**Source.** Anonymous, auto-captioned YouTube monologue on coherence and manifestation, pitching a course titled "Beyond the Frequencies." Supplied by the founder, 2026-12-18. Source note: `research/SOURCE_NOTES/QUANTUM_MANIFESTATION_TRANSCRIPT.md`. Intake: `operations/intake/2026-12-18-quantum-coherence-transcript.md`.
+
+**Reason for discard.** A redundancy judgment, as with the entry above. The source's live intuitions (effort as obstacle, regulation first, presence over technique, desire as invitation, the parts of a life in agreement) are already held in canon from better doors: ONTOLOGY, the Lexicon's Coherence, the New Thought entry (8) at its elevated end, and the Higher Vibrations note. Its causal frame (a coherent signal forces outcomes; observer, entanglement, timeline collapse) is relative-empirical falsehood and the outcome-acquisition failure mode named in entry 8.
+
+**The keepers (routed, not discarded).** The quality of repeated intention, not its count: practice (`practice/DREAM_YOGA_PROTOCOL.md` Stage 4). The outside meanings of "coherence" the brand name will meet in search: Rigor Map entry 11. The genre's current slogans: Rigor Map entry 4. The genre as a zeitgeist doorway for the disillusioned seeker: `strategy/CONTENT_ENGINE.md` section 2.
+
+**Position level.** E. Popular-derivative.
+
+**Date entered.** 2026-12-18.
+
 ---
 
 ## Catalog Rules

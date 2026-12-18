@@ -33,7 +33,7 @@ For any session touching doctrine, definitions, or Passages:
 
 - `canon/GROUND_CURRENT_COMMUNION.md`
 - `canon/RIGOR_MAP.md`
-- `research/SOURCE_NOTES/` (template plus eight notes)
+- `research/SOURCE_NOTES/` (template plus eight notes; `QUANTUM_MANIFESTATION_TRANSCRIPT.md` added 2026-12-18)
 - `research/CONCEPT_NOTES/DIVINE_BELOVED_GODHEAD_AND_RELATIONAL_NONDUALITY.md`
 - `research/BOUNDARIES/INDIGENOUS_WITNESS_AND_LANGUAGE.md`
 - `canon/book/FIRST_THRESHOLD_PASSAGE_CYCLE.md`

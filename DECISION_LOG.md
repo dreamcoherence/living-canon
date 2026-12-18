@@ -248,3 +248,13 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
   - The full-episode X announcement tags `@MattPirkowski`.
 - **Facts.** The full episode went live on YouTube on 2026-12-18 (https://youtu.be/tKhh764XDtA). The X announcement is at https://x.com/dreamcoherence/status/2133978072764338319.
 - **Claude's call, decidable.** The scripts are archived as used, with hard-coded working paths, not rewritten into a general tool. Rewriting them is worth doing once a second episode proves the pipeline.
+
+## 2026-12-18: Intake of the "quantum manifestation" coherence transcript
+
+- **Founder ruling.** "yes make the merge with your specifications" (founder, 2026-12-18), on the five proposals in `operations/intake/2026-12-18-quantum-coherence-transcript.md`, all recommended a. Recorded as **P1 a · P2 a · P3 a · P4 a · P5 a**.
+  - P1 a: `research/SOURCE_NOTES/QUANTUM_MANIFESTATION_TRANSCRIPT.md`, negative-calibration source note; `PROJECT_INDEX.md` line.
+  - P2 a: `canon/RIGOR_MAP.md` entry 11, "Coherence is measurable."
+  - P3 a: `canon/RIGOR_MAP.md` entry 4, prohibited inflation adds "the universe has no choice but to mirror you," "choose your timeline and collapse it."
+  - P4 a: `practice/DREAM_YOGA_PROTOCOL.md` Stage 4 adds "Repeat the intention for as long as it stays settled. When repeating it turns into checking whether it took, stop repeating and rest in it."
+  - P5 a: `strategy/CONTENT_ENGINE.md` section 2, zeitgeist row "Quantum manifestation."
+- **Same message, Living tier.** "update everything so we're continuing to develop our source codes and catalog" (founder, 2026-12-18). Applied here as a Discarded-with-keepers entry in `research/RESOURCE_CATALOG.md`. The founder's wider direction on synthesis is logged in `COHERENCE_LOG.md` (2026-12-18) and taken up in its own pull request.
