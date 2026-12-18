@@ -269,3 +269,9 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 ## 2026-12-18: Guest tag on X
 
 - **Founder ruling.** "Update everything to include his handle like that ... with @MattPirkowski so he's tagged" (founder, 2026-12-18), after noting Matthew has a good following on X. Applied to all ten scheduled episode 1 X clip posts and to the reposted clip 12 (the untagged original was deleted by the founder). Recorded as a standing rule in `operations/PUBLICATION_QC.md`: X clip posts carry "with @Handle" for the guest, before the link.
+
+## 2026-12-18: Intake of the Quantum Mindset "turning point" video
+
+- **Founder request.** "this is really good too: https://www.youtube.com/watch?v=PsPVler0GBM" (founder, 2026-12-18). Intake: `operations/intake/2026-12-18-turning-point-video.md`.
+- **Living tier, merge on founder approval.** Source note and catalog entry for the earlier transcript corrected from anonymous to the Quantum Mindset channel, with this video added; Threshold row in `research/CONCEPT_NOTES/TERM_COLLISIONS.md`; the sign hook added to the Quantum manifestation row in `strategy/CONTENT_ENGINE.md` section 2.
+- **Governed, proposed, not applied.** P1 `canon/RIGOR_MAP.md` entry 9 prohibited inflation; P2 `canon/GOLDEN_THREAD.md` new "Endings" section; P3 `canon/GOLDEN_THREAD.md` reverse-counterfeit paragraph. Recommended P2 a · P3 a · P1 a. Awaiting founder ruling.
