@@ -1,7 +1,7 @@
 # Intake report · "Quantum manifestation" coherence transcript
 
 **Date:** 2026-12-18 · **Checked against:** `main` at b640fef.
-**Status:** Intake report only. No canon file is edited here. Every proposal below waits for a founder ruling.
+**Status:** Ruled 2026-12-18: P1 a · P2 a · P3 a · P4 a · P5 a (founder: "yes make the merge with your specifications"). Applied in the same pull request; see `DECISION_LOG.md` 2026-12-18.
 **Trigger:** External source (CANON_SYNC_PROTOCOL trigger 5). Founder request, 2026-12-18: "good text on coherence and manifestation to add to our perspective/practices."
 
 ## Source read in full

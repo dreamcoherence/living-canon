@@ -384,6 +384,8 @@ An external handoff (First Threshold Canon Handoff v1.0, 77 pp.) read in full an
 
 **[2026-12-15]** *Class: Operations.* — The live site hero reads "There is a way reality wishes to live through you. Dream Coherence is the practice of realizing it." (checked 2026-12-15), which differs from the locked website hero in `canon/RECOGNITIONS.md` (Coherence Log 2026-06-04). Either the site drifted or a later ruling is unrecorded. Applies to: `canon/RECOGNITIONS.md`, site copy. Needs a founder ruling.
 
+**[2026-12-18]** *Class: Discipline (founder direction).* "I want us to develop our own discernment through our distinct and unique synthesis of ideas so we're formulating our own framework for developing dream coherence and assimilating perspectives based on our core essence and insight" (founder, 2026-12-18), after the quantum-manifestation intake. The intake rules exist but are scattered (Resource Protocol intake disciplines, Catalog rules, the Discarded entries' "redundancy, not purity" judgment, the four senses of "vibration," the New Thought entry's "what the lineage misses"). Direction: gather them into one assimilation method that starts from the work's own ground, so every outside source is digested into the framework rather than added beside it, and every intake leaves the catalog and the means of articulation richer. Worked case: `operations/intake/2026-12-18-quantum-coherence-transcript.md`. Applies to: `operations/RESOURCE_PROTOCOL.md`, `research/RESOURCE_CATALOG.md`, `.claude/commands/canon-intake.md`.
+
 ## Integrated entries
 
 [None yet.]
