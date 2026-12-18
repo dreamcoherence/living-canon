@@ -265,3 +265,7 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **Living tier, merge on founder approval.** `operations/RESOURCE_PROTOCOL.md` gains "The assimilation method" (eight moves, the yields). New `research/CONCEPT_NOTES/TERM_COLLISIONS.md`. `PROJECT_INDEX.md` line.
 - **Governed, ruled.** **AM1** · `.claude/commands/canon-intake.md` step 3: "Compare it against the canon at HEAD." → "Apply the assimilation method in `operations/RESOURCE_PROTOCOL.md` (eight moves). Then compare it against the canon at HEAD." Rec a, high.
 - **Founder ruling.** "AM1 a" (founder, 2026-12-18, 18:41 UTC). The same reply approves the Living-tier changes in this pull request.
+
+## 2026-12-18: Guest tag on X
+
+- **Founder ruling.** "Update everything to include his handle like that ... with @MattPirkowski so he's tagged" (founder, 2026-12-18), after noting Matthew has a good following on X. Applied to all ten scheduled episode 1 X clip posts and to the reposted clip 12 (the untagged original was deleted by the founder). Recorded as a standing rule in `operations/PUBLICATION_QC.md`: X clip posts carry "with @Handle" for the guest, before the link.

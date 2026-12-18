@@ -99,6 +99,7 @@ The bar the founder chose: "Hold life like a bird: firmly enough to carry it, ge
   1. Show five distinct options per line, with one marked as the pick and an honest confidence level.
   2. When the founder writes his own rough line, keep his words and tighten them. Don't replace them.
   3. Re-read the clip transcript before each new round. Rounds made without it were the ones rejected.
+- **Guest tag on X (founder, 2026-12-18).** Every X post of a conversation clip, the host's and the guest's alike, carries the guest's handle on its own line before the link: line, blank line, "with @Handle", link. This is the one exception to the no-credit-lines rule; other platforms keep content only.
 - **Announcement posts** for a full episode may carry the link and tag the guest's handle (Matthew: `@MattPirkowski` on X). The line still follows the bar above.
 - Shaped lines are drafts until the founder keeps them (`strategy/CONTENT_ENGINE.md`).
 

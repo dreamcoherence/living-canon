@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-18, guest tag on X)
+
+- `operations/PUBLICATION_QC.md`: X clip posts carry "with @Handle" for the guest (founder ruling).
+
 ### Strategy (2026-12-17, content engine v2)
 
 - `strategy/CONTENT_ENGINE.md` v2.0: the editorial engine (law, zeitgeist map, seven territories, sage method, inputs by yield, One Question deck, series library, weekly math). v1 kept below.
