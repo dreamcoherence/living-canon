@@ -99,11 +99,15 @@ The bar the founder chose: "Hold life like a bird: firmly enough to carry it, ge
   1. Show five distinct options per line, with one marked as the pick and an honest confidence level.
   2. When the founder writes his own rough line, keep his words and tighten them. Don't replace them.
   3. Re-read the clip transcript before each new round. Rounds made without it were the ones rejected.
-- **Guest tag on X (founder, 2026-12-18).** Every X post of a conversation clip, the host's and the guest's alike, carries the guest's handle on its own line before the link: line, blank line, "with @Handle", link. This is the one exception to the no-credit-lines rule; other platforms keep content only.
+- **Guest tag (founder, 2026-12-18; narrowed 2026-12-19).** Every post of a clip in which the guest speaks carries the guest's handle. On X: line, blank line, "with @Handle", link. On Instagram: line, blank line, "with @handle", blank line, hashtags. Clips of the host alone carry no tag ("for the posts of just me you don't have to tag pirkowski", founder, 2026-12-19). This is the one exception to the no-credit-lines rule.
 - **Announcement posts** for a full episode may carry the link and tag the guest's handle (Matthew: `@MattPirkowski` on X). The line still follows the bar above.
 - Shaped lines are drafts until the founder keeps them (`strategy/CONTENT_ENGINE.md`).
 
-## Publishing mechanics (Riverside, as of 2026-12-18)
+## Publishing mechanics (Riverside, as of 2026-12-19)
+
+- **Window (founder, 2026-12-19):** every post goes out between 11:30 AM and 3:30 PM US Eastern ("7pm is too late"). Riverside posts up to five minutes after the set time, so the last slot is 3:25 PM.
+- **Cadence (founder, 2026-12-19):** one clip per slot with all of its platforms together; host and guest alternate; each clip gets its own space ("doesn't conflate one with another"); one Instagram Reel a day; nothing over major holidays. The full order of operations is `operations/EPISODE_RUNBOOK.md`.
+- To move, publish early, or re-word a scheduled post, change it in place with `social_update_upload`; it keeps the cover. Riverside cannot send Instagram Collab invites.
 
 - Show a final summary before every post: platform, account handle, exact copy, privacy, and time. Get the founder's explicit go. A post that has gone out cannot be edited or deleted through Riverside; the founder deletes on the platform.
 - Riverside does these:

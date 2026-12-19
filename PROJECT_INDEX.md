@@ -15,6 +15,7 @@
 - `strategy/FOUNDER_PRESENCE_PROTOCOL.md`
 - `strategy/CHANNEL_PLAYBOOKS.md` (per-channel playbooks and daily production system)
 - `operations/CONTENT_AUTOMATION.md` (content bank, weekly queue, daily reply sheet, X rules)
+- `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, recorded to published; bar in `operations/PUBLICATION_QC.md`)
 - `content/published/2026-11_STUDIO_RECORD.md` (November carousels, verbatim from Instagram, design patterns)
 - `operations/intake/` (external handoff intake reports)
 
