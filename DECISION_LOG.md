@@ -316,6 +316,17 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **Trigger.** NG1 to NG7 (above, PR #38) allow "manifest" and credited Goddard language in public copy. Living-tier cascade; the founder's approval of NG1 to NG7 covers it, and no new P# is needed.
 - **Applied.** `strategy/CONTENT_ENGINE.md` section 1 rule 6 and the T6 row; `operations/PUBLICATION_QC.md` post-copy check; `strategy/AUDIENCE_PERSONAS.md` P-3 note. The weekly run's prompt was updated to match.
 - **Unchanged.** "Abundance," "attract," and "vibration" remain lint violations; "quantum" and "frequency" stay out of copy; the wedge test still applies.
+
+## 2026-12-19: The axiomatic build
+
+- **Founder decisions.** Decision card, 2026-12-19: "Draft them as canon proposals" (the six moves of the axiomatic draft). Decision card, 2026-12-19 19:53 UTC: "Approve all six (AX1 to AX6: a)". Recorded as **AX1 a · AX2 a · AX3 a · AX4 a · AX5 a · AX6 a**.
+  - AX1 a: `canon/EPISTEMOLOGY_AND_RIGOR.md`, The Wager, design rule: no practical conclusion depends on the wager.
+  - AX2 a (Living): new `research/CONCEPT_NOTES/AXIOMATIC_BUILD.md`; `PROJECT_INDEX.md` line.
+  - AX3 a: `canon/RIGOR_MAP.md` entry 4, Support, the squeeze argument.
+  - AX4 a: `canon/LEXICON.md`, Grace entry.
+  - AX5 a: `canon/RIGOR_MAP.md` entry 7, Support, four mechanisms and two analogous studies (findings TO VERIFY before public use).
+  - AX6 a: `practice/THRESHOLD_ONE_COURSE_SPINE.md`, observable markers for the four rungs.
+
 ## 2026-12-19: Website made luminous (site source brought into the repository)
 
 - **Founder request.** "let's update the website to be more luminous with the updated logo and color-set so it's bright and uplifting ... can you review the whole site to ensure it's totally perfect?" (founder, 2026-12-19). This is the ruling for the visual change: palette and mark only, copy unchanged except where listed below.

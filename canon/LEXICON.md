@@ -104,6 +104,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ---
 
+## Grace
+
+**Brand Voice.** *(2026-12-19.)* The unearned arrival of experience. No one produced their own capacity to perceive, the language they think in, or the world that meets them. Grace is constant; the noticing of it varies. Living in grace is lucidity turned toward that arrival.
+
+**Sovereign Voice.** In Foundation's words, a world arriving in every moment, unasked and unearned, is grace without pause; it was never occasional, only the noticing was. Grace and means: practice prepares the conditions and acts with full participation, and releases the claim to control the whole. Ease is the fruit of that training, not exemption from labor. The givenness of experience does not make every event good, deserved, or necessary (Ontology, Suffering boundary). Held without requiring a giver; the wager deepens it into intimacy.
+
+---
+
 ## Ground
 
 **Brand Voice.** *(2026-10-23.)* Awareness, named by its role: what every experience is present within and known by.

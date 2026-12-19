@@ -112,6 +112,8 @@ It is the school's explicit stance, honestly named as wager rather than proof.
 
 The public work should invite experiment rather than demand belief.
 
+**The design rule.** No practical conclusion depends on the wager. Every teaching about how to live (attention, lucidity, participation, grace, desire, calling) is derived from what is directly available, phenomenologically found, or practice-testable. The wager adds depth, intimacy, and meaning; it carries no load. A practitioner who declines the wager loses none of the practice. See `research/CONCEPT_NOTES/AXIOMATIC_BUILD.md`.
+
 ## The dream analogy
 
 Dream experience does not demonstrate nondual metaphysics. It supplies a powerful analogy and an experimental field. The metaphysical inference remains a wager.
