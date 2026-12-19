@@ -127,3 +127,6 @@ Integrated:
 - Critical path to 10/10 rebuilt.
 - Claude/GitHub/ChatGPT workflow defined.
 - Invitation and Revenue systems rebuilt.
+
+## 2026-12-19
+- `site/public/`: live website front end brought into the repository, then redesigned luminous (parchment, champagne, metallic spiral, dawn horizon). Per-route SEO, branded 404, contrast and accessibility fixes. Rulings W1 and W2 pending.
