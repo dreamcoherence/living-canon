@@ -167,7 +167,7 @@ The founder asked to "consider the best way to publish this, reverse engineer vi
 ### What the platforms reward now (sources checked 2026-12-19)
 - Instagram: reach to non-followers rides on sends per reach; likes per reach matter for followers; watch time for Reels (Mosseri, via Buffer's 2026 algorithm guide). Carousels allow 20 slides. Unswiped slides count as new content, so Instagram may show the carousel again, opening at the first unswiped slide. Carousels earn the highest engagement per person reached (6.9% median vs 3.3% for Reels, Buffer, 45M posts, March 2026); Reels earn more raw reach. Caption keywords feed Instagram search; hashtags are capped at five and do not add reach. Original work gets more distribution than reposts; aggregator accounts lose recommendation.
 - TikTok: photo carousels median 1.92% engagement vs 3.39% for video (same Buffer study).
-- X: text posts edge out images (3.56% vs 3.40%). X has no carousel.
+- X: text posts edge out images (3.56% vs 3.40%). A post takes up to four images.
 
 ### The share trigger, reverse-engineered
 Why someone sends this post to a friend, in order of strength:
@@ -191,7 +191,11 @@ Caveats: the Stele is a royal legitimacy text (what Thutmose claimed, not a veri
 - Instagram: the 14-slide carousel. Caption, first line carries the search words: "Twelve works that began in a dream, in their makers' own words." Then one line per source (the source list is a save trigger), no promo, at most three hashtags (#dreams #luciddreaming #creativity). Alt text on every slide. A Reel cut of the same slides (about 3 seconds each, quiet score) a few days later for the reach Reels get.
 - TikTok: same slides in photo mode with a quiet sound; lower engagement than video, so it is a test, not the bet.
 - YouTube: the Reel cut as a Short.
-- X: a text thread. Post 1: "Google, Frankenstein, and 'Satisfaction' all began in sleep. In their makers' own words:" then one post per maker (quote, name, source, image where public domain), last post the Foundation line.
+- X: a post can carry text plus up to four images, shown as a swipeable row (founder's example, 2026-12-19). The launch runs as a four-post thread, one per part, so the cover's promise is paid in the first post:
+  1. Text: "Google, Frankenstein, and "Satisfaction" all began in sleep. In their makers' own words:" Images: T01 cover, T02 Page, T03 Shelley, T04 Richards.
+  2. Images: T05 Dürer, T06 Babbage, T07 the Stele.
+  3. Images: T08 Brontë, T09 Stevenson, T10 Gandhi, T11 the 2021 study.
+  4. Images: T12 Hearne, T13 Linklater, T14 Foundation.
 - Every post 11:30 AM to 3:30 PM US Eastern. The founder answers comments in the first hour (Buffer: replies associate with about 21% more engagement).
 
 ### Cadence
@@ -199,3 +203,21 @@ Launch post, then the twelve deep entries in contents order, two a week, then th
 
 ### Next run
 - "Dreams that didn't happen": the famous dream stories that don't hold up (Kekulé, Howe, Mendeleev), with what the record shows. Corrections are among the most-sent formats, and it proves the series' rigor.
+
+## v3.1: more artifacts, Reel and Short (2026-12-19)
+
+The founder: "more images, the images look great, more of that." Eight of the twelve slides now carry a public-domain artifact, each the real object from the story:
+- Babbage: the woodcut of Difference Engine No. 1, the frontispiece of the same 1864 book the quote comes from (Gutenberg 57532).
+- Brontë: the title page of Villette, first edition, 1853, "By Currer Bell" (Wikimedia Commons, public domain).
+- Stevenson: the title page of the first London edition of Jekyll and Hyde, 1886 (Commons, public domain).
+- Gandhi: photograph, Kheda, 1918, the year before the hartal (Commons, public domain).
+- Still pending: the Stele (Lepsius drawing, 1849 to 1859, public domain; Wikimedia is rate-limiting). The two Commons photos of the Stele found are CC BY-SA (Sphinx photo) or a museum reproduction, so they are not used.
+- Page, Richards, Hearne, Linklater and the 2021 study stay type-only: their artifacts are under copyright.
+
+Reel and Short (draft `studio/dreamt-01/launch/reel/dreamt_reel_draft.mp4`, 1080x1920, 56 s):
+- The same fourteen slides re-laid for 9:16, each held 2.6 to 5.2 s (long quotes get more time), a slow 3.5% push-in, and a dip through paper between slides, so no two texts ever overlap.
+- All text sits between 250 px from the top and about 1,500 px, clear of Instagram's and YouTube's buttons and caption area.
+- Sound: added in the app from Instagram's licensed library (a quiet solo piano or strings piece), because library audio can't be baked in outside the app and it helps reach. The founder reading each line aloud is the alternative to test.
+- The last slide is the Foundation line on the same paper as the cover, so the loop back to the cover reads as one piece (replays count toward watch time).
+- YouTube Short: the same file. Title: "Google, Frankenstein and Satisfaction began in dreams". Description: the twelve sources, one per line.
+- TikTok: the same file as a video, which beats photo mode on engagement (3.39% vs 1.92%).
