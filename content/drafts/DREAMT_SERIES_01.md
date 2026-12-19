@@ -93,3 +93,28 @@ Tier B, kept out of the main series (myth-check candidates): Elias Howe, Mendele
 - Two posts a week to start, one Builders entry on X and one Dreamers or Imaginal entry on Instagram, cross-posted.
 - Public-domain images: Wikimedia Commons and Project Gutenberg are reachable (allowed 2026-12-19); Commons rate-limits downloads, so fetch one file at a time. Internet Archive downloads redirect to hosts that are still blocked.
 - Founder time: approving the week's two posts. Optional, and the most "found" version of all: he photographs the page in his own copy of the book.
+
+---
+
+## Count (2026-12-19)
+
+The founder's list holds 115 entries: science and invention 11, visual art 7, film 18, popular music 28, classical 7, literature 28, history and religion 8, games and comics 8. About 8 are disputed or traditional (Howe, Kekulé, Mendeleev, Blake, Wagner, Stoker, Tulsidas, Constantine), which leaves about 107 usable. About 40 are top tier: a famous work, the creator's own words, and an artifact worth showing. Five more found this session are not on the list (Hearne's 1975 signal, the 2021 sleep-onset study, Epidaurus, Abloh and Campbell, Thoreau). At one a week that is two years of series; at two a week, one.
+
+## Opening and closing posts (designed 2026-12-19, `studio/dreamt-01/O*.jpg`, `C*.jpg`)
+
+The series is framed as a book: a title page and contents to open it, an afterword to close it.
+
+**Opening (4 cards).**
+1. Title page: DREAMT / *Works that began in sleep* / DREAM COHERENCE.
+2. Epigraph, Foundation (Locked, verbatim): "And the secret is withheld from no one: each night, it is told in full."
+3. Preface (Claude's shaping): "For as long as there are records, people have gone to sleep with nothing and woken with something. A temple plan. A symphony. A proof. A monster. A search engine. / This is a record of some of them, in their own words, beside the thing they brought back. / One a week."
+4. Contents, I to XII: Babbage, Shelley, Dürer, Richards, Page, Cheval, Meyer, Cameron, Wise Brown, Coleridge, Thutmose IV, Linklater.
+
+**Closing (5 cards).**
+1. (Claude) "Every one of them brought something back."
+2. (Claude) "They met the dream at night, by chance. / Dream Coherence is the practice of meeting it on purpose, and of noticing that the day is dreamt too."
+3. Foundation (Locked, verbatim): "A dream met as brute fact is weathered. A dream met as dreaming opens."
+4. Foundation (Locked, verbatim): "how things are seen is already how they are being shaped, and the shaping, once recognized, can be entered on purpose."
+5. "Live the dream awake." (the founder's banner line) / DREAM COHERENCE.
+
+The weave: the opening epigraph says the secret is told every night; the twelve entries show people hearing it by chance; the closing turns it into a practice for the waking day.
