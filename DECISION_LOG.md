@@ -361,3 +361,8 @@ Founder rulings given in the project thread, 2026-12-19, on the Claude Doc "Webs
 - Ruled r: Foundation teaser change (founder keeps "The founding essay: The Nature of the World and the Work of a Life."); footer year.
 - **W5** further revision (founder, 2026-12-19: the image "feels static"): "An image held within, now standing in the world." → "A vision held within, coming to meet you." Echoes "life seems to look back": the world answers. Founder's alternative "A vision held within, now appearing in the world." kept on record.
 - **W5** final (founder, 2026-12-19): "A vision held within, coming to meet you from without." Shipped to production with site PR 1 the same day.
+
+## 2026-12-19: Foundation mark and line (founder rulings)
+
+- **Foundation mark** ruled B on a decision card: the lone bindu now rests above a single ground line (the dusk horizon that sits under Seven Nights), with a soft luminous halo. This extends MAKING_OS B7's locked set ("the lone bindu for The Foundation") by one horizon line, ruled by the founder as a new element requires. All three section marks now share one umber stroke and one gold bindu, and draw outward from the bindu on arrival, as the hero does. Site change: dreamcoherence/site pull request 2.
+- **Foundation line**: the founder asked not to repeat "found-". "The founding essay: The Nature of the World and the Work of a Life." → "Essay I: The Nature of the World and the Work of a Life." (home card, /foundation eyebrow and description). Claude's wording inside the request.
