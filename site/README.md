@@ -1,13 +1,8 @@
 # site
 
-The dreamcoherence.com website.
+The website's source of truth is the separate repository **dreamcoherence/site** (Netlify project `dreamcoherence`, continuous deployment from its `main` branch, functions in `netlify/functions`, deploy previews on every pull request). Every website change goes there as a pull request; merging deploys to production.
 
-- `public/` is the deployed front end: one page (`index.html`) that serves every route, with its images, icons, `_redirects`, `robots.txt` and `sitemap.xml`. It was pulled from production on 2026-12-19, so it matches what was live.
-- `netlify/functions/` is **stale**. Production runs newer Seven Nights functions and letters than this folder holds (DECISION_LOG A1, 2026-12-15). Do not deploy this folder, and do not link the Netlify site to this repository, until the production functions are copied in. A deploy that leaves them out stops Seven Nights.
-
-## Deploying a front-end change
-
-Deploy the same way the site was last deployed, from the folder that also holds the production functions. Copy the changed files from `public/` into that folder, then deploy. After deploying, check: the home page loads, `/practice` loads, a test signup gets the Orientation email.
+`site/netlify/functions/` here is a stale early copy, kept for history. Do not edit or deploy it.
 
 ## Palette (Visual Canon, 16 Dec 2026)
 
