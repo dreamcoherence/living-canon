@@ -159,3 +159,43 @@ The founder asked for a stress test "from every angle". v1 above is kept as the 
 ### Open
 - GA-D1: approve v2 opening, closing, and the 6/4/2 contents.
 - GA-D2: cadence (one or two a week) once approved.
+
+## v3: publishing for reach (2026-12-19, `studio/dreamt-01/launch/T01..T14.jpg`)
+
+The founder asked to "consider the best way to publish this, reverse engineer virality, fine tune everything".
+
+### What the platforms reward now (sources checked 2026-12-19)
+- Instagram: reach to non-followers rides on sends per reach; likes per reach matter for followers; watch time for Reels (Mosseri, via Buffer's 2026 algorithm guide). Carousels allow 20 slides. Unswiped slides count as new content, so Instagram may show the carousel again, opening at the first unswiped slide. Carousels earn the highest engagement per person reached (6.9% median vs 3.3% for Reels, Buffer, 45M posts, March 2026); Reels earn more raw reach. Caption keywords feed Instagram search; hashtags are capped at five and do not add reach. Original work gets more distribution than reposts; aggregator accounts lose recommendation.
+- TikTok: photo carousels median 1.92% engagement vs 3.39% for video (same Buffer study).
+- X: text posts edge out images (3.56% vs 3.40%). X has no carousel.
+
+### The share trigger, reverse-engineered
+Why someone sends this post to a friend, in order of strength:
+1. Surprise about the familiar. Google, Frankenstein and "Satisfaction" began in sleep. Everyone knows the thing; almost no one knows the origin. This is the send.
+2. Safe to send. Every line is the maker's own words with a source, so sending it never embarrasses the sender. This is our edge: the genre ("inventions that came from dreams") is crowded and full of myths (Kekulé's snake, Howe's needle). Our posts are the version that holds up.
+3. Identity. Builders, writers and musicians send it to each other ("this is you").
+4. A turn at the end. The last slide (Foundation: "the secret is withheld from no one: each night, it is told in full") makes the list mean something. Trivia gets a like; a turn gets a save.
+
+### What this changed (strongest objection first)
+- The v2 opening was a book's title page, epigraph, preface and contents. It delivered no payoff, so a stranger who swiped had nothing to send. Rebuilt as one 14-slide anthology post: cover, one line from each of the twelve in their own words, the Foundation epigraph last. It spends some of each later post's surprise; accepted, because the first post gets the widest test distribution, and each later post goes deeper (full passage, the artifact, the story) than one line can.
+- Slide 2 must stop the swipe on its own (Instagram may reopen the post there). It is Larry Page, the cover's first name.
+- The three part labels (By chance, On purpose, Awake) ride at the top of every slide, so the arc teaches without a sentence of doctrine.
+- Preface and contents cards are cut from the launch post. The contents card becomes the pinned reference in the profile.
+
+### Launch post slides
+T01 cover. T02 Page (Commencement address, University of Michigan, 2009). T03 Shelley with the 1831 frontispiece. T04 Richards (Fresh Air, NPR, 2010). T05 Dürer with the 1525 watercolour. T06 Babbage (Passages from the Life of a Philosopher, 1864). T07 the Sphinx to Thutmose IV ("Look upon me, contemplate me, O my son Thothmos", Records of the Past, 2nd series vol. II, 1889). T08 Gaskell on Brontë. T09 Stevenson. T10 Gandhi ("The idea came to me last night in a dream that we should call upon the country to observe a general hartal", An Autobiography, part V ch. 30). T11 Lacaux et al., "Sleep onset is a creative sweet spot" (the paper's title, Science Advances, 2021). T12 Hearne ("It was like getting SETI signals from another solar system", interview, world-of-lucid-dreaming.com). T13 Linklater ("To me, it was about becoming aware in your dreams", PopMatters, 2001). T14 Foundation epigraph.
+
+Caveats: the Stele is a royal legitimacy text (what Thutmose claimed, not a verified dream); Brontë's line is Gaskell's report, labeled as hers; Gandhi says "it was as if in a dream", from "that twilight condition between sleep and consciousness", which is the sleep-onset state of T11. Stele image still to fetch (Wikimedia rate-limited; Lepsius drawing, public domain, is the target).
+
+### Per platform
+- Instagram: the 14-slide carousel. Caption, first line carries the search words: "Twelve works that began in a dream, in their makers' own words." Then one line per source (the source list is a save trigger), no promo, at most three hashtags (#dreams #luciddreaming #creativity). Alt text on every slide. A Reel cut of the same slides (about 3 seconds each, quiet score) a few days later for the reach Reels get.
+- TikTok: same slides in photo mode with a quiet sound; lower engagement than video, so it is a test, not the bet.
+- YouTube: the Reel cut as a Short.
+- X: a text thread. Post 1: "Google, Frankenstein, and 'Satisfaction' all began in sleep. In their makers' own words:" then one post per maker (quote, name, source, image where public domain), last post the Foundation line.
+- Every post 11:30 AM to 3:30 PM US Eastern. The founder answers comments in the first hour (Buffer: replies associate with about 21% more engagement).
+
+### Cadence
+Launch post, then the twelve deep entries in contents order, two a week, then the closing post. Each deep entry is a 3 to 6 slide carousel built like the Shelley one: scene, passage, artifact.
+
+### Next run
+- "Dreams that didn't happen": the famous dream stories that don't hold up (Kekulé, Howe, Mendeleev), with what the record shows. Corrections are among the most-sent formats, and it proves the series' rigor.
