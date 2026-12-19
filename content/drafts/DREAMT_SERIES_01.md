@@ -286,3 +286,12 @@ The founder: "it's not coherent ... what is this, why am i reading it? the outro
 16. "Live the dream awake." (founder's banner line)
 
 The Foundation epigraph and the "from the record" ending are dropped from this post. Reel v4 (47 s) uses headline and image only; the carousel carries the stories.
+
+## v5: context slide and harmony pass (2026-12-19, `studio/dreamt-01/v5/`)
+
+The founder: "one more slide is helpful between intro and the stories just to provide enough context for what follows ... do a final touch up on everything."
+- New slide 3 (context): "Here are twelve of them, from ancient Egypt to a Paris sleep lab, told from the record and in the dreamers' own words. They fall into three kinds:" By chance, dreams that arrived uninvited. On purpose, people who learned to ask the night for an answer. Awake, people who became aware inside the dream itself. This explains the part labels on every story slide.
+- Intro trimmed so it no longer previews the three kinds; its list now ends "a story, a song, a machine, a movement, a kingdom" so it names every kind of thing that follows.
+- Headlines harmonized: the six By chance slides all read "[thing] began ..."; On purpose and Awake shift to verbs of seeking and measuring ("learned to sleep on her scenes", "came from a dream he went looking for", "measured", "sent a message from inside the dream").
+- Every story now opens with place and date (Stanford, 1996; Nuremberg, 1525; Giza, around 1401 BC; Yorkshire, the 1840s and 50s; Bournemouth, 1885; Madras, March 1919), except Linklater, whose dream has no recorded date.
+- 17 slides: cover, intro, context, twelve stories, closing questions, "Live the dream awake." Reel v5, 55 s.
