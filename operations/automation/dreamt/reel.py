@@ -2,7 +2,7 @@ exec(open('/tmp/dreamt/r.py').read())
 W,H=1080,1920
 import os
 O='/tmp/dreamt/reel/'
-YOFF=-110; IMH=700; QF=52; QT=66; TOPMIN=340; CF=24; HF=58; DUO=['page.jpg','richards.jpg','linklater','gandhi','edison']
+YOFF=-110; IMH=700; QF=52; QT=66; TOPMIN=340; CF=24; HF=58; SHOWSRC=False; SHOWQ=True; DUO=['page.jpg','richards.jpg','linklater','gandhi','edison']
 def tc(d,t,y,f,fill,tr):
     w=sum(d.textlength(c,font=f)+tr for c in t)-tr; x=W/2-w/2
     for c in t: d.text((x,y),c,font=f,fill=fill); x+=d.textlength(c,font=f)+tr
@@ -21,8 +21,8 @@ def entry(n,part,quote,who,src,img=None,out=None,credit=None,head=None):
         f=gar(QF,True)
     else: f=gar(QT,True)
     mw2=maxw
-    lines=wrap(d,quote,f,mw2)
-    while len(lines)>1 and ' ' not in lines[-1].strip() and mw2>maxw*0.7:
+    lines=wrap(d,quote,f,mw2) if SHOWQ else []
+    while SHOWQ and len(lines)>1 and ' ' not in lines[-1].strip() and mw2>maxw*0.7:
         mw2-=20; lines=wrap(d,quote,f,mw2)
     lh=int(f.size*1.42)
     f2=gar(34); f3=gar(26,True)
@@ -32,7 +32,7 @@ def entry(n,part,quote,who,src,img=None,out=None,credit=None,head=None):
     while len(hl)>1 and len(hl[-1].split())<2 and mw3>maxw*0.7:
         mw3-=20; hl=wrap(d,head,fh,mw3)
     hlh=int(fh.size*1.25); headh=len(hl)*hlh+(50 if hl else 0)
-    blockh=headh+(a.size[1]+64 if a else 0)+len(lines)*lh+40+34+len(whol)*48+40
+    blockh=headh+(a.size[1]+64 if a else 0)+len(lines)*lh+(74 if SHOWQ else 0)+len(whol)*48
     y=max(TOPMIN,(H-blockh)//2+10+YOFF)
     for l in hl: w=d.textlength(l,font=fh); d.text((W/2-w/2,y),l,font=fh,fill=INK); y+=hlh
     if hl: y+=50
@@ -43,21 +43,24 @@ def entry(n,part,quote,who,src,img=None,out=None,credit=None,head=None):
             g=a.convert('L'); ink=Image.new('RGB',a.size,INK); a=Image.composite(ink,reg,Image.eval(g,lambda v:255-v))
         im.paste(a,((W-a.size[0])//2,y)); y+=a.size[1]+64
     for l in lines: w=d.textlength(l,font=f); d.text((W/2-w/2,y),l,font=f,fill=INK); y+=lh
-    y+=40; d.line([(W/2-28,y),(W/2+28,y)],fill=MUTED,width=1); y+=34
+    if SHOWQ: y+=40; d.line([(W/2-28,y),(W/2+28,y)],fill=MUTED,width=1); y+=34
     for l in whol: w=d.textlength(l,font=f2); d.text((W/2-w/2,y),l,font=f2,fill=INK); y+=48
-    y+=4; w=d.textlength(src,font=f3); d.text((W/2-w/2,y),src,font=f3,fill=MUTED)
-    if credit:
+    if SHOWSRC:
+      y+=4; w=d.textlength(src,font=f3); d.text((W/2-w/2,y),src,font=f3,fill=MUTED)
+    if credit and SHOWSRC:
         f4=gar(CF); w=d.textlength(credit,font=f4); d.text((W/2-w/2,y+40),credit,font=f4,fill=(0x9a,0x8f,0x82))
     im.save(O+out,quality=93)
 S='/tmp/dreamt/src/'
 HEADS={'Larry Page, on Google': 'Google began as a dream Larry Page had at 23.', 'Mary Shelley, on Frankenstein': 'Frankenstein began as Mary Shelley’s “waking dream.”', 'Keith Richards, on “Satisfaction”': 'The riff of “Satisfaction” came to Keith Richards in his sleep.', 'Albrecht Dürer, on the dream he painted that morning': 'Albrecht Dürer woke from a nightmare and painted it.', 'Charles Babbage, on the calculating engine': 'The idea of a calculating machine came to Charles Babbage half asleep.', 'The Sphinx to Thutmose IV, in his sleep': 'A prince dreamt the Sphinx promised him the throne if he freed it from the sand. He became pharaoh.', 'Elizabeth Gaskell, on Charlotte Brontë': 'Charlotte Brontë took her stuck plots to bed and woke with them solved.', 'Robert Louis Stevenson, on Jekyll and Hyde': 'Jekyll and Hyde came to Robert Louis Stevenson in a dream.', 'Mohandas Gandhi, on the 1919 hartal': 'Gandhi’s first nationwide strike came to him on the edge of sleep.', 'Lacaux and colleagues, Paris Brain Institute': 'Scientists found the first moments of sleep triple the chance of a breakthrough.', 'Keith Hearne, on the first signal sent from inside a lucid dream': 'In 1975, a sleeper sent the first signal from inside a lucid dream.', 'Richard Linklater, on Waking Life': 'Richard Linklater turned his own lucid dreams into Waking Life.'}
 im=paper(); d=ImageDraw.Draw(im)
-tc(d,'DREAMT',600,gar(118,False,430),INK,26)
+_top=330
+tc(d,'DREAMT',_top,gar(130,False,430),INK,28)
+_a=Image.open(S+'durer_top.jpg').convert('RGB'); _w=W-100; _a=_a.resize((_w,int(_a.size[1]*_w/_a.size[0])),Image.LANCZOS)
+im.paste(_a,(50,_top+230)); _y=_top+230+_a.size[1]+70
 for i,l in enumerate(['Google. Frankenstein. \u201cSatisfaction.\u201d','Each began in a dream.']):
-    f=gar(44,True); w=d.textlength(l,font=f); d.text((W/2-w/2,770+i*62),l,font=f,fill=INK)
-d.line([(W/2-40,930),(W/2+40,930)],fill=MUTED,width=1)
-tc(d,'TWELVE TRUE STORIES, IN THEIR MAKERS\u2019 OWN WORDS',970,SM,MUTED,5)
-tc(d,'DREAM COHERENCE',1420,LAB,MUTED,5); im.save(O+'T01.jpg',quality=93)
+    f=gar(66,True); w=d.textlength(l,font=f); d.text((W/2-w/2,_y+i*88),l,font=f,fill=INK)
+tc(d,'TWELVE TRUE STORIES, FROM THE RECORD',_y+240,ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Medium.otf',26),MUTED,6)
+tc(d,'DREAM COHERENCE',1560,LAB,MUTED,5); im.save(O+'T01.jpg',quality=93)
 E=[('BY CHANCE','I had one of those dreams\nwhen I was 23 \u2026 what if\nwe could download the whole web,\nand just keep the links','Larry Page, on Google','Commencement address, University of Michigan, 2009',S+'page.jpg','Page and Brin, 2003. Photo: Ehud Kenan, CC BY 2.0, toned'),
 ('BY CHANCE','I saw the pale student of unhallowed arts kneeling beside the thing he had put together.','Mary Shelley, on Frankenstein','Introduction to the 1831 edition',S+'frontis.jpg'),
 ('BY CHANCE','I actually dreamt the damned thing.','Keith Richards, on \u201cSatisfaction\u201d','Fresh Air, NPR, 2010',S+'richards.jpg','Richards in 1965, the year of the song. Photo: Los Angeles Times, CC BY 4.0, toned'),

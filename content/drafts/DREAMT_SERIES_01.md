@@ -264,3 +264,12 @@ Headlines (Claude's wording, each checked against the source):
 12. Richard Linklater turned his own lucid dreams into Waking Life.
 
 Reel v3 (`studio/dreamt-01/launch/reel/dreamt_reel_v3.mp4`, 68 s) gives each slide 4.4 to 5.6 s so the headline and the quote can both be read.
+
+## v3.4: stress test 2 (2026-12-19)
+
+The founder: "stress test it... how could it be improved?" Findings, strongest first, and what changed:
+1. The cover promised "in their makers' own words", which four slides do not deliver (Brontë via Gaskell, the Stele's Sphinx, the paper's title, a generic REM chart). Cover now reads "Twelve true stories, from the record."
+2. Six layers of text per slide; the bottom three were unreadable on a phone. Slides now carry headline, image, quote and name only. Sources and image credits moved to the caption (`DREAMT_LAUNCH_CAPTION.txt`), which satisfies the CC attribution terms.
+3. A type-only beige cover reads as a book page in the feed. Cover now leads with Dürer's dream watercolour (painted band only, so it doesn't duplicate slide 5).
+4. The 68 s Reel asked for too much reading. New 34 s cut (`reel_short/dreamt_reel_short.mp4`): headline and image only, 2.3 to 2.8 s each. The carousel keeps the quotes.
+5. Open, needs the founder (Seed Law): the turn from "dreams gave these people ideas" to "waking life is dreamt too" needs one plain sentence in his own words, placed before the Foundation line. Optional: a closing question for comments.
