@@ -1,0 +1,92 @@
+# Dreamt: a series of found gold
+
+**Status: DRAFT, 2026-12-19. Built from the founder's "List of works based on dreams" (shared 2026-12-19, "do something with this") and his three references (`content/drafts/references/`). Nothing posts until kept.** Calibration: `strategy/GOLDEN_ARTIFACTS.md` section 9.
+
+## The idea
+
+One post, one thing the world knows, and the creator's own words about the dream it came from. Google, *Satisfaction*, *Frankenstein*, the computer, *The Terminator*, a temple in Kyoto, a palace built by a postman. The reader already knows the thing; the dream is the turn. Nothing is argued. The series shows, piece by piece and over months, the work's thesis: dreaming takes part in making the waking world.
+
+**Working name: Dreamt.** From Keith Richards ("I actually dreamt the damned thing") and the Abloh reference ("I dreamt about it"). Name is Claude's proposal.
+
+**Why it can travel (moderate).** Every entry carries a famous name, which gives search and a reason to send it to a fan. The three circles each get their own entries: Builders (Babbage, Page, Benioff, Thomason), Imaginal (Cheval, Johns, Gandhi, Alexander), Dreamers (Shelley, Lynch, del Toro, Nolan, Linklater). There are about 100 entries, two a week for a year.
+
+**The strongest case against it.** "Famous things that came from dreams" listicles already exist, and many of the stories are myths (Howe, Mendeleev, Kekulé). The answers: one entry per post, never a list; the creator's own words, dated, with the source; the real artifact as the image; and the disputed stories kept out, or run as their own honest format ("the famous dream that probably never happened"), which builders like.
+
+## Rules
+
+1. **Tier A only for the main series:** the creator's own words, written or recorded, or a contemporary witness. Every quote checked against the primary source before it posts.
+2. **Tier B (disputed or reported years later by others):** not in the main series. Candidates for an occasional myth-check post.
+3. **Image:** the artifact itself. Public domain where possible (Dürer, the 1831 *Frankenstein* frontispiece, Babbage's engine engravings, the Dream Stele, the Gudea cylinders). Modern works get a text post or the founder's own photograph of the book, record or object.
+4. **Copy:** place and date, the creator's words, nothing after them. At most one line of ours, in the founder's register, and most posts carry none.
+
+---
+
+## First five, verified and ready to design
+
+### 01 · Babbage, the computer (X lead)
+
+> Cambridge, 1812 or 1813. A student is half asleep over a table of logarithms.
+>
+> "Well, Babbage, what are you dreaming about?"
+>
+> "I am thinking that all these Tables (pointing to the logarithms) might be calculated by machinery."
+
+- **Source.** Charles Babbage, *Passages from the Life of a Philosopher* (1864), chapter 5 (checked against the Standard Ebooks text). Babbage gives the year as "either in 1812 or 1813."
+- **Image.** The 1864 page itself, or the engraving of the Difference Engine fragment (public domain).
+
+### 02 · Keith Richards, Satisfaction (X, IG, TikTok)
+
+> May 1965. Keith Richards wakes up and the tape in his cassette recorder has run to the very end. He rewinds it and presses play.
+>
+> "There's the song in its embryo, and I actually dreamt the damned thing."
+>
+> "And after that, there's 40 minutes of me snoring."
+
+- **Source.** Keith Richards on NPR *Fresh Air*, 25 October 2010 (checked). Month and the Clearwater, Florida setting are from his memoir *Life* (2010) as reported; check the book before adding the place.
+- **Image.** Text post, or a photograph of a Philips cassette recorder of the period.
+
+### 03 · Larry Page, Google (X lead)
+
+> "I had one of those dreams when I was 23. When I suddenly woke up, I was thinking: what if we could download the whole web, and just keep the links and… I grabbed a pen and started writing!"
+
+- **Source.** Larry Page, University of Michigan commencement, 2 May 2009 (checked against the published transcript).
+- **Image.** A still of the speech, or text only.
+
+### 04 · Mary Shelley, Frankenstein (IG carousel)
+
+> Villa Diodati, near Geneva, June 1816.
+>
+> "When I placed my head on my pillow, I did not sleep, nor could I be said to think. My imagination, unbidden, possessed and guided me… I saw the pale student of unhallowed arts kneeling beside the thing he had put together."
+
+- **Source.** Mary Shelley, introduction to the 1831 edition of *Frankenstein*. First sentence checked; the remainder must be checked word for word against a scan of the 1831 edition before design.
+- **Image.** Theodor von Holst's frontispiece for the 1831 edition (public domain): the creature waking, the student fleeing.
+
+### 05 · Albrecht Dürer, a dream painted the morning after (IG, Occult Hours register)
+
+> "In the year 1525 between Wednesday and Thursday after Whitsunday during the night I saw this appearance in my sleep."
+>
+> "I was so frightened when I awoke that my whole body trembled and for a long while I could not come to myself."
+
+- **Source.** Dürer's inscription beneath his watercolour *Dream Vision* (1525), translated by Albi Rosenthal, *The Burlington Magazine* 61, no. 401 (1936), as quoted in *Cabinet* 67 (checked).
+- **Image.** The watercolour, with its handwritten inscription (public domain). The whole artifact is the post: the earliest known painting of a dream made by the dreamer the morning after (claim to verify before use).
+
+---
+
+## The rest of the list, sorted
+
+Tier A candidates (creator's own account; verify each quote at use):
+
+- **Builders.** Babbage (01) · Page (03) · Robert Thomason, K-theory paper co-authored with a dead friend who gave the proof in a dream (AMS obituary) · Jeff Taylor, Monster.com · Marc Benioff, Salesforce tabs · Ramanujan, Namagiri (his own account via contemporaries) · Descartes, 10 November 1619.
+- **Imaginal.** Ferdinand Cheval, 33 years building the Palais Idéal by hand from the stone he tripped on · Jasper Johns, *Flag* · Gandhi, the 1919 hartal (*My Experiments with Truth*) · Alexander and Alexandria (Plutarch) · Thutmose IV, the Dream Stele · Gudea's temple plan on a lapis tablet · Kiyomizu-dera · Socrates in prison, "make music" (*Phaedo*).
+- **Dreamers, film.** Buñuel and Dalí, *Un Chien Andalou* · Bergman · Altman, *3 Women* · Cameron, *The Terminator* (fever in Rome) · Lynch, *Blue Velvet* · Linklater, *Waking Life* (lucid dreams and false awakenings) · del Toro, the faun behind the grandfather clock · Nolan, *Inception* (lucid dreaming).
+- **Dreamers, music.** McCartney, *Yesterday* and *Let It Be* · Richards (02) · Roy Orbison · Sting · Billy Joel · Bee Gees · Springsteen · Florence Welch · Taylor Swift · Billie Eilish · Bad Bunny (Notes app at 2 a.m.) · Tartini, "Devil's Trill" · Berlioz, the symphony he chose not to write down · Stravinsky · John Adams, *Harmonielehre*.
+- **Dreamers, literature.** Cædmon · Su Shi · Walpole · Coleridge (and the person from Porlock) · Shelley (04) · Keats · Charlotte Brontë's pre-sleep method (via Gaskell) · Stevenson, "A Chapter on Dreams" · Lewis, Aslan · Tolkien, the great wave · Margaret Wise Brown, *Goodnight Moon* · Stephen King · Mo Yan and Han Kang (Nobel lectures) · Stephenie Meyer · VanderMeer.
+- **Visual art.** Dürer (05) · Magritte's "magnificent error" · Dalí, *Christ of Saint John of the Cross* · Jung, *The Red Book*.
+
+Tier B, kept out of the main series (myth-check candidates): Elias Howe, Mendeleev, Kekulé, Wagner's E-flat chord, Blake's brother, Stoker, and the Einstein, Bohr and DNA stories the list itself flags.
+
+## Production
+
+- Two posts a week to start, one Builders entry on X and one Dreamers or Imaginal entry on Instagram, cross-posted.
+- Public-domain images need access to Wikimedia Commons, the Internet Archive and Project Gutenberg from Claude's environment (requested 2026-12-19).
+- Founder time: approving the week's two posts. Optional, and the most "found" version of all: he photographs the page in his own copy of the book.
