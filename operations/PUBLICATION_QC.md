@@ -101,6 +101,7 @@ The bar the founder chose: "Hold life like a bird: firmly enough to carry it, ge
   3. Re-read the clip transcript before each new round. Rounds made without it were the ones rejected.
 - **Guest tag (founder, 2026-12-18; narrowed 2026-12-19).** Every post of a clip in which the guest speaks carries the guest's handle. On X: line, blank line, "with @Handle", link. On Instagram: line, blank line, "with @handle", blank line, hashtags. Clips of the host alone carry no tag ("for the posts of just me you don't have to tag pirkowski", founder, 2026-12-19). This is the one exception to the no-credit-lines rule.
 - **Announcement posts** for a full episode may carry the link and tag the guest's handle (Matthew: `@MattPirkowski` on X). The line still follows the bar above.
+- **Manifestation language (NG1 to NG7, 2026-12-19).** "Manifest" is allowed in its full sense, and Goddard's lines are allowed when quoted and credited to him (`strategy/CONTENT_ENGINE.md` section 1, rule 6; `canon/RIGOR_MAP.md` entry 12). Check every such line for a guarantee, blame for suffering, or physics as proof, and cut any of the three. `dc_lint` only warns on "manifest", so this check is the gate.
 - Shaped lines are drafts until the founder keeps them (`strategy/CONTENT_ENGINE.md`).
 
 ## Publishing mechanics (Riverside, as of 2026-12-19)

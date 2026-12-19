@@ -310,3 +310,9 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
   - NG6 a: `tools/dc_lint.py`, "manifest" moves from hard violation to warning.
   - NG7 a: `canon/LEXICON.md`, Manifestation entry.
 - **Not changed.** `canon/CONSTITUTION.md` (Locked) keeps "manifestation influencer culture" and "prosperity gospel."
+
+## 2026-12-19: Content rules follow the manifestation lineage rulings
+
+- **Trigger.** NG1 to NG7 (above, PR #38) allow "manifest" and credited Goddard language in public copy. Living-tier cascade; the founder's approval of NG1 to NG7 covers it, and no new P# is needed.
+- **Applied.** `strategy/CONTENT_ENGINE.md` section 1 rule 6 and the T6 row; `operations/PUBLICATION_QC.md` post-copy check; `strategy/AUDIENCE_PERSONAS.md` P-3 note. The weekly run's prompt was updated to match.
+- **Unchanged.** "Abundance," "attract," and "vibration" remain lint violations; "quantum" and "frequency" stay out of copy; the wedge test still applies.
