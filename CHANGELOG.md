@@ -133,3 +133,6 @@ Integrated:
 - Critical path to 10/10 rebuilt.
 - Claude/GitHub/ChatGPT workflow defined.
 - Invitation and Revenue systems rebuilt.
+
+## 2026-12-19
+- Website redesigned luminous in dreamcoherence/site pull request 1 (parchment, champagne, metallic spiral, dawn horizon; per-route SEO, branded 404, contrast fixes). `site/README.md` now points to that repository as the website's source. Rulings W1 and W2 pending.
