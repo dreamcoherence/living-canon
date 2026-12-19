@@ -295,3 +295,13 @@ The founder: "one more slide is helpful between intro and the stories just to pr
 - Headlines harmonized: the six By chance slides all read "[thing] began ..."; On purpose and Awake shift to verbs of seeking and measuring ("learned to sleep on her scenes", "came from a dream he went looking for", "measured", "sent a message from inside the dream").
 - Every story now opens with place and date (Stanford, 1996; Nuremberg, 1525; Giza, around 1401 BC; Yorkshire, the 1840s and 50s; Bournemouth, 1885; Madras, March 1919), except Linklater, whose dream has no recorded date.
 - 17 slides: cover, intro, context, twelve stories, closing questions, "Live the dream awake." Reel v5, 52 s.
+
+## v6: image review, grounding context, long Reel (2026-12-19, `studio/dreamt-01/v6/`)
+
+The founder: use a different image for Waking Life; review every image so each is a compelling depiction of the dream made real; more context per story "so it doesn't feel like loose scholarly work"; a longer Reel; carousel or Reel?
+- Images changed: Google, the first Google computer at Stanford in its Lego case (the dream's first physical form); Brontë, the sisters' portrait by Branwell; Stevenson, Richard Mansfield's double exposure as Jekyll becoming Hyde, the exact scene Stevenson dreamt. Images kept: Shelley frontispiece, Richards 1965, Dürer's watercolour, Babbage's engine, the Sphinx in sand, Gandhi 1918, Edison napping, the REM recording.
+- Waking Life has no usable image (film and stills under copyright), so the Awake section now pairs Frederik van Eeden (named lucid dreams; first lucid dream June 1897; 352 recorded 1898 to 1912; "A Study of Dreams", 1913) with Hearne. Linklater can return as a text-only mention if wanted.
+- Every story is now 55 to 70 words of grounded narrative: the situation, the dream, what came of it. New facts checked: Shelley's "incessant rain" and the galvanism talk (1831 introduction); Satisfaction reached US number one in July 1965; Dürer's waters striking miles away (his inscription); the logarithm-table errors that drove Babbage; the Stele's hunting prince and granite slab; Gaskell's 1853 question about opium in Villette (Life, vol. 2); Stevenson's "financial fluctuations" and the January 1886 publication; the Rowlatt Act and 6 April 1919 hartal; Edison's steel balls as the study's inspiration (Lacaux et al., introduction).
+- Carousel images enlarged; text sized for phones.
+- Reel v6, 2 min 54 s (Instagram allows 3 min): each story gets two beats, the image (3.5 s) then the story and quote on a clean page (9 s), all inside the safe area.
+- Recommendation: the carousel is the main post (reading and saving piece); the Reel follows 3 to 5 days later for reach.

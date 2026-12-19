@@ -15,7 +15,7 @@ def nowidow(d,t,f,mw):
     m=mw; ls=wrap(d,t,f,m)
     while len(ls)>1 and len(ls[-1].split())<2 and m>mw*0.7: m-=20; ls=wrap(d,t,f,m)
     return ls
-DUO=['page.jpg','richards.jpg','linklater','gandhi','edison']
+DUO=['richards.jpg','gandhi','edison','vaneeden']
 def load(img,mw,mh):
     a=Image.open(img).convert('RGB')
     if any(k in img for k in DUO):
@@ -31,15 +31,14 @@ def text_block(d,y,lines,f,fill,lh):
     return y
 def entry(out,part,head,body,quote,who,img,imh):
     im=paper(); d=ImageDraw.Draw(im); mw=W-2*int(80)
-    fh=gar(int(54*K),False,520); fb=gar(int(37*K)); fq=gar(int(35*K),True); fn=gar(int(27*K))
-    hl=nowidow(d,head,fh,mw); bl=[] if VERT else nowidow(d,body,fb,mw); ql=[] if VERT else nowidow(d,quote,fq,mw-60)
-    if VERT: fn=gar(int(30*K))
-    a=load(S+img,W-160,int(imh*1.2*K)); mult=img.endswith('.png') or 'babfront' in img
+    fh=gar(int(50*K),False,520); fb=gar(int(33*K)); fq=gar(int(32*K),True); fn=gar(int(26*K))
+    hl=nowidow(d,head,fh,mw); bl=nowidow(d,body,fb,mw); ql=nowidow(d,quote,fq,mw-60)
+    a=load(S+img,W-140,int(imh*(1.75 if VERT else 1.7)*K)); mult=('rem_crop' in img) or ('babfront' in img)
     hlh=int(fh.size*1.22); blh=int(fb.size*1.45); qlh=int(fq.size*1.4)
     tot=len(hl)*hlh+40+a.size[1]+44+len(bl)*blh+30+len(ql)*qlh+16+fn.size
-    if VERT: a=load(S+img,W-120,int(imh*2.1)); tot=len(hl)*hlh+40+a.size[1]+44+fn.size
-    top=170 if not VERT else 300
-    y=max(top,(H-tot)//2+(20 if not VERT else -60))
+    print(out,tot,H)
+    top=110 if not VERT else 300
+    y=max(top,(H-tot)//2+(25 if not VERT else -60))
     tc(d,part,y-int(70*K),ImageFont.truetype(INTER,int(19*K)),MUTED,5)
     y=text_block(d,y,hl,fh,INK,hlh)+40
     put(im,a,(W-a.size[0])//2,y,mult); y+=a.size[1]+44
@@ -47,6 +46,34 @@ def entry(out,part,head,body,quote,who,img,imh):
     y=text_block(d,y,ql,fq,(0x4a,0x42,0x3a),qlh)+16
     w=d.textlength(who,font=fn); d.text((W/2-w/2,y),who,font=fn,fill=MUTED)
     im.save(O+out,quality=93)
+
+def entry_v(out,part,head,body,quote,who,img,imh):
+    base=out[:-4]
+    # A: headline + big image
+    im=paper(); d=ImageDraw.Draw(im); mw=W-2*90
+    fh=gar(66,False,520); hl=nowidow(d,head,fh,mw); hlh=int(fh.size*1.22)
+    a=load(S+img,W-120,860); mult=('rem_crop' in img) or ('babfront' in img)
+    fn=gar(34)
+    tot=len(hl)*hlh+50+a.size[1]+50+fn.size
+    y=max(300,(1500+250-tot)//2)
+    tc(d,part,y-80,ImageFont.truetype(INTER,26),MUTED,6)
+    y=text_block(d,y,hl,fh,INK,hlh)+50
+    put(im,a,(W-a.size[0])//2,y,mult); y+=a.size[1]+50
+    w=d.textlength(who,font=fn); d.text((W/2-w/2,y),who,font=fn,fill=MUTED)
+    im.save(O+base+'a.jpg',quality=93)
+    # B: story + quote
+    im=paper(); d=ImageDraw.Draw(im); mw=W-2*100
+    fh2=gar(50,False,520); fb=gar(44); fq=gar(42,True)
+    hl=nowidow(d,head,fh2,mw); bl=nowidow(d,body,fb,mw); ql=nowidow(d,quote,fq,mw-40)
+    h1=int(fh2.size*1.22); h2=int(fb.size*1.45); h3=int(fq.size*1.4)
+    tot=len(hl)*h1+50+len(bl)*h2+50+len(ql)*h3+20+fn.size
+    y=max(220,(1520+220-tot)//2)
+    y=text_block(d,y,hl,fh2,INK,h1)+50
+    y=text_block(d,y,bl,fb,INK,h2)+50
+    y=text_block(d,y,ql,fq,(0x4a,0x42,0x3a),h3)+20
+    w=d.textlength(who,font=fn); d.text((W/2-w/2,y),who,font=fn,fill=MUTED)
+    print(base,'B end',y+fn.size)
+    im.save(O+base+'b.jpg',quality=93)
 def centered(out,lines,label=None,sig=True,img=None):
     im=paper(); d=ImageDraw.Draw(im)
     blocks=[]
@@ -102,43 +129,43 @@ context('D03.jpg')
 
 E=[
 ('BY CHANCE','Google began as a dream.',
- "Stanford, 1996. Larry Page, a 23-year-old graduate student, woke in the night with an idea: download the whole web and keep only the links. Those links became the core of Google.",
- "\u201cI grabbed a pen and started writing!\u201d",'Larry Page','page.jpg',380),
+ "Stanford, 1996. Larry Page, a 23-year-old graduate student, woke in the night from a vivid dream with an idea: download the entire web and keep only the links between pages. He grabbed a pen and scribbled out the details through the night. Ranking pages by their links became the heart of Google. Its first machine sat in a case built from Lego.",
+ "\u201cWhen a really great dream shows up, grab it!\u201d",'Larry Page','google_crop.jpg',330),
 ('BY CHANCE','Frankenstein began as a waking dream.',
- "June 1816, Lake Geneva. Lord Byron dared his guests to write a ghost story. Mary Shelley, eighteen, lay awake in the dark and saw a scientist kneeling beside the creature he had made. She began writing the next day.",
- "\u201cI saw the pale student of unhallowed arts kneeling beside the thing he had put together.\u201d",'Mary Shelley','frontis.jpg',400),
+ "Lake Geneva, June 1816. Incessant rain kept Lord Byron\u2019s guests indoors, and he dared each of them to write a ghost story. For days Mary Shelley, eighteen, had nothing. Then one night, after a long talk about galvanism and the spark of life, she lay awake and saw it with her eyes shut. She began writing the next morning.",
+ "\u201cI saw the pale student of unhallowed arts kneeling beside the thing he had put together.\u201d",'Mary Shelley','frontis.jpg',340),
 ('BY CHANCE','\u201cSatisfaction\u201d began as a dream.',
- "May 1965, a hotel room in Clearwater, Florida. Keith Richards woke in the night, played a riff into a cassette recorder and fell back asleep. In the morning the tape held the opening of \u201cSatisfaction,\u201d then forty minutes of snoring.",
- "\u201cI actually dreamt the damned thing.\u201d",'Keith Richards','richards.jpg',400),
+ "Clearwater, Florida, May 1965. The Rolling Stones were on their American tour, and Keith Richards kept a cassette recorder by his bed. He woke in the night, played a riff and a line into it, and fell back asleep. In the morning the tape held the opening of \u201cSatisfaction,\u201d then forty minutes of snoring. By July it was number one in America.",
+ "\u201cI actually dreamt the damned thing.\u201d",'Keith Richards','richards.jpg',340),
 ('BY CHANCE','A painting began as a nightmare.',
- "Nuremberg, 1525. One night Albrecht D\u00fcrer dreamt that great waters were falling from the sky. He woke shaking, painted what he had seen, and wrote the dream down beneath it in his own hand.",
- "\u201cI was so frightened when I awoke that my whole body trembled.\u201d",'Albrecht D\u00fcrer','durer.jpg',400),
+ "Nuremberg, 1525. Albrecht D\u00fcrer, the most celebrated artist in Germany, dreamt that vast columns of water fell from the sky, the first striking the earth miles away with a terrible roar. He woke shaking. That morning he painted what he had seen and wrote the dream beneath it in his own hand. It may be the oldest surviving painting of a dream by the dreamer.",
+ "\u201cI was so frightened when I awoke that my whole body trembled.\u201d",'Albrecht D\u00fcrer','durer.jpg',330),
 ('BY CHANCE','A calculating machine began half asleep.',
- "Cambridge, around 1812. A friend found Charles Babbage dozing over a book of logarithm tables and asked what he was dreaming about. His answer: the tables could be calculated by a machine. He spent his life designing it.",
- "\u201cI am thinking that all these Tables \u2026 might be calculated by machinery.\u201d",'Charles Babbage','babfront.jpg',400),
+ "Cambridge, around 1812. Navigators, bankers and engineers all relied on printed tables of logarithms, and the tables were full of human errors. A friend found Charles Babbage dozing over one and asked what he was dreaming about. His answer: these could be calculated by machinery. He spent the rest of his life designing the engines now seen as ancestors of the computer.",
+ "\u201cI am thinking that all these Tables \u2026 might be calculated by machinery.\u201d",'Charles Babbage','babfront.jpg',330),
 ('BY CHANCE','A pharaoh\u2019s reign began with a dream.',
- "Giza, around 1401 BC. A young prince fell asleep in the shadow of the Sphinx, buried to its neck in sand. In his dream it promised him the throne if he cleared it away. He became Thutmose IV and set the dream in stone between its paws.",
- "\u201cLook upon me, contemplate me, O my son.\u201d",'The Sphinx, on the Dream Stele','sphinx_sand.jpg',380),
+ "Giza, around 1401 BC. The Great Sphinx lay buried to its neck in drifting sand. A young prince, out hunting, rested in its shadow at midday and fell asleep. In his dream the Sphinx spoke as a god: clear away the sand, and the throne is yours. He became Thutmose IV, and had the dream carved on a granite slab between its paws, where it still stands.",
+ "\u201cLook upon me, contemplate me, O my son.\u201d",'The Sphinx, on the Dream Stele','sphinx_sand.jpg',320),
 ('ON PURPOSE','A novelist learned to sleep on her scenes.',
- "Yorkshire, the 1840s and 50s. When a scene in Charlotte Bront\u00eb\u2019s novels would not come, she held it in mind night after night as she fell asleep. Often she woke with it clear, as if she had lived it, and wrote it down. Her friend Elizabeth Gaskell recorded the habit.",
- "\u201cShe wakened up in the morning with all clear before her.\u201d",'Elizabeth Gaskell, on Charlotte Bront\u00eb','villette.jpg',380),
+ "Haworth, Yorkshire, 1853. Elizabeth Gaskell asked Charlotte Bront\u00eb how she had described opium so exactly in her new novel, Villette, without ever taking it. Bront\u00eb explained her method. When a scene lay beyond her experience, she held it in mind night after night as she fell asleep, until one morning she woke with it all clear.",
+ "\u201cAs if she had in reality gone through the experience.\u201d",'Elizabeth Gaskell, on Charlotte Bront\u00eb','sisters.jpg',340),
 ('ON PURPOSE','Jekyll and Hyde came from a dream he went looking for.',
- "Bournemouth, 1885. Robert Louis Stevenson had spent two days hunting for a story about a man\u2019s double nature. On the second night he dreamt the key scenes, including the transformation, and wrote the first draft in a matter of days.",
- "\u201cOn the second night I dreamed the scene at the window.\u201d",'Robert Louis Stevenson','jekyll.jpg',380),
+ "Bournemouth, 1885. Robert Louis Stevenson was ill, short of money and in need of a story. For years he had wanted to write about the double nature in every person. For two days he searched for a plot. On the second night he dreamt the key scenes. The book appeared in January 1886 and was a sensation, soon on stage on both sides of the Atlantic.",
+ "\u201cHyde, pursued for some crime, took the powder and underwent the change in the presence of his pursuers.\u201d",'Robert Louis Stevenson','mansfield_crop.jpg',320),
 ('ON PURPOSE','A nation\u2019s protest came at the edge of sleep.',
- "Madras, March 1919. A new British law allowed imprisonment without trial in India. Gandhi lay between sleep and waking, searching for a response, when it came: the whole country should stop work for a day. The hartal of April 1919 moved millions.",
- "\u201cThe idea came to me last night in a dream.\u201d",'Mohandas Gandhi','gandhi.jpg',380),
+ "Madras, March 1919. The British had just passed the Rowlatt Act, allowing Indians to be imprisoned without trial. Gandhi, staying with a friend, had searched for days for a form of resistance the whole country could join. Then, in the twilight between sleep and waking, it came: a day when all of India would stop work to fast and pray. On 6 April, millions did.",
+ "\u201cThe idea came to me last night in a dream.\u201d",'Mohandas Gandhi','gandhi.jpg',330),
 ('ON PURPOSE','Scientists measured the edge of sleep.',
- "Paris, 2021. 103 people were set a number puzzle with a hidden shortcut, then rested holding a bottle, Edison\u2019s old trick for waking as sleep begins. Those who drifted into the first stage of sleep were nearly three times as likely to find the shortcut.",
- "\u201cSleep onset is a creative sweet spot.\u201d",'Lacaux and colleagues, Science Advances','edison_crop.jpg',360),
+ "Paris Brain Institute, 2021. Thomas Edison was said to nap holding steel balls, so that as he dropped off they would fall and wake him with his ideas still fresh. Researchers put the trick to the test. 103 people tackled a number puzzle with a hidden shortcut, then rested holding a bottle. Those who slipped into the first moments of sleep were nearly three times as likely to find it.",
+ "\u201cSleep onset is a creative sweet spot.\u201d",'Lacaux and colleagues, Science Advances','edison_crop.jpg',300),
+('AWAKE','A doctor gave lucid dreams their name.',
+ "Bussum, the Netherlands, June 1897. Frederik van Eeden, a psychiatrist and novelist, had been keeping a diary of his dreams. One night he realised, inside a dream, that he was dreaming, and looked around with full awareness. Over fifteen years he recorded 352 such dreams. In 1913 he named them: lucid dreams.",
+ "\u201cThe sleeper remembers day-life and his own condition, reaches a state of perfect awareness.\u201d",'Frederik van Eeden','vaneeden.png',340),
 ('AWAKE','A dreamer sent a message from inside the dream.',
- "12 April 1975, Hull University. A sleeper named Alan Worsley had agreed to move his eyes left and right if he realised he was dreaming. At 8:07 that morning, the zig-zags appeared on the chart. Keith Hearne was watching.",
- "\u201cIt was like getting SETI signals from another solar system.\u201d",'Keith Hearne','rem_crop.png',230),
-('AWAKE','A film was made from lucid dreams.',
- "Years before the film, Richard Linklater had a lucid dream that seemed to last for weeks, waking again and again into another dream. He built Waking Life from it: a man who cannot tell if he is awake.",
- "\u201cTo me, it was about becoming aware in your dreams.\u201d",'Richard Linklater','linklater_crop.jpg',380),
+ "Hull University, 12 April 1975. Many scientists doubted anyone could truly be aware while dreaming. Keith Hearne set a test: a lucid dreamer, Alan Worsley, would move his eyes left and right the moment he realised he was dreaming. At 8:07 that morning, out of the random flicker of REM sleep, the deliberate zig-zags appeared on the chart.",
+ "\u201cIt was like getting SETI signals from another solar system.\u201d",'Keith Hearne','rem_crop.png',220),
 ]
-for i,e in enumerate(E): entry('D%02d.jpg'%(i+4),*e)
+for i,e in enumerate(E): (entry_v if VERT else entry)('D%02d.jpg'%(i+4),*e)
 
 # closing (founder's questions, lightly shaped)
 centered('D16.jpg',[
