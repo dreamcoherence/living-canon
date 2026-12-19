@@ -1,6 +1,6 @@
 # Golden Artifacts, Draft Set 02: perceptual events
 
-**Status: PROTOTYPES, 2026-12-19. For the founder's direction before any more are made. Nothing posts until kept.** Why this set exists: `strategy/GOLDEN_ARTIFACTS.md` section 9a. Cards: project files `studio/golden-artifacts-02/`.
+**Status: REJECTED by the founder, 2026-12-19 ("that's all crap"). Kept as calibration evidence.** Why this set exists: `strategy/GOLDEN_ARTIFACTS.md` section 9a. Cards: project files `studio/golden-artifacts-02/`.
 
 Each artifact makes the recognition happen to the viewer first, then names it. Seeds are Foundation (Locked) and `practice/DREAM_YOGA_PROTOCOL.md`; the event and the wording around it are Claude's shaping.
 

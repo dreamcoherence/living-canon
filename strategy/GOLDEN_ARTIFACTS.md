@@ -144,6 +144,7 @@ Append-only. One line per founder decision on an artifact or a shaped line.
 | 2026-12-19 | Draft set 01, GA-01 to GA-12, flat Luminous Gold cards | All rejected | "none of these are good enough they feel like ai slop and the colors are off and the profundity and insight and sagacity is not at the level we want ... this needs to be world class, nothing like it, unique, distinguished, extraordinary" | Clever aphorisms on a flat colour card read as instapoetry. They describe a recognition; they must occasion one (VOICE_DISCIPLINES transmission test). Luminous Gold is an edition colour, not a field: the visual canon makes gold an accent and the photograph the threshold. Direction taken: set 02, section 9a |
 
 ---
+| 2026-12-19 | Set 02 prototypes (perceptual events on dusk photo) | Rejected | "that's all crap" | Second blind round missed. Stop drafting without a founder reference point; next round starts from his examples or his raw words |
 
 ## 9a. Revision after set 01 (2026-12-19)
 
