@@ -118,3 +118,44 @@ The series is framed as a book: a title page and contents to open it, an afterwo
 5. "Live the dream awake." (the founder's banner line) / DREAM COHERENCE.
 
 The weave: the opening epigraph says the secret is told every night; the twelve entries show people hearing it by chance; the closing turns it into a practice for the waking day.
+
+## v2 after the stress test (2026-12-19, `studio/dreamt-01/v2/`)
+
+The founder asked for a stress test "from every angle". v1 above is kept as the record; v2 supersedes it for production.
+
+### What the test found and what changed
+
+| Angle | v1 problem | v2 fix |
+|---|---|---|
+| Doctrine (strongest objection) | Twelve stories of people pulling products out of sleep reads as "dreams are an idea mine". That is a productivity hack, not Dream Coherence, whose claim is that waking is dreamt too. | The contents now follow the teaching in three parts: By chance (6), On purpose (4), Awake (2). The series itself walks the reader from luck, to practice, to lucidity. |
+| Rigor | "The computer" overstates Babbage (his engine was never built). Cheval, Meyer, Cameron, Wise Brown, Coleridge each carry a sourcing or congruence problem (unverified, disputed, or opium). Dürer's piece has no title. | "The calculating engine"; "A dream, painted the next morning"; the five weaker entries move to later runs. |
+| Canon | Two of the five closing cards were Claude's doctrine sentences, which the content law forbids as public teaching. | The closing teaching is now only Foundation (Locked, verbatim). Claude writes one summary card that only describes the contents. |
+| Coherence | The opening epigraph ("each night, it is told in full") had no answering line. | Foundation's next move answers it: "Met with the same directness, waking experience tells the same secret." Opening and closing now rhyme. |
+| Scroll-stop | "Works that began in sleep" is elegant but abstract. | Cover names three things everyone knows: "Google, Frankenstein, Satisfaction, and other works that began in sleep". |
+| Copy | "For as long as there are records" (tense); the noun list (temple, symphony, proof) matched nothing in the contents; "One a week" locks a cadence before it is ruled. | Tense fixed; list now maps to entries (painting, machine, monster, riff, search engine); cadence line removed. |
+| Platform | X has no carousels. | X runs each post as a short text thread with the artifact image on the first post. |
+| Copyright | Modern works (Satisfaction, Google, Waking Life) can't use the work itself as the image. | Modern entries use public-domain or founder-shot images, or text pages only. Pre-1929 artifacts carry the image. |
+
+### v2 opening (4 cards)
+1. DREAMT / *Google, Frankenstein, Satisfaction, and other works that began in sleep* / DREAM COHERENCE. (Claude)
+2. "And the secret is withheld from no one: each night, it is told in full." Foundation (Locked, verbatim).
+3. "For as long as there have been records, people have gone to sleep with nothing and woken with something. A painting. A machine. A monster. A riff. A search engine. / Here are twelve of them, in their own words, beside what they brought back." (Claude)
+4. Contents:
+   - By chance: 1 The Dream Stele (Thutmose IV, c. 1401 BC); 2 A dream, painted the next morning (Albrecht Dürer, 1525); 3 The calculating engine (Charles Babbage, 1812); 4 Frankenstein (Mary Shelley, 1816); 5 Satisfaction (Keith Richards, 1965); 6 Google (Larry Page, 1996).
+   - On purpose: 7 Villette (Charlotte Brontë, 1853); 8 Jekyll and Hyde (Robert Louis Stevenson, 1886); 9 The hartal (Mohandas Gandhi, 1919); 10 The edge of sleep (Paris Brain Institute, 2021).
+   - Awake: 11 A signal from inside a dream (Keith Hearne, 1975); 12 Waking Life (Richard Linklater, 2001).
+
+### v2 closing (4 cards)
+1. "Some met it by chance. / Some learned to ask. / A few woke up inside it." (Claude; describes the contents, teaches nothing)
+2. "Met with the same directness, waking experience tells the same secret." Foundation (Locked, verbatim).
+3. "A dream met as brute fact is weathered. A dream met as dreaming opens: how things are seen is already how they are being shaped, and the shaping, once recognized, can be entered on purpose." Foundation (Locked, verbatim).
+4. "Live the dream awake." (founder's banner line) / DREAM COHERENCE.
+
+### Newly verified sources for the On purpose entries
+- Brontë, via Gaskell, *The Life of Charlotte Brontë* vol. 2 (Gutenberg 1700): she "had thought intently on it for many and many a night before falling to sleep ... till at length ... she wakened up in the morning with all clear before her, as if she had in reality gone through the experience, and then could describe it, word for word, as it had happened." Second-hand (her biographer and friend), so it is labeled as Gaskell's words.
+- Stevenson, "A Chapter on Dreams", *Across the Plains* (Gutenberg 614): "my Brownies, God bless them! who do one-half my work for me while I am fast asleep" and "All that was given me was the matter of three scenes, and the central idea of a voluntary change becoming involuntary."
+- Still to verify before production: Gandhi's own wording of the hartal dream (autobiography), Linklater on his lucid dreams (interview source), a public-domain Dream Stele image, the Dürer *Dream Vision* image.
+
+### Open
+- GA-D1: approve v2 opening, closing, and the 6/4/2 contents.
+- GA-D2: cadence (one or two a week) once approved.
