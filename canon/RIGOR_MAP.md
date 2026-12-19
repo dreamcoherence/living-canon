@@ -55,7 +55,7 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 
 - **Register:** Phenomenological finding (participation in lived experience) plus metaphysical wager (participation all the way down).
 - **Strongest counterargument:** Participatory language either reduces to the trivial (actions have effects, perception is interpretive) or inflates to magical thinking. There is no stable middle.
-- **Support:** Enactivism (Thompson, Varela); predictive processing; lived evidence that interpretation shapes action and relationship; Foundation's own guard ("no private conjuring").
+- **Support:** Enactivism (Thompson, Varela); predictive processing; lived evidence that interpretation shapes action and relationship; Foundation's own guard ("no private conjuring"). The squeeze: participation is the only position consistent with both edges of what can be checked. The view that perception is a passive window denies that attention and imprint shape what is lived; the view that one alone creates reality denies that the world resists, is shared, and corrects (`research/CONCEPT_NOTES/AXIOMATIC_BUILD.md`, T3).
 - **Where it breaks:** When attention or identity is treated as sole cause of events.
 - **Confidence:** High for the phenomenological layer. Wager for the metaphysical layer.
 - **Refined claim:** Participation is agency in relation, not control. Shared reality exceeds every single standpoint.
@@ -94,7 +94,7 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 
 - **Register:** Practice-testable.
 - **Strongest counterargument:** "Coherence" is unmeasured; any improvement can be credited to it and any failure blamed on its lack, making the claim unfalsifiable.
-- **Support:** Practitioner reports; regulation and executive-function research where analogous; founder case study.
+- **Support:** Practitioner reports; regulation and executive-function research where analogous; founder case study. Four mechanisms by which coherence may raise the odds without guaranteeing outcomes: less internal conflict, so effort is not split; clearer perception, as recognized imprint distorts less; faster correction, as resistance is read as information; better discernment between conditioned and fresh desire. Analogous research, cited as analogy not proof: self-concordant goals (Sheldon and Elliot, 1999, *Journal of Personality and Social Psychology*) and conflict among personal strivings (Emmons and King, 1988, *Journal of Personality and Social Psychology* 54, 1040 to 1048). TO VERIFY: the findings as summarized, before public use.
 - **Where it breaks:** When lack of outcome is read as lack of coherence.
 - **Confidence:** Moderate, pending operational markers.
 - **Refined claim:** Greater coherence may increase freedom of response, sensitivity to consequence, and capacity to receive correction. It does not guarantee outcomes.

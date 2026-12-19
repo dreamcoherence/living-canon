@@ -116,6 +116,13 @@ This is the book's Movement Two spiral, reordered for a container's pedagogy and
 
 The eight modules also move the practitioner across the four rungs of coherence, the interior arc named in `29_OFFERINGS_LADDER.md`, where coherence is the practitioner's standing degree of lucidity in the waking dream. Modules one and two carry *Noticing* and the start of *Steadying* (locate the awareness, stabilize attention). Modules three and four deepen the steadying (open the body and its channels, set down the intellect). Modules five and six are *Acting* (recognize the dream and author it, and speak it at the throat). Modules seven and eight are *Abiding* (the golden thread into dharma, and liberation while living). The modules are the teaching that raises coherence; the rungs are the measure of where a practitioner stands.
 
+**Observable markers for the rungs** (proposed 2026-12-19, answering `canon/RIGOR_MAP.md` entry 7, which asks for markers before course launch). These are self-reported and tracked over the course, never used to grade a practitioner's worth or to read illness, poverty, or trauma as incoherence.
+
+- Noticing: charged moments caught per day; imprint reactions recognized before they are acted on.
+- Steadying: time to recover after a charged moment; attention returning without force.
+- Acting: aligned actions completed; corrections from the world received and used rather than resented.
+- Abiding: ease that still does the work; continuity of lucidity across moods, roles, and dreams.
+
 None of this is drift. A transmission text and a held container are two instruments for one recognition, and they are allowed to sequence it differently.
 
 ---
