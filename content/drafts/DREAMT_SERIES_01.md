@@ -294,4 +294,4 @@ The founder: "one more slide is helpful between intro and the stories just to pr
 - Intro trimmed so it no longer previews the three kinds; its list now ends "a story, a song, a machine, a movement, a kingdom" so it names every kind of thing that follows.
 - Headlines harmonized: the six By chance slides all read "[thing] began ..."; On purpose and Awake shift to verbs of seeking and measuring ("learned to sleep on her scenes", "came from a dream he went looking for", "measured", "sent a message from inside the dream").
 - Every story now opens with place and date (Stanford, 1996; Nuremberg, 1525; Giza, around 1401 BC; Yorkshire, the 1840s and 50s; Bournemouth, 1885; Madras, March 1919), except Linklater, whose dream has no recorded date.
-- 17 slides: cover, intro, context, twelve stories, closing questions, "Live the dream awake." Reel v5, 55 s.
+- 17 slides: cover, intro, context, twelve stories, closing questions, "Live the dream awake." Reel v5, 52 s.
