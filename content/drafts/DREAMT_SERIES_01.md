@@ -273,3 +273,16 @@ The founder: "stress test it... how could it be improved?" Findings, strongest f
 3. A type-only beige cover reads as a book page in the feed. Cover now leads with Dürer's dream watercolour (painted band only, so it doesn't duplicate slide 5).
 4. The 68 s Reel asked for too much reading. New 34 s cut (`reel_short/dreamt_reel_short.mp4`): headline and image only, 2.3 to 2.8 s each. The carousel keeps the quotes.
 5. Open, needs the founder (Seed Law): the turn from "dreams gave these people ideas" to "waking life is dreamt too" needs one plain sentence in his own words, placed before the Foundation line. Optional: a closing question for comments.
+
+## v4: rebuilt on the founder's structure (2026-12-19, `studio/dreamt-01/v4/`)
+
+The founder: "it's not coherent ... what is this, why am i reading it? the outro isn't useful either or related." His structure: DREAMT, "How dreams shape our world", an intro that is specific about how dreams render reality, then each example explained (what, when, how, where, why), then a closing that asks "How have dreams impacted your life? How are you cultivating the capacity to integrate their power into your world?"
+
+16 slides (renderer `operations/automation/dreamt/ex.py`; `python3 ex.py` for 4:5, `python3 ex.py v` for 9:16):
+1. Cover: DREAMT / Dürer's dream watercolour / "How dreams shape the world" (founder's seed) / Twelve true stories.
+2. Intro (Claude's shaping of the founder's seed): "Every night the mind builds a whole world out of nothing. / Now and then, something from that world comes back with the dreamer: a story, a song, a machine, a movement. / Some came by chance. Some were asked for. A few were met awake."
+3 to 14. One slide per story: plain headline, the image, three or four sentences of what happened (when, where, how), the maker's own short quote, name. Story facts checked against: Page's 2009 Michigan address; Shelley's 1831 introduction; Richards on NPR 2010 and the widely reported Clearwater cassette (May 1965); Dürer's own inscription; Babbage's 1864 memoir; the Stele's text; Gaskell's Life; Stevenson's "A Chapter on Dreams" ("For two days I went about racking my brains for a plot ... on the second night I dreamed the scene at the window"); Gandhi's Autobiography V.30; Lacaux et al. 2021 (103 people, bottle held as Edison did, 83% vs 31%, "2.7 times"); Hearne's account (12 April 1975, Alan Worsley, 8:07 am); Linklater in PopMatters 2001.
+15. Closing (founder's questions, lightly tightened): "How have dreams shaped your life? / And how are you learning to bring their power into your waking world?"
+16. "Live the dream awake." (founder's banner line)
+
+The Foundation epigraph and the "from the record" ending are dropped from this post. Reel v4 (47 s) uses headline and image only; the carousel carries the stories.
