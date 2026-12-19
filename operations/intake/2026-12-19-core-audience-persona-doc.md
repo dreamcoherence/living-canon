@@ -31,7 +31,7 @@ The case against wholesale adoption is stronger on three counts, and they shape 
 
 - Dreaming Artist and Plateaued Practitioner duplicate the dream follower's aesthetic side and the returning contemplative.
 - Voice principles (precise then poetic, promise attention not outcomes, show sources, quiet confidence) are already in `canon/voice/` and `MAKING_OS.md`.
-- Words to avoid (manifest, vibration, frequency, hack, quantum) are already in the kill list and RIGOR_MAP.
+- Words to avoid (hack, quantum, frequency) are already in the kill list and RIGOR_MAP. "Manifest" is not carried as a word to avoid: on 2026-12-19 the founder directed that the canon stop being anti-manifestation (Goddard and others), and that change is being made in its own pull request.
 
 ### (c) Collides with canon or rulings
 
@@ -44,7 +44,7 @@ The case against wholesale adoption is stronger on three counts, and they shape 
 | Content pillars replace the territories | `strategy/CONTENT_ENGINE.md` seven territories (E1, open) | Pillars mapped onto territories; no new taxonomy. |
 | T4-type content (AI, acceleration) as a lead pillar | T4 capped at 10% across channels and kept off Instagram unless on-wedge (CONTENT_ENGINE section 3; E1 open) | Proposed A3: up to 25% on X and YouTube only. |
 | The Field runs on the founder's personal Instagram handle | Brand Instagram is @dreamcoherence | Flag; no change. |
-| Magician primary, Sage second | Canon has no archetype ruling | Held. Proposed A6 as optional. |
+| Magician primary, Sage second | Canon has no archetype ruling | Proposed A6: adopt as an internal brief. |
 
 ### (d) What the doc got wrong or left unverified
 

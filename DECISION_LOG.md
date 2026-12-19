@@ -290,4 +290,5 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **A3** · T4 Two intelligences up to 25% of X output; Instagram and TikTok caps unchanged. Amends E1. Rec a, moderate.
 - **A4** · Validation by passive signal and decision triggers; no cold interviews; the doc's pre-sale gate dropped (no paid offer before 100k). Rec a, high.
 - **A5** · The doc's builder positioning line is an internal brief only. Rec a, moderate.
-- **A6** · Do not adopt a Magician and Sage brand archetype. Rec a, moderate.
+- **A6** · Adopt Magician primary, Sage second, as an internal brief only. Revised before any ruling, after the founder's 2026-12-19 direction that the canon stop being anti-manifestation ("goddard and others perspectives on manifestation are profound and important and relevant to our work"). Rec a, low to moderate.
+- **A2** also reframes the canon's Disillusioned Seeker as the Imaginal Seeker, in line with the same direction.

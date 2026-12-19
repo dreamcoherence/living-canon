@@ -28,7 +28,7 @@ Five personas. Three are canon (sharpened), two are new from the 2026-12-19 doc.
 |---|---|---|---|---|
 | P-1 | **Lucid Builder** | Doc (A∩F); sharpens canon "integrated builder" | Voice target on X and YouTube long-form | Hypothesis ICP, tested against P-2 |
 | P-2 | **Returning Contemplative** | Canon ICP; doc's Plateaued Practitioner | Depth and credibility on every channel | Readiest buyer (canon hypothesis) |
-| P-3 | **Disillusioned Seeker** | Canon ICP | Bridge from follower to ICP; Instagram | Mid-ladder buyer |
+| P-3 | **Imaginal Seeker** | Canon ICP (Disillusioned Seeker), reframed 2026-12-19 | Bridge from follower to ICP; Instagram, TikTok | Mid-ladder buyer |
 | P-4 | **Dream Follower** | Canon | Reach and shares on Instagram and TikTok | Amplifier; some become P-3 |
 | P-5 | **Night Explorer** | Doc's Oneironaut, new to canon | Reach on TikTok and YouTube Shorts through night practice | Rarely buys; a few cross into practice |
 
@@ -54,12 +54,13 @@ Canon ICP, unchanged in substance. Late thirties to sixties, years of practice i
 - **Territories.** T1, T3 Night practice, T5.
 - **Guard.** Compares the founder with lineage teachers. The canon answer stands: Dream Coherence claims no lineage authority (`canon/LINEAGE_MAP_FORTIFIED.md`); the founder is host and practitioner (`strategy/FOUNDER_PRESENCE_PROTOCOL.md`). Sources named openly. Never dumbed down for P-1.
 
-### P-3 · Disillusioned Seeker
+### P-3 · Imaginal Seeker (was Disillusioned Seeker)
 
-Canon ICP, unchanged. Came up through manifestation or wellness, got early results, hit the shallowness wall. Knows attention has creative power and is embarrassed by how it was sold. The quantum-manifestation genre (CONTENT_ENGINE section 2) is where this person is right now.
+Canon ICP, reframed 2026-12-19 after the founder's direction that the manifestation lineage (Neville Goddard and others) is "profound and important and relevant to our work." Came in through manifestation, imagination or the law of assumption, and takes it seriously. Not disillusioned: hungry for its depth. Wants to know why assumption works, what the imagination is, and what it means that the world answers the dreamer. Dream Coherence meets this person as kin: the dream is the ground that makes conscious authorship intelligible, and the Goddard line ("imagination creates reality," living from the end) is one of the clearest statements of the authoring half of the wedge. The canon-wide reframe is being made in its own pull request; this persona follows it.
 
-- **Where.** Instagram, TikTok, YouTube Shorts.
+- **Where.** Instagram, TikTok, YouTube Shorts, and the large manifestation audience on all three.
 - **Territories.** T6 Inside out, T5, T1.
+- **Guests.** Serious teachers and scholars of the imaginal and of Goddard's work (section 4).
 
 ### P-4 · Dream Follower
 
@@ -104,12 +105,13 @@ The X daily insight keeps its single ruled subject (waking up to the dream of li
 
 ## 4. Guests by persona
 
-Every guest is a distribution partner (CHANNEL_GROWTH_ENGINE section 3). Persona adds one rule: **alternate the guest's audience,** so each month has at least one builder-edge guest (P-1) and one contemplative or dream-edge guest (P-2, P-5).
+Every guest is a distribution partner (CHANNEL_GROWTH_ENGINE section 3). Persona adds one rule: **alternate the guest's audience,** so each month has at least one builder-edge guest (P-1) and one contemplative, imaginal or dream-edge guest (P-2, P-3, P-5).
 
 | Persona | Guest profile | Starting candidates to check (audience 5k to 50k first) |
 |---|---|---|
 | P-1 | Researchers and builders at the AI, active-inference and consciousness-science edge who practice | Episode 1's guest is the model. The active-inference meditation researchers already in `research/RESOURCE_CATALOG.md` (the Laukkonen, Sandved-Smith line of work) |
 | P-2 | Practitioners and scholars of dream yoga and the contemplative lineages | From `canon/LINEAGE_MAP_FORTIFIED.md` and the catalog |
+| P-3 | Teachers and scholars of the imaginal and the Goddard line, with real audiences in the manifestation space | To be sourced; the founder chooses |
 | P-5 | Dream researchers, sleep scientists, serious lucid-dreaming teachers who are not hack channels | To be sourced |
 
 Audience sizes are checked by Claude before any invitation; the founder chooses.
@@ -170,7 +172,7 @@ At 100k, the payer question (P-1 or P-2 first) is decided from the list, not fro
 ## 8. What stays open
 
 - Whether a Spanish-language audience becomes its own channel set. The doc raises it; nothing in the current objective needs it yet. Logged, not proposed.
-- Brand archetype (Magician, Sage). Proposed A6 declines it.
+- Brand archetype (Magician, Sage). Proposed A6 adopts it internally.
 - Offer ladder and prices. After 100k, per the 2026-12-15 ruling.
 
 ---
@@ -178,11 +180,11 @@ At 100k, the payer question (P-1 or P-2 first) is decided from the list, not fro
 ## 9. Open for the founder
 
 - **A1 · Lucid Builder.** Add P-1 as a fourth ICP form and the voice target for X and YouTube long-form. Canon ICP and dream follower unchanged; payer question waits for 100k. Rec a, moderate.
-- **A2 · Channel map and Night Explorer.** Adopt section 3, including P-5 as the reach persona on TikTok and Shorts through night practice, with its guard. Rec a, moderate.
+- **A2 · Channel map, Night Explorer, Imaginal Seeker.** Adopt section 3, including P-5 as the reach persona on TikTok and Shorts through night practice, with its guard, and P-3 reframed as the Imaginal Seeker. Rec a, moderate.
 - **A3 · T4 on X.** Two intelligences may run up to 25% of X output, framed through lucidity; Instagram and TikTok caps unchanged. Amends E1. Rec a, moderate.
 - **A4 · Validation.** Section 7 replaces the doc's interviews and pre-sale. Rec a, high.
 - **A5 · Builder line.** Internal brief only; any public builder line comes from the founder's own words. Rec a, moderate.
-- **A6 · Brand archetype.** Do not adopt Magician and Sage. The Magician archetype's promise ("make dreams come true") sits on the manifestation pole the wedge exists to refuse, and the wedge already does the job an archetype would. Rec a, moderate.
+- **A6 · Brand archetype.** Adopt the doc's Magician primary, Sage second, as an internal brief for tone and casting, not public copy. Revised 2026-12-19: the first draft declined it as too close to manifestation; the founder's direction that the manifestation lineage belongs in the work removes that reason. The Magician carries the authoring half of the wedge, the Sage the rigor. Rec a, low to moderate (an archetype adds little the wedge does not already say).
 
 ---
 
