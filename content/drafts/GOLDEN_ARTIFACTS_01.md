@@ -92,7 +92,7 @@
 
 - **Seed.** Foundation (Locked): "Not every longing carries this signature: some are the fragrance speaking, the past asking to be lived again; others carry the freshness of what has never been. Telling them apart is discernment come into its own."
 - **Seeing.** Desire has a test: wanting that is inherited feels familiar; wanting that is one's own feels new.
-- **Door.** Imaginal (IG lead). Gives the manifestation audience a step they rarely get: which desire to assume. T5, T6.
+- **Door.** Imaginal (IG lead). Gives the Imaginal Seeker a step they rarely get: which desire to assume. T5, T6.
 - **Form.** F2 Turn poem. IG card; Spoken.
 - **Send test.** To the friend deciding whether to leave a job or a city. Words added: "which one is this?"
 - **Confidence:** moderate to high.
@@ -108,7 +108,7 @@
 
 - **Seed.** Foundation (Locked): "In a dream not yet recognized, imagination is already composing the whole of it, though the dreamer seems only to watch. Once the dream is lucid, that composition can be entered knowingly." Locked recognition `rec-locked-08`: "Recognize the dream in order to author it on purpose."
 - **Seeing.** Imagination is never off. Worry is imagination unattended. The practice is not to start imagining but to notice it is already running.
-- **Door.** Imaginal (IG, TikTok), Magician archetype. T6 Inside out. Compatible with the founder's 2026-12-19 direction on the manifestation lineage; no outcome promised.
+- **Door.** Imaginal (IG, TikTok), Magician archetype. T6 Inside out. Compatible with the founder's 2026-12-19 direction on the Goddard lineage; no outcome promised.
 - **Form.** F2 Turn poem. IG card; Spoken.
 - **Send test.** To the friend who catastrophises. Words added: "you, every night."
 - **Confidence:** high.

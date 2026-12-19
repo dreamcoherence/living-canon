@@ -99,7 +99,7 @@ F6 is the multiplier. A kept artifact costs the founder about one minute to say 
 5. **The machine-tell sweep.** Cut on sight: "not X, but Y" as the main move; three abstract nouns in a row; "quiet," "gently," "simply," "softly"; "the art is"; "in a world where"; a closing question that only gestures; a colon reveal used as a drumroll. These are the patterns that mark text as generated (moderate, from the 2026 slop-sentiment reports cited in `CONTENT_ENGINE.md`).
 6. **Brand-word removal test** (`VOICE_DISCIPLINES.md`). Remove dream, lucidity and coherence: is there still an encounter?
 7. **Claims.** Any factual claim (how models fail, how dream reality checks work) is checked and stated at its true strength.
-8. **Manifestation guardrails** (Brian, 2026-12-19, and PR 38 when ruled): the Imaginal door is open; no guaranteed outcomes, no blaming anyone for what befalls them, no physics claims.
+8. **Imaginal-circle guardrails** (founder direction 2026-12-19 on the Goddard lineage, and PR 38 when ruled): the Imaginal door is open; no guaranteed outcomes, no blaming anyone for what befalls them, no physics claims.
 
 ---
 
