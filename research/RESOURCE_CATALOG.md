@@ -341,7 +341,7 @@ Inhabit the felt sense of the wish fulfilled rather than the felt sense of the w
 
 ### Assumption as creative power
 
-The assumption one inhabits — the deep settled belief about what is possible — shapes what becomes available. The teaching is not that assumption magically produces outcomes; the teaching is that assumption shapes perception, action, and the practitioner's participation in what unfolds. The mechanism is structural.
+The assumption one inhabits, the deep settled sense of what is already so, shapes what becomes available. Goddard's own teaching is stronger than a structural reading, and the catalog states it as he did: a persisted assumption becomes fact in the world. The work holds that strong form as his wager, a sibling to its own (`canon/RIGOR_MAP.md` entry 12), and practices the layer that can be tested: assumption shapes perception, action, and participation in what unfolds. Source note: `research/SOURCE_NOTES/NEVILLE_GODDARD.md` (2026-12-19).
 
 ### Imaginal revision (Goddard)
 

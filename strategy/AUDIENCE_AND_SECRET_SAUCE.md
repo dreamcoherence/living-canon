@@ -46,7 +46,7 @@ When someone encounters the work, the recognition unfolds in a specific sequence
 
 **Then, the depth.** Once inside, they discover the work has the metaphysical seriousness of the genuine traditions — Shaiva, Dzogchen, the imaginal, the alchemical. It is nonduality that actually helps you live and build. The depth is in service of the life, not an escape from it.
 
-**Then, the generative edge.** They find the thing the manifestation world promised and degraded — the real participation in shaping a life — present here, done right, rooted in recognition rather than wishful mechanics. Manifestation with genuine depth.
+**Then, the generative edge.** They find what the manifestation world is reaching for, the real participation in shaping a life, here with its lineage restored: Goddard's imaginal discipline joined to recognition of the dream. Manifestation with its full depth.
 
 **Together, the new category.** The three stages are not a sum. The synthesis is a genuinely new thing, and the new thing is Dream Coherence: recognizing the dream in order to author it on purpose.
 
@@ -54,7 +54,7 @@ When someone encounters the work, the recognition unfolds in a specific sequence
 
 The audience span Dream Coherence reaches is not a demographic span. It is a depth span across a single shared hunger.
 
-The young woman reaching for manifestation is reaching for *generativity* — make my life into something — and is being sold degraded mechanics with no depth. The wise old man reaching for nonduality is reaching for *depth* — what is actually real — and is being offered world-denial with no generativity. They are reaching for the two halves of one thing. Dream Coherence is the one thing. It tells the manifestor: here is the depth your practice was missing. It tells the nondualist: here is the world your recognition left behind. Same practice. Both redeemed.
+The young woman reaching for manifestation is reaching for *generativity* — make my life into something — and is often handed technique cut off from the lineage that gave it depth. The wise old man reaching for nonduality is reaching for *depth* — what is actually real — and is being offered world-denial with no generativity. They are reaching for the two halves of one thing. Dream Coherence is the one thing. It tells the manifestor: here is the depth your practice was missing. It tells the nondualist: here is the world your recognition left behind. Same practice. Both redeemed.
 
 This is why the work resonates across a span that looks demographically impossible. The span is real because the hunger underneath it is one hunger, and Dream Coherence names the whole of it.
 
@@ -76,7 +76,7 @@ The ICP most closely resembles the serious end of the Rupert Spira / Loch Kelly 
 
 **What they want:** an operating system for a whole life that is metaphysically serious and practically generative. A practice that deepens the recognition and grounds it into livelihood, relationship, creative work, dharma. A container held by someone who has lived it, transmitted through work that does not perform or sell.
 
-**What repels them:** urgency, hype, emoji-density, manifestation mechanics, guru theater, anything that smells of the influencer economy, anything that talks down to them, anything that promises outcomes it cannot deliver. The brand's restraint is what tells this person they have found their work.
+**What repels them:** urgency, hype, emoji-density, guaranteed-outcome mechanics, guru theater, anything that smells of the influencer economy, anything that talks down to them, anything that promises outcomes it cannot deliver. The brand's restraint is what tells this person they have found their work.
 
 ### The three sub-archetypes.
 
