@@ -297,3 +297,15 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
   - TikTok: "working on it" (setting it up; posting from the web on the Mac). Supersedes "we're not using tiktok at this time" from the same morning.
 - **Recorded as** A1 a (refined: three circles, Builders, Imaginal, Dreamers, around one center) · A2 a (refined: a blend led by one circle per channel) · A3 a · A4 a, plus a standing weekly founder brief of insights and proactive steps · A5 delegated; Claude's call: the doc's builder line stays an internal brief · A6 a (Magician and Sage core; others implicit).
 - **Applied** in `strategy/AUDIENCE_PERSONAS.md` v1.0, the intake report status, the `strategy/AUDIENCE_AND_SECRET_SAUCE.md` v1.3 note, and `PROJECT_INDEX.md`. 
+
+## 2026-12-19: Golden artifacts (proposal, unruled)
+
+- **Founder request.** "expand on the content engine... i want to see deep insightful ideas put into poetry/golden artifacts for virality" (founder, 2026-12-19). Proposal: new `strategy/GOLDEN_ARTIFACTS.md` v0.1; `strategy/CONTENT_ENGINE.md` gains a series row, section 11 and open item E4; draft set `content/drafts/GOLDEN_ARTIFACTS_01.md` (GA-01 to GA-12); card renderer `operations/automation/golden/render.py`; `PROJECT_INDEX.md` line.
+
+### Open
+
+- **GA1** · Adopt golden artifacts: shaped poems from founder seeds and Locked canon, labelled, posted only once kept. Rec a, moderate.
+- **GA2** · Cadence: nine drafted, three kept a week, each posted as card and spoken. Rec a, moderate.
+- **GA3** · Gold edition card look, Night edition for night pieces. Rec a, moderate.
+- **GA4** · Spoken poems: the founder says the three kept artifacts each week (about three minutes). Rec a, moderate.
+- **GA5** · Draft set 01: keep, cut, or rewrite each of GA-01 to GA-12.
