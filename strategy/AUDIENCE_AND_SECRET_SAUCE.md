@@ -197,3 +197,9 @@ Founder rulings of 2026-12-15 change two parts of v1.1. The rest of this file st
 - **Faceless model.** "The faceless-but-not-founderless model" is replaced by founder-forward voice, brand-held frame (G1). The founder appears on camera as host and practitioner. Reason: under about 50k followers, short video drives reach and text-on-image does not grow accounts on 2026 Instagram; the Yung Pueblo proof dates from the text-image era. Protocol: `strategy/FOUNDER_PRESENCE_PROTOCOL.md`.
 - **Unchanged.** The wedge, the two audiences, the aphorism as unit of reach, depth as unit of conversion, and the site as canonical home for essays.
 
+
+---
+
+## v1.3 Note (2026-12-19): personas
+
+`strategy/AUDIENCE_PERSONAS.md` (ruled 2026-12-19, A1 to A6) sharpens this file's ICP and dream follower into three circles (Builders, Imaginal, Dreamers) around one center, with five working personas and a blend led by one circle per channel. It adds the Lucid Builder and the Night Explorer, and reframes the disillusioned seeker as the Imaginal Seeker. The wedge, the ICP, the dream follower and the telos in this file are unchanged.
