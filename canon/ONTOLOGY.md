@@ -104,6 +104,8 @@ Participation is agency in relation, not control.
 
 Life arrives through conditions, inheritances, encounters, bodies, histories, and possibilities we did not choose. Within them, attention, imagination, skill, devotion, decision, and action participate in what becomes possible. We receive the field and help give it form.
 
+Imagination is one of the strongest of these powers. The elevated New Thought lineage, Neville Goddard above all, holds its strongest form: imagination as the creative power of consciousness itself. Dream Coherence practices that lineage's methods (assumption, living from the end, revision, the state akin to sleep) and holds its metaphysics as a wager beside its own. See `canon/RIGOR_MAP.md` entry 12.
+
 Authorship is real when it includes inherited conditions, other agents, limitation, lawful consequences, accident, history, culture, body, power, access, and material reality.
 
 Greater coherence may increase freedom of response, clarity of intention, sensitivity to consequence, relational skill, the ability to sustain work, discernment among impulses, strategic effectiveness, and the capacity to receive correction.

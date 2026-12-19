@@ -128,6 +128,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ---
 
+## Manifestation
+
+**Brand Voice.** *(2026-12-19.)* Awareness giving form. In a life: imagination, assumption, attention, and action taking part in what the life becomes. Honored in its deepest lineage, Neville Goddard's teaching that imagination is the creative power. Never a guarantee, and never a verdict on anyone's suffering.
+
+**Sovereign Voice.** In the wager, the world is manifestation: awareness expressing itself as appearance (Epistemology, The four registers). In practice, manifestation is participation entered on purpose through the imaginal faculty, within a shared world that also answers to others. See `canon/RIGOR_MAP.md` entry 12.
+
+---
+
 ## Passage
 
 **Brand Voice.** *(2026-10-23.)* One work in The First Threshold, the eight-part cycle that follows Foundation. Each Passage carries a recognition.

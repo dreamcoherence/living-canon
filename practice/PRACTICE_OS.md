@@ -22,13 +22,13 @@ Witness practice, reality checks, attention redirection, thought observation.
 
 Repattern the assumed self.
 
-I Am inquiry, assumption practice, revision, future-state embodiment, self-concept audit.
+I Am inquiry, assumption practice, revision, future-state embodiment, self-concept audit. Assumption, living from the end, and revision are Neville Goddard's methods (`research/SOURCE_NOTES/NEVILLE_GODDARD.md`).
 
 ### 4. Dream Coherence
 
 Bring sleep dreams into the path.
 
-Dream journaling, incubation, reality checks, symbol tracking, lucid dreaming preparation.
+Dream journaling, incubation, reality checks, symbol tracking, lucid dreaming preparation. The state akin to sleep (Goddard): at the drowsy threshold before sleep, rest in the felt scene of the wish fulfilled until sleep takes it.
 
 ### 5. Reality Coherence
 

@@ -50,6 +50,7 @@ The practical and developmental methods that shape Dream Coherence.
 - Hermetic tradition, including Meditations on the Tarot: correspondence, analogy as method, symbol as operation, concentration without force, effort and grace, love above power. Active. Source note: `MEDITATIONS_ON_THE_TAROT.md`.
 - Imaginal tradition: Corbin, Ibn Arabi, Hillman, mundus imaginalis, imagination as organ, relational nonduality. Active. Source note: `CORBIN_ALONE_WITH_THE_ALONE.md`.
 - Tibetan dream yoga: dream recall, lucidity, dream body, clear light, bardo. Active.
+- Elevated New Thought: Neville Goddard, with Thomas Troward as ancestor and William James as bridge. Consciousness as the only reality, imagination as the creative power, assumption, living from the end, revision, the state akin to sleep. Active. Divergence held: Goddard holds that a persisted assumption becomes fact without remainder; Dream Coherence holds imagination as creative within a shared world that also answers to others. Same faculty, wider field. Source note: `NEVILLE_GODDARD.md`.
 
 ### Circle Three: Convergent Edge
 

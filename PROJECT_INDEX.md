@@ -35,7 +35,7 @@ For any session touching doctrine, definitions, or Passages:
 
 - `canon/GROUND_CURRENT_COMMUNION.md`
 - `canon/RIGOR_MAP.md`
-- `research/SOURCE_NOTES/` (template plus eight notes; `QUANTUM_MANIFESTATION_TRANSCRIPT.md` added 2026-12-18)
+- `research/SOURCE_NOTES/` (template plus nine notes; `QUANTUM_MANIFESTATION_TRANSCRIPT.md` added 2026-12-18; `NEVILLE_GODDARD.md` added 2026-12-19)
 - `research/CONCEPT_NOTES/DIVINE_BELOVED_GODHEAD_AND_RELATIONAL_NONDUALITY.md`
 - `research/CONCEPT_NOTES/TERM_COLLISIONS.md` (added 2026-12-18: outside senses of our terms and how to cross them)
 - `research/BOUNDARIES/INDIGENOUS_WITNESS_AND_LANGUAGE.md`

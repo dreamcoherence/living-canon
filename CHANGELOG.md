@@ -2,6 +2,12 @@
 
 ## Unreleased, 2026-12-15
 
+### Strategy and operations (2026-12-19, content rules follow NG1 to NG7)
+
+- `strategy/CONTENT_ENGINE.md` section 1 rule 6 and T6: manifestation language and credited Goddard lines allowed in public copy within RIGOR_MAP 12.
+- `operations/PUBLICATION_QC.md`: post-copy check for manifestation lines.
+- `strategy/AUDIENCE_PERSONAS.md`: P-3 note points to the merged reframe.
+
 ### Operations (2026-12-18, guest tag on X)
 
 - `operations/PUBLICATION_QC.md`: X clip posts carry "with @Handle" for the guest (founder ruling).

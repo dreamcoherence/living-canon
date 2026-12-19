@@ -298,6 +298,24 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **Recorded as** A1 a (refined: three circles, Builders, Imaginal, Dreamers, around one center) · A2 a (refined: a blend led by one circle per channel) · A3 a · A4 a, plus a standing weekly founder brief of insights and proactive steps · A5 delegated; Claude's call: the doc's builder line stays an internal brief · A6 a (Magician and Sage core; others implicit).
 - **Applied** in `strategy/AUDIENCE_PERSONAS.md` v1.0, the intake report status, the `strategy/AUDIENCE_AND_SECRET_SAUCE.md` v1.3 note, and `PROJECT_INDEX.md`. 
 
+## 2026-12-19: Goddard and the manifestation lineage
+
+- **Founder direction.** "update the canon to stop being so anti-manifestation culture... goddard and others perspectives on manifestation are profound and important and relevant to our work" (founder, 2026-12-19).
+- **Founder ruling.** Decision card, 2026-12-19 19:26 UTC: "Approve all seven (NG1 to NG7: a)". Recorded as **NG1 a · NG2 a · NG3 a · NG4 a · NG5 a · NG6 a · NG7 a**. The same approval covers the Living-tier changes in PR #38.
+  - NG1 a: `canon/LINEAGE_MAP_FORTIFIED.md` Circle Two, Elevated New Thought entry (Goddard, Troward, James), Active.
+  - NG2 a: `canon/RIGOR_MAP.md` entry 12, "Imagination creates reality (Neville Goddard)."
+  - NG3 a: `canon/RIGOR_MAP.md` entry 4, prohibited inflation "Creates your reality," → "You alone create your reality,".
+  - NG4 a: `canon/ONTOLOGY.md` Agency without omnipotence, imagination paragraph.
+  - NG5 a: `practice/PRACTICE_OS.md` stages 3 and 4 name Goddard's methods and the state akin to sleep.
+  - NG6 a: `tools/dc_lint.py`, "manifest" moves from hard violation to warning.
+  - NG7 a: `canon/LEXICON.md`, Manifestation entry.
+- **Not changed.** `canon/CONSTITUTION.md` (Locked) keeps "manifestation influencer culture" and "prosperity gospel."
+
+## 2026-12-19: Content rules follow the manifestation lineage rulings
+
+- **Trigger.** NG1 to NG7 (above, PR #38) allow "manifest" and credited Goddard language in public copy. Living-tier cascade; the founder's approval of NG1 to NG7 covers it, and no new P# is needed.
+- **Applied.** `strategy/CONTENT_ENGINE.md` section 1 rule 6 and the T6 row; `operations/PUBLICATION_QC.md` post-copy check; `strategy/AUDIENCE_PERSONAS.md` P-3 note. The weekly run's prompt was updated to match.
+- **Unchanged.** "Abundance," "attract," and "vibration" remain lint violations; "quantum" and "frequency" stay out of copy; the wedge test still applies.
 ## 2026-12-19: Website made luminous (site source brought into the repository)
 
 - **Founder request.** "let's update the website to be more luminous with the updated logo and color-set so it's bright and uplifting ... can you review the whole site to ensure it's totally perfect?" (founder, 2026-12-19). This is the ruling for the visual change: palette and mark only, copy unchanged except where listed below.
