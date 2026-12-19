@@ -244,3 +244,23 @@ The founder: "there should be a photo for each example." Every slide now carries
 QC fixes in this pass: Babbage's quote now marks the dropped stage direction with an ellipsis ("all these Tables … might be calculated by machinery"); single-word last lines are prevented by re-wrapping; the Reel's part labels no longer sit under images.
 
 Renderers: `operations/automation/dreamt/` (r.py helpers, tr.py carousel, reel.py 9:16 stills; source images are fetched into /tmp/dreamt/src, see the table above). Reel v2: `studio/dreamt-01/launch/reel/dreamt_reel_v2.mp4`.
+
+## v3.3: a headline on every slide (2026-12-19)
+
+The founder: "it's too ambiguous what this is ... each page is not sharing how a dream relates to what." Each slide now opens with one plain headline that says what the dream gave, before the image and the maker's words. Cover: "Google. Frankenstein. "Satisfaction." / Each began in a dream." with "Twelve true stories, in their makers' own words."
+
+Headlines (Claude's wording, each checked against the source):
+1. Google began as a dream Larry Page had at 23.
+2. Frankenstein began as Mary Shelley's "waking dream." (her phrase, 1831 introduction)
+3. The riff of "Satisfaction" came to Keith Richards in his sleep.
+4. Albrecht Dürer woke from a nightmare and painted it.
+5. The idea of a calculating machine came to Charles Babbage half asleep. (his friend's words: "seeing me half asleep")
+6. A prince dreamt the Sphinx promised him the throne if he freed it from the sand. He became pharaoh. (what the Stele claims)
+7. Charlotte Brontë took her stuck plots to bed and woke with them solved.
+8. Jekyll and Hyde came to Robert Louis Stevenson in a dream.
+9. Gandhi's first nationwide strike came to him on the edge of sleep.
+10. Scientists found the first moments of sleep triple the chance of a breakthrough.
+11. In 1975, a sleeper sent the first signal from inside a lucid dream.
+12. Richard Linklater turned his own lucid dreams into Waking Life.
+
+Reel v3 (`studio/dreamt-01/launch/reel/dreamt_reel_v3.mp4`, 68 s) gives each slide 4.4 to 5.6 s so the headline and the quote can both be read.
