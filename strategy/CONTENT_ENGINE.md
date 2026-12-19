@@ -19,6 +19,7 @@
 3. **Shaped lines are approved weekly.** A line that compresses or rephrases the founder's words is a draft until he keeps it. Only verbatim founder lines and verbatim Locked canon may auto-post once approved (unchanged from CHANNEL_PLAYBOOKS section 6).
 4. **Every piece passes the voice gates.** `canon/voice/VOICE_AXIOMS_LOCKED.md`, the lexicon decision (lucid, not "waking up", in public copy), `tools/dc_lint.py`, and the wedge test: it holds the dream, the authorship, or both, and sounds like neither the nondual pole nor the self-help pole alone.
 5. **Every video passes the triple check** in `operations/PUBLICATION_QC.md` before it posts.
+6. **The manifestation lineage is honored, not avoided** (NG1 to NG7, founder ruling 2026-12-19). "Manifest" may appear in public copy in its full sense (`canon/LEXICON.md`, Manifestation). Goddard's language may be used when it is quoted and credited to Goddard, within `canon/RIGOR_MAP.md` entry 12: "Imagination is creative," "Assume the feeling of the wish fulfilled" as a practice, and "Live from the end." Never in copy: a guarantee, any reading of someone's suffering as their own assumption, physics offered as proof, or "you alone create your reality." "Abundance," "attract" and "vibration" remain lint violations; "quantum" and "frequency" stay out (section 2). The wedge test above still applies: a manifestation piece holds the dream as well as the authorship.
 
 ---
 
@@ -50,7 +51,7 @@ Every piece lives in one territory. Territories are not series; they are the map
 | T3 | **Night practice** | Sleep, dreams, rest, the dark | DREAM_YOGA_PROTOCOL; DAILY_PRACTICE evening; the dark-room retreat | 15% |
 | T4 | **Two intelligences** | AI anxiety | ep01 S-curve, symbiosis, machine intelligence; guest clips | 10% |
 | T5 | **The golden thread** | What is my life for? | Foundation calling passages; GOLDEN_THREAD; ep01 "greatest offering to life" | 15% |
-| T6 | **Inside out** | Coping collapse, trust | ep01 inside-out theory of change, trust in life, next best step | 15% |
+| T6 | **Inside out** | Coping collapse, trust, manifestation | ep01 inside-out theory of change, trust in life, next best step; Goddard, credited (RIGOR_MAP 12, PRACTICE_OS stages 3 and 4) | 15% |
 | T7 | **Dreaming together** | Loneliness | ep01 dreammates and co-dreaming; every conversation | 10% |
 
 T4 is capped at 10% across channels and stays off Instagram unless the clip holds the wedge (founder ruling, 2026-12-16).
