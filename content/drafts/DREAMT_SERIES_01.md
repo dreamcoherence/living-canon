@@ -221,3 +221,26 @@ Reel and Short (draft `studio/dreamt-01/launch/reel/dreamt_reel_draft.mp4`, 1080
 - The last slide is the Foundation line on the same paper as the cover, so the loop back to the cover reads as one piece (replays count toward watch time).
 - YouTube Short: the same file. Title: "Google, Frankenstein and Satisfaction began in dreams". Description: the twelve sources, one per line.
 - TikTok: the same file as a video, which beats photo mode on engagement (3.39% vs 1.92%).
+
+## v3.2: an image on every slide (2026-12-19)
+
+The founder: "there should be a photo for each example." Every slide now carries a real image, public domain or Creative Commons, credited on the slide in small type. Modern photographs are toned to the paper palette so the set reads as one archive (credited "toned").
+
+| Slide | Image | Licence |
+|---|---|---|
+| Page | Page and Brin, 2003, Ehud Kenan | CC BY 2.0, toned |
+| Shelley | Frontispiece, 1831 edition | Public domain |
+| Richards | Richards in 1965, Los Angeles Times | CC BY 4.0, toned |
+| Dürer | His own watercolour and inscription, 1525 | Public domain |
+| Babbage | Woodcut of Difference Engine No. 1, frontispiece of his 1864 book | Public domain |
+| The Stele | The Sphinx still half buried in sand, Maison Bonfils, c. 1870s (the dream asked Thutmose to clear the sand) | Public domain |
+| Brontë | Villette, first edition title page, 1853 | Public domain |
+| Stevenson | Jekyll and Hyde, first London edition title page, 1886 | Public domain |
+| Gandhi | Photograph, Kheda, 1918 | Public domain |
+| 2021 study | Edison "tearing off a nap after 72 hours of continuous work", Oct. 1912, Thomas Edison National Historical Park (the study tested Edison's sleep-onset trick) | Public domain |
+| Hearne | A REM sleep recording showing eye-movement channels, NascarEd (not Hearne's own chart; labeled as such) | CC BY-SA 3.0, adapted |
+| Linklater | Photo, Sarah K Joyce, 2026 | CC BY-SA 4.0, toned |
+
+QC fixes in this pass: Babbage's quote now marks the dropped stage direction with an ellipsis ("all these Tables … might be calculated by machinery"); single-word last lines are prevented by re-wrapping; the Reel's part labels no longer sit under images.
+
+Renderers: `operations/automation/dreamt/` (r.py helpers, tr.py carousel, reel.py 9:16 stills; source images are fetched into /tmp/dreamt/src, see the table above). Reel v2: `studio/dreamt-01/launch/reel/dreamt_reel_v2.mp4`.
