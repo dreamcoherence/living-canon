@@ -145,6 +145,7 @@ Append-only. One line per founder decision on an artifact or a shaped line.
 
 ---
 | 2026-12-19 | Set 02 prototypes (perceptual events on dusk photo) | Rejected | "that's all crap" | Second blind round missed. Stop drafting without a founder reference point; next round starts from his examples or his raw words |
+| 2026-12-19 | Founder references (three X posts he shared) | Given as the bar | (images in `content/drafts/references/`) | All three are found, not made: real footage (Abloh to Campbell, "I dreamt about it"), a photographed book page (C.S. Lewis, "a secret thread"), archival folklore with a period painting (Gujarat, 1914). Authority and strangeness come from a real source; the poster adds one line or nothing. Golden artifacts are found gold, curated and verified, not composed. Set 03 |
 
 ## 9a. Revision after set 01 (2026-12-19)
 
