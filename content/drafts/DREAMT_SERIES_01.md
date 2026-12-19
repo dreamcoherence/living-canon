@@ -32,7 +32,7 @@ One post, one thing the world knows, and the creator's own words about the dream
 > "I am thinking that all these Tables (pointing to the logarithms) might be calculated by machinery."
 
 - **Source.** Charles Babbage, *Passages from the Life of a Philosopher* (1864), chapter 5 (checked against the Standard Ebooks text). Babbage gives the year as "either in 1812 or 1813."
-- **Image.** The 1864 page itself, or the engraving of the Difference Engine fragment (public domain).
+- **Designed (2026-12-19).** The full passage set as a book page (`studio/dreamt-01/B1.jpg`), checked against Project Gutenberg ebook 57532. X: the two-line exchange as the post text, the page as the image.
 
 ### 02 · Keith Richards, Satisfaction (X, IG, TikTok)
 
@@ -58,8 +58,11 @@ One post, one thing the world knows, and the creator's own words about the dream
 >
 > "When I placed my head on my pillow, I did not sleep, nor could I be said to think. My imagination, unbidden, possessed and guided me… I saw the pale student of unhallowed arts kneeling beside the thing he had put together."
 
-- **Source.** Mary Shelley, introduction to the 1831 edition of *Frankenstein*. First sentence checked; the remainder must be checked word for word against a scan of the 1831 edition before design.
-- **Image.** Theodor von Holst's frontispiece for the 1831 edition (public domain): the creature waking, the student fleeing.
+- **Source.** Mary Shelley, introduction to the 1831 edition of *Frankenstein*, checked word for word against the Project Gutenberg text (ebook 42324).
+- **Designed (2026-12-19), three cards, in project files `studio/dreamt-01/`:**
+  1. Theodor von Holst's 1831 frontispiece (public domain, via Wikimedia Commons). Caption: "June 1816. Villa Diodati, Lake Geneva. / Mary Shelley, eighteen, lies awake."
+  2. Her words, set as a book page: "When I placed my head on my pillow… bounds of reverie." / "I saw the pale student of unhallowed arts kneeling beside the thing he had put together." / "He sleeps; but he is awakened… yellow, watery, but speculative eyes."
+  3. A page of her draft in her own hand (public domain, via Wikimedia Commons; Bodleian, Abinger papers), the scene where the creature wakes. Caption: "Her draft, in her own hand. / 'I saw the dull yellow eye of the creature open.'" The yellow eye of the dream becomes the yellow eye of the book.
 
 ### 05 · Albrecht Dürer, a dream painted the morning after (IG, Occult Hours register)
 
@@ -88,5 +91,5 @@ Tier B, kept out of the main series (myth-check candidates): Elias Howe, Mendele
 ## Production
 
 - Two posts a week to start, one Builders entry on X and one Dreamers or Imaginal entry on Instagram, cross-posted.
-- Public-domain images need access to Wikimedia Commons, the Internet Archive and Project Gutenberg from Claude's environment (requested 2026-12-19).
+- Public-domain images: Wikimedia Commons and Project Gutenberg are reachable (allowed 2026-12-19); Commons rate-limits downloads, so fetch one file at a time. Internet Archive downloads redirect to hosts that are still blocked.
 - Founder time: approving the week's two posts. Optional, and the most "found" version of all: he photographs the page in his own copy of the book.
