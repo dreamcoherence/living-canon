@@ -283,12 +283,17 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 
 - **Founder request.** "read this ... and let's develop around it" (founder, 2026-12-19), sharing the Claude Doc "Dream Coherence: core audience and persona exploration." Intake report: `operations/intake/2026-12-19-core-audience-persona-doc.md`. Proposal: `strategy/AUDIENCE_PERSONAS.md` v0.1, with a pointer note in `strategy/AUDIENCE_AND_SECRET_SAUCE.md` and a `PROJECT_INDEX.md` line.
 
-### Open
+- Proposed A1 to A6 (rec a on all; A6 revised before ruling after the founder's same-day direction to stop being anti-manifestation, and A2 reframed the Disillusioned Seeker as the Imaginal Seeker). Ruled the same day; see the next entry.
 
-- **A1** · Lucid Builder as a fourth ICP form and the voice target for X and YouTube long-form; payer question waits for 100k. Rec a, moderate.
-- **A2** · Channel map (one primary persona per channel), including the Night Explorer as the reach persona on TikTok and Shorts through night practice. Rec a, moderate.
-- **A3** · T4 Two intelligences up to 25% of X output; Instagram and TikTok caps unchanged. Amends E1. Rec a, moderate.
-- **A4** · Validation by passive signal and decision triggers; no cold interviews; the doc's pre-sale gate dropped (no paid offer before 100k). Rec a, high.
-- **A5** · The doc's builder positioning line is an internal brief only. Rec a, moderate.
-- **A6** · Adopt Magician primary, Sage second, as an internal brief only. Revised before any ruling, after the founder's 2026-12-19 direction that the canon stop being anti-manifestation ("goddard and others perspectives on manifestation are profound and important and relevant to our work"). Rec a, low to moderate.
-- **A2** also reframes the canon's Disillusioned Seeker as the Imaginal Seeker, in line with the same direction.
+## 2026-12-19: Audience personas ruled (A1 to A6)
+
+- **Founder rulings** (2026-12-19, 17:52 UTC, thread reply to the A1 to A6 questions), verbatim:
+  - A1: "yes those people are definitely a core part of the venn diagram for our demographic, matched by other successful people that are interested in manifestation and I AM awareness-like perspectives and philosophies, and then people interested in dreams, dreaming, and living their best dreams; i'm open to your evaluation on this and refinment accordingly"
+  - A2: "i want them all to be a blend with some distinct nuance... x is more lucid builder, ig is more manifestor dream people... but there should be coherence overall... do an evaluation about the best approach"
+  - A3: "we can skew more to ai and tech on x definitely let's be mindful of who is where"
+  - A4: "not sure what you're speaking to about this but i do want you doing everything in your power to come to me with high level insihgts and awreness and proactive steps for building the brand and gorwing the channels"
+  - A5: "determine what's best and act accordingly"
+  - A6: "magician and sage are core archetypes for us... others may not resonate explicitly but implicitly these are chracteristics we are speaking to"
+  - TikTok: "working on it" (setting it up; posting from the web on the Mac). Supersedes "we're not using tiktok at this time" from the same morning.
+- **Recorded as** A1 a (refined: three circles, Builders, Imaginal, Dreamers, around one center) · A2 a (refined: a blend led by one circle per channel) · A3 a · A4 a, plus a standing weekly founder brief of insights and proactive steps · A5 delegated; Claude's call: the doc's builder line stays an internal brief · A6 a (Magician and Sage core; others implicit).
+- **Applied** in `strategy/AUDIENCE_PERSONAS.md` v1.0, the intake report status, the `strategy/AUDIENCE_AND_SECRET_SAUCE.md` v1.3 note, and `PROJECT_INDEX.md`. 

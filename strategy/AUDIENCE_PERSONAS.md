@@ -1,6 +1,6 @@
 # Audience Personas
 
-**Version 0.1, 2026-12-19. Living tier. PROPOSED: rulings A1 to A6 open (section 9). Working register. Founder request (2026-12-19): "read this ... and let's develop around it," sharing the Claude Doc "Dream Coherence: core audience and persona exploration." Intake report: `operations/intake/2026-12-19-core-audience-persona-doc.md`. This file turns that doc and `strategy/AUDIENCE_AND_SECRET_SAUCE.md` into one working persona set for the current objective: 100k followers on Instagram, X, YouTube and TikTok, and the Seven Nights list they feed. Upstream: AUDIENCE_AND_SECRET_SAUCE (the wedge, the ICP, the dream follower). Downstream: `strategy/CONTENT_ENGINE.md` (territories, question deck), `strategy/CHANNEL_GROWTH_ENGINE.md` (guests, metrics), `strategy/CHANNEL_PLAYBOOKS.md`. Confidence tags: high, moderate, low.**
+**Version 1.0, 2026-12-19. Living tier. Ruled 2026-12-19 (A1 to A6, section 9). Working register. Founder request (2026-12-19): "read this ... and let's develop around it," sharing the Claude Doc "Dream Coherence: core audience and persona exploration." Intake report: `operations/intake/2026-12-19-core-audience-persona-doc.md`. This file turns that doc and `strategy/AUDIENCE_AND_SECRET_SAUCE.md` into one working persona set for the current objective: 100k followers on Instagram, X, YouTube and TikTok, and the Seven Nights list they feed. Upstream: AUDIENCE_AND_SECRET_SAUCE (the wedge, the ICP, the dream follower). Downstream: `strategy/CONTENT_ENGINE.md` (territories, question deck), `strategy/CHANNEL_GROWTH_ENGINE.md` (guests, metrics), `strategy/CHANNEL_PLAYBOOKS.md`. Confidence tags: high, moderate, low.**
 
 ---
 
@@ -8,7 +8,13 @@
 
 **Pick one persona and serve only them.** Focus is how small creators break out. A single named person makes every hook, title and guest choice easier, and a brand that speaks to everyone sounds like no one. The doc's Lucid Builder is a strong pick: it fits the founder's own vocabulary, episode 1 was "Coherence in the Age of Intelligence," and the first guest sits at the AI and complex-systems edge. Spreading across five personas risks a library that feels like five brands. (Moderate to high.)
 
-**Why this file still names more than one.** The objective is 100k followers on each of four platforms, and those platforms hold different people. X skews male and professional; Instagram and TikTok skew younger and more female (moderate; platform demographic reports, 2025 to 2026). A builder-only voice can plausibly reach 100k on X and YouTube. It is unlikely to reach 100k on TikTok. So the focus is kept where it counts, inside each channel: **one primary persona per channel, one founder voice everywhere.** The canon already holds why this is one brand and not five: the personas are "the same person at different depths" (AUDIENCE_AND_SECRET_SAUCE Part Three), and the wedge is the same for all of them.
+**Why this file still names more than one.** The objective is 100k followers on each of four platforms, and those platforms hold different people. X skews male and professional; Instagram and TikTok skew younger and more female (moderate; platform demographic reports, 2025 to 2026). A builder-only voice can plausibly reach 100k on X and YouTube. It is unlikely to reach 100k on TikTok. And the founder names three circles, not one (section 2).
+
+**The approach, founder-ruled 2026-12-19: one center, three circles, a blend with distinct nuance per channel.** The founder: "i want them all to be a blend with some distinct nuance ... x is more lucid builder, ig is more manifestor dream people ... but there should be coherence overall." Claude's evaluation of how to do that well:
+
+- **Coherence lives in the subject and the voice, not in the persona.** Every channel speaks about one thing (the dream, and living it lucidly and well) in one founder voice. What shifts per channel is the door: which circle's question a piece opens with. Platforms in 2026 classify an account by what it is consistently about, and distribute each piece by interest to non-followers (moderate). A constant subject keeps that signal clean; a varied door lets each piece find its own circle.
+- **Lead, do not exclude.** Each channel has a lead circle at about half its output and draws the rest from the other two (section 3). A channel that never shows the other circles would teach its followers that the brand is smaller than it is, and the email list would then hold three audiences that do not recognize each other.
+- **Every piece points to the center.** Whatever door it opens, it lands on the wedge. That is the test that keeps a blend from becoming three brands.
 
 ---
 
@@ -22,15 +28,27 @@
 
 ## 2. The persona set
 
-Five personas. Three are canon (sharpened), two are new from the 2026-12-19 doc.
+### The three circles and the center
 
-| # | Persona | Source | Role now | Role at offer phase |
-|---|---|---|---|---|
-| P-1 | **Lucid Builder** | Doc (A∩F); sharpens canon "integrated builder" | Voice target on X and YouTube long-form | Hypothesis ICP, tested against P-2 |
-| P-2 | **Returning Contemplative** | Canon ICP; doc's Plateaued Practitioner | Depth and credibility on every channel | Readiest buyer (canon hypothesis) |
-| P-3 | **Imaginal Seeker** | Canon ICP (Disillusioned Seeker), reframed 2026-12-19 | Bridge from follower to ICP; Instagram, TikTok | Mid-ladder buyer |
-| P-4 | **Dream Follower** | Canon | Reach and shares on Instagram and TikTok | Amplifier; some become P-3 |
-| P-5 | **Night Explorer** | Doc's Oneironaut, new to canon | Reach on TikTok and YouTube Shorts through night practice | Rarely buys; a few cross into practice |
+The founder's description (2026-12-19), verbatim: "those people [AI and tech people curious about consciousness] are definitely a core part of the venn diagram for our demographic, matched by other successful people that are interested in manifestation and I AM awareness-like perspectives and philosophies, and then people interested in dreams, dreaming, and living their best dreams."
+
+| Circle | Who | Personas |
+|---|---|---|
+| **Builders** | People who think in models for a living and are drawn to consciousness | P-1 Lucid Builder |
+| **Imaginal** | Successful people drawn to manifestation, the law of assumption, I AM awareness | P-3 Imaginal Seeker |
+| **Dreamers** | People drawn to dreams, dreaming, and living their best dreams | P-4 Dream Follower (the life dreamer), P-5 Night Explorer (the night dreamer) |
+
+**The center** is where the three overlap: a person who senses that experience is dreamlike, that awareness is what they are, and that a life can be authored from that recognition. That is the wedge itself (recognize the dream in order to author it on purpose), so the center needs no new language. **P-2 Returning Contemplative** is the depth that runs under all three circles: the I AM awareness thread, the night practice, the lineages.
+
+Evaluation (moderate): the three circles are sound and the center is real. One refinement: the Imaginal circle is the founder's addition and the one the earlier canon underserved, and it is likely the largest reach pool on Instagram, so it leads there. The Builder circle is smallest in raw numbers but has the highest share of people who write, host and recommend, so it leads where ideas travel (X, long-form). The Dreamer circle is the widest and leads where people search and scroll (Shorts, TikTok).
+
+| # | Persona | Circle | Source | Role now | Role at offer phase |
+|---|---|---|---|---|---|
+| P-1 | **Lucid Builder** | Builders | Doc (A∩F); sharpens canon "integrated builder" | Leads X and long-form | ICP candidate |
+| P-2 | **Returning Contemplative** | Depth, under all three | Canon ICP | Depth and credibility everywhere | Readiest buyer (canon hypothesis) |
+| P-3 | **Imaginal Seeker** | Imaginal | Canon ICP (Disillusioned Seeker), reframed 2026-12-19 | Leads Instagram with the Dreamers | ICP candidate |
+| P-4 | **Dream Follower** | Dreamers | Canon | Reach and shares on Instagram and TikTok | Amplifier; some deepen |
+| P-5 | **Night Explorer** | Dreamers | Doc's Oneironaut, new to canon | Reach on Shorts and TikTok through night practice | Rarely buys; a few cross into practice |
 
 The doc's Threshold-Crosser, Dreaming Artist and local in-person audience are not separate personas here. Life transition is already in the canon ICP ("often in a life transition"); the artist is the aesthetic side of P-4; the local audience is a test bed for the offer phase, not a channel audience.
 
@@ -56,7 +74,7 @@ Canon ICP, unchanged in substance. Late thirties to sixties, years of practice i
 
 ### P-3 · Imaginal Seeker (was Disillusioned Seeker)
 
-Canon ICP, reframed 2026-12-19 after the founder's direction that the manifestation lineage (Neville Goddard and others) is "profound and important and relevant to our work." Came in through manifestation, imagination or the law of assumption, and takes it seriously. Not disillusioned: hungry for its depth. Wants to know why assumption works, what the imagination is, and what it means that the world answers the dreamer. Dream Coherence meets this person as kin: the dream is the ground that makes conscious authorship intelligible, and the Goddard line ("imagination creates reality," living from the end) is one of the clearest statements of the authoring half of the wedge. The canon-wide reframe is being made in its own pull request; this persona follows it.
+Canon ICP, reframed 2026-12-19 after the founder's direction that the manifestation lineage (Neville Goddard and others) is "profound and important and relevant to our work." Often already successful in a worldly sense (founder, 2026-12-19), drawn to I AM awareness as much as to technique. Came in through manifestation, imagination or the law of assumption, and takes it seriously. Not disillusioned: hungry for its depth. Wants to know why assumption works, what the imagination is, and what it means that the world answers the dreamer. Dream Coherence meets this person as kin: the dream is the ground that makes conscious authorship intelligible, and the Goddard line ("imagination creates reality," living from the end) is one of the clearest statements of the authoring half of the wedge. The canon-wide reframe is being made in its own pull request; this persona follows it.
 
 - **Where.** Instagram, TikTok, YouTube Shorts, and the large manifestation audience on all three.
 - **Territories.** T6 Inside out, T5, T1.
@@ -64,14 +82,14 @@ Canon ICP, reframed 2026-12-19 after the founder's direction that the manifestat
 
 ### P-4 · Dream Follower
 
-Canon, unchanged. Younger, often female, fluent in self-work, a sharer. Saves, screenshots, sends. Their repost is worth more than their purchase.
+Canon. The life dreamer: drawn to living their best dreams. Younger, often female, fluent in self-work, a sharer. Saves, screenshots, sends. Their repost is worth more than their purchase.
 
 - **Where.** Instagram first, TikTok second.
 - **Territories.** T1, T5, T7 Dreaming together.
 
 ### P-5 · Night Explorer (new)
 
-Roughly 16 to 30, often students or gamers, on r/LucidDreaming, YouTube, TikTok and Discord. Wants experiences: flying, control, "hacking" the dream. Speaks in technique acronyms (WILD, MILD, reality checks).
+The night dreamer. Roughly 16 to 30, often students or gamers, on r/LucidDreaming, YouTube, TikTok and Discord. Wants experiences: flying, control, "hacking" the dream. Speaks in technique acronyms (WILD, MILD, reality checks).
 
 - **Why name them now.** For a follower goal, this is the largest pool of people already searching for our territory. Night practice (T3) meets them where they search, and the canon has the practice to back it (`practice/DREAM_YOGA_PROTOCOL.md`, `practice/DAILY_PRACTICE.md`). (Moderate.)
 - **Where.** TikTok, YouTube Shorts and search.
@@ -88,24 +106,26 @@ Roughly 16 to 30, often students or gamers, on r/LucidDreaming, YouTube, TikTok 
 
 ## 3. Channel map
 
-One primary persona per channel. Shares are of each channel's output, by territory, and amend the cross-channel shares in CONTENT_ENGINE section 3 (E1, open) only where named.
+A blend on every channel, led by one circle (A2, founder-ruled 2026-12-19). Shares are approximate shares of each channel's output by the circle a piece opens toward; every piece still lands on the center. Territory shares amend CONTENT_ENGINE section 3 (E1, open) only where named.
 
-| Channel | Primary | Secondary | Territory lean | Change from CONTENT_ENGINE |
-|---|---|---|---|---|
-| **X** | P-1 Lucid Builder | P-2 | T4 up to 25%, T1, T2, T5 | T4 above the 10% cap (A3) |
-| **YouTube long-form** | P-1 and P-2 alternating by guest | P-3 | Set by the guest | None |
-| **YouTube Shorts** | P-5 Night Explorer | P-1 | T3 up, T1, T4 | T3 above 15% (A2) |
-| **TikTok** | P-4 Dream Follower | P-5 | T1, T3, T5, T7 | T4 stays at or under 10% |
-| **Instagram** | P-4 Dream Follower | P-2, P-3 | On-wedge only, T1, T5, T6, T7 | None; T4 stays off unless on-wedge |
-| **Seven Nights and the Sunday letter** | All | | The convergence point | None |
+| Channel | Builders | Imaginal | Dreamers | Territory lean | Change from CONTENT_ENGINE |
+|---|---|---|---|---|---|
+| **X** | **50%** | 25% | 25% | T4 up to 25%, T1, T2, T5 | T4 above the 10% cap (A3) |
+| **Instagram** | 10% | **45%** | **45%** | T1, T5, T6, T7, T3 | T4 only when it holds the wedge |
+| **YouTube long-form** | Rotates by guest; about equal across a month | | | Set by the guest | None |
+| **YouTube Shorts** | 25% | 30% | **45%** | T3 up, T1, T6 | T3 above 15% |
+| **TikTok** (back in, posted from the web, founder 2026-12-19) | 10% | **45%** | **45%** | T1, T3, T5, T6 | T4 at or under 10% |
+| **Seven Nights and the Sunday letter** | The center | | | All | None |
 
-The X daily insight keeps its single ruled subject (waking up to the dream of life, to dream it well). The persona changes who the insight is written for and which seed-walk questions are asked, not the subject.
+"Be mindful of who is where" (founder, 2026-12-19): AI and tech skew on X; on Instagram and TikTok it appears only when it holds the wedge.
+
+The X daily insight keeps its single ruled subject (waking up to the dream of life, to dream it well). The circle changes who the insight is written for and which seed-walk questions are asked, not the subject.
 
 ---
 
 ## 4. Guests by persona
 
-Every guest is a distribution partner (CHANNEL_GROWTH_ENGINE section 3). Persona adds one rule: **alternate the guest's audience,** so each month has at least one builder-edge guest (P-1) and one contemplative, imaginal or dream-edge guest (P-2, P-3, P-5).
+Every guest is a distribution partner (CHANNEL_GROWTH_ENGINE section 3). Persona adds one rule: **alternate the guest's audience,** so across a month each circle gets a guest from its world: builder-edge (P-1), imaginal and I AM (P-3), dream and contemplative (P-2, P-5).
 
 | Persona | Guest profile | Starting candidates to check (audience 5k to 50k first) |
 |---|---|---|
@@ -139,19 +159,20 @@ These go into the deck refresh (`content/drafts/ENGINE_BODY_01.md` part B) on ru
 
 ## 6. The positioning line
 
-The doc proposes: "You build world models. Learn to notice your own, awake and asleep." It is good internal copy and the clearest brief yet for P-1. It is also AI-written, and the canon's load-bearing line is "Recognize the dream in order to author it on purpose." Proposal A5: the builder line is the **internal brief** for X and YouTube work, not a bio or public line. If the founder wants a public builder line, it comes from his own words (a seed-walk prompt: "say in one breath what you'd tell an AI engineer this work is").
+Ruled A5 (Claude's call, delegated by the founder): internal brief only. The doc proposes: "You build world models. Learn to notice your own, awake and asleep." It is good internal copy and the clearest brief yet for P-1. It is also AI-written, and the canon's load-bearing line is "Recognize the dream in order to author it on purpose." The builder line is the **internal brief** for X and YouTube work, not a bio or public line. If the founder wants a public builder line, it comes from his own words (a seed-walk prompt: "say in one breath what you'd tell an AI engineer this work is").
 
 ---
 
-## 7. How we will know (no extra founder hours)
+## 7. How we will know, and the weekly brief (no extra founder hours)
 
 The doc's validation plan asks for 12 to 15 cold interviews and ends in a pre-sale. Both collide with rulings: the founder has 5 hours a week, and nothing is sold before 100k. This plan uses signal Claude can gather instead. (Moderate.)
 
 **Weekly, by Claude, in the Thursday run:**
 
-1. **Follower sample.** Read the public bios of up to 50 new X followers and engagers; tag each P-1 to P-5 or unknown. Same for YouTube commenters.
+1. **Follower sample.** Read the public bios of up to 50 new followers and engagers per channel where bios are visible; tag each by circle (Builders, Imaginal, Dreamers) or unknown.
 2. **Territory yield.** Follows per 1,000 views and sends per reach, by territory and channel (metrics already in CHANNEL_GROWTH_ENGINE section 8).
 3. **Platform analytics.** Age and gender splits from YouTube Studio and TikTok once each channel has data.
+4. **The founder brief.** Founder direction (2026-12-19): "i do want you doing everything in your power to come to me with high level insihgts and awreness and proactive steps for building the brand and gorwing the channels." Each week Claude sends one short brief: what moved and why (by circle, channel and territory), the one or two insights worth acting on, and up to three proactive steps, each ready for a yes or no. Claude acts on decidable steps without asking and lists them.
 
 **Optional, zero added hours:** the founder's pre-calls with guests and conversations with people in his network who fit P-1 can use the doc's six interview questions (kept in the intake report). Five is enough.
 
@@ -159,32 +180,32 @@ The doc's validation plan asks for 12 to 15 cold interviews and ends in a pre-sa
 
 | Signal | Threshold | Action |
 |---|---|---|
-| Share of sampled new X followers who are P-1 | 30% or more by 2027-01-31 | Keep P-1 as X primary |
-| Same | Under 15% by 2027-01-31 | Move X primary to P-2; T4 back to 10% |
+| Share of sampled new X followers in the Builders circle | 30% or more by 2027-01-31 | Keep Builders leading X |
+| Same | Under 15% by 2027-01-31 | Rebalance X toward the circle that is following; T4 back to 10% |
+| One circle's follows per 1,000 views on a channel | 1.5 times the channel median or more over 4 weeks | Raise that circle's share on that channel by 10 points |
 | T3 follows per 1,000 views on Shorts and TikTok | 1.5 times the channel median or more over 4 weeks | Raise T3 to 30% on those channels |
 | T4 follows per 1,000 views on X | Under the channel median over 4 weeks | T4 back to 10% on X |
 | Any persona's content drawing hack, productivity or crisis comments in volume | Visible in the weekly read | Review that persona's guard |
 
-At 100k, the payer question (P-1 or P-2 first) is decided from the list, not from this file.
+At 100k, the payer question (which circle buys first) is decided from the list, not from this file.
 
 ---
 
 ## 8. What stays open
 
 - Whether a Spanish-language audience becomes its own channel set. The doc raises it; nothing in the current objective needs it yet. Logged, not proposed.
-- Brand archetype (Magician, Sage). Proposed A6 adopts it internally.
 - Offer ladder and prices. After 100k, per the 2026-12-15 ruling.
 
 ---
 
-## 9. Open for the founder
+## 9. Rulings (founder, 2026-12-19)
 
-- **A1 · Lucid Builder.** Add P-1 as a fourth ICP form and the voice target for X and YouTube long-form. Canon ICP and dream follower unchanged; payer question waits for 100k. Rec a, moderate.
-- **A2 · Channel map, Night Explorer, Imaginal Seeker.** Adopt section 3, including P-5 as the reach persona on TikTok and Shorts through night practice, with its guard, and P-3 reframed as the Imaginal Seeker. Rec a, moderate.
-- **A3 · T4 on X.** Two intelligences may run up to 25% of X output, framed through lucidity; Instagram and TikTok caps unchanged. Amends E1. Rec a, moderate.
-- **A4 · Validation.** Section 7 replaces the doc's interviews and pre-sale. Rec a, high.
-- **A5 · Builder line.** Internal brief only; any public builder line comes from the founder's own words. Rec a, moderate.
-- **A6 · Brand archetype.** Adopt the doc's Magician primary, Sage second, as an internal brief for tone and casting, not public copy. Revised 2026-12-19: the first draft declined it as too close to manifestation; the founder's direction that the manifestation lineage belongs in the work removes that reason. The Magician carries the authoring half of the wedge, the Sage the rigor. Rec a, low to moderate (an archetype adds little the wedge does not already say).
+- **A1 · a, refined.** The Lucid Builder is a core circle, "matched by" the Imaginal circle and the Dreamers circle (section 2). The founder invited Claude's evaluation and refinement; applied in sections 0 and 2.
+- **A2 · a, refined.** "A blend with some distinct nuance," X more Builder, Instagram more Imaginal and Dreamers, coherent overall. Claude's evaluation: one center, three circles, a lead circle per channel (sections 0 and 3).
+- **A3 · a.** "We can skew more to ai and tech on x definitely let's be mindful of who is where." T4 up to 25% on X.
+- **A4 · a, with an addition.** Passive signal replaces the doc's interviews and pre-sale; the founder adds a standing weekly brief of insights and proactive steps (section 7).
+- **A5 · delegated.** "Determine what's best and act accordingly." Claude's call: the doc's builder line stays an internal brief for X and long-form, because the content engine law keeps AI-written lines out of public copy. A seed-walk prompt asks the founder for his own builder line.
+- **A6 · a.** "Magician and sage are core archetypes for us ... others may not resonate explicitly but implicitly these are chracteristics we are speaking to." The Magician carries the authoring half of the wedge (what looks solid is dreamed, and can be dreamed well); the Sage carries the seeing and the rigor. Used as an internal brief for tone, casting and visual direction; other archetypes are present implicitly, never named in public copy.
 
 ---
 

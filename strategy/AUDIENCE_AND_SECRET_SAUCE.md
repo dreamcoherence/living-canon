@@ -200,6 +200,6 @@ Founder rulings of 2026-12-15 change two parts of v1.1. The rest of this file st
 
 ---
 
-## v1.3 Note (2026-12-19): personas proposed
+## v1.3 Note (2026-12-19): personas
 
-`strategy/AUDIENCE_PERSONAS.md` (PROPOSED, rulings A1 to A6 open) sharpens this file's ICP and dream follower into five working personas and maps one primary persona to each channel. It adds the Lucid Builder as a fourth ICP form and the Night Explorer as a reach persona. The wedge, the ICP, the dream follower and the telos in this file are unchanged.
+`strategy/AUDIENCE_PERSONAS.md` (ruled 2026-12-19, A1 to A6) sharpens this file's ICP and dream follower into three circles (Builders, Imaginal, Dreamers) around one center, with five working personas and a blend led by one circle per channel. It adds the Lucid Builder and the Night Explorer, and reframes the disillusioned seeker as the Imaginal Seeker. The wedge, the ICP, the dream follower and the telos in this file are unchanged.

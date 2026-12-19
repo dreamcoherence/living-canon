@@ -1,7 +1,7 @@
 # Intake report · "Core audience and persona exploration" (Claude Doc)
 
 **Date:** 2026-12-19 · **Checked against:** `main` at 8c5a506.
-**Status:** Proposed. Rulings A1 to A6 open (`DECISION_LOG.md`, 2026-12-19). Applied as a proposal in `strategy/AUDIENCE_PERSONAS.md`.
+**Status:** Ruled 2026-12-19 (A1 a refined, A2 a refined, A3 a, A4 a with addition, A5 delegated to Claude, A6 a). Applied in `strategy/AUDIENCE_PERSONAS.md` v1.0; see `DECISION_LOG.md` 2026-12-19.
 **Trigger:** External source (CANON_SYNC_PROTOCOL trigger 5). Founder request, 2026-12-19: "read this ... and let's develop around it," sharing the Claude Doc "Dream Coherence: core audience and persona exploration" (dated 2026-12-19, about 3,400 words).
 
 ## Source read in full
