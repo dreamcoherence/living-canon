@@ -270,6 +270,15 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 
 - **Founder ruling.** "Update everything to include his handle like that ... with @MattPirkowski so he's tagged" (founder, 2026-12-18), after noting Matthew has a good following on X. Applied to all ten scheduled episode 1 X clip posts and to the reposted clip 12 (the untagged original was deleted by the founder). Recorded as a standing rule in `operations/PUBLICATION_QC.md`: X clip posts carry "with @Handle" for the guest, before the link.
 
+## 2026-12-19: Weekly episode runbook, posting window, cadence, guest tags
+
+- **Founder direction.** "essentially everything we've done with this episode we'll be recreating once a week ... from post production on the video itself to the framing and copy and publication ... update the system so you're next level world class elite at everything" (founder, 2026-12-19). Applied as new `operations/EPISODE_RUNBOOK.md` (Living tier), with a `PROJECT_INDEX.md` line.
+- **Founder rulings, same day, applied in `operations/PUBLICATION_QC.md`.**
+  - Window: "7pm is too late everything should post between 1130am and 330pm est".
+  - Cadence: "find a new cadence for posting that doesn't conflate one with another, that still gives ample space"; episode 1 finishes before Christmas, by Tue 2026-12-22.
+  - Guest tag narrowed: "for the posts of just me you don't have to tag pirkowski". Supersedes the 2026-12-18 rule that every X clip post carries the guest tag. Guest clips now also tag the guest on Instagram (`@matthewpirkowski`).
+- **Claude's calls, decidable.** Three founder touchpoints a week (review page, publishing sheet, rulings only when a standing rule changes). Default spread of two clips a day for a weekly episode, alternating voices, one Reel a day. Scheduled posts are changed in place with `social_update_upload`, not cancelled and re-created.
+
 ## 2026-12-19: Audience personas (intake of a founder-shared doc)
 
 - **Founder request.** "read this ... and let's develop around it" (founder, 2026-12-19), sharing the Claude Doc "Dream Coherence: core audience and persona exploration." Intake report: `operations/intake/2026-12-19-core-audience-persona-doc.md`. Proposal: `strategy/AUDIENCE_PERSONAS.md` v0.1, with a pointer note in `strategy/AUDIENCE_AND_SECRET_SAUCE.md` and a `PROJECT_INDEX.md` line.
