@@ -269,3 +269,16 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 ## 2026-12-18: Guest tag on X
 
 - **Founder ruling.** "Update everything to include his handle like that ... with @MattPirkowski so he's tagged" (founder, 2026-12-18), after noting Matthew has a good following on X. Applied to all ten scheduled episode 1 X clip posts and to the reposted clip 12 (the untagged original was deleted by the founder). Recorded as a standing rule in `operations/PUBLICATION_QC.md`: X clip posts carry "with @Handle" for the guest, before the link.
+
+## 2026-12-19: Audience personas (intake of a founder-shared doc)
+
+- **Founder request.** "read this ... and let's develop around it" (founder, 2026-12-19), sharing the Claude Doc "Dream Coherence: core audience and persona exploration." Intake report: `operations/intake/2026-12-19-core-audience-persona-doc.md`. Proposal: `strategy/AUDIENCE_PERSONAS.md` v0.1, with a pointer note in `strategy/AUDIENCE_AND_SECRET_SAUCE.md` and a `PROJECT_INDEX.md` line.
+
+### Open
+
+- **A1** · Lucid Builder as a fourth ICP form and the voice target for X and YouTube long-form; payer question waits for 100k. Rec a, moderate.
+- **A2** · Channel map (one primary persona per channel), including the Night Explorer as the reach persona on TikTok and Shorts through night practice. Rec a, moderate.
+- **A3** · T4 Two intelligences up to 25% of X output; Instagram and TikTok caps unchanged. Amends E1. Rec a, moderate.
+- **A4** · Validation by passive signal and decision triggers; no cold interviews; the doc's pre-sale gate dropped (no paid offer before 100k). Rec a, high.
+- **A5** · The doc's builder positioning line is an internal brief only. Rec a, moderate.
+- **A6** · Do not adopt a Magician and Sage brand archetype. Rec a, moderate.
