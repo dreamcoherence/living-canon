@@ -297,3 +297,16 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
   - TikTok: "working on it" (setting it up; posting from the web on the Mac). Supersedes "we're not using tiktok at this time" from the same morning.
 - **Recorded as** A1 a (refined: three circles, Builders, Imaginal, Dreamers, around one center) · A2 a (refined: a blend led by one circle per channel) · A3 a · A4 a, plus a standing weekly founder brief of insights and proactive steps · A5 delegated; Claude's call: the doc's builder line stays an internal brief · A6 a (Magician and Sage core; others implicit).
 - **Applied** in `strategy/AUDIENCE_PERSONAS.md` v1.0, the intake report status, the `strategy/AUDIENCE_AND_SECRET_SAUCE.md` v1.3 note, and `PROJECT_INDEX.md`. 
+
+## 2026-12-19: Goddard and the manifestation lineage
+
+- **Founder direction.** "update the canon to stop being so anti-manifestation culture... goddard and others perspectives on manifestation are profound and important and relevant to our work" (founder, 2026-12-19).
+- **Founder ruling.** Decision card, 2026-12-19 19:26 UTC: "Approve all seven (NG1 to NG7: a)". Recorded as **NG1 a · NG2 a · NG3 a · NG4 a · NG5 a · NG6 a · NG7 a**. The same approval covers the Living-tier changes in PR #38.
+  - NG1 a: `canon/LINEAGE_MAP_FORTIFIED.md` Circle Two, Elevated New Thought entry (Goddard, Troward, James), Active.
+  - NG2 a: `canon/RIGOR_MAP.md` entry 12, "Imagination creates reality (Neville Goddard)."
+  - NG3 a: `canon/RIGOR_MAP.md` entry 4, prohibited inflation "Creates your reality," → "You alone create your reality,".
+  - NG4 a: `canon/ONTOLOGY.md` Agency without omnipotence, imagination paragraph.
+  - NG5 a: `practice/PRACTICE_OS.md` stages 3 and 4 name Goddard's methods and the state akin to sleep.
+  - NG6 a: `tools/dc_lint.py`, "manifest" moves from hard violation to warning.
+  - NG7 a: `canon/LEXICON.md`, Manifestation entry.
+- **Not changed.** `canon/CONSTITUTION.md` (Locked) keeps "manifestation influencer culture" and "prosperity gospel."
