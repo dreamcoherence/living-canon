@@ -141,8 +141,17 @@ Append-only. One line per founder decision on an artifact or a shaped line.
 | 2026-12-18 | Ten X insights, set 01 | Rejected | "not deep or interesting enough to post" | Abstract nouns and lightly cut canon do not clear the bar |
 | 2026-12-18 | Twelve episode 1 captions | Kept | (locked as v14) | Concrete object, one turn, under 90 characters |
 | 2026-12-18 | "Hold life like a bird..." | Chosen as the bar | (PUBLICATION_QC) | Image, turn, practice, under 80 characters |
+| 2026-12-19 | Draft set 01, GA-01 to GA-12, flat Luminous Gold cards | All rejected | "none of these are good enough they feel like ai slop and the colors are off and the profundity and insight and sagacity is not at the level we want ... this needs to be world class, nothing like it, unique, distinguished, extraordinary" | Clever aphorisms on a flat colour card read as instapoetry. They describe a recognition; they must occasion one (VOICE_DISCIPLINES transmission test). Luminous Gold is an edition colour, not a field: the visual canon makes gold an accent and the photograph the threshold. Direction taken: set 02, section 9a |
 
 ---
+
+## 9a. Revision after set 01 (2026-12-19)
+
+The founder rejected all of set 01 (section 9). The diagnosis, and the change:
+
+- **From statement to event.** A golden artifact no longer says something about perception. It makes something happen to the viewer's perception while they look, then names what just happened. The visual canon already asks for this: "A design should give the viewer a change in perception, not merely an impression of spirituality," and "Make the experience itself the proof of the design" (`assets/visual-canon/DC_visual_canon_studio_manual_2026-12-16.pdf`, pages 2 and 10). The seeing still comes from Foundation or the founder; the event is the proof.
+- **Look.** No flat gold field. Card 1 and the return card sit on the golden dusk photograph from the founder's banner, with upright high-contrast display type in Ink; the reading card is Parchment `#FAF7F0` with EB Garamond. Gold appears only as the light in the photograph. The photograph used in set 02 is the banner with its lettering retouched out; a clean master should replace it.
+- **Fewer.** Three prototypes, not twelve, until the founder confirms the direction. Drafts: `content/drafts/GOLDEN_ARTIFACTS_02.md`.
 
 ## 10. Measuring
 

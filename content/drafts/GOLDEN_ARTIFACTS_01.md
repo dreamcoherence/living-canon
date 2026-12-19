@@ -1,6 +1,6 @@
 # Golden Artifacts, Draft Set 01
 
-**Status: DRAFT, 2026-12-19. For founder keep / cut / rewrite. Nothing here posts until kept.** Method and gates: `strategy/GOLDEN_ARTIFACTS.md`. Rendered cards: project files `studio/golden-artifacts-01/` (one PNG per artifact, plus `sheet.jpg`).
+**Status: REJECTED IN FULL by the founder, 2026-12-19 ("none of these are good enough they feel like ai slop"). Kept as calibration evidence; see `strategy/GOLDEN_ARTIFACTS.md` sections 9 and 9a. Superseded by `GOLDEN_ARTIFACTS_02.md`.** Method and gates: `strategy/GOLDEN_ARTIFACTS.md`. Rendered cards: project files `studio/golden-artifacts-01/` (one PNG per artifact, plus `sheet.jpg`).
 
 **Seed Law labelling.** Every seed below is the founder's verbatim words (bank id and timestamp) or Locked canon (path). The lines of each artifact are Claude's shaping of that seed unless marked *verbatim*. Shaped lines are drafts until the founder keeps them, exactly as with the episode 1 captions.
 
