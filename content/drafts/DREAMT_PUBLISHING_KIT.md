@@ -11,7 +11,7 @@ One anthology, released as a reading piece first (carousel, X thread) and a view
 
 ## Lineup (15)
 By chance: Google, “Yesterday”, Frankenstein, Loewi (Nobel), “Satisfaction”, Nicklaus (golf), Dürer, Kekulé, the Sphinx. On purpose: Jekyll and Hyde, Gandhi, the Paris sleep-onset study. Awake: van Eeden, Hearne. Eyes open: Abloh.
-Bench for deep entries: Babbage, Brontë, Madam C.J. Walker (her own account, but the formula's origin is disputed), James Cameron (The Terminator), Stephen King (Misery), Stephenie Meyer (Twilight), Coleridge (Kubla Khan). Excluded as unsourced: Mendeleev, Elias Howe, Niels Bohr.
+Bench for deep entries: Babbage, Brontë, Madam C.J. Walker (her own account, but the formula's origin is disputed), James Cameron (The Terminator), Stephen King (Misery), Stephenie Meyer (Twilight), Coleridge (Kubla Khan), Konkoly et al. 2021 (two-way talk with lucid dreamers in REM, Current Biology, CC BY; see DREAM_SCIENCE_PACK_01). Excluded as unsourced: Mendeleev, Elias Howe, Niels Bohr.
 
 ## Schedule (Guayaquil time, inside the 11:30 to 15:30 window)
 | When | What | Where |
