@@ -564,6 +564,34 @@ A candidate Coherence Log entry surfaces from this catalog entry: the phrase *th
 
 ---
 
+## 14. Dream science, function and engineering · "Why Do We Dream?" (Dominus, The New York Times, 2026) and the studies it cites
+
+**Source.** Susan Dominus, "Why Do We Dream?", The New York Times, 2026-12-14 (Unknowns series), and its primary studies: Hobson and McCarley 1977; Revonsuo 2000; Wamsley et al. 2010; Hoel 2021; Eagleman and Vaughn 2021; Haar Horowitz et al. 2023; Konkoly et al. 2026; plus one it omits, Konkoly et al. 2021 (real-time dialogue with lucid dreamers). Full citations, figures and licences: `research/SOURCE_NOTES/DREAM_SCIENCE_FUNCTION_AND_ENGINEERING.md`.
+
+**Key ideas.**
+
+- *Dreams can be steered.* Cues at sleep onset or in REM put chosen content into dreams (trees in about 70% of incubated reports; puzzle elements in 75% of cued sleepers).
+- *Recognition inside a dream is observable.* In 2021 four labs exchanged questions and answers with lucid dreamers in REM sleep ("8 minus 6," answered with two eye movements).
+- *Dreaming of a task goes with doing it better.* Maze (4 of 50 nappers, tenfold gain), puzzles (42% vs 17%). Correlational; small samples.
+- *Why we dream is unknown.* Byproduct, threat rehearsal, memory and association, generalization against overfitting, cortical defence. Probably several at once.
+- *Theory as permission.* Adam Haar Horowitz: "Scientific theories are permission to understand the world in a particular way. And telling people that their dreams are random invites them to close off that part of themselves."
+
+**Position level.** B. Empirical and phenomenological. Supports the dream as a responsive field of practice; says nothing about the wager. Do not inflate into "science proves dreams are meaningful."
+
+**Book placement.**
+
+- Chapter 8 (Dream Coherence): incubation's lab form; the dialogue study as the moment recognition inside a dream became visible from outside.
+- Practice chapters: threshold incubation beside Goddard's state akin to sleep.
+- Phase 5 lineage and science map: the arc from Freud's meaning to Hobson's noise to Horowitz's permission.
+
+**Handling notes.** Cite the paper, never "science says." Give sample sizes when a result is used in public. The Howe sewing-needle story (via Barrett) has no known primary source and is not used. Kekulé's benzene dream is his own words but told 25 years later and contested. Horowitz's lines are quoted, not paraphrased into house voice.
+
+**Routing decision.** Rigor Map (proposals P1 to P3 on claims 5 and 8), Practice (P4), term collisions, content engine. Intake report: `operations/intake/2026-12-20-nyt-why-do-we-dream.md`.
+
+**Date entered.** 2026-12-20.
+
+---
+
 ## Discarded
 
 ### Wallace (Gomde 2014) — "great encompassment" as affirmation rhyme
