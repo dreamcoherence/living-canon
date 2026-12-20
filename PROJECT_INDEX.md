@@ -15,6 +15,7 @@
 - `strategy/FOUNDER_PRESENCE_PROTOCOL.md`
 - `strategy/CHANNEL_PLAYBOOKS.md` (per-channel playbooks and daily production system)
 - `strategy/AUDIENCE_PERSONAS.md` (three circles, five personas, channel blend; ruled 2026-12-19)
+- `strategy/GOLDEN_ARTIFACTS.md` (seeings made into sendable poems and Gold edition cards; proposed 2026-12-19). Drafts: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Renderer: `operations/automation/golden/render.py`
 - `operations/CONTENT_AUTOMATION.md` (content bank, weekly queue, daily reply sheet, X rules)
 - `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, recorded to published; bar in `operations/PUBLICATION_QC.md`)
 - `content/published/2026-11_STUDIO_RECORD.md` (November carousels, verbatim from Instagram, design patterns)
