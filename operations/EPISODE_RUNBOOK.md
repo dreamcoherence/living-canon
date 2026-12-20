@@ -64,16 +64,18 @@ Day 0 is the recording. Weekdays below are relative.
 - Placement by platform (founder, 2026-12-16):
   - YouTube Shorts and X: anything lucid and compelling, adjacent topics (AI, science) welcome when framed through lucidity.
   - Instagram: on-wedge only, curated more tightly. Episode 1 used 6 of 12.
-- Vertical edits in Riverside with Riverside captions **off**. Filler Cut pass, then hand cuts. Export at 1080×1920 without captions.
+- Vertical edits in Riverside with Riverside captions **off** and **no hook overlay**. Filler Cut pass, then hand cuts. Export at 1080×1920 without captions or hook.
+- The hook is burned locally at finishing (section 4), never placed as a Riverside overlay. Episode 1's overlays sat at y 30 to 306, above the Instagram feed crop, so viewers saw the hook only in full screen.
 
 ### 4. Finishing (scripts in `operations/automation/video/`)
 
 1. Skin: C+ on the host's face only (frequency separation, parameters in the scripts README). The guest gets a light bilateral smoothing in clips (0.6) and is left untouched in the full episode unless he asks. No new look is applied without the A/B/C comparison in the QC file.
 2. Captions: corrected SRT to ASS (`toass.py`), EB Garamond SemiBold 60, white, soft Night halo, no box, bottom line about y 1474.
-3. Encode: `fin.sh` burns captions and runs two-pass loudnorm to -14 LUFS, -1.5 dBTP, 48 kHz, x264 CRF 17. Podcast audio goes to -16 LUFS.
-4. Covers: score frames with face blendshapes (`score2.py`, `pick.py`), choose by eye from the top five (smile, relaxed brows, level eyes, square to camera), build with `cover3.py`. Never the same frame twice.
-5. Long-form thumbnail with `thumb16.py`: both faces, five words or fewer.
-6. Run all three QC passes on the rendered files. Record each pass in the episode record.
+3. Hook: `hook.py "Text" hook.png` (one line whenever it fits within 1000 px; `--two` otherwise), then `hookburn.sh` for the opening seconds at y 330 (one line) or 300 (two lines). Check every clip with `cropcheck.py`: the hook reads whole in the 4:5 and 3:4 crops and touches no face.
+4. Encode: `fin.sh` burns captions and runs two-pass loudnorm to -14 LUFS, -1.5 dBTP, 48 kHz, x264 CRF 17. Podcast audio goes to -16 LUFS.
+5. Covers: score frames with face blendshapes (`score2.py`, `pick.py`), choose by eye from the top five (smile, relaxed brows, level eyes, square to camera), build with `cover3.py`. Never the same frame twice.
+6. Long-form thumbnail with `thumb16.py`: both faces, five words or fewer.
+7. Run all three QC passes on the rendered files. Record each pass in the episode record.
 
 Machine notes, learned the hard way:
 - Processes started in the background die when a session turn ends. Run long renders as resumable chunks (`c4chunk.sh`) inside one turn, several in parallel.
@@ -119,6 +121,7 @@ Release day:
 Mechanics (Riverside MCP):
 - `social_upload_create` with `sessionId` (uploaded final) and `thumbnailMediaId` (cover) for YouTube and Instagram. X takes no thumbnail.
 - `social_update_upload` changes a scheduled post in place: `scheduledAt` to move it, `publishNow` to post it at once, `xData.text` or `instagramData.caption` to change copy. It keeps the cover. Use it rather than cancelling and re-creating.
+- It cannot swap the video of a `sessionId` post. To replace a file: upload the new final as a recording, create the post again with the same copy, time, and cover, confirm it reads SCHEDULED, then cancel the old upload.
 - `social_list_uploads` with the studio and production ids finds every post; read the `editable` and `cancellable` flags, not the status.
 - A live post cannot be edited or deleted through Riverside. The founder deletes it on the platform.
 - Riverside cannot send Instagram Collab invites. If the founder wants the guest as collaborator, he adds it in the app when the Reel posts.
@@ -141,5 +144,6 @@ Mechanics (Riverside MCP):
 | Seven minutes of dead air | Smart filler mode | Cut mode only |
 | Posts rescheduled three times | Cadence and window not yet ruled | Section 6 is now the standing cadence |
 | Wrong tags on solo clips | Guest tag applied to every clip | Tag the guest only on clips where the guest speaks |
+| Hooks cut off in the feed; seven clips re-rendered and re-scheduled | Hook overlay placed at the top of the 9:16 frame, outside the 4:5 feed crop | Hook burned at y 300 to 330, checked in the crops (section 4) |
 
 When the founder corrects anything, the correction goes into this file or `PUBLICATION_QC.md` in the same session, with the ruling in `DECISION_LOG.md`.

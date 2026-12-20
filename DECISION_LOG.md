@@ -379,3 +379,9 @@ Founder rulings of 2026-12-19 on the Claude Doc "Website v2: final changes", shi
 - **C6** · Dialogue · "45 minutes · $108" → "45 minutes · by video · $108".
 - **Also fixed**: garbled 404 heading (live 2026-12-19 to 12-20 from a Claude text replacement error); Threshold inquiry window no longer promises a "founding cohort" (superseded 2026-12-15); Foundation page signup says letters; YouTube added to both footers; The Work chapter marks match the section marks.
 - **Observation, not changed**: Night Two "The Threshold" and the course "Threshold" share a name on the Practice page.
+
+## 2026-12-20: Clip hooks inside the feed crop (founder correction)
+
+- Founder, 11:35 Guayaquil: "the titles are being cut off ... the title in the clip is only viewable when it's in full screen ... can you verify the issue and attend to it moving forward?" and "the hooks are important". Verified: episode 1 hooks were Riverside overlays at y 30 to 306 of 1920; Instagram's 4:5 feed crop starts at y 285 and the 3:4 grid at y 240.
+- Applied (decidable craft, under the founder's request): hooks now sit at y 330 (one line) or 300 (two), one line where it fits, burned at finishing rather than placed as an overlay, with a crop check in Pass 3. `PUBLICATION_QC.md`, `EPISODE_RUNBOOK.md`, and `operations/automation/video/` (hook.py, hookburn.sh, hookmove.py, cropcheck.py) updated.
+- Episode 1: the seven clips not yet posted (05, 11, 03, 04, 10, 07, 06) were re-rendered with the hook moved down and their scheduled posts replaced at the same times with the same copy and covers. Clips already live keep the old placement.
