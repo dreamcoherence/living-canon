@@ -68,7 +68,7 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 
 - **Register:** Phenomenological finding.
 - **Strongest counterargument:** The differences are decisive: waking is stable, shared, public, and corrigible; dreams are private and unstable. Shared features hold of any experience and say nothing specific.
-- **Support:** Both appear in awareness, are shaped by attention and identity, carry emotional weight, and are not recognized as constructed from within. Lucid dreaming research supports trainability of recognition.
+- **Support:** Both appear in awareness, are shaped by attention and identity, carry emotional weight, and are not recognized as constructed from within. Lucid dreaming research supports trainability of recognition. In 2021 four laboratories exchanged questions and answers in real time with lucid dreamers in verified REM sleep (Konkoly et al., Current Biology), so recognition inside a dream is now an observed event, not only a report.
 - **Where it breaks:** When the analogy is used as proof of nonduality or idealism.
 - **Confidence:** High for the listed features.
 - **Refined claim:** The dream supplies analogy and experimental field, not proof.
@@ -107,13 +107,14 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 
 - **Register:** Phenomenological finding plus lineage-supported (Corbin, Jung).
 - **Strongest counterargument:** Imagination is simulation; calling it disclosure licenses treating fantasy as revelation.
-- **Support:** Rehearsal, mental imagery, and creative research; active imagination; the imaginal as a disciplined middle position.
+- **Support:** Rehearsal, mental imagery, and creative research; active imagination; the imaginal as a disciplined middle position. Dream incubation at sleep onset steers dream content and raised next-task creativity in a controlled study (Haar Horowitz et al. 2023); people who dreamed about an unsolved puzzle solved it more often, a correlational finding (Konkoly et al. 2026).
 - **Where it breaks:** When images are treated as evidence of external beings, events, or other minds.
 - **Confidence:** Moderate.
 - **Refined claim:** Imagination is a faculty of participation. Its disclosures become trustworthy through embodiment, ethics, relationship, consequence, and time.
 - **Ethics and safety:** Moderate. Psychosis-adjacent risk with literalized imagery.
 - **Permitted public language:** "An image can be more than decoration without becoming proof."
-- **Prohibited inflation:** "Your visions are messages," "the astral shows you the truth about others."
+- **Permitted public language (dream science):** "In the lab, dreams can be steered, and people who dream about a problem tend to solve it more often. Why we dream at all is still unknown."
+- **Prohibited inflation:** "Your visions are messages," "the astral shows you the truth about others," "science proves dreams are meaningful," "your dreams will solve your problems."
 - **Route:** Canon (Ontology), Practice, Safety.
 
 ## 9. The Golden Thread is a legitimate teleological inquiry

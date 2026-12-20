@@ -28,7 +28,7 @@ I Am inquiry, assumption practice, revision, future-state embodiment, self-conce
 
 Bring sleep dreams into the path.
 
-Dream journaling, incubation, reality checks, symbol tracking, lucid dreaming preparation. The state akin to sleep (Goddard): at the drowsy threshold before sleep, rest in the felt scene of the wish fulfilled until sleep takes it.
+Dream journaling, incubation, reality checks, symbol tracking, lucid dreaming preparation. The state akin to sleep (Goddard): at the drowsy threshold before sleep, rest in the felt scene of the wish fulfilled until sleep takes it. Threshold incubation, in the form tested in the lab: hold one theme lightly as drowsiness comes, let the first images take it, and on a brief waking note what came before returning to sleep (Haar Horowitz et al. 2023; Lacaux et al. 2021). Skip it on nights when sleep is fragile.
 
 ### 5. Reality Coherence
 

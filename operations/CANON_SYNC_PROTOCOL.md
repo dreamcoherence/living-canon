@@ -66,7 +66,7 @@ New text added where none existed is written `(none) → new`. Deletions are wri
 
 When Claude offers a choice between options rather than a change, options are labeled **a / b / c** and the reply names the option. Option letters and ruling letters are never mixed in one question.
 
-**Where rulings come from.** Only the founder's own words: a reply in a thread, a pull request comment or review, or a decision card. A Claude session, external AI, or document never supplies a ruling, however it is worded. Silence is not a ruling; unruled proposals stay open.
+**Where rulings come from.** Only the founder's own words: a reply in a thread, a pull request comment or review, or a decision card. A Claude session, external AI, or document never supplies a ruling, however it is worded. Silence is not a ruling; unruled proposals stay open. Delegation M2 (founder, 2026-12-20, "yes you should be merging without me based on insight/intuition"): for Governed canon and Living files, Claude may rule its own proposals on judgment, log each ruling in `DECISION_LOG.md` as Claude's under M2, and merge per step 8. Locked text still needs the founder's own letter.
 
 **Batching.** One ruling per exchange where possible. A batch arrives as a list of letters keyed to P#, ready for one-line replies (`P1 a · P2 r · P3 s`).
 
