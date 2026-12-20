@@ -366,3 +366,16 @@ Founder rulings given in the project thread, 2026-12-19, on the Claude Doc "Webs
 
 - **Foundation mark** ruled B on a decision card: the lone bindu now rests above a single ground line (the dusk horizon that sits under Seven Nights), with a soft luminous halo. This extends MAKING_OS B7's locked set ("the lone bindu for The Foundation") by one horizon line, ruled by the founder as a new element requires. All three section marks now share one umber stroke and one gold bindu, and draw outward from the bindu on arrival, as the hero does. Site change: dreamcoherence/site pull request 2.
 - **Foundation line**: the founder asked not to repeat "found-". "The founding essay: The Nature of the World and the Work of a Life." → "Essay I: The Nature of the World and the Work of a Life." (home card, /foundation eyebrow and description). Claude's wording inside the request.
+
+## 2026-12-20: Website v2 shipped (founder rulings on the final pass)
+
+Founder rulings of 2026-12-19 on the Claude Doc "Website v2: final changes", shipped to production 2026-12-20 by founder tap ("Ship v2 now") as dreamcoherence/site pull request 2.
+
+- **C1** · The Work, closing line · "Some call this integration liberated while living." → "The sages of India called this liberation while living." Founder rejected "The old traditions call this"; no Sanskrit term added (Lineage Map: no net increase in Sanskrit terms in public prose).
+- **C2** · Zhuangzi credit · "Zhuangzi · fourth century BC" → "The butterfly dream · China, fourth century BCE" (founder: avoid repeating the name).
+- **C3** · Threshold line · "A course devoted to the path:" → "Eight passages through the path:" (the First Threshold's eight Passages; no duration stated).
+- **C4** · withdrawn after stress test: the footer signature "Recognize the dream in order to author it on purpose." is locked (BRAND_VOICE_PUBLIC_CRYSTALLIZATION_V2) and stays. Noted once: that file places the signature in social bios, which now carry "Become lucid within the dream of life."
+- **C5** · Practice button "Start tonight" → "Begin" (founder: avoid a third "night"); home button stays "Receive".
+- **C6** · Dialogue · "45 minutes · $108" → "45 minutes · by video · $108".
+- **Also fixed**: garbled 404 heading (live 2026-12-19 to 12-20 from a Claude text replacement error); Threshold inquiry window no longer promises a "founding cohort" (superseded 2026-12-15); Foundation page signup says letters; YouTube added to both footers; The Work chapter marks match the section marks.
+- **Observation, not changed**: Night Two "The Threshold" and the course "Threshold" share a name on the Practice page.
