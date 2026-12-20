@@ -1,7 +1,7 @@
 # Intake report · "Why Do We Dream?" (Susan Dominus, The New York Times, 2026-12-14)
 
 **Date:** 2026-12-20 · **Checked against:** `main` at 21042db.
-**Status:** Open. P1 to P4 await founder rulings. Living-tier changes (catalog entry, source note, term collisions, content engine row, content pack) are on the same branch and named in the pull request.
+**Status:** Living-tier changes merged in PR 46 (founder merge, 2026-12-20). P1 to P4 ruled a by Claude under delegation M2 (2026-12-20) and applied; see `DECISION_LOG.md` 2026-12-20.
 **Trigger:** External source (CANON_SYNC_PROTOCOL trigger 5). Founder request, 2026-12-20: "review everything about and within and through this article in service of dream coherence and our content creation and explorations and success."
 **Method:** `operations/RESOURCE_PROTOCOL.md`, The assimilation method (eight moves).
 
