@@ -397,3 +397,14 @@ Founder rulings of 2026-12-19 on the Claude Doc "Website v2: final changes", shi
 - Founder, 11:35 Guayaquil: "the titles are being cut off ... the title in the clip is only viewable when it's in full screen ... can you verify the issue and attend to it moving forward?" and "the hooks are important". Verified: episode 1 hooks were Riverside overlays at y 30 to 306 of 1920; Instagram's 4:5 feed crop starts at y 285 and the 3:4 grid at y 240.
 - Applied (decidable craft, under the founder's request): hooks now sit at y 330 (one line) or 300 (two), one line where it fits, burned at finishing rather than placed as an overlay, with a crop check in Pass 3. `PUBLICATION_QC.md`, `EPISODE_RUNBOOK.md`, and `operations/automation/video/` (hook.py, hookburn.sh, hookmove.py, cropcheck.py) updated.
 - Episode 1: the seven clips not yet posted (05, 11, 03, 04, 10, 07, 06) were re-rendered with the hook moved down and their scheduled posts replaced at the same times with the same copy and covers. Clips already live keep the old placement.
+
+## 2026-12-20: Golden artifacts ruled; Dreamt adopted
+
+- **Authority.** Founder, 2026-12-20 18:50 UTC: "yes you should be merging without me based on insight/intuition". Claude rules on judgment; Locked text still needs the founder's letter. Nothing Locked changes here.
+- **Evidence.** The founder rejected golden artifacts set 01 ("feel like ai slop ... the colors are off ... the profundity and insight and sagacity is not at the level we want") and set 02 ("that's all crap"), then approved the found-artifact approach ("that's the quality i'm talking about something universally resonant, timeless, elegant, distinguished") and asked to "make it great. execute" on the Dreamt anthology (2026-12-20).
+- **GA1 r** · Shaped poems from seeds are not adopted. Composed aphorisms on cards read as instapoetry and failed the founder's bar twice.
+- **GA2 r** · The nine-drafted, three-kept weekly poem cadence falls with GA1. Dreamt cadence is in the publishing kit instead.
+- **GA3 r** · Flat Gold edition cards rejected ("colors are off"). Dreamt uses parchment pages with real historical images.
+- **GA4 r** · No spoken poem slot. The founder's voice goes to the Dreamt voiceover (`DREAMT_PUBLISHING_KIT.md`), a recorded read of the record, labelled as Claude's narration.
+- **GA5 r** · GA-01 to GA-12 and set 02 cut. Files stay as a record of what failed.
+- **DR1 a** · Adopt the Dreamt series as the golden-artifact format: one famous creation per entry, the maker's own words, the real artifact as the image, sources in the caption, uncertain stories marked as such. Launch anthology v9 (15 stories, 20 slides) Tue 29 Dec 2026 per `content/drafts/DREAMT_PUBLISHING_KIT.md`; Nicklaus stays only if the June 1964 article is located by 28 Dec, else Brontë returns (founder's card choice, 2026-12-20).

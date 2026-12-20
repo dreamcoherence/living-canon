@@ -1,6 +1,6 @@
 # Golden Artifacts
 
-**Version 0.1, 2026-12-19. Living tier. Proposal, not yet ruled (GA1 to GA5, section 11). Working register.** Founder request (2026-12-19): "expand on the content engine... i want to see deep insightful ideas put into poetry/golden artifacts for virality." This file extends `strategy/CONTENT_ENGINE.md` (section 11 points here). First set of drafts: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Card renderer: `operations/automation/golden/render.py`. Confidence tags: high, moderate, low.
+**Version 0.2, 2026-12-20. Living tier. Ruled 2026-12-20: GA1 to GA5 r; DR1 a (see DECISION_LOG). The shaped-poem format below is retired and kept as a record of what failed; the golden-artifact slot is now the Dreamt series (found, not made): `content/drafts/DREAMT_SERIES_01.md`, published per `content/drafts/DREAMT_PUBLISHING_KIT.md`. Working register.** Founder request (2026-12-19): "expand on the content engine... i want to see deep insightful ideas put into poetry/golden artifacts for virality." This file extends `strategy/CONTENT_ENGINE.md` (section 11 points here). First set of drafts: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Card renderer: `operations/automation/golden/render.py`. Confidence tags: high, moderate, low.
 
 ---
 
