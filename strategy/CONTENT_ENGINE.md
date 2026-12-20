@@ -110,6 +110,7 @@ The founder asked for a library that is congruent over time and distinct piece b
 | **Night Notes** | One small practice for sleep and dreams | Practice canon | Instagram carousel, Stories, X | 1 a week |
 | **The daily insight** | Under 5 sentences on one subject | Seed walk | X, Threads | Daily |
 | **The Sunday letter** | The week's best seeing, with the episode | All of the above | Email | Weekly |
+| **Golden artifacts** (proposed 2026-12-19) | A founder seeing shaped into a short poem; Gold edition card, then spoken by the founder | Founder lines and Locked canon | Instagram, X, TikTok, Shorts | 3 kept a week, each as card and spoken |
 
 Numbering makes the library legible over years: "Conversations 01", "One Question 01", "Field Notes 01", "Foundation 1 of 24", "Night Notes 01".
 
@@ -145,9 +146,14 @@ The Thursday run in `operations/CONTENT_AUTOMATION.md` part 2 gains three steps:
 - **E1 · Territories.** The seven territories and their shares (section 3). Rec a, moderate.
 - **E2 · One Question.** Three founder answers a week to deck questions, recorded in one sitting (section 6). Rec a, moderate.
 - **E3 · Foundation series.** The locked essay published in about 24 numbered carousels, verbatim, one a week. Rec a, high on voice fit, moderate on reach.
+- **E4 · Golden artifacts.** Seeings from the founder and Locked canon shaped into short poems and finished cards built to be sent, drafted nine a week, three kept. Spec and proposals GA1 to GA5: `strategy/GOLDEN_ARTIFACTS.md`; first set: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Rec a, moderate.
 - **Dark-room retreat, 20 to 27 December 2026** (founder calendar). Nothing can be approved or posted by hand that week. Anything for those days is approved by 19 December and pre-scheduled. One transmission before going in and one on coming out are the strongest pieces of the season (moderate), recorded only if he wants.
 
 ---
+
+## 11. Golden artifacts (added 2026-12-19, proposed)
+
+Founder request (2026-12-19): "expand on the content engine... i want to see deep insightful ideas put into poetry/golden artifacts for virality." The engine above finds the founder's seeings; golden artifacts give the best of them a finished, sendable form: a short poem on a Gold edition card, then spoken by the founder. The law in section 1 holds: every seed is his or Locked canon, the shaping is labelled as Claude's, and nothing posts until he keeps it, as with the episode 1 captions. Full method, forms, gates, look, weekly loop and measurement: `strategy/GOLDEN_ARTIFACTS.md`.
 
 ## Sources (accessed 2026-12-17)
 
