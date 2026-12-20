@@ -314,3 +314,10 @@ The founder: "i think there's more examples virgil abloh / and then in science w
 - Order: By chance (Google, Frankenstein, Satisfaction, Loewi, Dürer, Babbage, Kekulé, Stele), On purpose (Brontë, Stevenson, Gandhi, Lacaux), Awake (van Eeden, Hearne), Eyes open (Abloh). Cover now "Fifteen true stories"; context slide "from ancient Egypt to a Paris runway ... four kinds".
 - 20 slides, Instagram's maximum. Reel v7 2 min 58 s (image 3 s, story 7.4 s per beat), still under the 3 minute cap.
 - Images: Dale and Loewi (Wellcome Collection, CC BY 4.0); Kekulé's own 1872 drawing of the ring (public domain); Abloh portrait (Myles Kalus Anak Jihem, CC BY-SA 4.0, toned to match).
+
+## v8: built for reach (2026-12-20, `studio/dreamt-01/v8/`)
+
+The founder asked how it will be shared and what else virality needs, then: "update accordingly and give me the perfect publication for virality to attain our aims."
+- Cover hook names the surprise ("Google, Frankenstein and “Satisfaction” all began as dreams.") over those three images; the founder's seed line becomes the label.
+- Slide 2 carries a five-image strip so the first swipe pays off.
+- Full plan, per-platform copy (Instagram caption, a 17-post X thread under 280 characters each, TikTok, Short) and a voiceover script for the founder: `content/drafts/DREAMT_PUBLISHING_KIT.md`. Launch Tue 29 Dec 11:30; Reel and Short Sat 2 Jan; deep entries from Mon 4 Jan.

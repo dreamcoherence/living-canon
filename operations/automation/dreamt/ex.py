@@ -74,7 +74,7 @@ def entry_v(out,part,head,body,quote,who,img,imh):
     w=d.textlength(who,font=fn); d.text((W/2-w/2,y),who,font=fn,fill=MUTED)
     print(base,'B end',y+fn.size)
     im.save(O+base+'b.jpg',quality=93)
-def centered(out,lines,label=None,sig=True,img=None):
+def centered(out,lines,label=None,sig=True,img=None,stripn=None):
     im=paper(); d=ImageDraw.Draw(im)
     blocks=[]
     tot=0
@@ -83,8 +83,11 @@ def centered(out,lines,label=None,sig=True,img=None):
         blocks.append((ls,f,fill,gap)); tot+=len(ls)*int(f.size*1.35)+gap
     a=None
     if img: a=load(S+img,W-(100 if VERT else 200),int(400*K)); tot+=a.size[1]+60
+    sti=None
+    if stripn: sti=strip(stripn,int(200*K),int(12*K),W-int(120*K)); tot+=max(i.size[1] for i in sti)+int(80*K)
     y=(H-tot)//2-(40 if not VERT else 80)
     if a: put(im,a,(W-a.size[0])//2,y,False); y+=a.size[1]+60
+    if sti: y=paste_strip(im,sti,y,int(12*K))+int(80*K)
     for ls,f,fill,gap in blocks:
         y=text_block(d,y,ls,f,fill,int(f.size*1.35))+gap
     if label: tc(d,label,y+10,ImageFont.truetype(INTER,int(19*K)),MUTED,5)
@@ -92,23 +95,34 @@ def centered(out,lines,label=None,sig=True,img=None):
     im.save(O+out,quality=93)
 
 # 1 cover
+def strip(names,h,gap,maxw):
+    ims=[load(S+n,4000,h) for n in names]
+    tw=sum(i.size[0] for i in ims)+gap*(len(ims)-1)
+    if tw>maxw:
+        sc=maxw/tw; ims=[i.resize((int(i.size[0]*sc),int(i.size[1]*sc)),Image.LANCZOS) for i in ims]
+    return ims
+def paste_strip(im,ims,y,gap):
+    tw=sum(i.size[0] for i in ims)+gap*(len(ims)-1); x=(W-tw)//2
+    for i in ims: im.paste(i,(x,y+(max(j.size[1] for j in ims)-i.size[1])//2)); x+=i.size[0]+gap
+    return y+max(i.size[1] for i in ims)
 im=paper(); d=ImageDraw.Draw(im)
-a=load(S+'durer_top.jpg',W-(100 if VERT else 160),2000)
-tot=int(110*K)+60+a.size[1]+70+int(56*K)*2
-y=(H-tot)//2-(30 if not VERT else 120)
-tc(d,'DREAMT',y,gar(int(110*K),False,430),INK,int(24*K)); y+=int(110*K)+80
-put(im,a,(W-a.size[0])//2,y,False); y+=a.size[1]+70
-f=gar(int(54*K),True)
-for l in ['How dreams shape the world']:
-    w=d.textlength(l,font=f); d.text((W/2-w/2,y),l,font=f,fill=INK); y+=int(f.size*1.4)
-tc(d,'FIFTEEN TRUE STORIES',y+20,ImageFont.truetype(INTER,int(20*K)),MUTED,6)
+st=strip(['google_crop.jpg','frontis.jpg','richards.jpg'],int(330*K),int(18*K),W-int(120*K))
+fh=gar(int(60*K),True); hook=['Google, Frankenstein','and \u201cSatisfaction\u201d','all began as dreams.'] if VERT else ['Google, Frankenstein and \u201cSatisfaction\u201d','all began as dreams.']
+sh=max(i.size[1] for i in st)
+tot=int(110*K)+int(70*K)+sh+int(64*K)+len(hook)*int(fh.size*1.32)+int(40*K)+int(20*K)
+y=(H-tot)//2-(30 if not VERT else 40)
+tc(d,'DREAMT',y,gar(int(110*K),False,430),INK,int(24*K)); y+=int(110*K)+int(70*K)
+y=paste_strip(im,st,y,int(18*K))+int(64*K)
+for l in hook:
+    w=d.textlength(l,font=fh); d.text((W/2-w/2,y),l,font=fh,fill=INK); y+=int(fh.size*1.32)
+tc(d,'FIFTEEN TRUE STORIES OF HOW DREAMS SHAPE THE WORLD',y+int(40*K),ImageFont.truetype(INTER,int(17*K)),MUTED,4)
 tc(d,'DREAM COHERENCE',H-(150 if not VERT else 360),LAB,MUTED,5)
 im.save(O+'D01.jpg',quality=93)
 
 # 2 intro
 centered('D02.jpg',[
  ("Every night the mind builds a whole world out of nothing.",gar(int(50*K),False,460),INK,44),
- ("Now and then, something from that world comes back with the dreamer: a story, a song, a machine, a movement, a kingdom.",gar(int(42*K)),INK,0)])
+ ("Now and then, something from that world comes back with the dreamer: a story, a song, a machine, a movement, a kingdom.",gar(int(42*K)),INK,0)],stripn=['sphinx_sand.jpg','durer.jpg','loewi_crop.jpg','gandhi.jpg','abloh_crop.jpg'])
 
 def context(out):
     im=paper(); d=ImageDraw.Draw(im); mw=W-2*120
