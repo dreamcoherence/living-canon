@@ -106,8 +106,8 @@ def paste_strip(im,ims,y,gap):
     for i in ims: im.paste(i,(x,y+(max(j.size[1] for j in ims)-i.size[1])//2)); x+=i.size[0]+gap
     return y+max(i.size[1] for i in ims)
 im=paper(); d=ImageDraw.Draw(im)
-st=strip(['google_crop.jpg','frontis.jpg','richards.jpg'],int(330*K),int(18*K),W-int(120*K))
-fh=gar(int(60*K),True); hook=['Google, Frankenstein','and \u201cSatisfaction\u201d','all began as dreams.'] if VERT else ['Google, Frankenstein and \u201cSatisfaction\u201d','all began as dreams.']
+st=strip(['google_crop.jpg','frontis.jpg','mccartney.jpg'],int(330*K),int(18*K),W-int(120*K))
+fh=gar(int(60*K),True); hook=['Google, Frankenstein','and \u201cYesterday\u201d','all began as dreams.'] if VERT else ['Google, Frankenstein and \u201cYesterday\u201d','all began as dreams.']
 sh=max(i.size[1] for i in st)
 tot=int(110*K)+int(70*K)+sh+int(64*K)+len(hook)*int(fh.size*1.32)+int(40*K)+int(20*K)
 y=(H-tot)//2-(30 if not VERT else 40)
@@ -145,30 +145,30 @@ E=[
 ('BY CHANCE','Google began as a dream.',
  "Stanford, 1996. Larry Page, a 23-year-old graduate student, woke in the night from a vivid dream with an idea: download the entire web and keep only the links between pages. He grabbed a pen and scribbled out the details through the night. Ranking pages by their links became the heart of Google. Its first machine sat in a case built from Lego.",
  "\u201cWhen a really great dream shows up, grab it!\u201d",'Larry Page','google_crop.jpg',330),
+('BY CHANCE','\u201cYesterday\u201d began as a dream.',
+ "London, around 1964. Paul McCartney was living in an attic room with a piano beside his bed. One morning he woke with a whole melody in his head. Sure he must have heard it somewhere, he played it to friends for weeks, asking if anyone knew it. No one did. He called it \u201cScrambled Eggs\u201d until the words came. It became one of the most recorded songs ever written.",
+ "\u201cI couldn\u2019t have written it because I dreamt it.\u201d",'Paul McCartney','mccartney.jpg',330),
 ('BY CHANCE','Frankenstein began as a waking dream.',
  "Lake Geneva, June 1816. Incessant rain kept Lord Byron\u2019s guests indoors, and he dared each of them to write a ghost story. For days Mary Shelley, eighteen, had nothing. Then one night, after a long talk about galvanism and the spark of life, she lay awake and saw it with her eyes shut. She began writing the next morning.",
  "\u201cI saw the pale student of unhallowed arts kneeling beside the thing he had put together.\u201d",'Mary Shelley','frontis.jpg',340),
-('BY CHANCE','\u201cSatisfaction\u201d began as a dream.',
- "Clearwater, Florida, May 1965. The Rolling Stones were on their American tour, and Keith Richards kept a cassette recorder by his bed. He woke in the night, played a riff and a line into it, and fell back asleep. In the morning the tape held the opening of \u201cSatisfaction,\u201d then forty minutes of snoring. By July it was number one in America.",
- "\u201cI actually dreamt the damned thing.\u201d",'Keith Richards','richards.jpg',340),
 ('BY CHANCE','A Nobel Prize began with a dream.',
  "Graz, Austria, Easter 1921. For years Otto Loewi had suspected that nerves speak to the heart with chemicals, but no one could prove it. The night before Easter Sunday he woke with an experiment in mind, scribbled it down and fell back asleep. By morning he could not read his own notes. The next night the idea returned, and he went straight to his laboratory. Fifteen years later it won the Nobel Prize.",
  "\u201cThe next night, at three o\u2019clock, the idea returned.\u201d",'Otto Loewi','loewi_crop.jpg',330),
+('BY CHANCE','\u201cSatisfaction\u201d began as a dream.',
+ "Clearwater, Florida, May 1965. The Rolling Stones were on their American tour, and Keith Richards kept a cassette recorder by his bed. He woke in the night, played a riff and a line into it, and fell back asleep. In the morning the tape held the opening of \u201cSatisfaction,\u201d then forty minutes of snoring. By July it was number one in America.",
+ "\u201cI actually dreamt the damned thing.\u201d",'Keith Richards','richards.jpg',340),
+('BY CHANCE','A golf champion found his swing in a dream.',
+ "June 1964. Jack Nicklaus, 24, already a Masters and U.S. Open champion, had lost his form; by his own account a 76 felt like a good round. Then one night he dreamt he was swinging beautifully, and noticed he was holding the club differently. The next morning he tried the grip from the dream. He shot 68, then 65. He went on to win 18 major championships, more than anyone in history.",
+ "\u201cAll at once I realized I wasn\u2019t holding the club the way I\u2019ve actually been holding it lately.\u201d",'Jack Nicklaus, to a reporter, 1964','nicklaus_cover.jpg',340),
 ('BY CHANCE','A painting began as a nightmare.',
  "Nuremberg, 1525. Albrecht D\u00fcrer, the most celebrated artist in Germany, dreamt that vast columns of water fell from the sky, the first striking the earth miles away with a terrible roar. He woke shaking. That morning he painted what he had seen and wrote the dream beneath it in his own hand. It may be the oldest surviving painting of a dream by the dreamer.",
  "\u201cI was so frightened when I awoke that my whole body trembled.\u201d",'Albrecht D\u00fcrer','durer.jpg',330),
-('BY CHANCE','A calculating machine began half asleep.',
- "Cambridge, around 1812. Navigators, bankers and engineers all relied on printed tables of logarithms, and the tables were full of human errors. A friend found Charles Babbage dozing over one and asked what he was dreaming about. His answer: these could be calculated by machinery. He spent the rest of his life designing the engines now seen as ancestors of the computer.",
- "\u201cI am thinking that all these Tables \u2026 might be calculated by machinery.\u201d",'Charles Babbage','babfront.jpg',330),
 ('BY CHANCE','A chemist saw a snake seize its own tail.',
  "Ghent, Belgium, 1860s. Chemists knew benzene held six carbon atoms, but no one could see how they fit together. As August Kekul\u00e9 told it, he dozed by the fire and watched atoms dance in long rows, twisting like snakes, until one seized its own tail. He woke and worked out the ring. He told the story 25 years later, and some historians doubt it. The ring is now in every chemistry textbook.",
  "\u201cLet us learn to dream, gentlemen, then perhaps we shall find the truth.\u201d",'August Kekul\u00e9','kekule_ring.png',290),
 ('BY CHANCE','A pharaoh\u2019s reign began with a dream.',
  "Giza, around 1401 BC. The Great Sphinx lay buried to its neck in drifting sand. A young prince, out hunting, rested in its shadow at midday and fell asleep. In his dream the Sphinx spoke as a god: clear away the sand, and the throne is yours. He became Thutmose IV, and had the dream carved on a granite slab between its paws, where it still stands.",
  "\u201cLook upon me, contemplate me, O my son.\u201d",'The Sphinx, on the Dream Stele','sphinx_sand.jpg',320),
-('ON PURPOSE','A novelist learned to sleep on her scenes.',
- "Haworth, Yorkshire, 1853. Elizabeth Gaskell asked Charlotte Bront\u00eb how she had described opium so exactly in her new novel, Villette, without ever taking it. Bront\u00eb explained her method. When a scene lay beyond her experience, she held it in mind night after night as she fell asleep, until one morning she woke with it all clear.",
- "\u201cAs if she had in reality gone through the experience.\u201d",'Elizabeth Gaskell, on Charlotte Bront\u00eb','sisters.jpg',340),
 ('ON PURPOSE','Jekyll and Hyde came from a dream he went looking for.',
  "Bournemouth, 1885. Robert Louis Stevenson was ill, short of money and in need of a story. For years he had wanted to write about the double nature in every person. For two days he searched for a plot. On the second night he dreamt the key scenes. The book appeared in January 1886 and was a sensation, soon on stage on both sides of the Atlantic.",
  "\u201cHyde, pursued for some crime, took the powder and underwent the change in the presence of his pursuers.\u201d",'Robert Louis Stevenson','mansfield_crop.jpg',320),

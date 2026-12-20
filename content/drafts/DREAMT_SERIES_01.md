@@ -321,3 +321,11 @@ The founder asked how it will be shared and what else virality needs, then: "upd
 - Cover hook names the surprise ("Google, Frankenstein and “Satisfaction” all began as dreams.") over those three images; the founder's seed line becomes the label.
 - Slide 2 carries a five-image strip so the first swipe pays off.
 - Full plan, per-platform copy (Instagram caption, a 17-post X thread under 280 characters each, TikTok, Short) and a voiceover script for the founder: `content/drafts/DREAMT_PUBLISHING_KIT.md`. Launch Tue 29 Dec 11:30; Reel and Short Sat 2 Jan; deep entries from Mon 4 Jan.
+
+## v9: landmark lineup (2026-12-20, `studio/dreamt-01/v9/`)
+
+The founder: "are there any other amazing case studies you can pull, maybe an athlete, maybe others? this will be a historic post... make it landmark."
+- Instagram caps a carousel at 20 slides, so additions are swaps, not extra slides. In: Paul McCartney, "Yesterday" (his own words in The Beatles Anthology: "I couldn't have written it because I dreamt it"); Jack Nicklaus, the dream grip of June 1964 (his words to a reporter; 76 felt like a good round, then 68 and 65; 18 majors). Out to the deep-entry bench: Babbage, Brontë.
+- Cover hook now "Google, Frankenstein and “Yesterday” all began as dreams.", with McCartney in 1964 (UPI, public domain). Nicklaus is pictured on Golf Magazine's January 1964 cover (Ozzie Sweet, public domain), the year of the dream.
+- Considered and benched: Madam C.J. Walker (her own account of a dream giving her the formula, but its origin is disputed by historians), James Cameron, Stephen King, Stephenie Meyer, Coleridge.
+- Kit, X thread (all posts under 280 characters), caption sources and credits, and voiceover updated in `content/drafts/DREAMT_PUBLISHING_KIT.md`.
