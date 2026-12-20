@@ -55,13 +55,13 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 
 - **Register:** Phenomenological finding (participation in lived experience) plus metaphysical wager (participation all the way down).
 - **Strongest counterargument:** Participatory language either reduces to the trivial (actions have effects, perception is interpretive) or inflates to magical thinking. There is no stable middle.
-- **Support:** Enactivism (Thompson, Varela); predictive processing; lived evidence that interpretation shapes action and relationship; Foundation's own guard ("no private conjuring").
+- **Support:** Enactivism (Thompson, Varela); predictive processing; lived evidence that interpretation shapes action and relationship; Foundation's own guard ("no private conjuring"). The squeeze: participation is the only position consistent with both edges of what can be checked. The view that perception is a passive window denies that attention and imprint shape what is lived; the view that one alone creates reality denies that the world resists, is shared, and corrects (`research/CONCEPT_NOTES/AXIOMATIC_BUILD.md`, T3).
 - **Where it breaks:** When attention or identity is treated as sole cause of events.
 - **Confidence:** High for the phenomenological layer. Wager for the metaphysical layer.
 - **Refined claim:** Participation is agency in relation, not control. Shared reality exceeds every single standpoint.
 - **Ethics and safety:** High. Without the excess clause it becomes victim-blaming.
 - **Permitted public language:** "Participates in," "helps give form."
-- **Prohibited inflation:** "Creates your reality," "the universe answers your thoughts," "the universe has no choice but to mirror you," "choose your timeline and collapse it."
+- **Prohibited inflation:** "You alone create your reality," "the universe answers your thoughts," "the universe has no choice but to mirror you," "choose your timeline and collapse it."
 - **Route:** Canon (Ontology, Living Pattern). Seven Axioms II amended 2026-10-23 to "the world as it is lived" (D3s); Seven Axioms VII amended to "can become" (D4s).
 
 ## 5. Waking and dreaming share structural features
@@ -94,7 +94,7 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 
 - **Register:** Practice-testable.
 - **Strongest counterargument:** "Coherence" is unmeasured; any improvement can be credited to it and any failure blamed on its lack, making the claim unfalsifiable.
-- **Support:** Practitioner reports; regulation and executive-function research where analogous; founder case study.
+- **Support:** Practitioner reports; regulation and executive-function research where analogous; founder case study. Four mechanisms by which coherence may raise the odds without guaranteeing outcomes: less internal conflict, so effort is not split; clearer perception, as recognized imprint distorts less; faster correction, as resistance is read as information; better discernment between conditioned and fresh desire. Analogous research, cited as analogy not proof: self-concordant goals (Sheldon and Elliot, 1999, *Journal of Personality and Social Psychology*) and conflict among personal strivings (Emmons and King, 1988, *Journal of Personality and Social Psychology* 54, 1040 to 1048). TO VERIFY: the findings as summarized, before public use.
 - **Where it breaks:** When lack of outcome is read as lack of coherence.
 - **Confidence:** Moderate, pending operational markers.
 - **Refined claim:** Greater coherence may increase freedom of response, sensitivity to consequence, and capacity to receive correction. It does not guarantee outcomes.
@@ -154,6 +154,19 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Permitted public language:** "Slow breathing can steady the body." "Coherence, as this work uses the word."
 - **Prohibited inflation:** "Coherence is a measurable brain state." "Quantum coherence shows your mind shapes reality." "Heart coherence proves ..."
 - **Route:** Canon (Rigor Map, Lexicon cross-reference). Practice (breath as preparation). Added 2026-12-18 from intake `operations/intake/2026-12-18-quantum-coherence-transcript.md` (P2).
+
+## 12. Imagination creates reality (Neville Goddard)
+
+- **Register:** Lineage-supported metaphysical wager (elevated New Thought), sibling to entry 1. Practice layer: practice-testable.
+- **Strongest counterargument:** Imagining an outcome does not, on any evidence gathered so far, change events outside the body. Mental contrasting research suggests that dwelling on a fulfilled wish without facing obstacles can lower effort. Held literally, the claim makes every misfortune the sufferer's own assumption.
+- **Support:** Goddard's explicit metaphysics ("Consciousness is the one and only reality, not figuratively but actually," *Feeling Is the Secret*, 1944); the work's own locked recognition, "What is made of awareness answers to awareness, so to know the dream is to begin dreaming it"; imagery and rehearsal research for the practice layer; the hypnagogic threshold as a state where imagery is vivid and the will is quiet.
+- **Where it breaks:** When it is sold as a guaranteed technique, used to read another person's suffering as their assumption, or dressed in physics.
+- **Confidence:** High that the practices change state, perception, and action. Wager for the metaphysics, held with the same seriousness as entry 1, neither proved nor refuted.
+- **Refined claim:** Imagination is a creative power. Within the wager, what is assumed with feeling takes part in what a life becomes. The world it acts within is shared and also answers to others.
+- **Ethics and safety:** Moderate. Guarded by the suffering boundary (Ontology) and the counterfeit list (Golden Thread).
+- **Permitted public language:** Goddard quoted and named as Goddard. "Imagination is creative." "Assume the feeling of the wish fulfilled," as a practice instruction. "Live from the end."
+- **Prohibited inflation:** "Guaranteed." "If it has not come, you did not believe enough." Physics as proof.
+- **Route:** Canon (Lineage Map, Ontology, Lexicon), Practice (Practice OS stages 3 and 4), source note `research/SOURCE_NOTES/NEVILLE_GODDARD.md`. Added 2026-12-19 on founder direction.
 
 ---
 

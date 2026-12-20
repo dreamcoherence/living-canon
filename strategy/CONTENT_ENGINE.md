@@ -19,6 +19,7 @@
 3. **Shaped lines are approved weekly.** A line that compresses or rephrases the founder's words is a draft until he keeps it. Only verbatim founder lines and verbatim Locked canon may auto-post once approved (unchanged from CHANNEL_PLAYBOOKS section 6).
 4. **Every piece passes the voice gates.** `canon/voice/VOICE_AXIOMS_LOCKED.md`, the lexicon decision (lucid, not "waking up", in public copy), `tools/dc_lint.py`, and the wedge test: it holds the dream, the authorship, or both, and sounds like neither the nondual pole nor the self-help pole alone.
 5. **Every video passes the triple check** in `operations/PUBLICATION_QC.md` before it posts.
+6. **The manifestation lineage is honored, not avoided** (NG1 to NG7, founder ruling 2026-12-19). "Manifest" may appear in public copy in its full sense (`canon/LEXICON.md`, Manifestation). Goddard's language may be used when it is quoted and credited to Goddard, within `canon/RIGOR_MAP.md` entry 12: "Imagination is creative," "Assume the feeling of the wish fulfilled" as a practice, and "Live from the end." Never in copy: a guarantee, any reading of someone's suffering as their own assumption, physics offered as proof, or "you alone create your reality." "Abundance," "attract" and "vibration" remain lint violations; "quantum" and "frequency" stay out (section 2). The wedge test above still applies: a manifestation piece holds the dream as well as the authorship.
 
 ---
 
@@ -35,6 +36,7 @@ Read from late-2026 trend work (Matt Klein's META Trends 2026, Redscout's 2026 s
 | **Anti-lonely**: isolation answered by fandoms and AI companions | Who am I dreaming with? | "What happens when we're dreaming together?" Conversations as the format itself: two people being lucid together, on camera. |
 | **Re-skill or die**: pressure to find a human edge | What is my life for? | The golden thread: how does reality wish to become itself through this life, the one it will never live twice. |
 | **Quantum manifestation**: a high-reach genre selling coherence, frequency, and timeline-collapse as a way to get what you want | Why doesn't it work, and is anything in it true? | Coherence as this work means it: lucidity raised into a life, which widens what you are free to do and does not command what returns. The disillusioned seeker already felt the shallowness; the answer keeps the reach for a made life and drops the mechanics. Routes to T6 (Inside out) and T5 (The golden thread); never uses "quantum," "frequency," or outcome promises. (Added 2026-12-18, intake P5.) |
+| **Why do we dream?**: The New York Times made it a mainstream question (Unknowns series, 2026-12-14); dream engineering, sleep tech and "AI explains dreams" theories are the new frame | Are my dreams random, or do they mean something? Can I shape them? | Night practice (T3): the dream as a responsive field one can take part in, shown by the lab itself (incubation; real-time dialogue with lucid dreamers, 2021), never offered as proof. Sources and guards: `research/SOURCE_NOTES/DREAM_SCIENCE_FUNCTION_AND_ENGINEERING.md`; pack: `content/drafts/DREAM_SCIENCE_PACK_01.md`. |
 | **Goosebumps and the return of craft**: imperfect, embodied, handmade work valued against slop | Who made this, and did they mean it? | The founder's face and voice, in real places, with real light. Proof of a human is the format, not a claim. |
 
 ---
@@ -50,7 +52,7 @@ Every piece lives in one territory. Territories are not series; they are the map
 | T3 | **Night practice** | Sleep, dreams, rest, the dark | DREAM_YOGA_PROTOCOL; DAILY_PRACTICE evening; the dark-room retreat | 15% |
 | T4 | **Two intelligences** | AI anxiety | ep01 S-curve, symbiosis, machine intelligence; guest clips | 10% |
 | T5 | **The golden thread** | What is my life for? | Foundation calling passages; GOLDEN_THREAD; ep01 "greatest offering to life" | 15% |
-| T6 | **Inside out** | Coping collapse, trust | ep01 inside-out theory of change, trust in life, next best step | 15% |
+| T6 | **Inside out** | Coping collapse, trust, manifestation | ep01 inside-out theory of change, trust in life, next best step; Goddard, credited (RIGOR_MAP 12, PRACTICE_OS stages 3 and 4) | 15% |
 | T7 | **Dreaming together** | Loneliness | ep01 dreammates and co-dreaming; every conversation | 10% |
 
 T4 is capped at 10% across channels and stays off Instagram unless the clip holds the wedge (founder ruling, 2026-12-16).
