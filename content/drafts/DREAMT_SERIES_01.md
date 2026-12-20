@@ -305,3 +305,12 @@ The founder: use a different image for Waking Life; review every image so each i
 - Carousel images enlarged; text sized for phones.
 - Reel v6, 2 min 54 s (Instagram allows 3 min): each story gets two beats, the image (3.5 s) then the story and quote on a clean page (9 s), all inside the safe area.
 - Recommendation: the carousel is the main post (reading and saving piece); the Reel follows 3 to 5 days later for reach.
+
+## v7: Abloh, Loewi, Kekulé; a fourth kind (2026-12-20, `studio/dreamt-01/v7/`)
+
+The founder: "i think there's more examples virgil abloh / and then in science wasn't there a few things more noteworthy that were also found in discovered via dreams?"
+- Science, checked against sources. Otto Loewi is the strongest: his own account ("An Autobiographic Sketch", 1960) of waking twice with the frog-heart experiment, the second time "at three o'clock"; it proved chemical nerve transmission and won the 1936 Nobel Prize (he dated it 1920; historians date it Easter 1921). Kekulé's benzene ring is famous and in his own words (Berlin, 1890), but he told it 25 years after the 1865 paper and some historians doubt it, so the slide says so. Not used: Mendeleev's periodic table dream (secondhand, not his own account), Elias Howe's needle and Niels Bohr's planetary atom (no primary source; treated as myths). Possible later: Ramanujan, Descartes' 1619 dreams.
+- Abloh's quote is from British Vogue, "Naomi Campbell Meets Virgil Abloh": asked how he got the job, "I dreamt about it ... willed it into fruition". His dream was a waking one, so it gets its own kind rather than being forced into By chance: EYES OPEN, "A dream held by day until the world caught up." It closes the stories and hands over to the founder's closing questions about bringing the dream's power into waking life. Facts: Louis Vuitton menswear artistic director, March 2018, first Black American in the role; Fendi intern in Rome in 2009 at $500 a month; trained as an architect.
+- Order: By chance (Google, Frankenstein, Satisfaction, Loewi, Dürer, Babbage, Kekulé, Stele), On purpose (Brontë, Stevenson, Gandhi, Lacaux), Awake (van Eeden, Hearne), Eyes open (Abloh). Cover now "Fifteen true stories"; context slide "from ancient Egypt to a Paris runway ... four kinds".
+- 20 slides, Instagram's maximum. Reel v7 2 min 58 s (image 3 s, story 7.4 s per beat), still under the 3 minute cap.
+- Images: Dale and Loewi (Wellcome Collection, CC BY 4.0); Kekulé's own 1872 drawing of the ring (public domain); Abloh portrait (Myles Kalus Anak Jihem, CC BY-SA 4.0, toned to match).

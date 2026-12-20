@@ -15,7 +15,7 @@ def nowidow(d,t,f,mw):
     m=mw; ls=wrap(d,t,f,m)
     while len(ls)>1 and len(ls[-1].split())<2 and m>mw*0.7: m-=20; ls=wrap(d,t,f,m)
     return ls
-DUO=['richards.jpg','gandhi','edison','vaneeden']
+DUO=['richards.jpg','gandhi','edison','vaneeden','abloh']
 def load(img,mw,mh):
     a=Image.open(img).convert('RGB')
     if any(k in img for k in DUO):
@@ -33,7 +33,7 @@ def entry(out,part,head,body,quote,who,img,imh):
     im=paper(); d=ImageDraw.Draw(im); mw=W-2*int(80)
     fh=gar(int(50*K),False,520); fb=gar(int(33*K)); fq=gar(int(32*K),True); fn=gar(int(26*K))
     hl=nowidow(d,head,fh,mw); bl=nowidow(d,body,fb,mw); ql=nowidow(d,quote,fq,mw-60)
-    a=load(S+img,W-140,int(imh*(1.75 if VERT else 1.7)*K)); mult=('rem_crop' in img) or ('babfront' in img)
+    a=load(S+img,W-140,int(imh*(1.75 if VERT else 1.7)*K)); mult=('rem_crop' in img) or ('babfront' in img) or ('kekule' in img)
     hlh=int(fh.size*1.22); blh=int(fb.size*1.45); qlh=int(fq.size*1.4)
     tot=len(hl)*hlh+40+a.size[1]+44+len(bl)*blh+30+len(ql)*qlh+16+fn.size
     print(out,tot,H)
@@ -52,7 +52,7 @@ def entry_v(out,part,head,body,quote,who,img,imh):
     # A: headline + big image
     im=paper(); d=ImageDraw.Draw(im); mw=W-2*90
     fh=gar(66,False,520); hl=nowidow(d,head,fh,mw); hlh=int(fh.size*1.22)
-    a=load(S+img,W-120,860); mult=('rem_crop' in img) or ('babfront' in img)
+    a=load(S+img,W-120,860); mult=('rem_crop' in img) or ('babfront' in img) or ('kekule' in img)
     fn=gar(34)
     tot=len(hl)*hlh+50+a.size[1]+50+fn.size
     y=max(300,(1500+250-tot)//2)
@@ -101,7 +101,7 @@ put(im,a,(W-a.size[0])//2,y,False); y+=a.size[1]+70
 f=gar(int(54*K),True)
 for l in ['How dreams shape the world']:
     w=d.textlength(l,font=f); d.text((W/2-w/2,y),l,font=f,fill=INK); y+=int(f.size*1.4)
-tc(d,'TWELVE TRUE STORIES',y+20,ImageFont.truetype(INTER,int(20*K)),MUTED,6)
+tc(d,'FIFTEEN TRUE STORIES',y+20,ImageFont.truetype(INTER,int(20*K)),MUTED,6)
 tc(d,'DREAM COHERENCE',H-(150 if not VERT else 360),LAB,MUTED,5)
 im.save(O+'D01.jpg',quality=93)
 
@@ -113,8 +113,8 @@ centered('D02.jpg',[
 def context(out):
     im=paper(); d=ImageDraw.Draw(im); mw=W-2*120
     fi=gar(int(40*K)); fl=ImageFont.truetype(INTER,int(20*K)); fp=gar(int(36*K),True)
-    intro=nowidow(d,"Here are twelve of them, from ancient Egypt to a Paris sleep lab, told from the record and in the dreamers\u2019 own words. They fall into three kinds:",fi,mw)
-    parts=[('BY CHANCE','Dreams that arrived uninvited.'),('ON PURPOSE','People who learned to ask the night for an answer.'),('AWAKE','People who became aware inside the dream itself.')]
+    intro=nowidow(d,"Here are fifteen of them, from ancient Egypt to a Paris runway, told from the record and in the dreamers\u2019 own words. They fall into four kinds:",fi,mw)
+    parts=[('BY CHANCE','Dreams that arrived uninvited.'),('ON PURPOSE','People who learned to ask the night for an answer.'),('AWAKE','People who became aware inside the dream itself.'),('EYES OPEN','A dream held by day until the world caught up.')]
     lh=int(fi.size*1.42); tot=len(intro)*lh+60
     pl=[(lab,nowidow(d,t,fp,mw)) for lab,t in parts]
     for lab,ls in pl: tot+=int(fl.size*1.2)+18+len(ls)*int(fp.size*1.35)+46
@@ -137,12 +137,18 @@ E=[
 ('BY CHANCE','\u201cSatisfaction\u201d began as a dream.',
  "Clearwater, Florida, May 1965. The Rolling Stones were on their American tour, and Keith Richards kept a cassette recorder by his bed. He woke in the night, played a riff and a line into it, and fell back asleep. In the morning the tape held the opening of \u201cSatisfaction,\u201d then forty minutes of snoring. By July it was number one in America.",
  "\u201cI actually dreamt the damned thing.\u201d",'Keith Richards','richards.jpg',340),
+('BY CHANCE','A Nobel Prize began with a dream.',
+ "Graz, Austria, Easter 1921. For years Otto Loewi had suspected that nerves speak to the heart with chemicals, but no one could prove it. The night before Easter Sunday he woke with an experiment in mind, scribbled it down and fell back asleep. By morning he could not read his own notes. The next night the idea returned, and he went straight to his laboratory. Fifteen years later it won the Nobel Prize.",
+ "\u201cThe next night, at three o\u2019clock, the idea returned.\u201d",'Otto Loewi','loewi_crop.jpg',330),
 ('BY CHANCE','A painting began as a nightmare.',
  "Nuremberg, 1525. Albrecht D\u00fcrer, the most celebrated artist in Germany, dreamt that vast columns of water fell from the sky, the first striking the earth miles away with a terrible roar. He woke shaking. That morning he painted what he had seen and wrote the dream beneath it in his own hand. It may be the oldest surviving painting of a dream by the dreamer.",
  "\u201cI was so frightened when I awoke that my whole body trembled.\u201d",'Albrecht D\u00fcrer','durer.jpg',330),
 ('BY CHANCE','A calculating machine began half asleep.',
  "Cambridge, around 1812. Navigators, bankers and engineers all relied on printed tables of logarithms, and the tables were full of human errors. A friend found Charles Babbage dozing over one and asked what he was dreaming about. His answer: these could be calculated by machinery. He spent the rest of his life designing the engines now seen as ancestors of the computer.",
  "\u201cI am thinking that all these Tables \u2026 might be calculated by machinery.\u201d",'Charles Babbage','babfront.jpg',330),
+('BY CHANCE','A chemist saw a snake seize its own tail.',
+ "Ghent, Belgium, 1860s. Chemists knew benzene held six carbon atoms, but no one could see how they fit together. As August Kekul\u00e9 told it, he dozed by the fire and watched atoms dance in long rows, twisting like snakes, until one seized its own tail. He woke and worked out the ring. He told the story 25 years later, and some historians doubt it. The ring is now in every chemistry textbook.",
+ "\u201cLet us learn to dream, gentlemen, then perhaps we shall find the truth.\u201d",'August Kekul\u00e9','kekule_ring.png',290),
 ('BY CHANCE','A pharaoh\u2019s reign began with a dream.',
  "Giza, around 1401 BC. The Great Sphinx lay buried to its neck in drifting sand. A young prince, out hunting, rested in its shadow at midday and fell asleep. In his dream the Sphinx spoke as a god: clear away the sand, and the throne is yours. He became Thutmose IV, and had the dream carved on a granite slab between its paws, where it still stands.",
  "\u201cLook upon me, contemplate me, O my son.\u201d",'The Sphinx, on the Dream Stele','sphinx_sand.jpg',320),
@@ -164,14 +170,17 @@ E=[
 ('AWAKE','A dreamer sent a message from inside the dream.',
  "Hull University, 12 April 1975. Many scientists doubted anyone could truly be aware while dreaming. Keith Hearne set a test: a lucid dreamer, Alan Worsley, would move his eyes left and right the moment he realised he was dreaming. At 8:07 that morning, out of the random flicker of REM sleep, the deliberate zig-zags appeared on the chart.",
  "\u201cIt was like getting SETI signals from another solar system.\u201d",'Keith Hearne','rem_crop.png',220),
+('EYES OPEN','A designer dreamt his way to Paris.',
+ "Paris, 2018. Louis Vuitton named Virgil Abloh artistic director of its menswear, the first Black American to hold the role. Nine years earlier he had been an intern at Fendi in Rome, on $500 a month. Trained as an architect, never schooled in fashion, he had pictured this for years. When Naomi Campbell asked him for British Vogue how he got the job, this was his answer.",
+ "\u201cI dreamt about it\u2026 willed it into fruition.\u201d",'Virgil Abloh, to Naomi Campbell','abloh_crop.jpg',330),
 ]
 for i,e in enumerate(E): (entry_v if VERT else entry)('D%02d.jpg'%(i+4),*e)
 
 # closing (founder's questions, lightly shaped)
-centered('D16.jpg',[
+centered('D%02d.jpg'%(len(E)+4),[
  ("How have dreams shaped your life?",gar(int(56*K),True),INK,56),
  ("And how are you learning to bring their power into your waking world?",gar(int(44*K),True),INK,0)])
-centered('D17.jpg',[("Live the dream awake.",gar(int(72*K),False,430),INK,0)])
+centered('D%02d.jpg'%(len(E)+5),[("Live the dream awake.",gar(int(72*K),False,430),INK,0)])
 
 if not VERT:
     names=sorted(x for x in os.listdir(O) if x.startswith('D'))
