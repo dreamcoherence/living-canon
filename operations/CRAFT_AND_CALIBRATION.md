@@ -16,7 +16,7 @@ The rejected poem cards had concrete objects, turns, landings, and seeds in Foun
 
 **Working rule (moderate confidence, small sample).** Attach the words to something real that is already there: his voice on tape, a documented creation, another person's actual post, a practice someone can do tonight. Do not compose freestanding wisdom. Do not make smaller versions of Foundation: quote it exactly or leave it alone.
 
-**Limits.** This covers social posts. Website copy was composed and approved line by line with the founder, and the four November carousels were published before this record began, with authorship of their lines not recorded (`content/published/2026-11_STUDIO_RECORD.md`). The founder keeping a composed standalone post would weaken the rule. Record it in section 7 when it happens.
+**Limits.** This covers social posts. Website copy was composed and approved line by line with the founder, and the four November carousels were published before this record began, with authorship of their lines not recorded (`content/published/2026-11_STUDIO_RECORD.md`). The founder keeping a composed standalone post would weaken the rule. Record it in section 7 when it happens. **First case, 2026-12-27:** he called the composed passage in section 3 "really good" and asked for a stream built on it. It reasons from an experience the reader can check and ends in a question. The rejected lines handed down conclusions. That may be the difference (moderate to low, one case). See `strategy/EXCAVATIONS.md`.
 
 ## 2. Before drafting
 
@@ -113,6 +113,12 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 | "neither of us," in a reply | Objected to | It invented a relationship the post did not contain |
 | "Give it one line on the page" · "one moment, marked" | Unclear | An instruction with no place in the day |
 | "You have felt it," with moments when life seems to look back | Liked | It earns its invitation through things a reader can remember. Its appeal is curiosity, never proof of destiny. (Later wording ruled 2026-12-19; see `DECISION_LOG.md`) |
+
+**Founder reactions from here on, in his words.**
+
+| Date | Line or draft | Reaction | Lesson |
+|---|---|---|---|
+| 2026-12-27 | "While you are dreaming, the dream is simply the world. If you realize you are dreaming, nothing in it has to change, and yet you can now take part in it on purpose. Dream Coherence asks whether waking life allows the same shift." (Claude's wording) | Liked: "this is really good ... let's build content around this". Not yet approved as a post | A shared experience, one step, an open question. Copy how it moves, not its words |
 
 ## 8. Last pass
 

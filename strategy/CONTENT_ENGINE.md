@@ -15,7 +15,7 @@
 ## 1. The law of the engine
 
 1. **Every public sentence traces to the founder's voice or to Locked canon.** Spoken (conversations, transmissions, seed walks, answers) or written (Foundation, Locked recognitions, founder-authored canon). The source and timestamp travel with the piece in `content/bank/`.
-2. **Claude's work is the craft around the seeing, not the seeing.** Claude listens, finds, selects, trims, sequences, titles, designs, times, and asks better questions. Questions are allowed to come from Claude; answers never are.
+2. **Claude's work is the craft around the seeing, not the seeing.** Claude listens, finds, selects, trims, sequences, titles, designs, times, and asks better questions. Questions are allowed to come from Claude; answers never are. One series is a stated exception: Excavations (`strategy/EXCAVATIONS.md`, founder request 2026-12-27), where Claude drafts reasoning around a checked source, each piece waits for the founder's keep, and none may auto-post.
 3. **Shaped lines are approved weekly.** A line that compresses or rephrases the founder's words is a draft until he keeps it. Only verbatim founder lines and verbatim Locked canon may auto-post once approved (unchanged from CHANNEL_PLAYBOOKS section 6).
 4. **Every piece passes the voice gates.** `canon/voice/VOICE_AXIOMS_LOCKED.md`, the lexicon decision (lucid, not "waking up", in public copy), `tools/dc_lint.py`, and the wedge test: it holds the dream, the authorship, or both, and sounds like neither the nondual pole nor the self-help pole alone.
 5. **Every video passes the triple check** in `operations/PUBLICATION_QC.md` before it posts.
@@ -111,6 +111,7 @@ The founder asked for a library that is congruent over time and distinct piece b
 | **The daily insight** | Under 5 sentences on one subject | Seed walk | X, Threads | Daily |
 | **The Sunday letter** | The week's best seeing, with the episode | All of the above | Email | Weekly |
 | **Golden artifacts** (proposed 2026-12-19) | A founder seeing shaped into a short poem; Gold edition card, then spoken by the founder | Founder lines and Locked canon | Instagram, X, TikTok, Shorts | 3 kept a week, each as card and spoken |
+| **Excavations** (added 2026-12-27) | One question about the nature of reality, dug from a checked source; the founder answers its question on camera | Primary sources, the Rigor Map, founder answers | X first; founder answers on Reels, Shorts, TikTok | 1 a week |
 
 Numbering makes the library legible over years: "Conversations 01", "One Question 01", "Field Notes 01", "Foundation 1 of 24", "Night Notes 01".
 

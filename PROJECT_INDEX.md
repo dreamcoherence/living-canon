@@ -16,6 +16,7 @@
 - `strategy/CHANNEL_PLAYBOOKS.md` (per-channel playbooks and daily production system)
 - `strategy/AUDIENCE_PERSONAS.md` (three circles, five personas, channel blend; ruled 2026-12-19)
 - `strategy/GOLDEN_ARTIFACTS.md` (seeings made into sendable poems and Gold edition cards; proposed 2026-12-19). Drafts: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Renderer: `operations/automation/golden/render.py`
+- `strategy/EXCAVATIONS.md` (the metaphysics stream: one question about reality a week, dug from a checked source; added 2026-12-27). First set: `content/drafts/EXCAVATIONS_01.md`
 - `operations/CRAFT_AND_CALIBRATION.md` (read before any public writing: what the founder keeps and rejects, how to say what the work is, replies, practice instructions; added 2026-12-27)
 - `operations/CONTENT_AUTOMATION.md` (content bank, weekly queue, daily reply sheet, X rules)
 - `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, recorded to published; bar in `operations/PUBLICATION_QC.md`)
