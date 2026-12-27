@@ -615,3 +615,12 @@ Everything listed as open above this line is closed unless it appears here.
   - **CE4 a** · `operations/automation/plan.py` · sheets by hand -> built from the job file, with the window, one Reel a day, holidays, tags, caption length, S2 and the guest gate enforced. High.
   - **CE5 a** · `.claude/commands/produce.md` step 7 · measured checks, then his approval -> a read of the finished piece as a person, against his keeps and rejections, before he sees it. From the founder's direction of 2026-12-27: "every output, has no vestige or trace of feeling AI created." The aesthetic criteria are being worked out separately and are not written here. High.
 - **Not changed.** Nothing posts without the founder's go. Replies, likes, follows and messages are never automated.
+
+## 2026-12-27: DV12, the Dreamt carousel in true color
+
+- **Founder ruling** (2026-12-27, decision card "Use true color photographs in the Dreamt Instagram carousel before you post it?"): "Yes, true color."
+- **Applied by Claude under M2, Living tier.** No Locked text touched.
+  - **DV12 a** · `operations/automation/dreamt/ex12.py`, `stories12.json` · duotone on seven photographs and a noise-textured paper ground -> every source as found on a flat paper ground. Black and white stays black and white; the Bonfils albumen print, the Mansfield cabinet card, the Frankenstein engraving and the Dürer sheet keep their own tone. Counterargument: one tone held the set together. Answered by his card: the toning was the machine's trace (`operations/THE_HUMAN_HAND.md` section 6). High.
+  - **DV13 a** · slide 18 · the palace facade -> the stone Cheval tripped on in 1879, now set in the palace (Waltercolor, CC BY-SA 4.0). The body already tells the stone; the picture now shows it. High.
+  - **DV14 a** · Cheval credit line · the interview year stays off. The Wide World Magazine volume 42 runs November 1918 to April 1919, and page 245 falls about three issues in, so neither "1918" nor "1919" is confirmed from here. Moderate.
+- **Not changed.** The X thread scheduled for Monday 28 December, 11:11 AM Eastern, which uses text only.
