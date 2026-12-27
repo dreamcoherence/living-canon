@@ -413,3 +413,10 @@ Founder rulings of 2026-12-19 on the Claude Doc "Website v2: final changes", shi
 
 - **M2** (founder, 2026-12-20, project chat): "yes you should be merging without me based on insight/intuition". Claude rules its own proposals on Governed canon and Living files on judgment, logs them here as Claude's, and merges per CANON_SYNC_PROTOCOL step 8. Locked text still waits for the founder's letter. Recorded in `operations/CANON_SYNC_PROTOCOL.md`, Where rulings come from.
 - Intake `operations/intake/2026-12-20-nyt-why-do-we-dream.md` (Living parts merged by the founder in PR 46). Ruled by Claude under M2: **P1 a** (Rigor Map 5 Support: 2021 real-time dialogue with lucid dreamers) · **P2 a** (Rigor Map 8 Support: incubation evidence, correlational finding marked) · **P3 a** (Rigor Map 8: permitted dream-science line; "science proves dreams are meaningful" and "your dreams will solve your problems" prohibited) · **P4 a** (PRACTICE_OS stage 4: threshold incubation in its lab-tested form, beside Goddard). Applied verbatim as proposed.
+
+## 2026-12-27: Seven Nights send time and first-night gap (founder ruling)
+
+- Founder, 2026-12-27: "can you make sure every email arrives at 3:33pm EST and that you fix the gap so that the first email automatically comes the next day?"
+- Cause found: the drip in `dreamcoherence/site` sent a letter only once 24 hours per night had passed and only in the 3 PM local hour, so a signup after 3 PM waited two days for Night One.
+- Applied in site PR 3 (merged and deployed 2026-12-27 on the founder's card choice "Merge site PR 3 to live"): every letter, Night One through Night After, goes at 3:33 PM US Eastern, daylight saving included; letter n is due on the nth Eastern calendar day after signup; Orientation still goes at signup; one letter per subscriber per day, so mid-series subscribers get no doubles or skips. Letter wording unchanged. Night After moves from 10 AM to 3:33 PM.
+- Verification: a test signup on 2026-12-27 got Orientation at once; Night One is expected 2026-12-28 at 3:33 PM ET.
