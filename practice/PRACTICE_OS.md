@@ -47,3 +47,7 @@ Synchronicity tracking, aligned action, decision by body and field, artistic tra
 7. Test again.
 8. Translate into teaching.
 9. Convert into product.
+
+## Instruction standard
+
+Every written practice names a cue, an action, and a stopping point, offers a smallest version, and says how to resume after a missed day. A dreamless night or a distracted day counts as an observation. See `operations/CRAFT_AND_CALIBRATION.md` section 5.

@@ -15,9 +15,11 @@ Begin every session by reading:
 - `strategy/INVITATION_OS.md`
 - `operations/CANON_SYNC_PROTOCOL.md` (how the canon changes)
 
+Before writing anything public (post, reply, caption, page, email, practice), or explaining what Dream Coherence is, also read `operations/CRAFT_AND_CALIBRATION.md`.
+
 Then produce a Founder Brief.
 
-Default mission: move Dream Coherence toward public launch, 10/10 Founding Cohort, and $20k+/month while preserving the purity, genius, beauty, rigor, and integrity of the work.
+Default mission: grow Instagram, X, YouTube, and TikTok to 100k+ followers each, and the Seven Nights email list they feed, while preserving the purity, genius, beauty, rigor, and integrity of the work. The Threshold course launches at 100k; $20k+/month follows from there.
 
 Ask for minimal founder input. Produce repository-ready outputs. Update the Living Canon.
 

@@ -420,3 +420,10 @@ Founder rulings of 2026-12-19 on the Claude Doc "Website v2: final changes", shi
 - Cause found: the drip in `dreamcoherence/site` sent a letter only once 24 hours per night had passed and only in the 3 PM local hour, so a signup after 3 PM waited two days for Night One.
 - Applied in site PR 3 (merged and deployed 2026-12-27 on the founder's card choice "Merge site PR 3 to live"): every letter, Night One through Night After, goes at 3:33 PM US Eastern, daylight saving included; letter n is due on the nth Eastern calendar day after signup; Orientation still goes at signup; one letter per subscriber per day, so mid-series subscribers get no doubles or skips. Letter wording unchanged. Night After moves from 10 AM to 3:33 PM.
 - Verification: a test signup on 2026-12-27 got Orientation at once; Night One is expected 2026-12-28 at 3:33 PM ET.
+
+## 2026-12-27: Collaborator guide assimilated
+
+- **Founder request.** "assimilate anything useful here. i need you to become masterful at everything dream coherence. content, copy, articulation of the vision, et al" (founder, 2026-12-27), with a 30-page collaborator guide. Intake: `operations/intake/2026-12-27-collaborator-guide.md`, which quotes each proposal in full.
+- **Ruled by Claude under M2** (not founder rulings): **CG1 a** (`CLAUDE.md`: default mission now states the 100k objective, per the founder ruling of 2026-12-15 that retired 10/10) · **CG2 a** (`CLAUDE.md`: read the craft file before public writing) · **CG3 a** (`CLAUDE_READ_ME_FIRST.md`: read list repointed to real paths; closes part of the stale-layer flag of 2026-12-15) · **CG4 a** (`practice/PRACTICE_OS.md`: instruction standard).
+- **Living tier.** New `operations/CRAFT_AND_CALIBRATION.md`. Pointers in `strategy/CHANNEL_PLAYBOOKS.md`, `operations/CONTENT_AUTOMATION.md`, and `PROJECT_INDEX.md`. Paths corrected in `operations/CLAUDE_OPERATING_SYSTEM.md`. Note in `strategy/GOLDEN_ARTIFACTS.md` section 2 that its concrete-object diagnosis did not hold.
+- **Not changed.** No Locked text. One tension between a locked brand passage and the later epistemology is recorded in the intake report for the founder.
