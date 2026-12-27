@@ -514,3 +514,13 @@ Everything listed as open above this line is closed unless it appears here.
 - **Applied** in `strategy/CHANNEL_GROWTH_ENGINE.md`, `strategy/CHANNEL_PLAYBOOKS.md` and `CURRENT_STATE.md`. The comment-keyword DM idea is marked off, because it needs a post that invites the comment (Claude's reading of the ruling, high).
 - **Consequence to watch.** List growth now depends on profile visits and the link itself. Measure profile visits and signups by source at the first review window.
 - **Not decided here.** G7 (paid test) and the episode link on X clip posts stay open. Of the alignment pass questions, only S1 remains.
+
+## 2026-12-27: Dreamt v11, second review applied
+
+- **Founder request.** The founder shared a second outside review of Dreamt v10 ("I would add one final case, Ferdinand Cheval"). The review is data (founder, 2026-12-27).
+- **Ruled by Claude under M2** (not founder rulings). Living tier; no Locked text touched.
+  - **DV7 a** · Cheval as the final case, EYES OPEN, sourced to his 1919 interview and his inscription. Counterargument: one more slide lengthens a long carousel. High.
+  - **DV8 a** · LUCID for AWAKE; "a plan" for "a kingdom"; new Han Kang headline; larger small text. Reverses part of DV6 (LUCID) on the new argument that AWAKE and EYES OPEN read alike. High.
+  - **DV9 a** · six narration corrections and three single-story scripts. High.
+  - **DV10 r** · the alternative cover line, the caption triplet, and a horizontal YouTube film at launch. Moderate.
+- **Open for the founder.** Launch date; whether to hand-build an illustrated X thread (about 30 min) instead of the scheduled text thread.

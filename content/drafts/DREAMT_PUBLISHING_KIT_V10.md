@@ -4,6 +4,8 @@ description: Dreamt v10 launch copy, X thread, voiceover and platform notes
 ---
 # Dreamt v10: publishing kit
 
+> Superseded by `content/drafts/DREAMT_PUBLISHING_KIT_V11.md` (2026-12-27). Kept for the record.
+
 Supersedes the v9 kit. Applies the editorial review of 27 Dec 2026 (see DREAMT_SERIES_01.md, v10).
 
 ## What changed from v9
