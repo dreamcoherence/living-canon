@@ -81,13 +81,13 @@ So any account of life as a dream has to keep the stone. If it says the world gi
 
 In 2011 researchers published an odd experiment. Twelve practiced lucid dreamers had gone to sleep with an assignment: find someone in the dream and give them arithmetic to do.
 
-The people in the dreams got 13 of 47 sums right. One was asked for 18 minus 6. She shook her head as if the question were private. "No, I would never give the answer."
+The dream people got 13 of 47 right. One, asked for 18 minus 6, shook her head as if it were private: "No, I would never give the answer." Another dreamer asked his brother for 15 divided by 3. The brother said 5. The dreamer had been thinking 3.
 
-As far as anyone knows, she was made by the mind that asked her. So a mind can be refused by something it is producing. Being the dreamer does not put you in charge of the dream.
+As far as anyone knows, both were made by the mind that asked. So a mind can be refused, and even corrected, by something it is producing. Being the dreamer does not put you in charge of the dream.
 
 It cuts the other way too: the fact that the world surprises you doesn't show what it is made of. But the people you meet today will go home tonight and dream things you will have no part in. If life is like a dream, whose is it?
 
-- **Source.** Stumbrys, Erlacher and Schmidt, "Lucid dream mathematics," *International Journal of Dream Research* 4(1), 2011, 35 to 40. Read through a page reader, not in full by eye. **Check the refusal wording and the counts on the PDF before posting.**
+- **Source.** Stumbrys, Erlacher and Schmidt, "Lucid dream mathematics," *International Journal of Dream Research* 4(1), 2011, 35 to 40. Checked against the PDF, 2026-12-27: counts, refusal, and the brother's answer (the dreamer's report, translated by the authors).
 - **Claim.** Small exploratory online study, self-reported. The authors leave the nature of dream characters open; "as far as anyone knows" carries that.
 - **Guard.** Other people are real (`operations/CRAFT_AND_CALIBRATION.md` section 3). The last paragraph is there for it.
 - **Question for the founder.** Has someone in a dream ever told you something you did not want to hear?
