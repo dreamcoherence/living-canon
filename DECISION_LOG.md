@@ -568,6 +568,30 @@ Everything listed as open above this line is closed unless it appears here.
   - **GS4 a** · same file · no advisory, course or list pitch to a guest at any step; names and outreach stay out of this public repository. High.
 - **Open for the founder.** The invitation page (`dreamcoherence/site` pull request 4), the names, and every send.
 
+## 2026-12-27: EL1 ruled (Continuity Protocol)
+
+- **EL1 a** (founder, decision card, 2026-12-27 21:16 UTC: "Yes, add it"). `canon/CONSTITUTION.md`, Public aim: "To help people live better lives by recognizing" → "To help people live better lives: to develop a vision for their life and turn it into reality, by recognizing". The rest of the sentence and the file are unchanged. EL1 is closed.
+
+## 2026-12-27: VO1 ruled, clips of other voices
+
+- **Founder request** (2026-12-27): "develop more content that builds on other people's penetration of the dream like nature of reality."
+- **VO1** (founder, decision card, 2026-12-27 21:16 UTC: "One a week, cleared voices first"). One clip a week of another person's recorded voice, in place of one conversation clip. Each clip still waits for his keep. Not chosen: clips only with his reply on camera; holding the stream.
+- **Applied by Claude under M2, Living tier.** New `strategy/VOICES.md`; rows and pointers in `strategy/CONTENT_ENGINE.md`, `strategy/CHANNEL_PLAYBOOKS.md`, `PROJECT_INDEX.md` and `CURRENT_STATE.md`. The name, the form and the rights classes are Claude's and may be changed.
+- **Counterargument kept on record.** Instagram stops recommending accounts that mostly post others' work. Stop rule in `strategy/VOICES.md` section 6.
+- **Open for the founder.** Keep or cut the Kennedy and Bach clips; which permission letters to send. S1 stays open.
+
+## 2026-12-27: VO2, theme and look for the voices stream
+
+- **Founder direction** (2026-12-27, 21:19 to 21:20 UTC): find a theme; curate "dreammates" or "coherent dreamers", perhaps unnamed; Ellington is the model because he speaks "to his gift and talent as a dream"; blend it into a feeling that belongs to the canon; the Kennedy quote "needs to be mashed up with epic imagery". He gave one of his own earlier videos as the visual reference.
+- **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` 1.1 section 0: the theme wording, the Ellington test, the look and the closing credit. All four are Claude's readings of his direction and wait for his reaction.
+- **Consequence.** Kennedy and Bach do not pass the test. Kennedy stays as a possible opener; Bach is held.
+
+## 2026-12-27: VO3, the voices look is rebuilt
+
+- **Founder ruling** (2026-12-27, on the second Kennedy cut): "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence".
+- **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` 1.2 replaces the cut-out, gold-ink and animated-word look of VO2. The new look is Claude's reading and waits for his reaction.
+- **Lesson.** Real sources can still read as AI when the finishing removes the evidence that they are objects. The second cut also broke `MAKING_OS.md` B5 (no default zooms, glow or animated type), which was not read before it was made.
+
 ## 2026-12-27: One route from upload to posting sheet
 
 - **Founder direction** (2026-12-27): "we want to have everything automated as much as possible we can't be reinventing the wheel every idea / content clip or upload should go through this engine we are creating and you should know exactly what to do with it."
@@ -577,5 +601,5 @@ Everything listed as open above this line is closed unless it appears here.
   - **CE2 a** · `operations/automation/video/` · thirteen scripts -> one tool and one job file. The approved C+ look is unchanged: 0.03 levels of 255 apart on average on the same frames. High.
   - **CE3 a** · same place · for a phone video in daylight, C+ at half strength and kept inside the outline of his face. Less treatment than the approved look, never more. The founder has not seen it yet; his first outdoor clips are the test. Moderate.
   - **CE4 a** · `operations/automation/plan.py` · sheets by hand -> built from the job file, with the window, one Reel a day, holidays, tags, caption length, S2 and the guest gate enforced. High.
-- **Not changed.** Nothing posts without the founder's go. Replies, likes, follows and messages are never automated.
   - **CE5 a** · `.claude/commands/produce.md` step 7 · measured checks, then his approval -> a read of the finished piece as a person, against his keeps and rejections, before he sees it. From the founder's direction of 2026-12-27: "every output, has no vestige or trace of feeling AI created." The aesthetic criteria are being worked out separately and are not written here. High.
+- **Not changed.** Nothing posts without the founder's go. Replies, likes, follows and messages are never automated.

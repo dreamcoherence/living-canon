@@ -164,6 +164,7 @@ Fallback ingest when Riverside is not convenient: a Google Drive folder named `D
 **Known limit, open for the founder (S1, 2026-12-27).** The series do not all fit at full cadence.
 - **Reels:** 6 conversation clips, 3 One Question answers and 2 transmissions make 11 for 7 places, before Dreamt.
 - **Founder time:** the table below already spends all 300 minutes. It does not count posting Instagram carousels by hand (Riverside cannot), reading and answering Excavations drafts, or replying in the first hour of a Dreamt launch.
+- **Voices** (VO1, 2026-12-27) takes one conversation clip's place each week, so it adds nothing to the count.
 - **Until he rules,** the weekly run shows the clash in the keep-or-cut list and does not pick a winner.
 
 YouTube at 12 Shorts to 2 long-form is far above the 25 to 40% range in the only large study (correlational). Revisit at month 3 with our own numbers.

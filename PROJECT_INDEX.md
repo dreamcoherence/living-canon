@@ -19,6 +19,7 @@
 - `content/drafts/DREAMT_SERIES_01.md` and `content/drafts/DREAMT_PUBLISHING_KIT.md` (the Dreamt series, adopted 2026-12-20)
 - `strategy/GOLDEN_ARTIFACTS.md` (retired 2026-12-20; a record of what the founder rejected). Drafts: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Renderer: `operations/automation/golden/render.py`
 - `strategy/EXCAVATIONS.md` (the metaphysics stream: one question about reality a week, dug from a checked source; added 2026-12-27). First set: `content/drafts/EXCAVATIONS_01.md`
+- `strategy/VOICES.md` (clips of other people on the dreamlike nature of reality: form, rights classes, register; added 2026-12-27)
 - `operations/CRAFT_AND_CALIBRATION.md` (read before any public writing: what the founder keeps and rejects, how to say what the work is, replies, practice instructions; added 2026-12-27)
 - `operations/CONTENT_AUTOMATION.md` (content bank, weekly queue, daily reply sheet, X rules)
 - `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, guest invited to episode published; bar in `operations/PUBLICATION_QC.md`)

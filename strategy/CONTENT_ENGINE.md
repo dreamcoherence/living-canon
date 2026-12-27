@@ -14,10 +14,11 @@
 
 ## 1. The law of the engine
 
-1. **Every public sentence traces to a named source: the founder's voice, Locked canon, or, in the two series named in rule 2, a checked primary source.** The founder's voice is spoken (conversations, transmissions, seed walks, answers) or written (Foundation, Locked recognitions, founder-authored canon). The source and timestamp travel with the piece in `content/bank/`.
-2. **Claude's work is the craft around the seeing, not the seeing.** Claude listens, finds, selects, trims, sequences, titles, designs, times, and asks better questions. Questions are allowed to come from Claude; answers never are. Two series are stated exceptions. In both, every source is checked, each piece waits for the founder's keep, and none may auto-post:
+1. **Every public sentence traces to a named source: the founder's voice, Locked canon, or, in the three series named in rule 2, a checked primary source.** The founder's voice is spoken (conversations, transmissions, seed walks, answers) or written (Foundation, Locked recognitions, founder-authored canon). The source and timestamp travel with the piece in `content/bank/`.
+2. **Claude's work is the craft around the seeing, not the seeing.** Claude listens, finds, selects, trims, sequences, titles, designs, times, and asks better questions. Questions are allowed to come from Claude; answers never are. Three series are stated exceptions. In all of them, every source is checked, each piece waits for the founder's keep, and none may auto-post:
    - **Dreamt** (DR1, 2026-12-20): the maker's own words and the real artifact. Claude writes only the short factual narration, and it is never presented as the founder's recognition.
    - **Excavations** (`strategy/EXCAVATIONS.md`, founder request 2026-12-27): Claude drafts reasoning around a checked source.
+   - **Voices** (`strategy/VOICES.md`, VO1, 2026-12-27): another person's recorded words. Claude writes only the factual credit.
 3. **Shaped lines are approved weekly.** A line that compresses or rephrases the founder's words is a draft until he keeps it. Only verbatim founder lines and verbatim Locked canon may auto-post once approved (unchanged from CHANNEL_PLAYBOOKS section 6).
 4. **Every piece passes the voice gates.** `canon/voice/VOICE_AXIOMS_LOCKED.md`, the lexicon decision (lucid, not "waking up", in public copy), `tools/dc_lint.py`, and the wedge test: it holds the dream, the authorship, or both, and sounds like neither the nondual pole nor the self-help pole alone.
 5. **Every video passes the triple check** in `operations/PUBLICATION_QC.md` before it posts.
@@ -114,6 +115,7 @@ The founder asked for a library that is congruent over time and distinct piece b
 | **The Sunday letter** | The week's best seeing, with the episode | All of the above | Email | Weekly |
 | **Dreamt** (adopted 2026-12-20, DR1) | One famous creation that began in a dream: the maker's own words, the real artifact as the image, sources in the caption | Primary sources | Instagram and X; the anthology also as Reel, Short and TikTok | Per `content/drafts/DREAMT_PUBLISHING_KIT.md` |
 | **Excavations** (added 2026-12-27) | One question about the nature of reality, dug from a checked source; the founder answers its question on camera | Primary sources, the Rigor Map, founder answers | X first; founder answers on Reels, Shorts, TikTok | 1 a week |
+| **Voices** (added 2026-12-27) | Someone else's recorded voice on the dreamlike nature of reality, one unbroken passage | Cleared recordings (`strategy/VOICES.md`) | Reels, Shorts, X, TikTok | 1 a week, in place of a conversation clip |
 
 Numbering makes the library legible over years: "Conversations 01", "One Question 01", "Field Notes 01", "Foundation 1 of 24", "Night Notes 01".
 
