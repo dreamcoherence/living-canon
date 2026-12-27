@@ -12,7 +12,7 @@ If no input is named, find it: list Riverside recordings and compare them with `
 | Voice note or seed walk | **Speech.** Transcribe, then `strategy/CHANNEL_PLAYBOOKS.md` section 3 | Bank lines; X insights, five options a line |
 | A line he typed | **His line.** Keep his words, tighten only | Five options, one marked |
 | An idea or theme, no words of his yet | **Seed.** Never write the insight for him | Two or three questions for the deck that would draw it out of him |
-| Someone else's clip or post | **Clips of others.** Note the source, the speaker and the rights before touching the file. Follow that stream's file in `strategy/` | A sourced package, or a reason to pass |
+| Someone else's clip or post | **Clips of others.** Note the source, the speaker and the rights before touching the file. Follow `strategy/VOICES.md` | A sourced package, or a reason to pass |
 | A dream-born creation, or a metaphysics question | **Dreamt** or **Excavations.** Their own files | Drafts for his keep. Never automated |
 | A correction from him | **Rule.** It goes in the governing file the same day | The rule, and the piece fixed |
 
