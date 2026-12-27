@@ -41,7 +41,7 @@ def left_lines(d, y, lines, f, fill, lh, x):
 
 E = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'stories11.json')))
 
-def story_45(out, e, imcap=None):
+def story_45(out, e, imcap=None, shift=0):
     im = paper(); d = ImageDraw.Draw(im); M = 84; mw = W - 2 * M
     fl = inter(21); fh = gar(52, False, 520); fb = gar(41); fq = gar(36, True); fn = gar(31); fc = gar(29, True); fs = inter(22)
     hl = nowidow(d, e['head'], fh, mw); bl = wrap(d, e['body'], fb, mw); ql = nowidow(d, e['quote'], fq, mw - 40)
@@ -49,7 +49,7 @@ def story_45(out, e, imcap=None):
     top = 58; fixed = top + 44 + len(hl) * hlh + 26 + 10 + 30 + 26 + len(bl) * blh + 24 + len(ql) * qlh + 8 + 34 + 40 + 30
     imh = max(250, min(imcap or 600, H - fixed))
     a = load(e['img'], mw, imh)
-    y = top; tc(d, e['part'], y, fl, MUTED, 5); y += 44
+    y = top; tc(d, e['part'], y, fl, MUTED, 5); y += 44 + shift
     y = center_lines(d, y, hl, fh, INK, hlh) + 26
     put(im, a, (W - a.size[0]) // 2, y, e['img']); y += a.size[1] + 10
     y = center_lines(d, y, [e['cap']], fc, MUTED, 30) + 26
@@ -59,6 +59,7 @@ def story_45(out, e, imcap=None):
     tc(d, SIG, H - 52, fs, MUTED, 3)
     print(out, 'end', y, 'img', a.size[1])
     if y > H - 95 and imcap is None: return story_45(out, e, a.size[1] - (y - (H - 95)))
+    if shift == 0 and y < H - 135: return story_45(out, e, imcap, (H - 95 - y) // 2)
     im.save(O + out, quality=93)
 
 def story_v(base, e):

@@ -27,7 +27,7 @@ Rule: everything uses slots already in the calendar. Nothing adds a second daily
 | Voiceover: the 2:59 film plus the three single stories | Before launch, one sitting | Founder records, Claude cuts | About 20 min |
 | Instagram carousel (19 slides), pinned | Launch day | Founder posts in the Instagram app (Riverside can't post carousels) | About 10 min |
 | Instagram Stories (cover, Dürer, question sticker) | Launch day | Founder, in the app | About 5 min |
-| X thread: lead with cover, 16 story replies, closing question | Launch day | Claude schedules in Riverside (replies are text; Riverside takes only video on replies) | None |
+| X thread: lead post is the voiced video, then 16 story replies and the closing question | Launch day | Claude schedules in Riverside (replies are text; Riverside takes only video on replies) | None |
 | X thread with an image on every reply (reviewer's preference) | Launch day, instead of the line above | Founder composes in X by hand | About 30 min extra |
 | TikTok photo carousel | Launch day | Founder posts in TikTok on the Mac (photo mode isn't in Riverside, unverified) | About 10 min, optional |
 | First hour of replies | Launch day | Founder | About 60 min |
@@ -44,7 +44,7 @@ Launch week total: about 1 h 45 min, of which an hour is replying. Recommended: 
 
 ## X thread
 
-**0.** Lead post (cover image)
+**0.** Lead post (the voiced video; the cover image until it exists)
 
 ```
 Google, Frankenstein and “Yesterday” all began as dreams.
@@ -79,7 +79,7 @@ London, around 1964. Paul McCartney woke with a whole melody in his head. Sure h
 ```
 Frankenstein began as a waking dream.
 
-Lake Geneva, June 1816. Rain kept Lord Byron’s guests indoors, and he dared each of them to write a ghost story. Mary Shelley, eighteen, had nothing for days. Then one night, lying awake with her eyes shut, she saw it.
+Lake Geneva, June 1816. Rain kept Lord Byron’s guests indoors, and he dared each of them to write a ghost story. Mary Shelley, eighteen, had nothing for days. Then one night, lying awake with her eyes shut, she saw the scene that became Frankenstein.
 
 “I saw the pale student of unhallowed arts kneeling beside the thing he had put together.”
 ```
@@ -97,9 +97,9 @@ Nuremberg, 1525. Albrecht Dürer dreamt that vast columns of water fell from the
 **5.** Reply
 
 ```
-“Satisfaction”, then forty minutes of snoring.
+“Satisfaction” arrived in his sleep.
 
-1965. Keith Richards kept a cassette recorder by his bed. One night he woke, played a riff and a line into it, and fell back asleep. In the morning the tape held the opening of the song. Mick Jagger wrote the verses. By July it was number one in America.
+1965. Keith Richards kept a cassette recorder by his bed. One night he woke, played a riff into it, and fell back asleep. In the morning the tape held the opening of the song, then forty minutes of snoring. Mick Jagger wrote the verses. By July it was number one in America.
 
 “I actually dreamt the damned thing.”
 ```
@@ -109,7 +109,7 @@ Nuremberg, 1525. Albrecht Dürer dreamt that vast columns of water fell from the
 ```
 A Nobel Prize began with a dream.
 
-Graz, 1921. Otto Loewi woke in the night with an experiment in mind and scribbled it down. By morning he couldn’t read his notes. The next night the idea returned, and he went straight to his laboratory. The work helped earn him and Henry Dale the 1936 Nobel Prize.
+Graz, 1921. Otto Loewi woke in the night with an experiment in mind and scribbled it down. By morning he couldn’t read his notes. The next night the idea returned, and he went straight to his laboratory. It showed that nerves signal with chemicals, and helped win him and Henry Dale the 1936 Nobel Prize.
 
 “The next night, at three o’clock, the idea returned.”
 ```
@@ -243,7 +243,7 @@ Satisfaction
 1965. Keith Richards wakes, plays a riff into the tape recorder by his bed, and falls back asleep. The tape holds “Satisfaction”, then forty minutes of snoring.
 
 Loewi
-1921. Otto Loewi dreams an experiment and can’t read his notes. The next night it returns. He goes straight to the lab. The work helps earn a Nobel Prize.
+1921. Otto Loewi dreams an experiment and can’t read his notes. The next night it returns. He goes straight to the lab. It shows that nerves signal with chemicals, and helps win a Nobel Prize.
 
 Han Kang
 2014. Han Kang dreams of black tree stumps on a snowy plain, and the sea rushing in. She writes it down. Seven years later, the dream has become We Do Not Part.
@@ -252,7 +252,7 @@ Kekulé
 Kekulé said he dozed by the fire and saw atoms twist like snakes, until one seized its own tail. The benzene ring. Or so he told it.
 
 Sphinx
-Around 1400 BC. An inscription between the Sphinx’s paws records the story. A prince rests beside it, buried in sand, and dreams it speaks: clear the sand, and the throne is yours. He becomes Thutmose the Fourth.
+Around 1400 BC. An inscription between the Sphinx’s paws records the story. A prince rests beside the half-buried Sphinx and dreams it speaks: clear the sand, and the throne is yours. He becomes Thutmose the Fourth.
 
 Stevenson
 1885. Robert Louis Stevenson needs a story. On the second night of searching, he dreams Jekyll and Hyde.
@@ -261,7 +261,7 @@ Gandhi
 1919. Between sleep and waking, Gandhi sees a day when all of India stops work. The nationwide hartal follows on the sixth of April.
 
 Paris study
-2021. Scientists in Paris test Edison’s nap trick. People who slip into the first stage of sleep are nearly three times as likely to find the hidden shortcut as those who stayed awake.
+2021. Scientists in Paris test Edison’s nap trick. People who slip into the first stage of sleep are nearly three times as likely to find the hidden shortcut as those who stay awake.
 
 van Eeden
 1897. Frederik van Eeden realises, inside a dream, that he is dreaming. In a 1913 paper, he calls these experiences lucid dreams.
