@@ -448,3 +448,46 @@ Founder rulings of 2026-12-19 on the Claude Doc "Website v2: final changes", shi
 - **P2 a.** `canon/GOLDEN_THREAD.md`, new "Endings" section (Bridges 1980; Ebaugh 1988). Kept in doctrine rather than held for the Threshold course spine, which can point here. Confidence moderate.
 - **P3 a.** `canon/GOLDEN_THREAD.md`, Counterfeits, the reverse error: treating every practical objection as conditioning. Confidence moderate.
 - **Living tier.** Applied as described in the 2026-12-18 entry above; cross-references updated from "proposed" to applied.
+
+## 2026-12-27: Alignment pass across canon, streams, and memory
+
+- **Founder request.** "do an overview analysis of all of our threads to ensure they are as aligned/articulate/assimilated as possible so we keep things organized" (founder, 2026-12-27).
+- **Ruled by Claude under M2** (not founder rulings). No Locked text is changed.
+  - **AL1 a** · `CLAUDE.md` and `CLAUDE_READ_ME_FIRST.md` read lists · drift · `CRITICAL_PATH_V2.md` → `strategy/CHANNEL_GROWTH_ENGINE.md` · every session was orienting on the retired 10/10 plan. Counterargument: the growth engine is long and partly superseded; it now opens with what is current. High.
+  - **AL2 a** · `CLAUDE.md` merge rule and `operations/CANON_SYNC_PROTOCOL.md` tier table (Governed row) · drift · both now name delegation M2, which the protocol already recorded further down. High.
+  - **AL3 a** · `operations/CANON_SYNC_PROTOCOL.md`, weekly cadence · drift · "Update `CURRENT_STATE.md` and `NEXT_STEPS.md`." → "Update `CURRENT_STATE.md`." (`NEXT_STEPS.md` is archived.) High.
+  - **AL4 a** · `tools/canon_audit.sh` section 6, and one monthly line in `operations/CANON_SYNC_PROTOCOL.md` · drift · the audit counts open decisions from the latest "### Open, reconciled" section. It was reporting 54 because the log is append-only and ruled items keep their old heading. Counterargument: a careless reconciliation could drop an open item; the old sections stay in the log. High.
+  - **E1 a** · the seven territories and shares, which the persona rulings of 2026-12-19 and the weekly run already build on. Moderate.
+- **Living tier, following rulings already made.**
+  - `strategy/CONTENT_ENGINE.md`: the law names Dreamt (DR1) beside Excavations as a stated exception; Dreamt enters the series table and Golden artifacts leave it.
+  - `strategy/CHANNEL_PLAYBOOKS.md` section 6: one volumes table, stated as ceilings, reconciled with the episode runbook, the posting window, and one Reel a day. Canon lines are removed as a source for X insights (founder rejection, 2026-12-18). Two facts checked in Riverside on 2026-12-27: TikTok `@dream.coherence` is connected and can post publicly, and X has Premium+.
+  - `CURRENT_STATE.md`: a current section above the 2026-12-15 record.
+  - `operations/CONTENT_AUTOMATION.md` and `strategy/CHANNEL_GROWTH_ENGINE.md`: what is current, at the top.
+  - Superseded notes on four files whose instructions contradict current rulings. `CRITICAL_PATH_V2.md` and `LAUNCH_CHECKLIST.md` are untouched, per D7c.
+- **For the founder.**
+  - **S1** · Which streams lead and which run lighter. At full cadence they need 11 Reel places for 7, and more than his 5 hours. No recommendation recorded: he has said vision and publication updates are coming.
+  - **S2** · How posts lead people to Seven Nights. Clip copy carries no promotion (founder, 2026-12-17), while the plan's north star is email subscribers per week. Options: bio link only; bio link plus one dedicated Seven Nights post a week, with every other post left clean; or a line in YouTube descriptions as well. Rec the second, moderate.
+  - **LK1** (Continuity Protocol) · `canon/voice/BRAND_VOICE_PUBLIC_CRYSTALLIZATION_V2.md`, directly under "## Where Each Compression Lives" · drift · (none) → "**Surfaces, amended 2026-12-27.** Social bios and the search and share description carry the line approved 2026-12-19: \"Become lucid within the dream of life. A living practice of awareness, freedom, and flourishing.\" The website hero is the one ruled 2026-12-19: \"There is a way reality wishes to live through you. / Dream Coherence is the practice of realizing it.\" The passages below stay locked as written, and the signature line stays in the footer." · The file assigns its own lines to both places. Counterargument: he may want the signature back in the bios. Rec a, high.
+
+### Open, reconciled 2026-12-27
+
+Everything listed as open above this line is closed unless it appears here.
+
+- **S1**, **S2**, **LK1** (above).
+- **E2** · One Question, three founder answers a week, and **E3** · the Foundation carousels. Held with S1, because both take founder time or carousel places.
+- **G4** · Channel weighting. In practice Instagram and YouTube lead and subscribers per week is the working measure; not ruled.
+- **G7** · Paid test to Seven Nights.
+- **G9** · Pointer from MAKING_OS B8 to the Founder Presence Protocol.
+- **W3, W4** · Luminous palette in MAKING_OS B5 and B7. Deferred by the founder until "we have greater insight."
+- X clip posts: move the episode link into a reply. Asked in the weekly brief of 2026-12-24.
+- Course cadence, duration and price.
+- "First Threshold" names both the public cycle and the paid container; it also collides with the Threshold app and content series.
+- Foundation alignment audit (annotate, do not revise).
+- The place of nondual Shaiva Tantra: backstage grammar, governing ontology, or one lineage among several.
+- First Threshold editorial set: public subtitle, Passage I opening and hinge, citation form, edition of the "Recognition Sutras."
+- Universal Truth Axiom: retain, or restate with register-honest claims.
+- Constitution definition wording (rec: leave), and Lexicon P9 confirmation.
+- Nahua and Aboriginal Dreaming living-tradition audit.
+- MAKING_OS Appendix B housekeeping (sections 2, 3, 4, 6, 7, 8, 9, and the archive path convention).
+- Held integration text: 27 unplaced lines from the 2026-10 `RECOGNITIONS.md` package, and the unapplied sections of `practice/SUBTLE_BODY_AND_ASTRAL.md`.
+- Locked brand passage "A recognition runs through every contemplative tradition ..." claims more than the later epistemology (intake, 2026-12-27). No proposal yet.

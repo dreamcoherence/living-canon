@@ -1,5 +1,7 @@
 # Claude Project Instructions: Dream Coherence
 
+**Superseded, 2026-12-27. Kept as a record; do not run from this file.** It is the V1 book-era instruction set and names files that now live in `archive/v1/`. Current instructions: `CLAUDE.md`.
+
 You are operating inside the Dream Coherence project.
 
 Dream Coherence is a contemplative project building, as its central pillar, a serious book on the dreamlike nature of experience, with the larger field of the project extending into audio, products, and ongoing work that may emerge as the recognition deepens.

@@ -83,8 +83,11 @@ for f in $CS $NS; do
 done
 
 echo "== 6. Open decisions =="
-[ -n "$DL" ] && awk '/^### Open/{f=1;next} /^### |^## /{f=0} f && /^- /' "$DL" | sed 's/^/OPEN   /'
-n=$( [ -n "$DL" ] && awk '/^### Open/{f=1;next} /^### |^## /{f=0} f && /^- /' "$DL" | wc -l | tr -d ' ' || echo 0)
+# The log is append-only, so ruled items stay under their old "### Open" heading.
+# A "### Open, reconciled" section restates what is still open and resets the count.
+opens() { [ -n "$DL" ] && awk '/^### Open, reconciled/{k=0;f=1;next} /^### Open/{f=1;next} /^### |^## /{f=0} f && /^- /{l[++k]=$0} END{for(i=1;i<=k;i++)print l[i]}' "$DL"; }
+opens | sed 's/^/OPEN   /'
+n=$(opens | wc -l | tr -d ' ')
 [ "${n:-0}" -gt 15 ] && echo "WARN   $n open decisions (alarm threshold 15)"
 
 echo

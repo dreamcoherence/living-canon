@@ -14,8 +14,10 @@
 
 ## 1. The law of the engine
 
-1. **Every public sentence traces to the founder's voice or to Locked canon.** Spoken (conversations, transmissions, seed walks, answers) or written (Foundation, Locked recognitions, founder-authored canon). The source and timestamp travel with the piece in `content/bank/`.
-2. **Claude's work is the craft around the seeing, not the seeing.** Claude listens, finds, selects, trims, sequences, titles, designs, times, and asks better questions. Questions are allowed to come from Claude; answers never are. One series is a stated exception: Excavations (`strategy/EXCAVATIONS.md`, founder request 2026-12-27), where Claude drafts reasoning around a checked source, each piece waits for the founder's keep, and none may auto-post.
+1. **Every public sentence traces to a named source: the founder's voice, Locked canon, or, in the two series named in rule 2, a checked primary source.** The founder's voice is spoken (conversations, transmissions, seed walks, answers) or written (Foundation, Locked recognitions, founder-authored canon). The source and timestamp travel with the piece in `content/bank/`.
+2. **Claude's work is the craft around the seeing, not the seeing.** Claude listens, finds, selects, trims, sequences, titles, designs, times, and asks better questions. Questions are allowed to come from Claude; answers never are. Two series are stated exceptions. In both, every source is checked, each piece waits for the founder's keep, and none may auto-post:
+   - **Dreamt** (DR1, 2026-12-20): the maker's own words and the real artifact. Claude writes only the short factual narration, and it is never presented as the founder's recognition.
+   - **Excavations** (`strategy/EXCAVATIONS.md`, founder request 2026-12-27): Claude drafts reasoning around a checked source.
 3. **Shaped lines are approved weekly.** A line that compresses or rephrases the founder's words is a draft until he keeps it. Only verbatim founder lines and verbatim Locked canon may auto-post once approved (unchanged from CHANNEL_PLAYBOOKS section 6).
 4. **Every piece passes the voice gates.** `canon/voice/VOICE_AXIOMS_LOCKED.md`, the lexicon decision (lucid, not "waking up", in public copy), `tools/dc_lint.py`, and the wedge test: it holds the dream, the authorship, or both, and sounds like neither the nondual pole nor the self-help pole alone.
 5. **Every video passes the triple check** in `operations/PUBLICATION_QC.md` before it posts.
@@ -109,9 +111,9 @@ The founder asked for a library that is congruent over time and distinct piece b
 | **Field Notes** | Transmission from a place, named by place and idea | Transmissions | Reels, Shorts, X video | 2 a week |
 | **Foundation** | Carousel: one Foundation passage in sequence, numbered, verbatim | Locked canon | Instagram carousel, X image | 1 a week (24 weeks for the whole essay) |
 | **Night Notes** | One small practice for sleep and dreams | Practice canon | Instagram carousel, Stories, X | 1 a week |
-| **The daily insight** | Under 5 sentences on one subject | Seed walk | X, Threads | Daily |
+| **The daily insight** | Under 5 sentences on one subject | Fresh founder speech only (seed walk, conversations, transmissions) | X | Daily when there is material; none is written to fill a day |
 | **The Sunday letter** | The week's best seeing, with the episode | All of the above | Email | Weekly |
-| **Golden artifacts** (proposed 2026-12-19) | A founder seeing shaped into a short poem; Gold edition card, then spoken by the founder | Founder lines and Locked canon | Instagram, X, TikTok, Shorts | 3 kept a week, each as card and spoken |
+| **Dreamt** (adopted 2026-12-20, DR1) | One famous creation that began in a dream: the maker's own words, the real artifact as the image, sources in the caption | Primary sources | Instagram and X; the anthology also as Reel, Short and TikTok | Per `content/drafts/DREAMT_PUBLISHING_KIT.md` |
 | **Excavations** (added 2026-12-27) | One question about the nature of reality, dug from a checked source; the founder answers its question on camera | Primary sources, the Rigor Map, founder answers | X first; founder answers on Reels, Shorts, TikTok | 1 a week |
 
 Numbering makes the library legible over years: "Conversations 01", "One Question 01", "Field Notes 01", "Foundation 1 of 24", "Night Notes 01".
@@ -119,6 +121,8 @@ Numbering makes the library legible over years: "Conversations 01", "One Questio
 ---
 
 ## 8. The weekly yield, and the honest math
+
+**Updated 2026-12-27.** This is what the founder's time can yield, not a target. The binding volumes are in `strategy/CHANNEL_PLAYBOOKS.md` section 6, and they are ceilings. The table predates Dreamt and Excavations.
 
 | Founder minutes | Pieces |
 |---|---|
@@ -138,22 +142,24 @@ About 1,000 distinct pieces a year and 2,500 posts, every one traceable to the f
 The Thursday run in `operations/CONTENT_AUTOMATION.md` part 2 gains three steps:
 
 1. **Mine**: after transcripts, extract founder lines with timestamps into the bank and tag each with a territory.
-2. **Balance**: count the coming week by territory against section 3 and fill gaps from the bank, the deck answers, and canon series, never by writing new lines.
+2. **Balance**: count the coming week by territory against section 3 and fill gaps from the bank, the deck answers, and canon series, never by writing new lines. Dreamt and Excavations pieces enter the week only once the founder has kept them.
 3. **Refresh the deck**: add questions drawn from the week's comments and replies, in the audience's words.
 
 ---
 
 ## 10. Open for the founder
 
-- **E1 · Territories.** The seven territories and their shares (section 3). Rec a, moderate.
+- **E1 · Territories.** The seven territories and their shares (section 3). Ruled a by Claude under M2, 2026-12-27: the weekly run and the persona rulings already build on them. Per-channel leans in `strategy/AUDIENCE_PERSONAS.md` section 3 win where they differ.
 - **E2 · One Question.** Three founder answers a week to deck questions, recorded in one sitting (section 6). Rec a, moderate.
 - **E3 · Foundation series.** The locked essay published in about 24 numbered carousels, verbatim, one a week. Rec a, high on voice fit, moderate on reach.
-- **E4 · Golden artifacts.** Seeings from the founder and Locked canon shaped into short poems and finished cards built to be sent, drafted nine a week, three kept. Spec and proposals GA1 to GA5: `strategy/GOLDEN_ARTIFACTS.md`; first set: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Rec a, moderate.
+- **E4 · Golden artifacts.** Seeings from the founder and Locked canon shaped into short poems and finished cards built to be sent, drafted nine a week, three kept. Spec and proposals GA1 to GA5: `strategy/GOLDEN_ARTIFACTS.md`; first set: `content/drafts/GOLDEN_ARTIFACTS_01.md`. **Ruled r, 2026-12-20. Dreamt took the slot.**
 - **Dark-room retreat, 20 to 27 December 2026** (founder calendar). Nothing can be approved or posted by hand that week. Anything for those days is approved by 19 December and pre-scheduled. One transmission before going in and one on coming out are the strongest pieces of the season (moderate), recorded only if he wants.
 
 ---
 
-## 11. Golden artifacts (added 2026-12-19, proposed)
+## 11. Golden artifacts (added 2026-12-19, retired 2026-12-20)
+
+**Retired.** The founder rejected both sets, and GA1 to GA5 were ruled r. The slot is now the Dreamt series (section 7). The paragraph below is the record of what was proposed.
 
 Founder request (2026-12-19): "expand on the content engine... i want to see deep insightful ideas put into poetry/golden artifacts for virality." The engine above finds the founder's seeings; golden artifacts give the best of them a finished, sendable form: a short poem on a Gold edition card, then spoken by the founder. The law in section 1 holds: every seed is his or Locked canon, the shaping is labelled as Claude's, and nothing posts until he keeps it, as with the episode 1 captions. Full method, forms, gates, look, weekly loop and measurement: `strategy/GOLDEN_ARTIFACTS.md`.
 

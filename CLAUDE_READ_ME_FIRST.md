@@ -28,7 +28,7 @@ At the start of every chat, read:
 4. `canon/SEVEN_AXIOMS.md`
 5. `canon/LIVING_PATTERN.md`
 6. `canon/voice/VOICE_AXIOMS_LOCKED.md`
-7. `CRITICAL_PATH_V2.md`
+7. `strategy/CHANNEL_GROWTH_ENGINE.md`
 8. `operations/CLAUDE_OPERATING_SYSTEM.md`
 9. `strategy/INVITATION_OS.md`
 10. `operations/CRAFT_AND_CALIBRATION.md` (before any public writing)

@@ -1,5 +1,7 @@
 # Weekly Recognition Engine
 
+**Superseded, 2026-12-27. Kept as a record; do not run from this file.** Its AI expansion of one recognition into many formats conflicts with `strategy/CONTENT_ENGINE.md` section 1 and `canon/RECOGNITIONS.md`. Its last instruction still holds: ask for one true seed.
+
 ## Principle
 
 One recognition becomes many expressions.
