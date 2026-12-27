@@ -596,3 +596,9 @@ Everything listed as open above this line is closed unless it appears here.
 - **Open for the founder.**
   - True color and plain paper in the Dreamt carousel, in place of sepia and generated paper texture.
   - Whether the house style (cream ground, large italic serif, small capitals, centred) should change, now that it is a common look for generated design.
+
+## 2026-12-27: VO3, the voices look is rebuilt
+
+- **Founder ruling** (2026-12-27, on the second Kennedy cut): "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence".
+- **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` 1.2 replaces the cut-out, gold-ink and animated-word look of VO2. The new look is Claude's reading and waits for his reaction.
+- **Lesson.** Real sources can still read as AI when the finishing removes the evidence that they are objects. The second cut also broke `MAKING_OS.md` B5 (no default zooms, glow or animated type), which was not read before it was made.

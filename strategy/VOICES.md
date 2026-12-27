@@ -1,6 +1,6 @@
 # Voices: other people on the dreamlike nature of reality
 
-**Version 1.1, 2026-12-27. Living tier. Working register.** Founder request (2026-12-27): "clips of amazing people expressing their excellence in the context of dreams and coherence." Founder ruling the same day (VO1): one a week, cleared voices first. The name is Claude's working name.
+**Version 1.2, 2026-12-27. Living tier. Working register.** Founder request (2026-12-27): "clips of amazing people expressing their excellence in the context of dreams and coherence." Founder ruling the same day (VO1): one a week, cleared voices first. The name is Claude's working name.
 
 ## 0. Theme and look (founder direction, 2026-12-27)
 
@@ -16,15 +16,16 @@ In his words: "curate amazing 'dreammates' or dream artists or coherent dreamers
 
 Someone who only talks about dreams, however well, belongs in Excavations. Kennedy fails the second point and is kept as the possible opener for the look. Bach fails it too.
 
-**Look**, from the founder's reference (a speaker cut out in front of old plates that change behind him):
+**Look, third version.** The founder on the second Kennedy cut (2026-12-27): "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence". Every plate in that cut was real. One gold ink, feathered edges, a glow, a push-in on every cut and large animated capitals had turned them into one generated-looking texture. Those are out. What replaces them, awaiting his reaction:
 
-- The speaker is cut out in cool black and white and hardly moves. The face is never altered.
-- Behind them, real artifacts change on the spoken words: manuscripts, star maps, engravings, photographs. Public domain by preference, each one recorded.
-- Old plates share one ink, aged gold on Night. Full color is held back and arrives once, on the turn.
+- Real film of the speaker where it exists, moving, from the same days if possible. Say in the post caption when it is not the same event.
+- Few shots, held. Hard cuts. No zoom, tint, blur, glow, drop shadow or added grain.
+- Every source keeps its own color, edge, scratches, handwriting and proportions, even where they disagree.
+- Prefer a hand, a back, a child, a face in a crowd over symbols of the subject. No Moon, no star maps.
+- Each image answers the exact words it sits under. If it could sit under another sentence, find another image.
+- The whole phrase stands still below the picture in EB Garamond, sentence case. Only the turn may use Fraunces Italic. No word-by-word animation.
 - One breath of plain Night before the turn.
-- Words land as they are spoken, above the head, in EB Garamond, with the word that matters large.
-- At the end the speaker dissolves and the dream stays. Closing credit: "Duke Ellington, dreaming." then place and year.
-- The images follow the meaning of the sentence. A plate that is only decoration comes out.
+- Closing credit on Night with the mark: "Duke Ellington, dreaming." then place and year.
 
 ## 1. What it is
 
@@ -66,7 +67,7 @@ Fair use is a defence, not a permission, and does not stop an automatic claim. W
 
 | Voice | Passage | Status, 2026-12-27 |
 |---|---|---|
-| John F. Kennedy, Irish Parliament, 1963 | [JFK Library audio](https://jfklibrary.org/Asset-Viewer/lPAi7jx2s0i7kePPdJnUXA.aspx), 17:29 | Public domain. Version 2 cut in the section 0 look, with the founder. Fits the look, not the theme |
+| John F. Kennedy, Irish Parliament, 1963 | [JFK Library audio](https://jfklibrary.org/Asset-Viewer/lPAi7jx2s0i7kePPdJnUXA.aspx), 17:29 | Public domain. Version 3 with the founder; the moon images were removed at his word. Fits the look, not the theme |
 | Joscha Bach, 35C3, 2018 | [4:02](https://www.youtube.com/watch?v=e3K5UxWRRuY&t=242s) | CC BY. Plain cut made, held: it does not pass the Ellington test. His slides are cropped out |
 | Tenzin Wangyal Rinpoche, 2017 | [19:17](https://www.youtube.com/watch?v=i8mMzPXKUzs&t=1157s) | CC BY. Needs the original file from Ligmincha |
 | Nida Chenagtsang, 2018 | [7:28](https://www.youtube.com/watch?v=7jFXYGm_wkI&t=448s) | CC BY. Weakest: hard to follow, and he warns minutes later about psychosis |

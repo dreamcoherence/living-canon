@@ -122,6 +122,7 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 |---|---|---|---|
 | 2026-12-27 | "While you are dreaming, the dream is simply the world. If you realize you are dreaming, nothing in it has to change, and yet you can now take part in it on purpose. Dream Coherence asks whether waking life allows the same shift." (Claude's wording) | Liked: "this is really good ... let's build content around this". Not yet approved as a post | A shared experience, one step, an open question. Copy how it moves, not its words |
 | 2026-12-27 | Kennedy's "dream of things that never were" over one still portrait | "the kennedy quote is cool but it can't just be on a page of him" | A strong line on a still is not yet a piece. Show what the words are about, on the words |
+| 2026-12-27 | Second Kennedy cut: him cut out over tinted plates, animated capitals, Apollo and Earthrise | "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence" | Real sources do not make a piece feel human. The finish did the damage. Leave the edges, the scratches and the differences in |
 
 ## 8. Last pass
 
