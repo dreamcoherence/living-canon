@@ -557,3 +557,7 @@ Everything listed as open above this line is closed unless it appears here.
 - **Read and left alone.** Ontology, Epistemology, Ground Current Communion, the Lineage Map, Subtle Body, the voice files, the Seven Axioms, and Foundation already support the essence. Foundation says it in its own words: "though the gold was given, the weaving was entrusted."
 - **For the founder.**
   - **EL1** (Continuity Protocol) · `canon/CONSTITUTION.md`, Public aim · founder statement · "To help people live better lives by recognizing" → "To help people live better lives: to develop a vision for their life and turn it into reality, by recognizing" · The Constitution outranks every other file and does not name the essence. The rest of the sentence stays. Counterargument: read alone, the added words could belong to any life coach, and the line was already true without them. The dreamlike nature of experience follows in the same sentence, which keeps it ours. Rec a, high.
+
+## 2026-12-27: EL1 ruled (Continuity Protocol)
+
+- **EL1 a** (founder, decision card, 2026-12-27 21:16 UTC: "Yes, add it"). `canon/CONSTITUTION.md`, Public aim: "To help people live better lives by recognizing" → "To help people live better lives: to develop a vision for their life and turn it into reality, by recognizing". The rest of the sentence and the file are unchanged. EL1 is closed.
