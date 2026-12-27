@@ -121,7 +121,7 @@ Graz, 1921. Otto Loewi woke in the night with an experiment in mind and scribble
 ```
 Seven years between a dream and a novel.
 
-June 2014. Han Kang dreamt she was crossing a snowy plain dotted with thousands of black tree stumps, a burial mound behind each, as the sea rushed in. She wrote the dream down. Seven years of drafts and research later, it became We Do Not Part.
+June 2014. Han Kang dreamt she was crossing a snowy plain dotted with thousands of black tree stumps, a burial mound behind each, as the sea rushed in. She wrote the dream down. In 2021, seven years after the dream, it became the novel We Do Not Part.
 
 “I recall thinking that this might be the start of my next novel.”
 ```
