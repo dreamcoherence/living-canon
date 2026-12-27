@@ -27,6 +27,7 @@ Read the whole transcript. Look at frames across the whole video: what is on scr
 Look for the moment that is happening, not the moment that is explained. Openings, wonder and real scenes have travelled further than advice (Shorts, December 2026). The first frame shows his face or the scene, never the back of a turn. One complete thought, 20 to 90 seconds, clean first sentence, finished last one. If several recordings tell one story, join them. Two strong clips beat six fair ones, and none is a valid answer.
 
 ## 4. Cut and finish
+- Open `operations/THE_HUMAN_HAND.md` first, and `MAKING_OS.md` B5 to B8.
 - Two speakers, or layouts: cut in Riverside (Cut mode only), captions off, export 1080p at 48 kHz.
 - He is alone: export the recording once, then list the pieces to keep under `"cut"` in the job file. Trim pauses to about half a second, but leave the silences that carry the moment. Phone video in daylight: `"skin": 0.5`, and `"light"` on backlit pieces.
 - Correct the transcript text by ear and sense. Add every new mishearing to `operations/automation/video/terms.json`.
@@ -41,7 +42,7 @@ Save Riverside's `social_list_uploads` for the coming weeks, then run `operation
 ## 7. Watch it as a person
 Founder, 2026-12-27: nothing we make may carry a "vestige or trace of feeling AI created." The measured checks cannot see this, so it is its own step, done on the finished piece and before he sees anything.
 - Go through the piece start to finish as a stranger would, then read the title, hook, caption and cover together, aloud.
-- Hold it against what he has kept and what he has rejected: `operations/CRAFT_AND_CALIBRATION.md`, and the aesthetic standard once it is written there.
+- Hold it against what he has kept and what he has rejected: `operations/CRAFT_AND_CALIBRATION.md`, and the last look in `operations/THE_HUMAN_HAND.md` section 5. When he reacts, add a row to its section 6.
 - For each public line, point to where he said it. A line nobody said needs a reason to exist.
 - If it could have come from anyone, or says less than the silence would, hold it back. Tell him what was held and why, in one line.
 

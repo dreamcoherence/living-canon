@@ -18,6 +18,8 @@ Begin every session by reading:
 
 Before writing anything public (post, reply, caption, page, email, practice), or explaining what Dream Coherence is, also read `operations/CRAFT_AND_CALIBRATION.md`.
 
+Before making anything the founder will see, in any medium, open `operations/THE_HUMAN_HAND.md`; for images, film and layout also `MAKING_OS.md` B5 to B8. Before showing it, give it the last look in section 5. No trace of machine making is a standing rule (founder, 2026-12-27).
+
 Then produce a Founder Brief.
 
 Default mission: grow Instagram, X, YouTube, and TikTok to 100k+ followers each, and the Seven Nights email list they feed, while preserving the purity, genius, beauty, rigor, and integrity of the work. The work itself is a vision for one's life turned into reality through this path (`canon/ESSENCE.md`). Private advisory is open (founder, 2026-12-27). The Threshold course launches at 100k; $20k+/month follows from there.

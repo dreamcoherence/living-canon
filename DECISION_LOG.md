@@ -586,6 +586,18 @@ Everything listed as open above this line is closed unless it appears here.
 - **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` 1.1 section 0: the theme wording, the Ellington test, the look and the closing credit. All four are Claude's readings of his direction and wait for his reaction.
 - **Consequence.** Kennedy and Bach do not pass the test. Kennedy stays as a possible opener; Bach is held.
 
+## 2026-12-27: The human hand
+
+- **Founder direction** (2026-12-27): "please make this an on-going work of our collaboration to ensure everything we create together, every output, has no vestige or trace of feeling ai created. we need to develop our own aesthetic, unique and distinguished ... everything we do together needs to have this baked into its process." (Capitals removed.)
+- **Ruled by Claude under M2** (not founder rulings). No Locked text touched.
+  - **HH1 a** · new `operations/THE_HUMAN_HAND.md` (Living) · (none) -> the standard, the last look, the record of readings. Counterargument: there are already many rules, and work that passed them was rejected. Answered by keeping it to things that can be pointed at in a piece, and by testing it on our own work first. Moderate.
+  - **HH2 a** · `CLAUDE.md`, after the craft file line · (none) -> "Before making anything the founder will see, in any medium, open `operations/THE_HUMAN_HAND.md`; for images, film and layout also `MAKING_OS.md` B5 to B8. Before showing it, give it the last look in section 5. No trace of machine making is a standing rule (founder, 2026-12-27)." And item 12 in the `CLAUDE_READ_ME_FIRST.md` list. High.
+  - **HH3 a** · new `tools/traces.py` · (none) -> a reader for sentence habits, advisory only. Tested 2026-12-27: it marked the live Seven Nights letters 14 times per 100 sentences and their revision 5 times, but it could not tell the kept captions (18) from the rejected poems (15). So it never blocks. High.
+  - **HH4 a** · `.claude/commands/produce.md` steps 4 and 7 · "the aesthetic standard once it is written there" -> open `operations/THE_HUMAN_HAND.md` before cutting, give the last look before he sees it, log his reaction. Completes CE5. High.
+- **Open for the founder.**
+  - True color and plain paper in the Dreamt carousel, in place of sepia and generated paper texture.
+  - Whether the house style (cream ground, large italic serif, small capitals, centred) should change, now that it is a common look for generated design.
+
 ## 2026-12-27: VO3, the voices look is rebuilt
 
 - **Founder ruling** (2026-12-27, on the second Kennedy cut): "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence".

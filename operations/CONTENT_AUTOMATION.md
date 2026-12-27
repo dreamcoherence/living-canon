@@ -47,6 +47,8 @@ A scheduled task wakes the working Claude session every Thursday at 9:41 AM Guay
 6. sends the founder one keep-or-cut list in the project thread (about 25 minutes);
 7. after approval, renders in Riverside, loads Buffer at spaced times, marks bank items posted, and merges the bank update.
 
+Every week (2026-12-27): the run gives each piece the last look before the list goes to the founder, and adds the week's readings and his reactions to `operations/THE_HUMAN_HAND.md` section 6.
+
 Editorial steps (2026-12-17): the run also mines founder lines with timestamps and territory tags, balances the week across the seven territories, and refreshes the One Question deck, per `strategy/CONTENT_ENGINE.md` v2.0 section 9. It never writes new recognitions to fill a gap.
 
 Channel gate (founder, 2026-12-16): the run queues the full episode for YouTube and Shorts for YouTube and X. Instagram is held until the week of 21 December, when the founder's solo posts have shaped the profile; the held Instagram cuts go into that week's queue.

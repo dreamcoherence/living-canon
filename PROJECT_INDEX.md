@@ -21,6 +21,7 @@
 - `strategy/EXCAVATIONS.md` (the metaphysics stream: one question about reality a week, dug from a checked source; added 2026-12-27). First set: `content/drafts/EXCAVATIONS_01.md`
 - `strategy/VOICES.md` (clips of other people on the dreamlike nature of reality: form, rights classes, register; added 2026-12-27)
 - `operations/CRAFT_AND_CALIBRATION.md` (read before any public writing: what the founder keeps and rejects, how to say what the work is, replies, practice instructions; added 2026-12-27)
+- `operations/THE_HUMAN_HAND.md` (the aesthetic standard and the last look every piece gets before the founder sees it; added 2026-12-27). Tool: `tools/traces.py`
 - `operations/CONTENT_AUTOMATION.md` (content bank, weekly queue, daily reply sheet, X rules)
 - `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, guest invited to episode published; bar in `operations/PUBLICATION_QC.md`)
 - `.claude/commands/produce.md` (`/produce`, the one route for any recording, clip, line or idea; added 2026-12-27). Tools: `operations/automation/video/dc.py` (finish and check a video; manual in that folder's `README.md`), `operations/automation/plan.py` (posting sheet)
