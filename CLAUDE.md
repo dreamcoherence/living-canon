@@ -36,4 +36,4 @@ Ask for minimal founder input. Produce repository-ready outputs. Update the Livi
 - No em dashes in any new text.
 - Run `bash tools/canon_audit.sh` before every commit. A BLOCK finding stops the commit.
 - Every change follows `operations/CANON_SYNC_PROTOCOL.md`: tier, trigger, P# proposal, founder ruling, branch, audit, logs, pull request. Claude merges a pull request only once every P# on it is ruled and logged, the audit shows no BLOCK, and CI is green; Locked text waits for the founder's letter (ruling M1, 2026-12-15). For Governed canon and Living files Claude may rule its own proposals on judgment and logs them as Claude's (delegation M2, 2026-12-20).
-- Workflows: `/canon-start`, `/canon-intake`, `/canon-apply`, `/canon-capture`, `/canon-weekly` (see `.claude/commands/`).
+- Workflows: `/canon-start`, `/canon-intake`, `/canon-apply`, `/canon-capture`, `/canon-weekly` (see `.claude/commands/`). Any recording, clip, line or idea meant for the channels goes through `/produce`.

@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""Turn a finished job into a posting sheet that already obeys the standing rules.
+
+  plan.py JOB.json --start 2026-12-30 [--per-day 2] [--skip 2027-01-01 ...] [--queue QUEUE.json]
+
+Writes SCHEDULE.md (what the founder approves) and schedule.json (the exact
+arguments for Riverside's social_upload_create) into the job's "out" folder.
+Nothing is posted from here. QUEUE.json is the saved output of Riverside's
+social_list_uploads for the same weeks, so new posts never land on taken slots.
+
+Rules and their sources: operations/PUBLICATION_QC.md (window, cadence, tags,
+copy) and strategy/CHANNEL_PLAYBOOKS.md section 6.
+"""
+import argparse
+import datetime as dt
+import json
+import os
+import re
+import sys
+from zoneinfo import ZoneInfo
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+from dc_lint import lint_text  # noqa: E402
+
+ET = ZoneInfo("America/New_York")
+SLOTS = [dt.time(11, 30), dt.time(13, 30), dt.time(15, 25)]     # founder window, 11:30 AM to 3:30 PM ET
+FIXED_HOLIDAYS = {(12, 24), (12, 25), (1, 1), (7, 4)}
+STUDIO = "6b21a20fb146ee2a5725ab77"
+# Dream Coherence accounts only. The founder's personal Instagram is also connected in Riverside and is never a target.
+ACCOUNTS = {"YouTube": "117353223592410300782", "X": "2063738418501165056", "Instagram": "29448269664840110",
+            "TikTok": "-000LOJ_IfHDKJ0tIlhwQ5embKqL2a9HDewD"}
+CHANNEL = "UCshj8aRQ6WJnYAHIK7QLEzw"
+HANDLE = {"YouTube": "@dreamcoherence (Short)", "X": "@dreamcoherence", "Instagram": "@dreamcoherence (Reel)",
+          "TikTok": "@dream.coherence"}
+
+
+def holiday(d):
+    first = dt.date(d.year, 11, 1)
+    thanksgiving = first + dt.timedelta((3 - first.weekday()) % 7 + 21)
+    return (d.month, d.day) in FIXED_HOLIDAYS or d == thanksgiving
+
+
+def alternate(clips):
+    """Host, guest, host, guest; order inside each voice is kept."""
+    a = [c for c in clips if c.get("speaker", "host") == "host"]
+    b = [c for c in clips if c.get("speaker", "host") != "host"]
+    if len(b) > len(a) or (len(b) == len(a) and clips[0] in b):
+        a, b = b, a
+    out = []
+    while a or b:
+        out += a[:1] + b[:1]
+        a, b = a[1:], b[1:]
+    return out
+
+
+def posts_for(job, c):
+    guest = c.get("speaker", "host") != "host"
+    g, cap = job.get("guest", {}), c["caption"].strip()
+    title = c["title"] + (f" · {g['name']}" if guest else "")
+    tags = ["#" + t.lstrip("#") for t in c.get("tags", [])]
+    out = []
+    if "YouTube" in c["platforms"]:
+        out.append(("YouTube", {"youtubeData": dict(channelId=CHANNEL, title=title, description=cap, privacyStatus="public",
+                                                    youtubePlatform="YOUTUBE_SHORTS")}, f"{title}\n{cap}"))
+    if "X" in c["platforms"]:
+        tail = ([f"with {g['x']}"] if guest and g.get("x") else []) + ([job["episode_url"]] if job.get("episode_url") else [])
+        t = cap + ("\n\n" + "\n".join(tail) if tail else "")
+        out.append(("X", {"xData": {"text": t}}, t))
+    if "Instagram" in c["platforms"]:
+        t = "\n\n".join([cap] + ([f"with {g['instagram']}"] if guest and g.get("instagram") else [])
+                        + [" ".join(tags[:1] + ["#dreamcoherence"])])
+        out.append(("Instagram", {"instagramData": {"caption": t, "shareToFeed": True}}, t))
+    if "TikTok" in c["platforms"]:
+        who = f" with {g.get('tiktok') or g['name']}" if guest else ""
+        t = f"{cap}{who} " + " ".join(dict.fromkeys(tags[:3] + ["#dreamcoherence"]))
+        data = dict(title=t, privacyLevel="PUBLIC_TO_EVERYONE")
+        if c.get("cover_ms") is not None:
+            data["videoCoverTimestampMs"] = c["cover_ms"]
+        out.append(("TikTok", {"tiktokData": data}, t))
+    return out
+
+
+def problems(job, c):
+    bad, g, cap = [], job.get("guest", {}), c.get("caption", "")
+    guest = c.get("speaker", "host") != "host"
+    if not cap:
+        bad.append("no caption")
+    if len(cap) > 125:
+        bad.append(f"caption is {len(cap)} characters, limit 125")
+    if len(c["title"].split()) > 7:
+        bad.append("title is over six words")
+    everything = " ".join([cap, c["title"], c.get("hook", "")])
+    if re.search(r"seven nights(?! (without|in the dark|alone))|link in bio|full (conversation|episode)|subscribe|follow (me|us)",
+                 everything, re.I):
+        bad.append("promotion in clip copy (rulings of 2026-12-17 and S2)")
+    if guest and not (g.get("x") and g.get("instagram")):
+        bad.append("guest clip without the guest's X and Instagram handles")
+    if g and not re.match(r"\d{4}-\d\d-\d\d$", str(g.get("approved", ""))):     # clips of the host alone too (runbook 5a)
+        bad.append("no guest permission logged; set guest.approved to the date of their written yes")
+    if not guest and g.get("x") and g["x"].lower() in cap.lower():
+        bad.append("guest tag on a clip of the host alone")
+    res = lint_text(everything)
+    bad += [f"lint: {x}" for x in (res[0] if isinstance(res, tuple) else res)]
+    return bad
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("job")
+    ap.add_argument("--start", required=True)
+    ap.add_argument("--per-day", type=int, default=2, choices=[1, 2, 3])
+    ap.add_argument("--skip", nargs="*", default=[])
+    ap.add_argument("--queue")
+    a = ap.parse_args()
+    job = json.load(open(a.job))
+    out = os.path.join(os.path.dirname(os.path.abspath(a.job)), job.get("out", "."))
+    clips = alternate([dict(c, platforms=c.get("platforms", ["YouTube", "X", "TikTok"])) for c in job["clips"]])
+    bad = {c["id"]: p for c in clips if (p := problems(job, c))}
+    skip = {dt.date.fromisoformat(d) for d in a.skip}
+    taken, reels = set(), set()
+    if a.queue:
+        q = json.load(open(a.queue))
+        for u in q.get("uploads", q.get("items", q)) if isinstance(q, dict) else q:
+            when = u.get("targetDate") or u.get("scheduledAt")
+            if when and u.get("status") != "FAILED":
+                t = dt.datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(ET)
+                taken |= {(t.date(), s) for s in SLOTS if abs((t - dt.datetime.combine(t.date(), s, ET)).total_seconds()) < 3600}
+                if u.get("platform") == "INSTAGRAM":        # one Reel a day
+                    reels.add(t.date())
+    day, left, slots = dt.date.fromisoformat(a.start), list(clips), []
+    while left:
+        if not holiday(day) and day not in skip:
+            for s in [s for s in SLOTS if (day, s) not in taken][:a.per_day]:
+                # next clip in order, unless it needs a Reel and today already has one
+                c = next((c for c in left[:2] if "Instagram" not in c["platforms"] or day not in reels), None)
+                if c:
+                    left.remove(c)
+                    slots.append((dt.datetime.combine(day, s, ET), c))
+                    if "Instagram" in c["platforms"]:
+                        reels.add(day)
+        day += dt.timedelta(1)
+    md = [f"# Posting sheet: {job.get('name', job.get('prefix', ''))}", "", "Nothing posts until Brian says go. Times are US Eastern.", ""]
+    calls = []
+    for t, c in slots:
+        md += [f"## {t:%a %b} {t.day}, {t:%I:%M %p} · {c['title']}".replace(", 0", ", "), ""]
+        for plat, data, text in posts_for(job, c):
+            md += [f"**{plat}** {HANDLE[plat]}, public", *(f"> {l}" for l in text.split("\n")), ""]
+            call = dict(platform=plat, studioId=STUDIO, platformAccountId=ACCOUNTS[plat], scheduledAt=t.isoformat(),
+                        sessionId=c.get("session", "UPLOAD FIRST"), **data)
+            if plat in ("YouTube", "Instagram"):
+                call["thumbnailMediaId"] = c.get("cover_media", "UPLOAD FIRST")
+            calls.append(dict(clip=c["id"], call=call))
+        for p in bad.get(c["id"], []):
+            md += [f"FIX: {p}", ""]
+    os.makedirs(out, exist_ok=True)
+    open(f"{out}/SCHEDULE.md", "w").write("\n".join(md))
+    json.dump(calls, open(f"{out}/schedule.json", "w"), indent=1, ensure_ascii=False)
+    print("\n".join(md))
+    if bad:
+        sys.exit(f"{len(bad)} clip(s) need a fix before the sheet goes to Brian")
+
+
+if __name__ == "__main__":
+    main()

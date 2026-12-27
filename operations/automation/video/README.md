@@ -1,40 +1,63 @@
-# Video finishing scripts (episode 1 working set)
+# Finishing: one tool from export to checked file
 
-Status: working scripts, archived as used for episode 1 (2026-12-17 to 2026-12-18). Tier: Living.
-They were written in a cloud container. Paths point at `/tmp/...`, and models and fonts must be fetched again in a new container. Change the paths at the top of each script before you reuse it. The standard they serve is `operations/PUBLICATION_QC.md`.
+Tier: Living. Rebuilt 2026-12-27 from the episode 1 scripts, which only ran in the container they were written in. The standard is `operations/PUBLICATION_QC.md`. The order of work is `.claude/commands/produce.md`, and `operations/EPISODE_RUNBOOK.md` for conversations.
 
-## Pipeline, in order
+```
+python3 dc.py setup                    # once per container, a few seconds: packages, face models, fonts
+python3 dc.py clip JOB.json            # every clip, or name ids: clip JOB.json 03 07
+python3 dc.py episode JOB.json         # full episode at -14 LUFS, podcast audio at -16
+python3 dc.py frames JOB.json 03       # eight ranked cover frames, skin already applied
+python3 dc.py cover JOB.json 03 out/frames/03_2.png 120
+python3 dc.py thumb JOB.json frame.png
+python3 dc.py cards JOB.json           # opening sting, end card, vertical end frame
+python3 ../plan.py JOB.json --start 2026-12-30
+```
 
-1. **Export from Riverside without captions.** Captions are off on every edit. Use filler removal in Cut mode only.
-2. **Skin retouch, Brian's face only (C+).**
-   - `rtc4.py in.mp4 out.mp4 0 [start dur]` runs `skin4.retouch` on every frame. Faces are found by `deshine2.py`, which uses the MediaPipe face detector (`face.tflite`, blaze face short range).
-   - Brian is identified by his yellow lens tint, and other faces are left alone.
-   - The full episode runs in 120-second chunks with `c4chunk.sh`, a resumable chunk-lock pattern, because background jobs die when a session turn ends.
-   - It runs at about 2.4 s a frame at 1080p on 4 cores, so run chunks in parallel.
-3. **Captions.** Hand-correct the SRT, then convert it with `toass.py in.srt out.ass`. The style is EB Garamond SemiBold 60, white, a 2.6 px Night halo, no box, and the bottom line at about y 1474.
-4. **Hook.** `hook.py "Text" hook.png` renders it (one line by default, `--two` for two). `hookburn.sh in.mp4 hook.png SECONDS TOP out.mp4` burns it at y 330 (one line) or 300 (two). `cropcheck.py clip.mp4 sheet.png` shows the frame, the 4:5 and 3:4 crops, and a later frame. `hookmove.py` is the repair used on 2026-12-20 to move episode 1's high hooks down using a hook-free clean plate.
-5. **Final encode.** `fin.sh NN` burns the ASS file and runs two-pass loudnorm to -14 LUFS, -1.5 dBTP, at 48 kHz, in one x264 CRF 17 encode. It then prints the measured I and TP.
-6. **Cover frames.**
-   - `score2.py` scores every 0.5 s of a clip with MediaPipe FaceLandmarker blendshapes (`face_landmarker.task`).
-   - `pick.py` ranks the frames and writes a contact sheet.
-   - Choose by eye from the top five.
-7. **Covers.**
-   - `cover3.py frame.png "Title|line2" out.jpg OFFSET` makes the 1080×1920 cover. OFFSET is the vertical shift of the face; it was 120 for Brian's clip frames.
-   - `thumb16.py` makes the 1280×720 long-form thumbnail.
-   - Fonts: Fraunces Italic, Inter, EB Garamond.
+## The job file
 
-## C+ parameters (founder approved 2026-12-17: "c looks good")
+One JSON file per episode or batch, kept in project files at `studio/<job>/job.json`. Paths are relative to it.
 
-`skin4`, set in `rtc4.py`:
+```json
+{
+  "name": "Conversations 02", "number": 2, "prefix": "dcc-ep02", "out": "out", "guest_first": "First",
+  "host": "lenses",
+  "guest": {"name": "First Last", "x": "@handle", "instagram": "@handle", "tiktok": "@handle", "approved": "2027-01-04"},
+  "episode": {"src": "full.mp4", "title": "...", "thumb_title": "..."},
+  "episode_url": "https://youtu.be/...",
+  "clips": [
+    {"id": "01", "speaker": "host", "src": "01.mp4", "srt": "01.srt",
+     "title": "Hold it like a bird", "cover_title": "Hold it|like a bird", "hook": "Hold it like a bird", "hook_seconds": 5,
+     "caption": "...", "tags": ["presence"], "platforms": ["YouTube", "X", "Instagram", "TikTok"]}
+  ]
+}
+```
 
-| Parameter | Value |
-|---|---|
-| Frequency separation | half resolution |
-| `even` | 0.85 |
-| `shine` | 0.85, knee at the 58th percentile of face-skin luma |
-| `GLINT` | 0.6 |
-| `hf_keep` | 0.72 |
-| `EVEN_SIG` | 24 |
+- `host`: how to find the founder's face. `lenses` looks for his yellow glasses. Use `only` when he is alone on screen, `left` or `right` for his half of a two-speaker layout when he is not wearing them, `none` to skip. Can be set per clip.
+- `guest_smooth`: light smoothing on a guest's clips, 0.6 by default, 0 in the full episode.
+- `cut`: instead of `src` and `srt`, a list of pieces to join: `{"src": "raw.mp4", "srt": "raw.srt", "from": 9.4, "to": 13.6}`. Captions follow the cut. A cut that would split a caption stops the run and names it.
+  Add `"light": 0.07` to a piece shot against the light: it lifts the mid-tones and leaves black, white and colour balance alone.
+- `skin`: how much of C+ to apply, 1 by default. Use 0.5 for a phone video in daylight, where the full amount flattens the sun on his face.
+- `hook_y`: where the hook starts, when his head fills the top of the frame. About 1190 puts it on the chest, above the captions.
+- `guest.approved`: the date of the guest's written yes (runbook, section 5a). `plan.py` refuses every clip of a conversation without it, his own included.
+- `captions_final`: true keeps the caption breaks exactly as written in the SRT.
+- `session`, `cover_media`: Riverside ids, filled in after upload, before the final `plan.py` run.
 
-- Apply this to Brian's face only. Matthew's footage was left untouched in the full episode and smoothed lightly (bilateral, 0.6) in his clips.
-- **Rejected (2026-12-17 19:45Z):** a highlight compressor de-shine. It read as grey and "worse". Shine is eased into the surrounding skin colour, never darkened.
+## What it does
+
+- **One final encode.** Skin is worked on in parallel pieces at near-lossless quality. Captions, hook and loudness go into a single x264 CRF 17 file. A stopped run picks up where it left off.
+- **Captions** are re-timed into whole sentences where they fit, two lines at most, 790 px wide, never broken after a small word. `terms.json` fixes known mishearings. They still need a read against the audio.
+- **Hook** at y 330, or two lines at y 300, inside the Instagram crops.
+- **Checks** (`qc/<id>.json`, a contact sheet, and a before-and-after face sheet). Fails on: loudness, peak, sample rate, size, frame count, caption width, text on a face. Asks for a look at: silence, black or frozen picture, fast captions, repeated words, sentence starts and endings. It cannot hear a clipped consonant or judge a smile.
+- **Colour.** The file is tagged and encoded as bt709. Episode 1's files carried no tag, so some players may show its colours slightly differently from new clips.
+
+Riverside exports only. Raw phone files can have a variable frame rate or HDR, and the tool refuses those.
+
+## C+ (founder approved 2026-12-17: "c looks good")
+
+In `look.py`: `even` 0.85, `shine` 0.85 with its knee at the 58th percentile, `glint` 0.6, `hf_keep` 0.72, `sigma` 24. Compared with episode 1's code on the same frames the output differs by 0.03 levels of 255 on average and runs about eight times faster on four cores.
+
+- With `host: only` the look stays inside the outline of his face. Without that, on the first outdoor phone videos (2026-12-27), it tinted the clouds beside him.
+- The founder's face only. A guest is left alone in the full episode.
+- **Rejected 2026-12-17:** a highlight compressor. It read as grey. Shine eases into the surrounding skin colour and is never darkened.
+
+Episode 1's original scripts, including the hook repair, are in git history before 2026-12-27.
