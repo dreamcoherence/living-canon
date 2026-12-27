@@ -104,6 +104,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ---
 
+## Grace
+
+**Brand Voice.** *(2026-12-19.)* The unearned arrival of experience. No one produced their own capacity to perceive, the language they think in, or the world that meets them. Grace is constant; the noticing of it varies. Living in grace is lucidity turned toward that arrival.
+
+**Sovereign Voice.** In Foundation's words, a world arriving in every moment, unasked and unearned, is grace without pause; it was never occasional, only the noticing was. Grace and means: practice prepares the conditions and acts with full participation, and releases the claim to control the whole. Ease is the fruit of that training, not exemption from labor. The givenness of experience does not make every event good, deserved, or necessary (Ontology, Suffering boundary). Held without requiring a giver; the wager deepens it into intimacy.
+
+---
+
 ## Ground
 
 **Brand Voice.** *(2026-10-23.)* Awareness, named by its role: what every experience is present within and known by.
@@ -125,6 +133,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 **Brand Voice.** The capacity to recognize experience while participating in it. Not detachment. Not dissociation. The middle state in which the dream is recognized as the dream and entered fully anyway. Lucidity comes in degrees: a first flicker of recognition, then steadier presence, then agency within the dream. A level raised, not a state switched on.
 
 **Sovereign Voice.** Lucidity is intimacy without captivity. The seeing that does not stop participation. The participation that does not lose the seeing. Lucidity is graded, and its standing degree, raised across the domains of a life, is what the work names coherence. In Foundation's words: the degree to which the dream is known as dreaming while it is being dreamed.
+
+---
+
+## Manifestation
+
+**Brand Voice.** *(2026-12-19.)* Awareness giving form. In a life: imagination, assumption, attention, and action taking part in what the life becomes. Honored in its deepest lineage, Neville Goddard's teaching that imagination is the creative power. Never a guarantee, and never a verdict on anyone's suffering.
+
+**Sovereign Voice.** In the wager, the world is manifestation: awareness expressing itself as appearance (Epistemology, The four registers). In practice, manifestation is participation entered on purpose through the imaginal faculty, within a shared world that also answers to others. See `canon/RIGOR_MAP.md` entry 12.
 
 ---
 

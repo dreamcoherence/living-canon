@@ -275,3 +275,167 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 - **Founder request.** "this is really good too: https://www.youtube.com/watch?v=PsPVler0GBM" (founder, 2026-12-18). Intake: `operations/intake/2026-12-18-turning-point-video.md`.
 - **Living tier, merge on founder approval.** Source note and catalog entry for the earlier transcript corrected from anonymous to the Quantum Mindset channel, with this video added; Threshold row in `research/CONCEPT_NOTES/TERM_COLLISIONS.md`; the sign hook added to the Quantum manifestation row in `strategy/CONTENT_ENGINE.md` section 2.
 - **Governed, proposed, not applied.** P1 `canon/RIGOR_MAP.md` entry 9 prohibited inflation; P2 `canon/GOLDEN_THREAD.md` new "Endings" section; P3 `canon/GOLDEN_THREAD.md` reverse-counterfeit paragraph. Recommended P2 a · P3 a · P1 a. Awaiting founder ruling.
+
+## 2026-12-19: Weekly episode runbook, posting window, cadence, guest tags
+
+- **Founder direction.** "essentially everything we've done with this episode we'll be recreating once a week ... from post production on the video itself to the framing and copy and publication ... update the system so you're next level world class elite at everything" (founder, 2026-12-19). Applied as new `operations/EPISODE_RUNBOOK.md` (Living tier), with a `PROJECT_INDEX.md` line.
+- **Founder rulings, same day, applied in `operations/PUBLICATION_QC.md`.**
+  - Window: "7pm is too late everything should post between 1130am and 330pm est".
+  - Cadence: "find a new cadence for posting that doesn't conflate one with another, that still gives ample space"; episode 1 finishes before Christmas, by Tue 2026-12-22.
+  - Guest tag narrowed: "for the posts of just me you don't have to tag pirkowski". Supersedes the 2026-12-18 rule that every X clip post carries the guest tag. Guest clips now also tag the guest on Instagram (`@matthewpirkowski`).
+- **Claude's calls, decidable.** Three founder touchpoints a week (review page, publishing sheet, rulings only when a standing rule changes). Default spread of two clips a day for a weekly episode, alternating voices, one Reel a day. Scheduled posts are changed in place with `social_update_upload`, not cancelled and re-created.
+
+## 2026-12-19: Audience personas (intake of a founder-shared doc)
+
+- **Founder request.** "read this ... and let's develop around it" (founder, 2026-12-19), sharing the Claude Doc "Dream Coherence: core audience and persona exploration." Intake report: `operations/intake/2026-12-19-core-audience-persona-doc.md`. Proposal: `strategy/AUDIENCE_PERSONAS.md` v0.1, with a pointer note in `strategy/AUDIENCE_AND_SECRET_SAUCE.md` and a `PROJECT_INDEX.md` line.
+
+- Proposed A1 to A6 (rec a on all; A6 revised before ruling after the founder's same-day direction to stop being anti-manifestation, and A2 reframed the Disillusioned Seeker as the Imaginal Seeker). Ruled the same day; see the next entry.
+
+## 2026-12-19: Audience personas ruled (A1 to A6)
+
+- **Founder rulings** (2026-12-19, 17:52 UTC, thread reply to the A1 to A6 questions), verbatim:
+  - A1: "yes those people are definitely a core part of the venn diagram for our demographic, matched by other successful people that are interested in manifestation and I AM awareness-like perspectives and philosophies, and then people interested in dreams, dreaming, and living their best dreams; i'm open to your evaluation on this and refinment accordingly"
+  - A2: "i want them all to be a blend with some distinct nuance... x is more lucid builder, ig is more manifestor dream people... but there should be coherence overall... do an evaluation about the best approach"
+  - A3: "we can skew more to ai and tech on x definitely let's be mindful of who is where"
+  - A4: "not sure what you're speaking to about this but i do want you doing everything in your power to come to me with high level insihgts and awreness and proactive steps for building the brand and gorwing the channels"
+  - A5: "determine what's best and act accordingly"
+  - A6: "magician and sage are core archetypes for us... others may not resonate explicitly but implicitly these are chracteristics we are speaking to"
+  - TikTok: "working on it" (setting it up; posting from the web on the Mac). Supersedes "we're not using tiktok at this time" from the same morning.
+- **Recorded as** A1 a (refined: three circles, Builders, Imaginal, Dreamers, around one center) · A2 a (refined: a blend led by one circle per channel) · A3 a · A4 a, plus a standing weekly founder brief of insights and proactive steps · A5 delegated; Claude's call: the doc's builder line stays an internal brief · A6 a (Magician and Sage core; others implicit).
+- **Applied** in `strategy/AUDIENCE_PERSONAS.md` v1.0, the intake report status, the `strategy/AUDIENCE_AND_SECRET_SAUCE.md` v1.3 note, and `PROJECT_INDEX.md`. 
+
+## 2026-12-19: Golden artifacts (proposal, unruled)
+
+- **Founder request.** "expand on the content engine... i want to see deep insightful ideas put into poetry/golden artifacts for virality" (founder, 2026-12-19). Proposal: new `strategy/GOLDEN_ARTIFACTS.md` v0.1; `strategy/CONTENT_ENGINE.md` gains a series row, section 11 and open item E4; draft set `content/drafts/GOLDEN_ARTIFACTS_01.md` (GA-01 to GA-12); card renderer `operations/automation/golden/render.py`; `PROJECT_INDEX.md` line.
+
+### Open
+
+- **GA1** · Adopt golden artifacts: shaped poems from founder seeds and Locked canon, labelled, posted only once kept. Rec a, moderate.
+- **GA2** · Cadence: nine drafted, three kept a week, each posted as card and spoken. Rec a, moderate.
+- **GA3** · Gold edition card look, Night edition for night pieces. Rec a, moderate.
+- **GA4** · Spoken poems: the founder says the three kept artifacts each week (about three minutes). Rec a, moderate.
+- **GA5** · Draft set 01: keep, cut, or rewrite each of GA-01 to GA-12.
+
+## 2026-12-19: Goddard and the manifestation lineage
+
+- **Founder direction.** "update the canon to stop being so anti-manifestation culture... goddard and others perspectives on manifestation are profound and important and relevant to our work" (founder, 2026-12-19).
+- **Founder ruling.** Decision card, 2026-12-19 19:26 UTC: "Approve all seven (NG1 to NG7: a)". Recorded as **NG1 a · NG2 a · NG3 a · NG4 a · NG5 a · NG6 a · NG7 a**. The same approval covers the Living-tier changes in PR #38.
+  - NG1 a: `canon/LINEAGE_MAP_FORTIFIED.md` Circle Two, Elevated New Thought entry (Goddard, Troward, James), Active.
+  - NG2 a: `canon/RIGOR_MAP.md` entry 12, "Imagination creates reality (Neville Goddard)."
+  - NG3 a: `canon/RIGOR_MAP.md` entry 4, prohibited inflation "Creates your reality," → "You alone create your reality,".
+  - NG4 a: `canon/ONTOLOGY.md` Agency without omnipotence, imagination paragraph.
+  - NG5 a: `practice/PRACTICE_OS.md` stages 3 and 4 name Goddard's methods and the state akin to sleep.
+  - NG6 a: `tools/dc_lint.py`, "manifest" moves from hard violation to warning.
+  - NG7 a: `canon/LEXICON.md`, Manifestation entry.
+- **Not changed.** `canon/CONSTITUTION.md` (Locked) keeps "manifestation influencer culture" and "prosperity gospel."
+
+## 2026-12-19: Content rules follow the manifestation lineage rulings
+
+- **Trigger.** NG1 to NG7 (above, PR #38) allow "manifest" and credited Goddard language in public copy. Living-tier cascade; the founder's approval of NG1 to NG7 covers it, and no new P# is needed.
+- **Applied.** `strategy/CONTENT_ENGINE.md` section 1 rule 6 and the T6 row; `operations/PUBLICATION_QC.md` post-copy check; `strategy/AUDIENCE_PERSONAS.md` P-3 note. The weekly run's prompt was updated to match.
+- **Unchanged.** "Abundance," "attract," and "vibration" remain lint violations; "quantum" and "frequency" stay out of copy; the wedge test still applies.
+
+## 2026-12-19: The axiomatic build
+
+- **Founder decisions.** Decision card, 2026-12-19: "Draft them as canon proposals" (the six moves of the axiomatic draft). Decision card, 2026-12-19 19:53 UTC: "Approve all six (AX1 to AX6: a)". Recorded as **AX1 a · AX2 a · AX3 a · AX4 a · AX5 a · AX6 a**.
+  - AX1 a: `canon/EPISTEMOLOGY_AND_RIGOR.md`, The Wager, design rule: no practical conclusion depends on the wager.
+  - AX2 a (Living): new `research/CONCEPT_NOTES/AXIOMATIC_BUILD.md`; `PROJECT_INDEX.md` line.
+  - AX3 a: `canon/RIGOR_MAP.md` entry 4, Support, the squeeze argument.
+  - AX4 a: `canon/LEXICON.md`, Grace entry.
+  - AX5 a: `canon/RIGOR_MAP.md` entry 7, Support, four mechanisms and two analogous studies (findings TO VERIFY before public use).
+  - AX6 a: `practice/THRESHOLD_ONE_COURSE_SPINE.md`, observable markers for the four rungs.
+
+## 2026-12-19: Website made luminous (site source brought into the repository)
+
+- **Founder request.** "let's update the website to be more luminous with the updated logo and color-set so it's bright and uplifting ... can you review the whole site to ensure it's totally perfect?" (founder, 2026-12-19). This is the ruling for the visual change: palette and mark only, copy unchanged except where listed below.
+- **Source.** The website lives in its own repository, dreamcoherence/site, which Netlify deploys from `main` with the Seven Nights functions (found 2026-12-19 in the Netlify project settings). This answers the 2026-12-15 open item about the stale `site/` here: production was never deployed from this repository. The change is dreamcoherence/site pull request 1; its Netlify deploy preview is the live check.
+- **Applied, Claude's calls inside the request.** Parchment `#FAF7F0` ground with a champagne and luminous-gold dawn glow; Ink `#111111` text; Deep Umber `#73532D` for small gold-register text (6.5:1 on parchment; Gold on parchment fails AA for text, per the Visual Canon). The metallic spiral (`assets/visual-canon/DC_avatar_metallic.png`) is the hero and nav mark, cut from its champagne field so it floats on the page, not rotated. The locked code-drawn spiral stays for the ornaments and favicon, recoloured for a light ground. The golden-dusk banner's horizon (below its words) sits under the Seven Nights signup; the full banner is the new share image.
+- **Review fixes.** Per-route titles, descriptions and canonical URLs (every route declared the home page as canonical, so search engines could only index the home page); branded 404 page in place of Netlify's default; duplicate CSS and meta tags removed; faux-bold eyebrows fixed (weight 600 was not loaded); WCAG AA contrast on all text; focus returns to the button after the inquiry window closes; `/foundation` short link added to `_redirects`.
+- **Proposals awaiting ruling** (on the pull request):
+  - **W1** · Practice page, Threshold line · drift (the course now opens at 100k, not this autumn) · "Twenty-one days devoted to the path: waking life, the sleep of clear light, and the spiral that deepens with every morning. The founding cohort opens this autumn." → "Twenty-one days devoted to the path: waking life, the sleep of clear light, and the spiral that deepens with every morning." · The date is false as of December; "Answer the call" still gathers interest. Counterargument: removing the timing makes the offer feel vague. Rec a, high. Applied on the branch pending ruling.
+  - **W2** · `_redirects` · new short link `/foundation` → the Foundation essay on Beehiiv, for bios and captions. Rec a, moderate.
+  - Still open from 2026-12-15, not touched here: the live hero differs from the locked website hero.
+  - **W3** · `MAKING_OS.md` B5 Color, chrome palette · founder request above · "Chrome uses only the locked palette per the Coherence Log ruling of 2026-06-04: Night `#0A0E1A`, Field `#1A2332`, Moon `#F0EFE8`, Gold `#C49A4F`, Gold-soft `#D8B978`." → "Chrome uses only the locked palette per the Coherence Log ruling of 2026-06-04: Night `#0A0E1A`, Field `#1A2332`, Moon `#F0EFE8`, Gold `#C49A4F`, Gold-soft `#D8B978`, extended by founder ruling 2026-12-19 with the luminous register: Parchment `#FAF7F0`, Champagne `#E5D3BE`, Luminous Gold `#ECCD7C`, Ink `#111111`, Deep Umber `#73532D`." · The site and letters now use these; without W3 they break the chrome lock. Counterargument: two registers can drift into two brands. Rec a, high.
+  - **W4** · `MAKING_OS.md` B7, after "no bright cheerful feed aesthetic;" · (none) → "(the luminous register of 2026-12-19 is quiet light on parchment, not cheer: no saturated colour, no glossy UI, the gold stays an accent);" and, after "glossy pseudo-spiritual 3D renders;", (none) → "(the founder's metallic spiral avatar is exempt as an approved mark treatment);" · Both B7 lines read on their face against the new site. Counterargument: carve-outs weaken a prohibition list. Rec a, moderate.
+  - **W5** · Site home, "You have felt it" block · founder request 2026-12-19 ("can this copy be augmented/improved") · "The strange moments when life seems to look back. ... A new place that remembered you. Something ordinary, quietly becoming impossible to explain." → "Those moments when life seems to look back. ... A new place that remembered you. Something you once only imagined, arriving." · The old last fragment was the only abstract one of five; the new one is concrete and speaks to the imaginal circle (PR 38). Counterargument: composed lines are where the founder's bar has been missed before; this changes one sentence to keep that risk small. Rec a, moderate. Option b adds ", and learns to read them." after "This work treats them as cues". Not applied until ruled.
+  - **W6** · Seven Nights letters (generated from SEVEN_NIGHTS_V7, locked) · drift against the standing laws · Nights One to Seven carry 29 em dashes (in the TONIGHT / ON WAKING / THROUGH THE DAY / MINIMUM FORM lines), straight quotes and straight apostrophes. Proposed: "TONIGHT — One added intention" → "TONIGHT · One added intention" (same for each label), and typographic quotes and apostrophes throughout. Words unchanged. Rec a, high. Not applied until ruled.
+  - **Also applied (Claude's calls inside the request):** the hero mark now draws itself from the bindu outward along the phi spiral on each arrival home, then light travels the thread every few breaths (B5 Motion: emergence, light crossing a surface); reduced motion keeps it still. The letters and unsubscribe page moved to the luminous palette, and their header mark from `favicon.svg` (Gmail does not show SVG, so most readers saw no mark) to a PNG. Letter words verified identical.
+
+## 2026-12-19: Website rulings (founder, on the luminous redesign and the copy review)
+
+Founder rulings given in the project thread, 2026-12-19, on the Claude Doc "Website copy: every proposed improvement" and proposals W1 to W6 above. Applied in dreamcoherence/site pull request 1.
+
+- **W1** a (Threshold line, autumn date removed; further ruled: remove the day count too, "remove the number as it's not certain at this time"). Now: "A course devoted to the path: waking life, the sleep of clear light, and the spiral that deepens with every morning." The course spine's 30 to 45 days is left as is until the length is settled.
+- **W2** superseded: Foundation now lives on the site at `/foundation` (founder request "bring Foundation onto the site"), so the Beehiiv short link was removed.
+- **W3, W4** deferred: "the canon can be updated when we have greater insight." MAKING_OS B5 and B7 unchanged; the site's luminous palette stands by the founder request.
+- **W5** a, with a revision: the founder kept option A but asked for a more enlightened last image that lands the turn. Applied: "Something ordinary, quietly becoming impossible to explain." → "An image held within, now standing in the world." Open to a further founder pass.
+- **W6** a ("update em dashes for something better where obvious"). Applied: labels set as small umber caps in a panel, typographic quotes and apostrophes, words unchanged.
+- **Hero** ruled: the live web hero stands ("There is a way reality wishes to live through you. / Dream Coherence is the practice of realizing it."). Closes the 2026-12-15 open item; the locked Constitution line is unchanged and is not the web hero.
+- **Seven Nights letters, Continuity Protocol** (SEVEN_NIGHTS_V7, locked; founder letters given in words):
+  - P1 · Night Five, IF A DAY IS MISSED · "Begin again where you are." → "Begin again tonight." · near the killed phrase "Begin where you are". Ruled a ("works").
+  - P2 · Orientation · "Seven Nights begins tomorrow evening." → "Seven Nights begins with the next letter." · Night One is sent once 24 hours pass, so "tomorrow" is wrong for late signups. Ruled a ("sure").
+  - P3 · Orientation · "The first night will meet you tomorrow." → "The first night will meet you soon." · same reason. Ruled a ("sure").
+- **Site copy** ruled a: "A free practice in seven letters." (founder's wording); "The first letter is on its way."; "Attention is where the answer begins."; Practice Seven Nights line lists the seven night titles and "Seven letters, free."; Immersions "Group gatherings coming soon." removed; Neville Goddard added to the About lineage (per PR 38); founder caption "Brian, founder" under the About photograph; search and share description is the social line "Become lucid within the dream of life. A living practice of awareness, freedom, and flourishing."; home and share title "Dream Coherence · Become lucid within the dream of life".
+- Ruled r: Foundation teaser change (founder keeps "The founding essay: The Nature of the World and the Work of a Life."); footer year.
+- **W5** further revision (founder, 2026-12-19: the image "feels static"): "An image held within, now standing in the world." → "A vision held within, coming to meet you." Echoes "life seems to look back": the world answers. Founder's alternative "A vision held within, now appearing in the world." kept on record.
+- **W5** final (founder, 2026-12-19): "A vision held within, coming to meet you from without." Shipped to production with site PR 1 the same day.
+
+## 2026-12-19: Foundation mark and line (founder rulings)
+
+- **Foundation mark** ruled B on a decision card: the lone bindu now rests above a single ground line (the dusk horizon that sits under Seven Nights), with a soft luminous halo. This extends MAKING_OS B7's locked set ("the lone bindu for The Foundation") by one horizon line, ruled by the founder as a new element requires. All three section marks now share one umber stroke and one gold bindu, and draw outward from the bindu on arrival, as the hero does. Site change: dreamcoherence/site pull request 2.
+- **Foundation line**: the founder asked not to repeat "found-". "The founding essay: The Nature of the World and the Work of a Life." → "Essay I: The Nature of the World and the Work of a Life." (home card, /foundation eyebrow and description). Claude's wording inside the request.
+
+## 2026-12-20: Website v2 shipped (founder rulings on the final pass)
+
+Founder rulings of 2026-12-19 on the Claude Doc "Website v2: final changes", shipped to production 2026-12-20 by founder tap ("Ship v2 now") as dreamcoherence/site pull request 2.
+
+- **C1** · The Work, closing line · "Some call this integration liberated while living." → "The sages of India called this liberation while living." Founder rejected "The old traditions call this"; no Sanskrit term added (Lineage Map: no net increase in Sanskrit terms in public prose).
+- **C2** · Zhuangzi credit · "Zhuangzi · fourth century BC" → "The butterfly dream · China, fourth century BCE" (founder: avoid repeating the name).
+- **C3** · Threshold line · "A course devoted to the path:" → "Eight passages through the path:" (the First Threshold's eight Passages; no duration stated).
+- **C4** · withdrawn after stress test: the footer signature "Recognize the dream in order to author it on purpose." is locked (BRAND_VOICE_PUBLIC_CRYSTALLIZATION_V2) and stays. Noted once: that file places the signature in social bios, which now carry "Become lucid within the dream of life."
+- **C5** · Practice button "Start tonight" → "Begin" (founder: avoid a third "night"); home button stays "Receive".
+- **C6** · Dialogue · "45 minutes · $108" → "45 minutes · by video · $108".
+- **Also fixed**: garbled 404 heading (live 2026-12-19 to 12-20 from a Claude text replacement error); Threshold inquiry window no longer promises a "founding cohort" (superseded 2026-12-15); Foundation page signup says letters; YouTube added to both footers; The Work chapter marks match the section marks.
+- **Observation, not changed**: Night Two "The Threshold" and the course "Threshold" share a name on the Practice page.
+
+## 2026-12-20: Clip hooks inside the feed crop (founder correction)
+
+- Founder, 11:35 Guayaquil: "the titles are being cut off ... the title in the clip is only viewable when it's in full screen ... can you verify the issue and attend to it moving forward?" and "the hooks are important". Verified: episode 1 hooks were Riverside overlays at y 30 to 306 of 1920; Instagram's 4:5 feed crop starts at y 285 and the 3:4 grid at y 240.
+- Applied (decidable craft, under the founder's request): hooks now sit at y 330 (one line) or 300 (two), one line where it fits, burned at finishing rather than placed as an overlay, with a crop check in Pass 3. `PUBLICATION_QC.md`, `EPISODE_RUNBOOK.md`, and `operations/automation/video/` (hook.py, hookburn.sh, hookmove.py, cropcheck.py) updated.
+- Episode 1: the seven clips not yet posted (05, 11, 03, 04, 10, 07, 06) were re-rendered with the hook moved down and their scheduled posts replaced at the same times with the same copy and covers. Clips already live keep the old placement.
+
+## 2026-12-20: Golden artifacts ruled; Dreamt adopted
+
+- **Authority.** Founder, 2026-12-20 18:50 UTC: "yes you should be merging without me based on insight/intuition". Claude rules on judgment; Locked text still needs the founder's letter. Nothing Locked changes here.
+- **Evidence.** The founder rejected golden artifacts set 01 ("feel like ai slop ... the colors are off ... the profundity and insight and sagacity is not at the level we want") and set 02 ("that's all crap"), then approved the found-artifact approach ("that's the quality i'm talking about something universally resonant, timeless, elegant, distinguished") and asked to "make it great. execute" on the Dreamt anthology (2026-12-20).
+- **GA1 r** · Shaped poems from seeds are not adopted. Composed aphorisms on cards read as instapoetry and failed the founder's bar twice.
+- **GA2 r** · The nine-drafted, three-kept weekly poem cadence falls with GA1. Dreamt cadence is in the publishing kit instead.
+- **GA3 r** · Flat Gold edition cards rejected ("colors are off"). Dreamt uses parchment pages with real historical images.
+- **GA4 r** · No spoken poem slot. The founder's voice goes to the Dreamt voiceover (`DREAMT_PUBLISHING_KIT.md`), a recorded read of the record, labelled as Claude's narration.
+- **GA5 r** · GA-01 to GA-12 and set 02 cut. Files stay as a record of what failed.
+- **DR1 a** · Adopt the Dreamt series as the golden-artifact format: one famous creation per entry, the maker's own words, the real artifact as the image, sources in the caption, uncertain stories marked as such. Launch anthology v9 (15 stories, 20 slides) Tue 29 Dec 2026 per `content/drafts/DREAMT_PUBLISHING_KIT.md`; Nicklaus stays only if the June 1964 article is located by 28 Dec, else Brontë returns (founder's card choice, 2026-12-20).
+
+## 2026-12-20: Delegation M2 and dream science rulings
+
+- **M2** (founder, 2026-12-20, project chat): "yes you should be merging without me based on insight/intuition". Claude rules its own proposals on Governed canon and Living files on judgment, logs them here as Claude's, and merges per CANON_SYNC_PROTOCOL step 8. Locked text still waits for the founder's letter. Recorded in `operations/CANON_SYNC_PROTOCOL.md`, Where rulings come from.
+- Intake `operations/intake/2026-12-20-nyt-why-do-we-dream.md` (Living parts merged by the founder in PR 46). Ruled by Claude under M2: **P1 a** (Rigor Map 5 Support: 2021 real-time dialogue with lucid dreamers) · **P2 a** (Rigor Map 8 Support: incubation evidence, correlational finding marked) · **P3 a** (Rigor Map 8: permitted dream-science line; "science proves dreams are meaningful" and "your dreams will solve your problems" prohibited) · **P4 a** (PRACTICE_OS stage 4: threshold incubation in its lab-tested form, beside Goddard). Applied verbatim as proposed.
+
+## 2026-12-27: Seven Nights send time and first-night gap (founder ruling)
+
+- Founder, 2026-12-27: "can you make sure every email arrives at 3:33pm EST and that you fix the gap so that the first email automatically comes the next day?"
+- Cause found: the drip in `dreamcoherence/site` sent a letter only once 24 hours per night had passed and only in the 3 PM local hour, so a signup after 3 PM waited two days for Night One.
+- Applied in site PR 3 (merged and deployed 2026-12-27 on the founder's card choice "Merge site PR 3 to live"): every letter, Night One through Night After, goes at 3:33 PM US Eastern, daylight saving included; letter n is due on the nth Eastern calendar day after signup; Orientation still goes at signup; one letter per subscriber per day, so mid-series subscribers get no doubles or skips. Letter wording unchanged. Night After moves from 10 AM to 3:33 PM.
+- Verification: a test signup on 2026-12-27 got Orientation at once; Night One is expected 2026-12-28 at 3:33 PM ET.
+
+## 2026-12-27: Collaborator guide assimilated
+
+- **Founder request.** "assimilate anything useful here. i need you to become masterful at everything dream coherence. content, copy, articulation of the vision, et al" (founder, 2026-12-27), with a 30-page collaborator guide. Intake: `operations/intake/2026-12-27-collaborator-guide.md`, which quotes each proposal in full.
+- **Ruled by Claude under M2** (not founder rulings): **CG1 a** (`CLAUDE.md`: default mission now states the 100k objective, per the founder ruling of 2026-12-15 that retired 10/10) · **CG2 a** (`CLAUDE.md`: read the craft file before public writing) · **CG3 a** (`CLAUDE_READ_ME_FIRST.md`: read list repointed to real paths; closes part of the stale-layer flag of 2026-12-15) · **CG4 a** (`practice/PRACTICE_OS.md`: instruction standard).
+- **Living tier.** New `operations/CRAFT_AND_CALIBRATION.md`. Pointers in `strategy/CHANNEL_PLAYBOOKS.md`, `operations/CONTENT_AUTOMATION.md`, and `PROJECT_INDEX.md`. Paths corrected in `operations/CLAUDE_OPERATING_SYSTEM.md`. Note in `strategy/GOLDEN_ARTIFACTS.md` section 2 that its concrete-object diagnosis did not hold.
+- **Not changed.** No Locked text. One tension between a locked brand passage and the later epistemology is recorded in the intake report for the founder.
+
+## 2026-12-27: Excavations, the metaphysics stream
+
+- **Founder request.** On the passage "While you are dreaming, the dream is simply the world ... Dream Coherence asks whether waking life allows the same shift": "this is really good ... let's build content around this... create a thread of simply excavating the nature of reality in this context... it's a specific content engine/stream focused on the metaphysics of dreamcoherence" (founder, 2026-12-27).
+- **Applied by Claude under M2, Living tier.** New `strategy/EXCAVATIONS.md`. `strategy/CONTENT_ENGINE.md`: series row added, and section 1 rule 2 gains one stated exception (Claude may draft the reasoning in this series; every piece waits for the founder's keep; none may auto-post). `operations/CRAFT_AND_CALIBRATION.md`: his reaction recorded, and the standalone-lines rule qualified. The series name is Claude's proposal.
+- **Not ruled.** The eight drafts in `content/drafts/EXCAVATIONS_01.md`. None is approved to post.

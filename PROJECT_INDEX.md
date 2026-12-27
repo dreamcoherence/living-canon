@@ -14,7 +14,12 @@
 - `strategy/CHANNEL_GROWTH_ENGINE.md` (current objective and weekly engine, 2026-12-15)
 - `strategy/FOUNDER_PRESENCE_PROTOCOL.md`
 - `strategy/CHANNEL_PLAYBOOKS.md` (per-channel playbooks and daily production system)
+- `strategy/AUDIENCE_PERSONAS.md` (three circles, five personas, channel blend; ruled 2026-12-19)
+- `strategy/GOLDEN_ARTIFACTS.md` (seeings made into sendable poems and Gold edition cards; proposed 2026-12-19). Drafts: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Renderer: `operations/automation/golden/render.py`
+- `strategy/EXCAVATIONS.md` (the metaphysics stream: one question about reality a week, dug from a checked source; added 2026-12-27). First set: `content/drafts/EXCAVATIONS_01.md`
+- `operations/CRAFT_AND_CALIBRATION.md` (read before any public writing: what the founder keeps and rejects, how to say what the work is, replies, practice instructions; added 2026-12-27)
 - `operations/CONTENT_AUTOMATION.md` (content bank, weekly queue, daily reply sheet, X rules)
+- `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, recorded to published; bar in `operations/PUBLICATION_QC.md`)
 - `content/published/2026-11_STUDIO_RECORD.md` (November carousels, verbatim from Instagram, design patterns)
 - `operations/intake/` (external handoff intake reports)
 
@@ -33,9 +38,10 @@ For any session touching doctrine, definitions, or Passages:
 
 - `canon/GROUND_CURRENT_COMMUNION.md`
 - `canon/RIGOR_MAP.md`
-- `research/SOURCE_NOTES/` (template plus eight notes; `QUANTUM_MANIFESTATION_TRANSCRIPT.md` added 2026-12-18)
+- `research/SOURCE_NOTES/` (template plus nine notes; `QUANTUM_MANIFESTATION_TRANSCRIPT.md` added 2026-12-18; `NEVILLE_GODDARD.md` added 2026-12-19; `DREAM_SCIENCE_FUNCTION_AND_ENGINEERING.md` added 2026-12-20)
 - `research/CONCEPT_NOTES/DIVINE_BELOVED_GODHEAD_AND_RELATIONAL_NONDUALITY.md`
 - `research/CONCEPT_NOTES/TERM_COLLISIONS.md` (added 2026-12-18: outside senses of our terms and how to cross them)
+- `research/CONCEPT_NOTES/AXIOMATIC_BUILD.md` (added 2026-12-19: the canon ordered as checkable premises, theorems, and wager)
 - `research/BOUNDARIES/INDIGENOUS_WITNESS_AND_LANGUAGE.md`
 - `canon/book/FIRST_THRESHOLD_PASSAGE_CYCLE.md`
 

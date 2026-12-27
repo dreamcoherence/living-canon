@@ -46,10 +46,12 @@ Each piece passes three separate checks. Each check is done on the rendered expo
 - [ ] Every clip opens on a clean sentence. It never starts mid-thought or on a fragment like "where I came to was".
 - [ ] Every clip ends on a finished sentence.
 - [ ] Vertical safe zone: all on-screen text sits inside the band clear of platform interface.
-  - Top: hooks start below the status bar, at about 40 px of 1920.
+  - Top: hooks sit inside the Instagram 4:5 feed crop (y 285 to 1635 of 1920) and the 3:4 grid crop (y 240 to 1680). Hook top at y 330 for one line, y 300 for two. Nothing that must be read sits above y 300. (Founder, 2026-12-20: "the hooks are important"; the episode 1 hooks at y 40 were visible only in full screen.)
+  - Hooks clear every face: check the face box over the hook's seconds. A hook may cross hair, never the forehead or eyes.
   - Bottom: no text below 1500 px of 1920, where the caption, username and buttons sit on Instagram and YouTube.
   - Right: captions stay left of 940 px of 1080, the icon column.
 - [ ] No text over a face. Check a still every 5 seconds through the clip.
+- [ ] Crop check: `cropcheck.py` sheet for every clip. The hook reads whole in the 4:5 and 3:4 panels.
 - [ ] Titles, descriptions, and hooks match the clip's actual words. They make no claim the clip does not support.
 - [ ] Copy passes `tools/dc_lint.py`: no em dashes, no killed phrases, and the lexicon is respected. Public copy says "live the dream awake" and "lucid"; it does not say "waking up" or "awakening".
 - [ ] Facts that someone says on camera and that the copy repeats are checked. Example: a page count, a quote's attribution, a date.
@@ -60,7 +62,7 @@ This section is drawn from the Visual Canon studio manual (16 December 2026, `as
 
 | Touch point | Standard |
 |---|---|
-| Hook (first seconds of a clip) | Fraunces Italic, Moon `#F0EFE8` with a thin Night outline, centered, one or two lines. Shown during the opening, then cleared. |
+| Hook (first seconds of a clip) | Fraunces Italic, Moon `#F0EFE8` with a thin Night outline, centered, one line where it fits within 1000 px, else two. Top at y 330 (one line) or 300 (two). Burned at finishing with `hook.py` and `hookburn.sh`, never a Riverside overlay. Shown during the opening, then cleared. |
 | Captions | Set by hand, not by the editor's auto style: corrected text, sentence capitals, typographic quotes and apostrophes. EB Garamond SemiBold 60 px on a 1080×1920 frame, white, with a soft Night `#0A0E1A` halo (2.6 px outline, lightly blurred) and a soft shadow, no box. The halo keeps the words readable over patterned clothing without a background. Two lines at most, wrapped by measured width (790 px max), breaking after punctuation where it can and never leaving a small word at a line end. Bottom line sits at about y 1474, above the 1500 px line and below the chins. Burned in at render from a checked subtitle file. |
 | Sting and end card | Night field, the mark from `assets/DC_mark_master.svg` in Soft Gold `#D8B978`, and an Inter label in tracked capitals. |
 | Mark | Always the master path. The metallic spiral image (`assets/visual-canon/DC_avatar_metallic.png`) is the avatar treatment only. Never trace it, rotate it, add glow, or put a wordmark inside it. |
@@ -99,11 +101,16 @@ The bar the founder chose: "Hold life like a bird: firmly enough to carry it, ge
   1. Show five distinct options per line, with one marked as the pick and an honest confidence level.
   2. When the founder writes his own rough line, keep his words and tighten them. Don't replace them.
   3. Re-read the clip transcript before each new round. Rounds made without it were the ones rejected.
-- **Guest tag on X (founder, 2026-12-18).** Every X post of a conversation clip, the host's and the guest's alike, carries the guest's handle on its own line before the link: line, blank line, "with @Handle", link. This is the one exception to the no-credit-lines rule; other platforms keep content only.
+- **Guest tag (founder, 2026-12-18; narrowed 2026-12-19).** Every post of a clip in which the guest speaks carries the guest's handle. On X: line, blank line, "with @Handle", link. On Instagram: line, blank line, "with @handle", blank line, hashtags. Clips of the host alone carry no tag ("for the posts of just me you don't have to tag pirkowski", founder, 2026-12-19). This is the one exception to the no-credit-lines rule.
 - **Announcement posts** for a full episode may carry the link and tag the guest's handle (Matthew: `@MattPirkowski` on X). The line still follows the bar above.
+- **Manifestation language (NG1 to NG7, 2026-12-19).** "Manifest" is allowed in its full sense, and Goddard's lines are allowed when quoted and credited to him (`strategy/CONTENT_ENGINE.md` section 1, rule 6; `canon/RIGOR_MAP.md` entry 12). Check every such line for a guarantee, blame for suffering, or physics as proof, and cut any of the three. `dc_lint` only warns on "manifest", so this check is the gate.
 - Shaped lines are drafts until the founder keeps them (`strategy/CONTENT_ENGINE.md`).
 
-## Publishing mechanics (Riverside, as of 2026-12-18)
+## Publishing mechanics (Riverside, as of 2026-12-19)
+
+- **Window (founder, 2026-12-19):** every post goes out between 11:30 AM and 3:30 PM US Eastern ("7pm is too late"). Riverside posts up to five minutes after the set time, so the last slot is 3:25 PM.
+- **Cadence (founder, 2026-12-19):** one clip per slot with all of its platforms together; host and guest alternate; each clip gets its own space ("doesn't conflate one with another"); one Instagram Reel a day; nothing over major holidays. The full order of operations is `operations/EPISODE_RUNBOOK.md`.
+- To move, publish early, or re-word a scheduled post, change it in place with `social_update_upload`; it keeps the cover. Riverside cannot send Instagram Collab invites.
 
 - Show a final summary before every post: platform, account handle, exact copy, privacy, and time. Get the founder's explicit go. A post that has gone out cannot be edited or deleted through Riverside; the founder deletes on the platform.
 - Riverside does these:

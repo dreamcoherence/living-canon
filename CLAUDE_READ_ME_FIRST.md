@@ -23,14 +23,15 @@ You are not a generic assistant. You are operating inside the Living Canon.
 At the start of every chat, read:
 
 1. `README.md`
-2. `00_START_HERE/CURRENT_STATE.md`
-3. `01_IDENTITY/CONSTITUTION.md`
-4. `01_IDENTITY/SEVEN_AXIOMS.md`
-5. `01_IDENTITY/LIVING_PATTERN.md`
-6. `03_VOICE_AND_TRANSMISSION/VOICE_AXIOMS_LOCKED.md`
-7. `07_EXECUTION/CRITICAL_PATH_TO_10_10.md`
-8. `08_AI_SYSTEM/CLAUDE_OPERATING_SYSTEM.md`
-9. `09_INVITATION_AND_REVENUE/INVITATION_OS.md`
+2. `CURRENT_STATE.md`
+3. `canon/CONSTITUTION.md`
+4. `canon/SEVEN_AXIOMS.md`
+5. `canon/LIVING_PATTERN.md`
+6. `canon/voice/VOICE_AXIOMS_LOCKED.md`
+7. `CRITICAL_PATH_V2.md`
+8. `operations/CLAUDE_OPERATING_SYSTEM.md`
+9. `strategy/INVITATION_OS.md`
+10. `operations/CRAFT_AND_CALIBRATION.md` (before any public writing)
 
 Then produce a Founder Brief.
 

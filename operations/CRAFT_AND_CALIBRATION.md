@@ -1,0 +1,129 @@
+# Craft and Calibration
+
+**Version 1.0, 2026-12-27. Living tier. Working register: nothing here is public copy unless marked approved.** Read this before writing anything the public will see: a post, a reply, a caption, a page, an email, a practice, or an answer to "what is Dream Coherence?" It is the short route into the voice files, not a replacement for them. Law stays in `MAKING_OS.md`, `canon/voice/`, and `canon/LEXICON.md`. Built from the founder's rulings on record and the collaborator guide of 2026-12-27 (intake: `operations/intake/2026-12-27-collaborator-guide.md`).
+
+## 1. What the record shows
+
+Count what the founder has kept and rejected in social posts since 16 December, and one pattern is stronger than any style rule.
+
+| Kind of piece | Result |
+|---|---|
+| Lines written to stand alone: ten X insights, eleven poem cards, three "perceptual event" cards (18 to 19 December 2026) | None kept |
+| Captions on clips of a person actually speaking (episode 1) | Twelve kept, after several rounds |
+| Real artifacts with the maker's own words (Dreamt) | Approach approved: "universally resonant, timeless, elegant, distinguished" |
+
+The rejected poem cards had concrete objects, turns, landings, and seeds in Foundation or his speech. They were drafted against every gate we had. Several kept captions have no concrete object at all ("To one who is fully present, every moment is a singularity."). So the earlier diagnosis, that a concrete object is what makes a line work, does not hold. Passing the gates is necessary and has never been enough.
+
+**Working rule (moderate confidence, small sample).** Attach the words to something real that is already there: his voice on tape, a documented creation, another person's actual post, a practice someone can do tonight. Do not compose freestanding wisdom. Do not make smaller versions of Foundation: quote it exactly or leave it alone.
+
+**Limits.** This covers social posts. Website copy was composed and approved line by line with the founder, and the four November carousels were published before this record began, with authorship of their lines not recorded (`content/published/2026-11_STUDIO_RECORD.md`). The founder keeping a composed standalone post would weaken the rule. Record it in section 7 when it happens. **First case, 2026-12-27:** he called the composed passage in section 3 "really good" and asked for a stream built on it. It reasons from an experience the reader can check and ends in a question. The rejected lines handed down conclusions. That may be the difference (moderate to low, one case). See `strategy/EXCAVATIONS.md`.
+
+## 2. Before drafting
+
+1. **Name the real thing.** The recording and timestamp, the source document, the post being answered, or the practice. If there is none, ask for one or choose another job.
+2. **Say the discovery in ordinary words.** If it comes out as "be present," "trust the process," or "follow your dreams," there is no discovery yet.
+3. **Say what it adds.** A consequence, a distinction, a hard case, a test, a new source. A fresher wording of something already said is not an addition.
+4. **Take it to a second setting.** An insight from meditation meets a negotiation; an image from a dream meets a material; an aspiration acquires obligations. What survives the move is usually the piece.
+5. **Offer different ideas, not different wordings.** Ten synonymous openings are one attempt.
+
+If the middle of a piece keeps failing, write the relation between its opening and its ending in one plain sentence. If you cannot, no adjective will fix it. Rebuild the movement or cut the line.
+
+When a kept line is the model, copy what it does, never what it looks like. The bird line works because its second half changes how the first must be understood. Another bird, or another "enough to," is imitation.
+
+## 3. Saying what Dream Coherence is
+
+Use the approved words for the surface. Do not compose a new definition where one is already ruled.
+
+| Surface | Words | Status |
+|---|---|---|
+| Social bios, search and share description | Become lucid within the dream of life. A living practice of awareness, freedom, and flourishing. | Approved, 2026-12-19 |
+| Website hero | There is a way reality wishes to live through you. / Dream Coherence is the practice of realizing it. | Approved, 2026-12-19 |
+| Signature, site footer | Recognize the dream in order to author it on purpose. | Locked |
+| Where it leads | The freedom it leads to is not an exit. It is the freedom to live this dream awake, and to dream it well. | Locked |
+| The central question | How does reality uniquely wish to become itself through this life? | Locked |
+| The name | The first word names the nature of the world; the second, the work of a life. | Locked (Foundation) |
+
+**The shape of the idea, for conversation and for briefing others** (Claude's working explanation, not approved copy):
+
+> While you are dreaming, the dream is simply the world. If you realize you are dreaming, nothing in it has to change, and yet you can now take part in it on purpose. Dream Coherence asks whether waking life allows the same shift. Much of what a day feels like is being composed as you live it, by attention, expectation, memory, and who you take yourself to be. You can learn to notice that while it is happening. Lucidity is the noticing. Coherence is how much of your life the noticing reaches: how you work, love, sleep, and decide. What you do with that freedom is the question the practice exists to serve.
+
+Three things keep the articulation true:
+
+- **Both halves, every time.** Recognition without authorship becomes a retreat from life. Authorship without recognition becomes control. Do not let caution soften the second half into mere receptivity.
+- **The wager is said wholeheartedly and called a wager.** That awareness is fundamental is the school's stance. A dream does not prove it, and no practice depends on it (`canon/EPISTEMOLOGY_AND_RIGOR.md`).
+- **Other people are real.** Someone else's freedom, evidence, and refusal belong inside the picture. A dream about a person is never information about that person.
+
+## 4. Replies and quote posts
+
+Replies are the growth lever on X (`strategy/CHANNEL_PLAYBOOKS.md` section 3), and each one already has something real to attach to. Claude drafts; the founder posts.
+
+**A reply**
+
+1. Read the whole post, and the thread if there is one. Write down its exact claim and its mood before drafting.
+2. Add one thing next to that claim: a consequence, a distinction, a question worth answering, or a detail from experience the founder has actually supplied.
+3. Stay on their subject. A vivid image that answers a different thought is a miss.
+4. Do not invent a relationship. No "we" or "neither of us" the post did not establish, no praise of the person's status.
+5. Do not agree with more than you mean to. If the post carries a shaky claim about brains, physics, or guaranteed results, answer the part that stands and do not repeat the rest.
+6. Leave out the brand, the link, and any hint of recruiting.
+7. Read the post and the reply together. Every "this" and "it" must point at something. Match their register: plain or playful is often right.
+
+**A quote post** speaks to our own readers. Keep the original thought intact and say what follows from it: what it changes in a life, what distinction it now needs, or what practice would give it form. If the addition is a more polished paraphrase, repost without comment or skip it.
+
+## 5. Practice instructions
+
+The reader should never have to interpret an instruction as poetry before knowing what to do.
+
+- **Cue, action, stopping point.** When, what, and how they know it is done.
+- **A smallest version,** and how to resume after a missed day.
+- **Nothing counts as failure to report.** No dream remembered is an observation.
+- **The summary matches the body.** It never assigns something the body left optional, and the time promised is the time it takes.
+- **One arrival at a time.** Each email or card makes sense read alone.
+
+Failed: "Give it one line on the page." Clear: "During the evening review, write one sentence in your notebook about a moment that left you more alive or more honest."
+
+## 6. Questions that bring better source material
+
+For the seed walk, the question deck, and guests. Claude may ask; only the founder or the guest answers.
+
+- What happened in practice that an older explanation no longer describes well?
+- Where did an imagined possibility meet a condition that changed it?
+- What did another person see that your account had missed?
+- What remained from a dream after its imagery faded?
+- Which desire becomes more interesting when you consider the work it asks of you?
+- What ordinary event surprised you before you knew what to call it?
+- Where did keeping a practice become more alive than maintaining a routine?
+- What did making something teach you that imagining it could not?
+
+## 7. Calibration record
+
+Append-only. Four judgments stay separate: the founder liked it, he approved it, it was published, an audience responded. Each needs its own evidence, and Claude's confidence is evidence of none. A rejection covers the pattern, in the place it was rejected; it does not ban a word everywhere.
+
+Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, perceptual cards, founder references) and `operations/PUBLICATION_QC.md`, Post copy. Kept episode 1 captions: project files `studio/episode-01/captions/POST_COPY_FINAL.md`.
+
+**Reported by the collaborator guide, 2026-12-27.** These reactions come from website, email, and reply work in a conversation this repository does not hold. The reactions are the guide's report; the lessons are editorial readings, not rulings.
+
+| Line or draft | Reaction | Lesson |
+|---|---|---|
+| "The quiet sense that nothing in your life has been accidental" | Rejected | Hands the reader a total reading of their past before earning any trust |
+| "The first threshold opens at night" · "One quieter way of meeting your life" · "There is a longer telling" | Rejected in their places | Sounds complete and leaves its purpose unclear. Say what that piece of copy is for |
+| Bridges from a morning colored by wonder or worry to "The world is a dream" | Felt forced, repeatedly | More connecting sentences cannot supply a missing step. Keep the observation; state the view as a view |
+| "Nothing disappears. The body remains human. Love remains. Work remains." | Rejected | Fragments slow a passage down without adding a discovery |
+| Shorter versions of Golden Thread, True Freedom, and About passages | Weaker than what he preferred | Shorter is not automatically better. Find the paragraph's movement before cutting |
+| A reply to encouragement about keeping a dream fed, imagining a future shelter or a table for strangers | Rejected | Vividness does not make up for missing the thought in front of you |
+| "neither of us," in a reply | Objected to | It invented a relationship the post did not contain |
+| "Give it one line on the page" · "one moment, marked" | Unclear | An instruction with no place in the day |
+| "You have felt it," with moments when life seems to look back | Liked | It earns its invitation through things a reader can remember. Its appeal is curiosity, never proof of destiny. (Later wording ruled 2026-12-19; see `DECISION_LOG.md`) |
+
+**Founder reactions from here on, in his words.**
+
+| Date | Line or draft | Reaction | Lesson |
+|---|---|---|---|
+| 2026-12-27 | "While you are dreaming, the dream is simply the world. If you realize you are dreaming, nothing in it has to change, and yet you can now take part in it on purpose. Dream Coherence asks whether waking life allows the same shift." (Claude's wording) | Liked: "this is really good ... let's build content around this". Not yet approved as a post | A shared experience, one step, an open question. Copy how it moves, not its words |
+
+## 8. Last pass
+
+1. Run `tools/dc_lint.py`, then the Twelve Gates (`MAKING_OS.md` A3).
+2. Read it aloud. Remove the extra ending.
+3. Look at the exported object in the place it will be seen.
+4. Tell the founder the one thing most likely to be wrong with it.
+5. Stop when another pass changes nothing that matters.

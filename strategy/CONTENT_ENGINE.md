@@ -15,10 +15,11 @@
 ## 1. The law of the engine
 
 1. **Every public sentence traces to the founder's voice or to Locked canon.** Spoken (conversations, transmissions, seed walks, answers) or written (Foundation, Locked recognitions, founder-authored canon). The source and timestamp travel with the piece in `content/bank/`.
-2. **Claude's work is the craft around the seeing, not the seeing.** Claude listens, finds, selects, trims, sequences, titles, designs, times, and asks better questions. Questions are allowed to come from Claude; answers never are.
+2. **Claude's work is the craft around the seeing, not the seeing.** Claude listens, finds, selects, trims, sequences, titles, designs, times, and asks better questions. Questions are allowed to come from Claude; answers never are. One series is a stated exception: Excavations (`strategy/EXCAVATIONS.md`, founder request 2026-12-27), where Claude drafts reasoning around a checked source, each piece waits for the founder's keep, and none may auto-post.
 3. **Shaped lines are approved weekly.** A line that compresses or rephrases the founder's words is a draft until he keeps it. Only verbatim founder lines and verbatim Locked canon may auto-post once approved (unchanged from CHANNEL_PLAYBOOKS section 6).
 4. **Every piece passes the voice gates.** `canon/voice/VOICE_AXIOMS_LOCKED.md`, the lexicon decision (lucid, not "waking up", in public copy), `tools/dc_lint.py`, and the wedge test: it holds the dream, the authorship, or both, and sounds like neither the nondual pole nor the self-help pole alone.
 5. **Every video passes the triple check** in `operations/PUBLICATION_QC.md` before it posts.
+6. **The manifestation lineage is honored, not avoided** (NG1 to NG7, founder ruling 2026-12-19). "Manifest" may appear in public copy in its full sense (`canon/LEXICON.md`, Manifestation). Goddard's language may be used when it is quoted and credited to Goddard, within `canon/RIGOR_MAP.md` entry 12: "Imagination is creative," "Assume the feeling of the wish fulfilled" as a practice, and "Live from the end." Never in copy: a guarantee, any reading of someone's suffering as their own assumption, physics offered as proof, or "you alone create your reality." "Abundance," "attract" and "vibration" remain lint violations; "quantum" and "frequency" stay out (section 2). The wedge test above still applies: a manifestation piece holds the dream as well as the authorship.
 
 ---
 
@@ -35,6 +36,8 @@ Read from late-2026 trend work (Matt Klein's META Trends 2026, Redscout's 2026 s
 | **Anti-lonely**: isolation answered by fandoms and AI companions | Who am I dreaming with? | "What happens when we're dreaming together?" Conversations as the format itself: two people being lucid together, on camera. |
 | **Re-skill or die**: pressure to find a human edge | What is my life for? | The golden thread: how does reality wish to become itself through this life, the one it will never live twice. |
 | **Quantum manifestation**: a high-reach genre selling coherence, frequency, and timeline-collapse as a way to get what you want | Why doesn't it work, and is anything in it true? | Coherence as this work means it: lucidity raised into a life, which widens what you are free to do and does not command what returns. The disillusioned seeker already felt the shallowness; the answer keeps the reach for a made life and drops the mechanics. Routes to T6 (Inside out) and T5 (The golden thread); never uses "quantum," "frequency," or outcome promises. (Added 2026-12-18, intake P5.) Its sibling hook is the sign: "this found you for a reason, don't ignore it," aimed at people in the middle of a life transition, whose question is "Is this the turn, and what do I do with it?" Answer from the Threshold and the Golden Thread: a turn begins as an ending, it can be grieved, it recurs, and no one is late for it. Never borrow the hook. (Added 2026-12-18, `operations/intake/2026-12-18-turning-point-video.md`.) |
+| **Quantum manifestation**: a high-reach genre selling coherence, frequency, and timeline-collapse as a way to get what you want | Why doesn't it work, and is anything in it true? | Coherence as this work means it: lucidity raised into a life, which widens what you are free to do and does not command what returns. The disillusioned seeker already felt the shallowness; the answer keeps the reach for a made life and drops the mechanics. Routes to T6 (Inside out) and T5 (The golden thread); never uses "quantum," "frequency," or outcome promises. (Added 2026-12-18, intake P5.) |
+| **Why do we dream?**: The New York Times made it a mainstream question (Unknowns series, 2026-12-14); dream engineering, sleep tech and "AI explains dreams" theories are the new frame | Are my dreams random, or do they mean something? Can I shape them? | Night practice (T3): the dream as a responsive field one can take part in, shown by the lab itself (incubation; real-time dialogue with lucid dreamers, 2021), never offered as proof. Sources and guards: `research/SOURCE_NOTES/DREAM_SCIENCE_FUNCTION_AND_ENGINEERING.md`; pack: `content/drafts/DREAM_SCIENCE_PACK_01.md`. |
 | **Goosebumps and the return of craft**: imperfect, embodied, handmade work valued against slop | Who made this, and did they mean it? | The founder's face and voice, in real places, with real light. Proof of a human is the format, not a claim. |
 
 ---
@@ -50,7 +53,7 @@ Every piece lives in one territory. Territories are not series; they are the map
 | T3 | **Night practice** | Sleep, dreams, rest, the dark | DREAM_YOGA_PROTOCOL; DAILY_PRACTICE evening; the dark-room retreat | 15% |
 | T4 | **Two intelligences** | AI anxiety | ep01 S-curve, symbiosis, machine intelligence; guest clips | 10% |
 | T5 | **The golden thread** | What is my life for? | Foundation calling passages; GOLDEN_THREAD; ep01 "greatest offering to life" | 15% |
-| T6 | **Inside out** | Coping collapse, trust | ep01 inside-out theory of change, trust in life, next best step | 15% |
+| T6 | **Inside out** | Coping collapse, trust, manifestation | ep01 inside-out theory of change, trust in life, next best step; Goddard, credited (RIGOR_MAP 12, PRACTICE_OS stages 3 and 4) | 15% |
 | T7 | **Dreaming together** | Loneliness | ep01 dreammates and co-dreaming; every conversation | 10% |
 
 T4 is capped at 10% across channels and stays off Instagram unless the clip holds the wedge (founder ruling, 2026-12-16).
@@ -108,6 +111,8 @@ The founder asked for a library that is congruent over time and distinct piece b
 | **Night Notes** | One small practice for sleep and dreams | Practice canon | Instagram carousel, Stories, X | 1 a week |
 | **The daily insight** | Under 5 sentences on one subject | Seed walk | X, Threads | Daily |
 | **The Sunday letter** | The week's best seeing, with the episode | All of the above | Email | Weekly |
+| **Golden artifacts** (proposed 2026-12-19) | A founder seeing shaped into a short poem; Gold edition card, then spoken by the founder | Founder lines and Locked canon | Instagram, X, TikTok, Shorts | 3 kept a week, each as card and spoken |
+| **Excavations** (added 2026-12-27) | One question about the nature of reality, dug from a checked source; the founder answers its question on camera | Primary sources, the Rigor Map, founder answers | X first; founder answers on Reels, Shorts, TikTok | 1 a week |
 
 Numbering makes the library legible over years: "Conversations 01", "One Question 01", "Field Notes 01", "Foundation 1 of 24", "Night Notes 01".
 
@@ -143,9 +148,14 @@ The Thursday run in `operations/CONTENT_AUTOMATION.md` part 2 gains three steps:
 - **E1 · Territories.** The seven territories and their shares (section 3). Rec a, moderate.
 - **E2 · One Question.** Three founder answers a week to deck questions, recorded in one sitting (section 6). Rec a, moderate.
 - **E3 · Foundation series.** The locked essay published in about 24 numbered carousels, verbatim, one a week. Rec a, high on voice fit, moderate on reach.
+- **E4 · Golden artifacts.** Seeings from the founder and Locked canon shaped into short poems and finished cards built to be sent, drafted nine a week, three kept. Spec and proposals GA1 to GA5: `strategy/GOLDEN_ARTIFACTS.md`; first set: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Rec a, moderate.
 - **Dark-room retreat, 20 to 27 December 2026** (founder calendar). Nothing can be approved or posted by hand that week. Anything for those days is approved by 19 December and pre-scheduled. One transmission before going in and one on coming out are the strongest pieces of the season (moderate), recorded only if he wants.
 
 ---
+
+## 11. Golden artifacts (added 2026-12-19, proposed)
+
+Founder request (2026-12-19): "expand on the content engine... i want to see deep insightful ideas put into poetry/golden artifacts for virality." The engine above finds the founder's seeings; golden artifacts give the best of them a finished, sendable form: a short poem on a Gold edition card, then spoken by the founder. The law in section 1 holds: every seed is his or Locked canon, the shaping is labelled as Claude's, and nothing posts until he keeps it, as with the episode 1 captions. Full method, forms, gates, look, weekly loop and measurement: `strategy/GOLDEN_ARTIFACTS.md`.
 
 ## Sources (accessed 2026-12-17)
 

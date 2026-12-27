@@ -30,7 +30,6 @@ KILLED = [
 ]
 
 MANIFESTATION = [
-    (r"\bmanifest(ation|ing|s|ed)?\b", "Manifestation-economy register"),
     (r"\bvibration(s|al)?\b", "Restricted vocabulary"),
     (r"\bfrequenc(y|ies)\b", "Restricted vocabulary"),
     (r"\babundance\b", "Manifestation-economy register"),
@@ -45,6 +44,7 @@ RESERVED = [
 ]
 
 RESTRICTED_WARN = [
+    (r"\bmanifest(ation|ing|s|ed)?\b", "Manifestation: use in its full sense (Lexicon, Rigor Map 12), never as a guarantee"),
     (r"\binfinite\b", "Restricted vocabulary (allowed only where analytically true)"),
     (r"\benergy\b", "Restricted vocabulary (allowed only in precise technical use)"),
     (r"\bsacred\b", "Restricted vocabulary (allowed only where precise)"),
