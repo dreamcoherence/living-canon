@@ -211,7 +211,7 @@ Paris, 2018. Louis Vuitton named Virgil Abloh artistic director of its menswear.
 ```
 A dream you can walk through.
 
-Hauterives, France. Walking his rounds alone, a country postman day-dreamed of a palace for years. In 1879, aged 43, Ferdinand Cheval tripped on an oddly shaped stone, took it home, and began. He built the Palais Idéal by hand for thirty-three years. It stands today.
+Ferdinand Cheval was a village postman in France. Walking his route, he daydreamed of a palace. In 1879 he tripped on a strange stone and kept it. He had no training, but he gathered stones along his route, carried them home, and spent thirty-three years building that palace in his vegetable garden. You can walk through it today.
 
 “In imagination I built it up day by day.”
 ```
