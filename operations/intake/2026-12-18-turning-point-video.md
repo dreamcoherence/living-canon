@@ -1,7 +1,7 @@
 # Intake report · "You've Reached a LIFE-CHANGING Turning Point (Don't Ignore!)"
 
 **Date:** 2026-12-18 · **Checked against:** `main` at 8c5a506.
-**Status:** Proposed. P1 to P3 await founder rulings. The Living-tier changes in the same pull request take the founder's approval of the pull request as their ruling.
+**Status:** Ruled 2026-12-27 by Claude under delegation M2: P1 a · P2 a · P3 a, applied in the same pull request. See `DECISION_LOG.md` 2026-12-27.
 **Trigger:** External source (CANON_SYNC_PROTOCOL trigger 5). Founder, 2026-12-18: "this is really good too," with the link https://www.youtube.com/watch?v=PsPVler0GBM.
 **Method:** `operations/RESOURCE_PROTOCOL.md`, The assimilation method (eight moves).
 
@@ -135,6 +135,8 @@ Exact old text is quoted; anything not quoted stays.
 - **Any public quotation of the source.** Same reasons as the earlier intake.
 
 ## For the X daily insights
+
+**Superseded 2026-12-27. Not for posting.** These are freestanding lines, the kind `operations/CRAFT_AND_CALIBRATION.md` section 1 now rules out for social posts (none of 24 composed standalone lines was kept). They stay here only as a record of the angles.
 
 The founder rejected the first ten insights as "not deep or interesting enough to post." Lightly cut lines from the source would fail the same bar. What the video does offer is angles. Five drafts in the work's voice, not lifted, for the founder to judge (low to moderate confidence any clears the bar):
 

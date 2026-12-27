@@ -50,7 +50,7 @@ Quantum, observer, entanglement, superposition, and timeline-collapse claims; "t
 | (Turning point video) A tuning fork shows like attracts like in circumstances | Sympathetic resonance is physical only; the extension is unsupported |
 | (Turning point video) One tree blooming chemically triggers blooming in its neighbours | Not established; plant volatile signalling is documented mainly for defence priming |
 | (Turning point video) The energy body navigates life better than the mind | Inflated; bodily signals can inform choices, and gut judgment is most reliable in regular, fast-feedback settings, which life direction is not |
-| (Turning point video) Leaving an outgrown identity brings grief that belongs to the transition | Supported (Bridges 1980; Ebaugh 1988). Proposed to `canon/GOLDEN_THREAD.md` as P2 of the second intake |
+| (Turning point video) Leaving an outgrown identity brings grief that belongs to the transition | Supported (Bridges 1980; Ebaugh 1988). Applied to `canon/GOLDEN_THREAD.md`, Endings (P2 of the second intake, ruled a 2026-12-27) |
 
 ## Practice and safety issues
 Victim-blaming (incoherence as cause of unmet desire); false scientific authority; urgency and identity scripts in comments. See `canon/RIGOR_MAP.md` entries 3, 4, and 11.

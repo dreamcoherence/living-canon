@@ -439,3 +439,12 @@ Founder rulings of 2026-12-19 on the Claude Doc "Website v2: final changes", shi
 - **Founder request.** On the passage "While you are dreaming, the dream is simply the world ... Dream Coherence asks whether waking life allows the same shift": "this is really good ... let's build content around this... create a thread of simply excavating the nature of reality in this context... it's a specific content engine/stream focused on the metaphysics of dreamcoherence" (founder, 2026-12-27).
 - **Applied by Claude under M2, Living tier.** New `strategy/EXCAVATIONS.md`. `strategy/CONTENT_ENGINE.md`: series row added, and section 1 rule 2 gains one stated exception (Claude may draft the reasoning in this series; every piece waits for the founder's keep; none may auto-post). `operations/CRAFT_AND_CALIBRATION.md`: his reaction recorded, and the standalone-lines rule qualified. The series name is Claude's proposal.
 - **Not ruled.** The eight drafts in `content/drafts/EXCAVATIONS_01.md`. None is approved to post.
+
+## 2026-12-27: Turning-point video intake ruled (PR #35)
+
+- **Authority.** Delegation M2 (founder, 2026-12-20, "yes you should be merging without me based on insight/intuition"; `operations/CANON_SYNC_PROTOCOL.md`). Claude's rulings, not the founder's. No Locked text touched.
+- **Re-judged against what merged since 2026-12-18.** PR #38 (Goddard and the manifestation lineage) opened public copy to credited Goddard language and "manifest," and PR #48's PRACTICE_OS keeps "decision by body and field." Both raise, rather than lower, the need to guard the providence hook and the felt-pull-over-objection error. PR #53 (`operations/CRAFT_AND_CALIBRATION.md`) does not touch the three proposals; it supersedes the intake report's five X insight drafts, now marked not for posting.
+- **P1 a.** `canon/RIGOR_MAP.md` entry 9, prohibited inflation adds "this found you for a reason," "don't ignore this sign." Overlap with VOICE_DISCIPLINES' banned "everything happens for a reason" noted; the Rigor Map line is specific to calling and to the growth hook. Confidence moderate.
+- **P2 a.** `canon/GOLDEN_THREAD.md`, new "Endings" section (Bridges 1980; Ebaugh 1988). Kept in doctrine rather than held for the Threshold course spine, which can point here. Confidence moderate.
+- **P3 a.** `canon/GOLDEN_THREAD.md`, Counterfeits, the reverse error: treating every practical objection as conditioning. Confidence moderate.
+- **Living tier.** Applied as described in the 2026-12-18 entry above; cross-references updated from "proposed" to applied.
