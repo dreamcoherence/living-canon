@@ -68,6 +68,7 @@ Append-only. One row for each piece read closely, and one for each founder react
 | 2026-12-27 | Seven Nights letters, live | About ten sentences built as "is not X. It is Y"; 14 marks per 100 sentences | He had graded them "a b-" |
 | 2026-12-27 | Seven Nights letters, revision 1 | A sleeping man answers eight minus six; "go and find your keys"; 5 marks per 100 | Waiting for his read |
 | 2026-12-27 | Dreamt carousel, true color answer | Chose true color over the sepia duotone | "Yes, true color"; v13 set rendered from the sources as found, Cheval shown by the stone he tripped on |
+| 2026-12-27 | Dark room film, first cut (2:03) | Claude cut his own teaching as "abstract", chose two minutes before knowing the material, and left 25 seconds of black. Neat, and empty of him | "sloppy and lazy and weak"; "it's not contextually aware, it leaves out some of the best parts"; "you left out so much good things". Remade long, to be pared down with him. For his own footage: keep who, why and since when; his elevated speech is the content; start with more, then cut |
 
 ## 7. What only he can give
 
