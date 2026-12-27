@@ -1,6 +1,6 @@
 ---
 name: dreamt-asset-register
-description: Source, licence and attribution for every image in Dreamt v10
+description: Source, licence and attribution for every image in Dreamt v10 and v11
 ---
 # Dreamt v10: asset register
 
@@ -25,6 +25,7 @@ Modification key: **toned** = converted to the Dream Coherence duotone (ink to p
 | 15 | vaneeden.png | Frederik van Eeden, 1895 | unknown | Wikimedia Commons | Public domain | inked | Frederik van Eeden, 1895 | verified PD by age |
 | 16 | rem_crop.png | Illustrative REM sleep recording, not the 1975 trace | NascarEd | Commons: File:Sleep Stage REM.png | CC BY-SA 3.0 | inked, cropped | Illustrative ... NascarEd, CC BY-SA 3.0 | recheck |
 | 2, 17 | abloh_crop.jpg | Virgil Abloh, Paris, 2019 | Myles Kalus Anak Jihem | Wikimedia Commons | CC BY-SA 4.0 | toned, cropped | Myles Kalus Anak Jihem, CC BY-SA 4.0 | recheck |
+| 18 (v11) | cheval_crop.jpg | The Palais Idéal, east facade, Hauterives | Benoît Prieur, 8 May 2014 | Commons: File:Palais_Idéal_(East_facade)_May_2014.jpg | CC0 | toned, cropped | Benoît Prieur, CC0 | verified 2026-12-27 (file page wikitext) |
 
 ## Notes
 
