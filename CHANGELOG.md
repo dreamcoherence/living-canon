@@ -2,6 +2,13 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-27, one route from upload to posting sheet)
+
+- `.claude/commands/produce.md` added (`/produce`): any recording, clip, line or idea goes in; one approval comes out.
+- `operations/automation/video/dc.py`, `look.py`, `terms.json`: the episode 1 scripts rebuilt as one tool that runs in any container. The old scripts are in git history.
+- `operations/automation/plan.py`: builds the posting sheet and the exact Riverside calls from a job file, and refuses what breaks a ruling.
+- Rulings CE1 to CE5 in `DECISION_LOG.md`.
+
 ### Operations (2026-12-27, the guest system)
 
 - `operations/EPISODE_RUNBOOK.md`: starts at choosing the guest; six promises; guest permission gate (section 5a); 2 to 12 clips. `operations/PUBLICATION_QC.md`: the same gate. Rulings GS1 to GS4 in `DECISION_LOG.md`.

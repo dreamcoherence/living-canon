@@ -4,6 +4,7 @@
 
 ## As operated, 2026-12-27
 
+- **One route in.** Anything the founder drops in goes through `.claude/commands/produce.md` (`/produce`): it names the lane, the steps, and the single approval. A daily check looks for new Riverside recordings, so an upload is the only signal needed. `operations/automation/plan.py` builds every posting sheet.
 - **Buffer is not connected.** Riverside schedules YouTube, X, Instagram Reels and, since TikTok was connected, `@dream.coherence` (checked 2026-12-27). It cannot post Instagram carousels, and X thread replies take video only.
 - **X has Premium+** (checked 2026-12-27): long posts and video up to 10 minutes.
 - **Nothing auto-posts.** G5 allows approved bank lines on X without per-post approval, but the founder rejected canon lines and tightened quotes as X insights on 2026-12-18. The pool stays off unless he reopens it, and every post needs his go (`operations/PUBLICATION_QC.md`).

@@ -591,3 +591,15 @@ Everything listed as open above this line is closed unless it appears here.
 - **Founder ruling** (2026-12-27, on the second Kennedy cut): "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence".
 - **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` 1.2 replaces the cut-out, gold-ink and animated-word look of VO2. The new look is Claude's reading and waits for his reaction.
 - **Lesson.** Real sources can still read as AI when the finishing removes the evidence that they are objects. The second cut also broke `MAKING_OS.md` B5 (no default zooms, glow or animated type), which was not read before it was made.
+
+## 2026-12-27: One route from upload to posting sheet
+
+- **Founder direction** (2026-12-27): "we want to have everything automated as much as possible we can't be reinventing the wheel every idea / content clip or upload should go through this engine we are creating and you should know exactly what to do with it."
+- **What was missing.** Eight phone videos uploaded the same day had gone unnoticed. The episode 1 finishing scripts were in the repository but could not run outside the container they were written in: paths, models, fonts and libraries were missing. Posting sheets were built by hand.
+- **Ruled by Claude under M2** (not founder rulings). No Locked text touched.
+  - **CE1 a** · new `.claude/commands/produce.md`, and one line in `CLAUDE.md` · (none) -> anything meant for the channels goes through `/produce`, which names the lane, the steps and the single approval. Counterargument: one route can flatten different kinds of work. Answered by the lane table; Dreamt and Excavations keep their own files. High.
+  - **CE2 a** · `operations/automation/video/` · thirteen scripts -> one tool and one job file. The approved C+ look is unchanged: 0.03 levels of 255 apart on average on the same frames. High.
+  - **CE3 a** · same place · for a phone video in daylight, C+ at half strength and kept inside the outline of his face. Less treatment than the approved look, never more. The founder has not seen it yet; his first outdoor clips are the test. Moderate.
+  - **CE4 a** · `operations/automation/plan.py` · sheets by hand -> built from the job file, with the window, one Reel a day, holidays, tags, caption length, S2 and the guest gate enforced. High.
+  - **CE5 a** · `.claude/commands/produce.md` step 7 · measured checks, then his approval -> a read of the finished piece as a person, against his keeps and rejections, before he sees it. From the founder's direction of 2026-12-27: "every output, has no vestige or trace of feeling AI created." The aesthetic criteria are being worked out separately and are not written here. High.
+- **Not changed.** Nothing posts without the founder's go. Replies, likes, follows and messages are never automated.
