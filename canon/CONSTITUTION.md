@@ -12,7 +12,7 @@ Dream Coherence is a living philosophical school and practice ecology dedicated 
 
 ## Public aim
 
-To help people live better lives by recognizing the dreamlike nature of experience, cultivating attunement, discerning their Golden Thread, and participating in life with greater lucidity, beauty, grace, and effectiveness.
+To help people live better lives: to develop a vision for their life and turn it into reality, by recognizing the dreamlike nature of experience, cultivating attunement, discerning their Golden Thread, and participating in life with greater lucidity, beauty, grace, and effectiveness.
 
 ## Internal aim
 

@@ -29,7 +29,6 @@
 
 **Open for the founder**
 - **S1:** which streams lead, and which run lighter.
-- **EL1:** one line in the Constitution's Public aim, to name the essence there (Locked; `DECISION_LOG.md`, 2026-12-27).
 - Everything else still open is in the reconciled list in `DECISION_LOG.md`.
 
 **Not set up yet.** A first TikTok post (`@dream.coherence` is connected in Riverside), the podcast feed episode for episode 1, Buffer, and the X reply sheet (needs an API token).

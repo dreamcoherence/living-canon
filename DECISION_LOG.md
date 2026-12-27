@@ -567,3 +567,7 @@ Everything listed as open above this line is closed unless it appears here.
   - **GS3 a** · same file · a fixed 12 clips -> 2 to 12, as many as stand on their own. High.
   - **GS4 a** · same file · no advisory, course or list pitch to a guest at any step; names and outreach stay out of this public repository. High.
 - **Open for the founder.** The invitation page (`dreamcoherence/site` pull request 4), the names, and every send.
+
+## 2026-12-27: EL1 ruled (Continuity Protocol)
+
+- **EL1 a** (founder, decision card, 2026-12-27 21:16 UTC: "Yes, add it"). `canon/CONSTITUTION.md`, Public aim: "To help people live better lives by recognizing" → "To help people live better lives: to develop a vision for their life and turn it into reality, by recognizing". The rest of the sentence and the file are unchanged. EL1 is closed.
