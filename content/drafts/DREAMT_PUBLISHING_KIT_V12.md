@@ -4,7 +4,7 @@ description: Final Dreamt launch plan: carousel and thread, four short films, on
 ---
 # Dreamt: final launch plan (v12)
 
-Supersedes the production and distribution sections of `DREAMT_PUBLISHING_KIT_V11.md`. The v11 carousel, X thread copy, caption, credits and asset register stand unchanged. Source: the founder's launch refinement document of 27 Dec 2026 ("updates in the doc... let's finalize this"), checked and adopted (DECISION_LOG, DV11).
+Supersedes the production and distribution sections of `DREAMT_PUBLISHING_KIT_V11.md`. The v11 carousel (now rendered in true color as v13, DECISION_LOG DV12), X thread copy, caption, credits and asset register stand unchanged. Source: the founder's launch refinement document of 27 Dec 2026 ("updates in the doc... let's finalize this"), checked and adopted (DECISION_LOG, DV11).
 
 ## The shape
 
@@ -18,8 +18,8 @@ The v11 narration was 448 words against 179 seconds, with fixed 10.8 s per story
 
 | When (US Eastern) | What | Who |
 |---|---|---|
-| Tue 29 Dec, 15:25 | Instagram: 19-slide carousel, pinned, one Story reshare | Founder, in the Instagram app |
-| Tue 29 Dec, 15:25 | X: cover lead post, 16 story replies, closing question | Claude schedules in Riverside |
+| Mon 28 Dec, 11:11 | X: cover lead post, 16 story replies, closing question | Scheduled in Riverside (founder, 27 Dec: "drop the x thread tomorrow morning at 11:11am EST") |
+| Founder's choice | Instagram: 19-slide carousel, true color (v13 set), pinned, one Story reshare | Founder, in the Instagram app |
 | Same day | Two ten-minute reply passes: after posting and in the evening | Founder |
 | Next video slot after the recording (proposed Sat 2 Jan, 11:30) | Introductory film on Reels, Shorts, TikTok; on X as a quote of the thread | Claude, from one vertical master |
 | Following video slots (proposed Tue 5, Fri 8, Tue 12 Jan) | Dürer, then Han Kang, then Cheval | Claude |

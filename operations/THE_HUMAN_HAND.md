@@ -67,6 +67,7 @@ Append-only. One row for each piece read closely, and one for each founder react
 | 2026-12-27 | Dreamt carousel, v11 | Strong: the sources and the odd facts. Weak: color photographs turned sepia, invented paper | True-color test made; his answer pending |
 | 2026-12-27 | Seven Nights letters, live | About ten sentences built as "is not X. It is Y"; 14 marks per 100 sentences | He had graded them "a b-" |
 | 2026-12-27 | Seven Nights letters, revision 1 | A sleeping man answers eight minus six; "go and find your keys"; 5 marks per 100 | Waiting for his read |
+| 2026-12-27 | Dreamt carousel, true color answer | Chose true color over the sepia duotone | "Yes, true color"; v13 set rendered from the sources as found, Cheval shown by the stone he tripped on |
 
 ## 7. What only he can give
 

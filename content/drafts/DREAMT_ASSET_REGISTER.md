@@ -6,7 +6,7 @@ description: Source, licence and attribution for every image in Dreamt v10 and v
 
 Every image in the carousel, vertical slides and video. "Status" says how far the rights were checked. A row marked "recheck" was sourced in an earlier version and its file page should be opened once more before launch.
 
-Modification key: **toned** = converted to the Dream Coherence duotone (ink to paper). **inked** = line art multiplied onto the paper colour. **cropped** = framed only.
+Modification key (from v13, 27 Dec 2026, founder's true-color ruling): photographs are shown **as found**, in their own color, on a flat paper ground. Black and white stays black and white; old prints that are genuinely sepia or yellowed keep that tone. The word **toned** in rows below now means only that the v10 to v12 cards used the duotone; v13 shows the source as it is (renderer `operations/automation/dreamt/ex12.py`). **inked** = line art multiplied onto the paper colour. **cropped** = framed only.
 
 | Slide | File | Subject | Creator, date | Source | License | Modification | Attribution on card | Status |
 |---|---|---|---|---|---|---|---|---|
@@ -24,11 +24,12 @@ Modification key: **toned** = converted to the Dream Coherence duotone (ink to p
 | 14 | edison_crop.jpg | Edison "tearing off a nap after 72 hours", 1912 | unknown | Thomas Edison National Historical Park (NPS), via Wikimedia Commons | Public domain (US government holding, pre-1929) | toned, cropped | Thomas Edison National Historical Park | recheck |
 | 15 | vaneeden.png | Frederik van Eeden, 1895 | unknown | Wikimedia Commons | Public domain | inked | Frederik van Eeden, 1895 | verified PD by age |
 | 16 | rem_crop.png | Illustrative REM sleep recording, not the 1975 trace | NascarEd | Commons: File:Sleep Stage REM.png | CC BY-SA 3.0 | inked, cropped | Illustrative ... NascarEd, CC BY-SA 3.0 | recheck |
-| 2, 17 | abloh_crop.jpg | Virgil Abloh, Paris, 2019 | Myles Kalus Anak Jihem | Wikimedia Commons | CC BY-SA 4.0 | toned, cropped | Myles Kalus Anak Jihem, CC BY-SA 4.0 | recheck |
-| 18 (v11) | cheval_crop.jpg | The Palais Idéal, east facade, Hauterives | Benoît Prieur, 8 May 2014 | Commons: File:Palais_Idéal_(East_facade)_May_2014.jpg | CC0 | toned, cropped | Benoît Prieur, CC0 | verified 2026-12-27 (file page wikitext) |
+| 2, 17 | abloh_crop.jpg (v13: abloh_color.jpg, uncropped source) | Virgil Abloh, Paris, 2019 | Myles Kalus Anak Jihem | Wikimedia Commons | CC BY-SA 4.0 | toned, cropped | Myles Kalus Anak Jihem, CC BY-SA 4.0 | recheck |
+| 18 (v11 to v12; v13 slide 2 only) | cheval_crop.jpg | The Palais Idéal, east facade, Hauterives | Benoît Prieur, 8 May 2014 | Commons: File:Palais_Idéal_(East_facade)_May_2014.jpg | CC0 | toned, cropped | Benoît Prieur, CC0 | verified 2026-12-27 (file page wikitext) |
+| 18 (v13) | stone.jpg | The stone Cheval tripped on in 1879, now set in the palace | Waltercolor | Wikimedia Commons (file in project files studio/human-hand/sources/stoneB.png) | CC BY-SA 4.0 | as found, flattened onto paper | The stone that tripped him, now at the palace. Waltercolor, CC BY-SA 4.0 | recheck file page |
 
 ## Notes
 
-- **ShareAlike (Han Kang, REM chart, Abloh):** our toned versions of these three are adaptations, so they carry the same CC BY-SA licence. That is fine for posting. It means anyone may reuse those three cards under the same terms.
+- **ShareAlike (Han Kang, REM chart, Abloh):** our cropped or toned versions of these are adaptations; the stone photograph (Waltercolor) carries the same terms, so they carry the same CC BY-SA licence. That is fine for posting. It means anyone may reuse those three cards under the same terms.
 - **Card credits are short;** the full credits line is in the Instagram caption.
 - **Text quotes** are short excerpts under fair use / quotation, each credited on its card and in the caption's source list.
