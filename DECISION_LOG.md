@@ -270,6 +270,12 @@ Source: `operations/intake/2026-12-15-external-ai-master-brief.md`. Founder: "le
 
 - **Founder ruling.** "Update everything to include his handle like that ... with @MattPirkowski so he's tagged" (founder, 2026-12-18), after noting Matthew has a good following on X. Applied to all ten scheduled episode 1 X clip posts and to the reposted clip 12 (the untagged original was deleted by the founder). Recorded as a standing rule in `operations/PUBLICATION_QC.md`: X clip posts carry "with @Handle" for the guest, before the link.
 
+## 2026-12-18: Intake of the Quantum Mindset "turning point" video
+
+- **Founder request.** "this is really good too: https://www.youtube.com/watch?v=PsPVler0GBM" (founder, 2026-12-18). Intake: `operations/intake/2026-12-18-turning-point-video.md`.
+- **Living tier, merge on founder approval.** Source note and catalog entry for the earlier transcript corrected from anonymous to the Quantum Mindset channel, with this video added; Threshold row in `research/CONCEPT_NOTES/TERM_COLLISIONS.md`; the sign hook added to the Quantum manifestation row in `strategy/CONTENT_ENGINE.md` section 2.
+- **Governed, proposed, not applied.** P1 `canon/RIGOR_MAP.md` entry 9 prohibited inflation; P2 `canon/GOLDEN_THREAD.md` new "Endings" section; P3 `canon/GOLDEN_THREAD.md` reverse-counterfeit paragraph. Recommended P2 a · P3 a · P1 a. Awaiting founder ruling.
+
 ## 2026-12-19: Weekly episode runbook, posting window, cadence, guest tags
 
 - **Founder direction.** "essentially everything we've done with this episode we'll be recreating once a week ... from post production on the video itself to the framing and copy and publication ... update the system so you're next level world class elite at everything" (founder, 2026-12-19). Applied as new `operations/EPISODE_RUNBOOK.md` (Living tier), with a `PROJECT_INDEX.md` line.
@@ -433,3 +439,12 @@ Founder rulings of 2026-12-19 on the Claude Doc "Website v2: final changes", shi
 - **Founder request.** On the passage "While you are dreaming, the dream is simply the world ... Dream Coherence asks whether waking life allows the same shift": "this is really good ... let's build content around this... create a thread of simply excavating the nature of reality in this context... it's a specific content engine/stream focused on the metaphysics of dreamcoherence" (founder, 2026-12-27).
 - **Applied by Claude under M2, Living tier.** New `strategy/EXCAVATIONS.md`. `strategy/CONTENT_ENGINE.md`: series row added, and section 1 rule 2 gains one stated exception (Claude may draft the reasoning in this series; every piece waits for the founder's keep; none may auto-post). `operations/CRAFT_AND_CALIBRATION.md`: his reaction recorded, and the standalone-lines rule qualified. The series name is Claude's proposal.
 - **Not ruled.** The eight drafts in `content/drafts/EXCAVATIONS_01.md`. None is approved to post.
+
+## 2026-12-27: Turning-point video intake ruled (PR #35)
+
+- **Authority.** Delegation M2 (founder, 2026-12-20, "yes you should be merging without me based on insight/intuition"; `operations/CANON_SYNC_PROTOCOL.md`). Claude's rulings, not the founder's. No Locked text touched.
+- **Re-judged against what merged since 2026-12-18.** PR #38 (Goddard and the manifestation lineage) opened public copy to credited Goddard language and "manifest," and PR #48's PRACTICE_OS keeps "decision by body and field." Both raise, rather than lower, the need to guard the providence hook and the felt-pull-over-objection error. PR #53 (`operations/CRAFT_AND_CALIBRATION.md`) does not touch the three proposals; it supersedes the intake report's five X insight drafts, now marked not for posting.
+- **P1 a.** `canon/RIGOR_MAP.md` entry 9, prohibited inflation adds "this found you for a reason," "don't ignore this sign." Overlap with VOICE_DISCIPLINES' banned "everything happens for a reason" noted; the Rigor Map line is specific to calling and to the growth hook. Confidence moderate.
+- **P2 a.** `canon/GOLDEN_THREAD.md`, new "Endings" section (Bridges 1980; Ebaugh 1988). Kept in doctrine rather than held for the Threshold course spine, which can point here. Confidence moderate.
+- **P3 a.** `canon/GOLDEN_THREAD.md`, Counterfeits, the reverse error: treating every practical objection as conditioning. Confidence moderate.
+- **Living tier.** Applied as described in the 2026-12-18 entry above; cross-references updated from "proposed" to applied.

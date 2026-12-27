@@ -127,7 +127,7 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Refined claim:** The question is held as inquiry. Answers are tested through time, embodiment, ethics, capacity, relationship, material reality, and correction.
 - **Ethics and safety:** High. Grandiosity and mania risk.
 - **Permitted public language:** The central question, plainly.
-- **Prohibited inflation:** "Your destiny," "your highest timeline," "you were chosen."
+- **Prohibited inflation:** "Your destiny," "your highest timeline," "you were chosen," "this found you for a reason," "don't ignore this sign."
 - **Route:** Canon (Golden Thread), Passage VII, Safety.
 
 ## 10. Liberation while living is a meaningful horizon, not a promised outcome

@@ -50,6 +50,10 @@ It is found through attunement: noticing what repeats, what opens, what carries 
 
 Noticing is where discernment begins, not where it ends. Conditioning, compulsion, and fantasy also repeat and also feel meaningful. Repetition alone is not evidence.
 
+## Endings
+
+A turn in the thread usually begins as an ending. An identity that once held a life can become too small for it without ever having been wrong. Leaving it brings grief, including grief for a self that confined you, and an interval in which the old form has gone and the new one has not arrived. That grief belongs to the turn. It is not evidence against it, and it is not to be hurried. (Attributed: Bridges, *Transitions*, 1980, endings and the neutral zone; Ebaugh, *Becoming an Ex*, 1988.)
+
 ## Discernment criteria
 
 A possible Golden Thread becomes more trustworthy as it is tested through:
@@ -82,6 +86,8 @@ These can present as calling and must be distinguished from it:
 - grandiosity: a calling that inflates the self, requires others to organize around it, arrives with urgency and total certainty, or claims election, a highest timeline, or cosmic specialness.
 
 Grandiose certainty about calling, especially with reduced sleep or escalating interpretation, is a safety warning sign, not a spiritual milestone. See `operations/SAFETY_AND_RED_TEAMING.md`.
+
+The reverse error is as common: treating every practical objection as conditioning. "But how?" is sometimes the past asking to be lived again, and sometimes the world stating what the thread will actually cost (criterion 6). Discernment hears both before it decides which is speaking.
 
 ## The create-receive polarity
 
