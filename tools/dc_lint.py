@@ -19,7 +19,6 @@ KILLED = [
     (r"\benter the dream\b", "Doctrinal violation: the reader never left it"),
     (r"nothing (here )?asks for belief", "Belief motif (killed)"),
     (r"\bbelief\b", "Belief motif (killed as a pattern)"),
-    (r"song of (your|the) soul", "Killed phrase"),
     (r"gift of (your|this) life", "Killed phrase"),
     (r"\byou have forgotten\b", "Deficiency framing (killed)"),
     (r"\blook carefully\b", "Instruction tic (killed)"),
@@ -39,6 +38,7 @@ MANIFESTATION = [
 ]
 
 RESERVED = [
+    (r"song of (your|the) soul", "Reserved term: the founder's source language (canon/ESSENCE.md, 2026-12-27); spend once, at full value"),
     (r"\bgrace\b", "Reserved term: spend only at full value, at its home station"),
     (r"\brecognition\b", "Reserved term: spend only at full value"),
 ]

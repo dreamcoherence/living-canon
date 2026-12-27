@@ -169,6 +169,19 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Prohibited inflation:** "Guaranteed." "If it has not come, you did not believe enough." Physics as proof.
 - **Route:** Canon (Lineage Map, Ontology, Lexicon), Practice (Practice OS stages 3 and 4), source note `research/SOURCE_NOTES/NEVILLE_GODDARD.md`. Added 2026-12-19 on founder direction.
 
+## 13. A vision for a life can be developed and turned into reality through practice
+
+- **Register:** Practice-testable. The claim that the vision answers to a song given with the life is teleological disclosure (entry 9).
+- **Strongest counterargument:** Most visions are not realized, and the ones that are get remembered. Resources, health, timing, and luck explain much of who gets to live their dream, so a practice can take credit for circumstance. Vividly picturing the future can also replace pursuing it.
+- **Support:** Pairing a wished-for future with its present obstacle and an if-then plan has a small to medium effect on reaching goals (Wang, Wang and Gai 2021, *Frontiers in Psychology*: 24 effect sizes, 15,907 participants, g = 0.34, or 0.24 after correcting for publication bias). Self-concordant goals, entry 7. Against dwelling on the image alone: idealized fantasies lowered energy in four experiments (Kappes and Oettingen 2011).
+- **Where it breaks:** When the image stands in for the act; when the vision is borrowed; when failure is read as a defect in the person. The studies concern specific goals over weeks or months. None tests a vision for a whole life.
+- **Confidence:** Moderate that the practice raises the odds. Low on how much, over years.
+- **Refined claim:** A vision that is one's own, held vividly, tested against its obstacles, and acted on weekly is more likely to be lived than one that is only wished for. It is not guaranteed.
+- **Ethics and safety:** High. Guarded by the suffering boundary (Ontology), the counterfeits (Golden Thread), and the freedom of others.
+- **Permitted public language:** "Develop a vision for your life and practice bringing it into reality."
+- **Prohibited inflation:** "Your dream life is guaranteed." "If you can see it, it is already yours." "It has not happened because you are not coherent."
+- **Route:** Canon (Essence, Golden Thread, Lexicon), Practice (Practice OS, stage 5). Added 2026-12-27 from the founder's statement of the essence.
+
 ---
 
 ## Queued claims (from Coherence Log)

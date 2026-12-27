@@ -31,4 +31,4 @@ In seven nights, begin remembering the night, clearing the day before sleep, and
 
 ## CTA
 
-At the end, invite into Founding Cohort: First Threshold.
+No cohort is open, so the close carries no course invitation until the Threshold course opens (10/10 retired, founder, 2026-12-15). The live letters govern their own closing words.

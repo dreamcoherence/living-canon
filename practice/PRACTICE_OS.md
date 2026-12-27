@@ -34,7 +34,24 @@ Dream journaling, incubation, reality checks, symbol tracking, lucid dreaming pr
 
 Live from the integrated field.
 
-Synchronicity tracking, aligned action, decision by body and field, artistic transmission, wealth embodiment.
+Vision and thread (below), synchronicity tracking, aligned action, decision by body and field, artistic transmission, wealth embodiment.
+
+## Vision and thread, a weekly practice
+
+The stages above clear and steady the one who practices. This is where that clarity is given a life to build (`canon/ESSENCE.md`). Drafted 2026-12-27, first version, untested: the founder tries it before it is taught.
+
+- **Cue.** One fixed half hour a week, with paper.
+- **See.** Describe an ordinary day in the life you are being drawn toward, in the present tense, in one paragraph. Include the people in it and what they receive from you. If nights or dreams this week left an image that belongs there, let it in.
+- **Listen.** Read it back slowly. Underline what stays alive when you imagine nobody ever finding out. Cross out what belongs to someone else's idea of your life.
+- **Meet.** Name the one thing in the way that is most real this week, inside you or outside.
+- **Weave.** Choose one act that brings an underlined part into this week despite that obstacle. Make it small enough to finish. Write when and where.
+- **Stopping point.** The act has a day and a place. Close the notebook.
+- **Through the week.** On nights that suit it, rest in one scene from the paragraph as sleep comes (stage 4).
+- **Next week.** Before writing, note what you did and what the world answered. Then revise the paragraph.
+- **Smallest version.** One sentence of the vision, one act.
+- **After a gap.** Begin with your last paragraph. Missed weeks are not made up.
+
+An act not done and a vision that changed are both observations. The practice pairs the image with its obstacle because picturing the outcome alone can drain the effort it needs (`canon/RIGOR_MAP.md` entry 13).
 
 ## Protocol development loop
 

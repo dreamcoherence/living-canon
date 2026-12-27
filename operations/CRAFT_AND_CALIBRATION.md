@@ -45,7 +45,9 @@ Use the approved words for the surface. Do not compose a new definition where on
 
 **The shape of the idea, for conversation and for briefing others** (Claude's working explanation, not approved copy):
 
-> While you are dreaming, the dream is simply the world. If you realize you are dreaming, nothing in it has to change, and yet you can now take part in it on purpose. Dream Coherence asks whether waking life allows the same shift. Much of what a day feels like is being composed as you live it, by attention, expectation, memory, and who you take yourself to be. You can learn to notice that while it is happening. Lucidity is the noticing. Coherence is how much of your life the noticing reaches: how you work, love, sleep, and decide. What you do with that freedom is the question the practice exists to serve.
+> While you are dreaming, the dream is simply the world. If you realize you are dreaming, nothing in it has to change, and yet you can now take part in it on purpose. Dream Coherence asks whether waking life allows the same shift. Much of what a day feels like is being composed as you live it, by attention, expectation, memory, and who you take yourself to be. You can learn to notice that while it is happening. Lucidity is the noticing. Coherence is how much of your life the noticing reaches: how you work, love, sleep, and decide. And it has a use. Every life carries a dream that is distinctly its own. The practice is how that dream is heard, seen clearly enough to become a vision, and brought into a world other people are dreaming too.
+
+The last three sentences were added 2026-12-27 from the founder's statement of the essence (`canon/ESSENCE.md`). For a single sentence in a briefing: Dream Coherence is the practice of developing a vision for your life and turning it into reality, by becoming lucid in the dream you are already living.
 
 Three things keep the articulation true:
 

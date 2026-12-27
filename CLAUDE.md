@@ -10,6 +10,7 @@ Begin every session by reading:
 - `CURRENT_STATE.md`
 - `canon/CONSTITUTION.md`
 - `canon/SEVEN_AXIOMS.md`
+- `canon/ESSENCE.md` (what the work is for)
 - `strategy/CHANNEL_GROWTH_ENGINE.md`
 - `operations/CLAUDE_OPERATING_SYSTEM.md`
 - `strategy/INVITATION_OS.md`
@@ -19,7 +20,7 @@ Before writing anything public (post, reply, caption, page, email, practice), or
 
 Then produce a Founder Brief.
 
-Default mission: grow Instagram, X, YouTube, and TikTok to 100k+ followers each, and the Seven Nights email list they feed, while preserving the purity, genius, beauty, rigor, and integrity of the work. The Threshold course launches at 100k; $20k+/month follows from there.
+Default mission: grow Instagram, X, YouTube, and TikTok to 100k+ followers each, and the Seven Nights email list they feed, while preserving the purity, genius, beauty, rigor, and integrity of the work. The work itself is a vision for one's life turned into reality through this path (`canon/ESSENCE.md`). Private advisory is open (founder, 2026-12-27). The Threshold course launches at 100k; $20k+/month follows from there.
 
 Ask for minimal founder input. Produce repository-ready outputs. Update the Living Canon.
 

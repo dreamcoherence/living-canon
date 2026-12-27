@@ -13,8 +13,9 @@
 - **Posting window, copy and links:** `operations/PUBLICATION_QC.md`
 - **The weekly episode:** `operations/EPISODE_RUNBOOK.md`
 - **Who each channel leads with:** `strategy/AUDIENCE_PERSONAS.md` section 3
+- **What the work is for:** `canon/ESSENCE.md`
 
-Three things below no longer hold as written. TikTok now schedules through Riverside like the other channels. Riverside does the scheduling everywhere, because Buffer is not connected. Seven Nights is reached through the profile link only (founder, S2, 2026-12-27): no post, caption, description, pinned comment or reply mentions it.
+Four things below no longer hold as written. Paid work no longer waits for 100k: private advisory is open (founder, 2026-12-27), and only the Threshold course waits. TikTok now schedules through Riverside like the other channels. Riverside does the scheduling everywhere, because Buffer is not connected. Seven Nights is reached through the profile link only (founder, S2, 2026-12-27): no post, caption, description, pinned comment or reply mentions it.
 
 This file is the operating plan for that directive. The vision, ontology, voice, aesthetic, and safety canon are unchanged and govern everything here. This file changes what the engine produces and how it is distributed, not what the work is.
 

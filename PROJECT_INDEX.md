@@ -7,6 +7,7 @@
 - `CURRENT_STATE.md`
 - `canon/CONSTITUTION.md`
 - `canon/SEVEN_AXIOMS.md`
+- `canon/ESSENCE.md` (what the work is for, and how song, vision, thread, and coherence relate; added 2026-12-27)
 - `canon/voice/VOICE_AXIOMS_LOCKED.md`
 - `operations/CLAUDE_OPERATING_SYSTEM.md`
 - `strategy/INVITATION_OS.md`
@@ -53,7 +54,7 @@ Amended 2026-10-23 (locked, founder-ruled): `canon/SEVEN_AXIOMS.md`, `canon/FOUN
 ## Canon file map (2026-10-23)
 
 ### 01_IDENTITY
-`CONSTITUTION.md` · `SEVEN_AXIOMS.md` · `EPISTEMOLOGY_AND_RIGOR.md` · `ONTOLOGY.md` · `GROUND_CURRENT_COMMUNION.md` · `GOLDEN_THREAD.md` · `LIVING_PATTERN.md`
+`CONSTITUTION.md` · `SEVEN_AXIOMS.md` · `ESSENCE.md` · `EPISTEMOLOGY_AND_RIGOR.md` · `ONTOLOGY.md` · `GROUND_CURRENT_COMMUNION.md` · `GOLDEN_THREAD.md` · `LIVING_PATTERN.md`
 
 ### 02_LINEAGE_AND_RESEARCH
 `RIGOR_MAP.md` · `LINEAGE_MAP_FORTIFIED.md` · `SUBTLE_BODY_AND_ASTRAL.md` · `RESOURCE_PROTOCOL.md` · `research/SOURCE_NOTES/` · `research/CONCEPT_NOTES/` · `research/BOUNDARIES/`

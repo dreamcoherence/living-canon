@@ -2,6 +2,11 @@
 
 ## Unreleased, 2026-12-15
 
+### Canon (2026-12-27, the essence)
+
+- `canon/ESSENCE.md` added: what the work is for, and how the song of the soul, vision, golden thread, collective dream, and coherence relate.
+- Lexicon v1.5, Golden Thread, Living Pattern, Rigor Map entry 13, Practice OS (Vision and thread), and orientation files aligned to it. Rulings ES1 to ES9 in `DECISION_LOG.md`.
+
 ### Strategy and operations (2026-12-19, content rules follow NG1 to NG7)
 
 - `strategy/CONTENT_ENGINE.md` section 1 rule 6 and T6: manifestation language and credited Goddard lines allowed in public copy within RIGOR_MAP 12.

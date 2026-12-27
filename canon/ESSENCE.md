@@ -1,0 +1,64 @@
+# The Essence
+
+## Status
+
+Governed canon, added 2026-12-27 from the founder's statement of that date, which he called "source code" and left open to improvement. It sits below the Constitution and the Seven Axioms and orients every file beneath them. The founder's words are quoted at the end. Everything else here is Claude's articulation of them, ruled under delegation M2. It is for building from, and is not approved public copy (`operations/CRAFT_AND_CALIBRATION.md` section 3 lists what is).
+
+## The essence
+
+**Dream Coherence is the practice of developing a vision for your life and turning that vision into reality, by becoming lucid in the dream you are already living.**
+
+The first half names what the practice is for. The second names how it is done, and why this path differs from planning a life well. A plan takes the planner and the world as settled. This work begins earlier, with the recognition that experience has the nature of a dream: composed as it is lived, through attention, expectation, memory, and who one takes oneself to be. Someone who sees the composing can take part in it on purpose.
+
+## How the parts belong together
+
+| Name | What it is | The question it answers |
+|---|---|---|
+| **Song of the soul** | A person's own distinct dream: the life that only this one can live | What is mine to live? |
+| **Vision** | As much of the song as can be seen now, in a form clear enough to act on | What would it look like, lived? |
+| **Golden thread** | The song's continuity through time: the strand that joins vision to days, and one life to the lives around it | How does it become real? |
+| **Collective dream** | The world shared with every other dreamer, where the thread meets other threads | Where does it become real, and with whom? |
+| **Coherence** | The degree of lucidity a life sustains, seen in how its threads hold together | How much of my life can the song be heard in? |
+
+In one passage:
+
+> Every life carries a song, a dream that is distinctly its own. Heard clearly enough, it becomes a vision. The golden thread is how that vision enters the days: received as calling, carried forward by choice and work, woven into a dream that others are dreaming too. Coherence is the weave holding, so that the song can be heard in the whole of a life.
+
+Four relations keep this exact.
+
+- **The song is deeper than any vision of it.** A vision is a working image. It can be wrong, outgrown, or borrowed from someone else, and it is revised without the song being lost. The tests are in `canon/GOLDEN_THREAD.md`.
+- **The thread is both found and made.** Foundation holds the two together: "the gold is at once received and still being woven." Listening alone leaves the vision unlived. Effort alone builds someone else's life.
+- **Lucidity remains the root of coherence.** A life can be well organized around a dream its owner has never examined. Coherence is lucidity standing, and a life gathered around its song is what that looks like from outside (`canon/LEXICON.md`, Coherence).
+- **The weaving happens among other people.** Their dreams are as real as one's own. A vision that needs others to be props in it has failed a test (`canon/ONTOLOGY.md`, Shared world and other beings).
+
+## What each strand of the work gives
+
+The combination is the work. No strand is optional and none is the whole.
+
+| Strand | What it gives a vision and its realization |
+|---|---|
+| Worldview: the dreamlike nature of reality | The reason a life can be taken part in on purpose |
+| Lineages and disciplines, bridged and credited | Tested methods, and correction from outside one's own mind |
+| Dream recall | Material from the life that waking plans leave out |
+| Lucid dreaming | The clearest place to practice knowing a dream while living it |
+| Attention and embodiment | The steadiness to hear the song, and a body able to carry it |
+| Imagination, assumption, revision | The vision made vivid enough to live from |
+| Golden Thread inquiry | Discernment between a calling and an old habit, fear, or fantasy |
+| Action, craft, contribution | The vision given form where others can meet it |
+
+This is a map of what each strand is for, not a new sequence of stages. Existing sequences keep their own files.
+
+## A test for anything made here
+
+Ask of each essay, practice, course, conversation, or tool: **does it help someone hear their song, see it as a vision, or bring it into the world?** A piece may serve one of these from a long way off. Worldview and beauty do. If it serves none, it belongs to some other project.
+
+## Register and limits
+
+- That experience is shaped by attention, expectation, and identity is a phenomenological finding. That a vision worked at this way becomes more likely to be lived is practice-testable (`canon/RIGOR_MAP.md` entry 13).
+- That a song is given with a life is teleological or poetic disclosure. A practitioner who declines it can read "song" as the direction their life shows over time, and loses none of the practice.
+- "Collective dream" names the shared world. It makes no claim of a group mind, telepathy, or a reality settled by agreement.
+- No vision is guaranteed. An unrealized one is never evidence of low coherence, and circumstance, illness, injustice, and other people's freedom are real causes.
+
+## Source: the founder, 2026-12-27
+
+> dream coherence is many things, at it's core it is developing a vision for one's life and turning that vision into reality through the practice of this path. if anything in the canon needs reorientation based on this essence, integrate it accordingly. we are still interested in establishing the worldview, bridging lineages and disciplines to ascertain the nature of reality and it's dreamlike nature, and we are still interested in lucid dreaming and dream recall; it is the combination of all of these things that we ultimately are after, which is coherence of our dream... the song of the soul is each person's distinct dream, the golden thread is weaving that dream into existence, as well as interfacing with the collective dream, and dream coherence is about weaving the golden threads so the song of the soul can shine in its glory, more or less. all of this can be upgraded and improved upon but this is source code.

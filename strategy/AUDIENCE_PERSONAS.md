@@ -21,7 +21,7 @@
 ## 1. What does not change
 
 - **The wedge.** Recognize the dream in order to author it on purpose. Telos: liberation while living. Every persona below is a doorway into this, not a substitute for it. The builder vocabulary is a way in; the wedge is where it leads.
-- **The two roles.** The ICP pays (at the offer phase, after 100k). The dream follower amplifies. Both are loved fully; neither is "converted."
+- **The two roles.** The ICP pays (private advisory from 2026-12-27; the Threshold course after 100k). The dream follower amplifies. Both are loved fully; neither is "converted."
 - **The law of the engine.** Every public sentence traces to the founder or to Locked canon. Persona work shapes which questions are asked, which clips are cut, and which guests are invited. It never writes the seeing.
 
 ---
@@ -165,7 +165,7 @@ Ruled A5 (Claude's call, delegated by the founder): internal brief only. The doc
 
 ## 7. How we will know, and the weekly brief (no extra founder hours)
 
-The doc's validation plan asks for 12 to 15 cold interviews and ends in a pre-sale. Both collide with rulings: the founder has 5 hours a week, and nothing is sold before 100k. This plan uses signal Claude can gather instead. (Moderate.)
+The doc's validation plan asks for 12 to 15 cold interviews and ends in a pre-sale. Both collide with rulings: the founder has 5 hours a week, and the Threshold course is not sold before 100k. This plan uses signal Claude can gather instead. (Moderate.)
 
 **Weekly, by Claude, in the Thursday run:**
 
@@ -194,7 +194,7 @@ At 100k, the payer question (which circle buys first) is decided from the list, 
 ## 8. What stays open
 
 - Whether a Spanish-language audience becomes its own channel set. The doc raises it; nothing in the current objective needs it yet. Logged, not proposed.
-- Offer ladder and prices. After 100k, per the 2026-12-15 ruling.
+- Offer ladder and prices for the course. After 100k, per the 2026-12-15 ruling.
 
 ---
 

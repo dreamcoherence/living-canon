@@ -26,6 +26,10 @@ Reality
 
 ## Clarifying the critical passage
 
+### Attunement, and the vision
+
+Attunement is where a life begins to hear what is distinctly its own. When what is heard becomes clear enough to describe, it is a vision. The vision is what participation then has to work with: something to live from, act toward, and correct. Most of the distance between recognition and a changed life lies here (`canon/ESSENCE.md`).
+
 ### Participation
 
 Participation is recognition entering conduct.
