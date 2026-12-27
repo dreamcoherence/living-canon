@@ -558,6 +558,16 @@ Everything listed as open above this line is closed unless it appears here.
 - **For the founder.**
   - **EL1** (Continuity Protocol) · `canon/CONSTITUTION.md`, Public aim · founder statement · "To help people live better lives by recognizing" → "To help people live better lives: to develop a vision for their life and turn it into reality, by recognizing" · The Constitution outranks every other file and does not name the essence. The rest of the sentence stays. Counterargument: read alone, the added words could belong to any life coach, and the line was already true without them. The dreamlike nature of experience follows in the same sentence, which keeps it ours. Rec a, high.
 
+## 2026-12-27: The guest system for Conversations
+
+- **Founder direction** (2026-12-27): "create an elegant and compelling invitation ... we won't post anything without their permission afterwards and we'll cut roughly 2-12 clips for them, depending on how good the convo gets, and we'll tag them in everything and reference anything they'd like referenced and give them the raw files if they'd like too. we'd of course love co-promotion ... but nothing is expected. come up with a template for this and the whole podcasting system so we are super dialed and basically just need to book guest, do some light prep, have convo, and you do the rest."
+- **Ruled by Claude under M2** (not founder rulings). Living tier; no Locked text touched.
+  - **GS1 a** · `operations/EPISODE_RUNBOOK.md` · begins at recording -> begins at choosing the guest, with who does what, the six promises, and the shape of the 90 minutes. High.
+  - **GS2 a** · same file, new section 5a, and `operations/PUBLICATION_QC.md` · release asked for on recording day -> the guest sees the finished episode and clips and says yes in writing before anything is scheduled. Counterargument: it can delay an episode by a week. Answered by keeping one episode ahead. High.
+  - **GS3 a** · same file · a fixed 12 clips -> 2 to 12, as many as stand on their own. High.
+  - **GS4 a** · same file · no advisory, course or list pitch to a guest at any step; names and outreach stay out of this public repository. High.
+- **Open for the founder.** The invitation page (`dreamcoherence/site` pull request 4), the names, and every send.
+
 ## 2026-12-27: EL1 ruled (Continuity Protocol)
 
 - **EL1 a** (founder, decision card, 2026-12-27 21:16 UTC: "Yes, add it"). `canon/CONSTITUTION.md`, Public aim: "To help people live better lives by recognizing" → "To help people live better lives: to develop a vision for their life and turn it into reality, by recognizing". The rest of the sentence and the file are unchanged. EL1 is closed.
