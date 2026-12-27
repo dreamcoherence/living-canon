@@ -571,3 +571,17 @@ Everything listed as open above this line is closed unless it appears here.
 ## 2026-12-27: EL1 ruled (Continuity Protocol)
 
 - **EL1 a** (founder, decision card, 2026-12-27 21:16 UTC: "Yes, add it"). `canon/CONSTITUTION.md`, Public aim: "To help people live better lives by recognizing" → "To help people live better lives: to develop a vision for their life and turn it into reality, by recognizing". The rest of the sentence and the file are unchanged. EL1 is closed.
+
+## 2026-12-27: VO1 ruled, clips of other voices
+
+- **Founder request** (2026-12-27): "develop more content that builds on other people's penetration of the dream like nature of reality."
+- **VO1** (founder, decision card, 2026-12-27 21:16 UTC: "One a week, cleared voices first"). One clip a week of another person's recorded voice, in place of one conversation clip. Each clip still waits for his keep. Not chosen: clips only with his reply on camera; holding the stream.
+- **Applied by Claude under M2, Living tier.** New `strategy/VOICES.md`; rows and pointers in `strategy/CONTENT_ENGINE.md`, `strategy/CHANNEL_PLAYBOOKS.md`, `PROJECT_INDEX.md` and `CURRENT_STATE.md`. The name, the form and the rights classes are Claude's and may be changed.
+- **Counterargument kept on record.** Instagram stops recommending accounts that mostly post others' work. Stop rule in `strategy/VOICES.md` section 6.
+- **Open for the founder.** Keep or cut the Kennedy and Bach clips; which permission letters to send. S1 stays open.
+
+## 2026-12-27: VO2, theme and look for the voices stream
+
+- **Founder direction** (2026-12-27, 21:19 to 21:20 UTC): find a theme; curate "dreammates" or "coherent dreamers", perhaps unnamed; Ellington is the model because he speaks "to his gift and talent as a dream"; blend it into a feeling that belongs to the canon; the Kennedy quote "needs to be mashed up with epic imagery". He gave one of his own earlier videos as the visual reference.
+- **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` 1.1 section 0: the theme wording, the Ellington test, the look and the closing credit. All four are Claude's readings of his direction and wait for his reaction.
+- **Consequence.** Kennedy and Bach do not pass the test. Kennedy stays as a possible opener; Bach is held.
