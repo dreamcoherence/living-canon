@@ -14,7 +14,7 @@
 - **The weekly episode:** `operations/EPISODE_RUNBOOK.md`
 - **Who each channel leads with:** `strategy/AUDIENCE_PERSONAS.md` section 3
 
-Three things below no longer hold as written. TikTok now schedules through Riverside like the other channels. Riverside does the scheduling everywhere, because Buffer is not connected. Clip copy carries no Seven Nights promotion (founder, 2026-12-17), so "every platform points to it" currently means the bio link.
+Three things below no longer hold as written. TikTok now schedules through Riverside like the other channels. Riverside does the scheduling everywhere, because Buffer is not connected. Seven Nights is reached through the profile link only (founder, S2, 2026-12-27): no post, caption, description, pinned comment or reply mentions it.
 
 This file is the operating plan for that directive. The vision, ontology, voice, aesthetic, and safety canon are unchanged and govern everything here. This file changes what the engine produces and how it is distributed, not what the work is.
 
@@ -96,7 +96,7 @@ Kept, at lower volume, for what they do well: saves, depth, and serving existing
 - Every Reel built for the send: a first line that stops the scroll, one recognition, a payoff a person wants a specific friend to see.
 - Trial Reels used to test hooks on non-followers before full publish, read with caution (trial results lack the follower boost).
 - Collab posts with every guest.
-- Comment-keyword automation through the official Meta API (for example, comment a word and receive the Seven Nights link by DM). This is the highest-converting follower-to-list mechanic on the platform (moderate confidence) and uses an approved API.
+- Off under S2 (founder, 2026-12-27), because it needs a post that invites the comment. Kept for the record: comment-keyword automation through the official Meta API (for example, comment a word and receive the Seven Nights link by DM). This is the highest-converting follower-to-list mechanic on the platform (moderate confidence) and uses an approved API.
 - Threads gets an automatic cross-post at zero marginal cost.
 
 ### YouTube (depth engine; first priority with Instagram)
@@ -104,13 +104,13 @@ Kept, at lower volume, for what they do well: saves, depth, and serving existing
 - 1 full conversation a week (or 1 conversation plus 1 founder teaching on alternating weeks).
 - 3 to 5 Shorts a week from the same material. Data across 18,000 channels suggests 25 to 40 percent Shorts by upload count performs best and above 55 percent hurts long-form (moderate confidence; correlational).
 - Titles and thumbnails carry the search and curiosity load. Evergreen teaching videos target real queries: dream recall, lucid dreaming, dream yoga, nonduality and daily life.
-- Every description and pinned comment points to Seven Nights.
+- Seven Nights is linked from the channel profile only, not from descriptions or pinned comments (founder, S2, 2026-12-27).
 
 ### X (idea layer; third priority)
 
 - Daily: 2 to 4 posts drawn from the week's clips and seeds (aphorisms, short native-video clips, one longer post or thread a week).
 - **The growth lever on X is replies, not posts** (moderate confidence). 20 to 30 minutes a day of real replies to a list of 50 to 100 accounts in the territory (contemplatives, consciousness researchers, writers, builders). This cannot be automated without breaking X's rules and the brand's trust thesis.
-- Links cost reach on X and, via the API, $0.20 per post. Put the Seven Nights link in the bio and in a reply, not the main post.
+- Links cost reach on X and, via the API, $0.20 per post. The Seven Nights link goes in the bio only (founder, S2, 2026-12-27).
 
 ### TikTok (fully automated mirror)
 
@@ -119,7 +119,7 @@ Kept, at lower volume, for what they do well: saves, depth, and serving existing
 
 ### Email (the asset)
 
-- Seven Nights stays the entry. Every platform points to it. Sunday letter stays.
+- Seven Nights stays the entry. Every platform points to it from the profile link, and nowhere else (founder, S2, 2026-12-27). Sunday letter stays.
 - Each episode gets a letter: the clip that hit, the recognition beneath it, the full conversation link.
 - Weekly metric: new subscribers, source of each (UTM per platform).
 
@@ -224,7 +224,7 @@ Batching: record 3 to 4 conversations in one block when guests allow, to keep a 
 |---|---|---|
 | Riverside Pro | $29 monthly, or $24 billed annually (14-day free trial) | Clips per episode usable without re-recording |
 | Buffer Essentials, 5 channels (IG, X, TikTok, YouTube, Threads) | about $30 ($6 per channel) | Founder posting time near zero |
-| Instagram comment-to-DM automation (official Meta API tool, for example ManyChat) | about $15 (low confidence on price) | Seven Nights signups per 1,000 Reel views |
+| Off under S2, 2026-12-27: Instagram comment-to-DM automation (official Meta API tool, for example ManyChat) | about $15 (low confidence on price) | Seven Nights signups per 1,000 Reel views |
 | Paid test to Seven Nights (G7) | $100 to $150 a month, from month 2 | Cost per subscriber; continue only if it holds |
 | **Total** | **about $175 to $225** | |
 

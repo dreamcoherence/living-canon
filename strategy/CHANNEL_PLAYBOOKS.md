@@ -31,7 +31,7 @@
 - **Collab** every guest clip with the guest.
 - **Carousels:** built from the episode transcript. Slide 1 is a line someone would send; slide 2 earns the swipe; music on.
 - **Stories:** 2 to 3 a day from outtakes and a question sticker for the dream exchange. Stories keep existing followers close; they do not grow the account.
-- **DM conversion:** comment-keyword to DM link to Seven Nights, once Reels pass about 1,000 views.
+- **DM conversion:** off (founder, S2, 2026-12-27: bio link only). The idea, for the record: comment-keyword to DM link to Seven Nights, once Reels pass about 1,000 views.
 
 ## 2. YouTube
 
@@ -63,7 +63,7 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 - **Posting:** superseded 2026-12-16 by the daily insight below: 1 insight a day plus at most 1 bank line.
 - **Formats:** single lines (the aphorism is native here); one long post a week unfolding an idea; native clips 3 to 4 a week; quote-posts of guests.
 - **Avoid:** anything likely to be muted or reported. One mute outweighs many likes.
-- **Links:** Seven Nights in the bio. Clip copy carries no promos (founder, 2026-12-17). Clip posts currently carry the episode link; moving it to a reply is a proposal waiting on the founder (weekly brief, 2026-12-24).
+- **Links:** Seven Nights in the bio, and nowhere else (founder, S2, 2026-12-27). Clip copy carries no promos (founder, 2026-12-17). Clip posts currently carry the episode link; moving it to a reply is a proposal waiting on the founder (weekly brief, 2026-12-24).
 - **Premium:** the account has Premium+ (Riverside, 2026-12-27: 25,000 characters a post, video up to 10 minutes), so the 280-character and 140-second limits no longer apply. The earlier view, for the record: not required. The open code shows no Premium multiplier in For You scoring per one reading (low); it does prioritize replies. Revisit at 1,000 followers if replies are the main engine.
 
 ### The daily insight (v1.2, 2026-12-16)

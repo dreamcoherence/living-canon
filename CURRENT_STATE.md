@@ -10,7 +10,7 @@
 - **YouTube:** episode 1 of *Dream Coherence Conversations* (published 2026-12-18) and its 12 Shorts. **X:** the same 12 clips; the account has Premium+. **Instagram:** six of them as Reels.
 - **First numbers (2026-12-24):** 2,741 Shorts views, 79% from two clips that open a question. X averaged about 17 views a post. Log: `strategy/METRICS_DASHBOARD.md`.
 - **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. Source: the `dreamcoherence/site` repository.
-- **Seven Nights:** each letter goes at 3:33 PM US Eastern, and Night One the day after signup (2026-12-27).
+- **Seven Nights:** each letter goes at 3:33 PM US Eastern, and Night One the day after signup (2026-12-27). People reach it through the profile link only; no post mentions it (founder, S2, 2026-12-27).
 
 **The streams**
 
@@ -27,7 +27,6 @@
 
 **Open for the founder**
 - **S1:** which streams lead, and which run lighter.
-- **S2:** how posts lead people to Seven Nights, given that clip copy carries no promotion.
 - Everything else still open is in the reconciled list in `DECISION_LOG.md`.
 
 **Not set up yet.** A first TikTok post (`@dream.coherence` is connected in Riverside), the podcast feed episode for episode 1, Buffer, and the X reply sheet (needs an API token).

@@ -507,3 +507,10 @@ Everything listed as open above this line is closed unless it appears here.
 ## 2026-12-27: LK1 ruled (Continuity Protocol)
 
 - **LK1 a** (founder, decision card, 2026-12-27 20:13 UTC: "Yes, add the note"). `canon/voice/BRAND_VOICE_PUBLIC_CRYSTALLIZATION_V2.md`, under "Where Each Compression Lives": the surfaces note is added exactly as proposed in the alignment pass entry above. No locked passage is changed. LK1 is closed; S1 and S2 stay open.
+
+## 2026-12-27: S2 ruled, bio link only
+
+- **S2** (founder, decision card, 2026-12-27 20:13 UTC: "Bio link only"). Seven Nights is reached through each channel's profile link. No post, caption, description, pinned comment or reply mentions it. Claude had recommended one dedicated Seven Nights post a week (moderate); not taken.
+- **Applied** in `strategy/CHANNEL_GROWTH_ENGINE.md`, `strategy/CHANNEL_PLAYBOOKS.md` and `CURRENT_STATE.md`. The comment-keyword DM idea is marked off, because it needs a post that invites the comment (Claude's reading of the ruling, high).
+- **Consequence to watch.** List growth now depends on profile visits and the link itself. Measure profile visits and signups by source at the first review window.
+- **Not decided here.** G7 (paid test) and the episode link on X clip posts stay open. Of the alignment pass questions, only S1 remains.
