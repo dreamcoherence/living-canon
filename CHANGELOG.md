@@ -2,6 +2,12 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-27, the human hand)
+
+- `operations/THE_HUMAN_HAND.md` added: the aesthetic standard, a last look for every piece, and a running record of readings. Pointers in `CLAUDE.md`, `CLAUDE_READ_ME_FIRST.md`, `operations/CRAFT_AND_CALIBRATION.md`, `operations/PUBLICATION_QC.md`, `operations/CONTENT_AUTOMATION.md`.
+- `tools/traces.py` added: marks machine-sounding sentence habits. It never blocks.
+- Rulings HH1 to HH3 in `DECISION_LOG.md`.
+
 ### Operations (2026-12-27, the guest system)
 
 - `operations/EPISODE_RUNBOOK.md`: starts at choosing the guest; six promises; guest permission gate (section 5a); 2 to 12 clips. `operations/PUBLICATION_QC.md`: the same gate. Rulings GS1 to GS4 in `DECISION_LOG.md`.

@@ -33,6 +33,7 @@ At the start of every chat, read:
 9. `operations/CLAUDE_OPERATING_SYSTEM.md`
 10. `strategy/INVITATION_OS.md`
 11. `operations/CRAFT_AND_CALIBRATION.md` (before any public writing)
+12. `operations/THE_HUMAN_HAND.md` (before making or showing any piece)
 
 Then produce a Founder Brief.
 

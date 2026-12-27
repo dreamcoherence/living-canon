@@ -56,6 +56,10 @@ Each piece passes three separate checks. Each check is done on the rendered expo
 - [ ] Copy passes `tools/dc_lint.py`: no em dashes, no killed phrases, and the lexicon is respected. Public copy says "live the dream awake" and "lucid"; it does not say "waking up" or "awakening".
 - [ ] Facts that someone says on camera and that the copy repeats are checked. Example: a page count, a quote's attribution, a date.
 
+### After the three passes: the last look
+
+A file can pass every measurement above and still look machine-made. Before the founder sees it, it goes through `operations/THE_HUMAN_HAND.md` section 5. (Founder, 2026-12-27.)
+
 ## Visual standard for video touch points
 
 This section is drawn from the Visual Canon studio manual (16 December 2026, `assets/visual-canon/`). The manual is a studio synthesis, not canon; the lines below are what the episode work adopts from it.

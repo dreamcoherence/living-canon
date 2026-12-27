@@ -127,6 +127,6 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 
 1. Run `tools/dc_lint.py`, then the Twelve Gates (`MAKING_OS.md` A3).
 2. Read it aloud. Remove the extra ending.
-3. Look at the exported object in the place it will be seen.
+3. Look at the exported object in the place it will be seen, and give it the last look (`operations/THE_HUMAN_HAND.md` section 5).
 4. Tell the founder the one thing most likely to be wrong with it.
 5. Stop when another pass changes nothing that matters.
