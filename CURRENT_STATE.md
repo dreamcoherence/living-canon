@@ -1,5 +1,42 @@
 # Current State
 
+## Where things stand, 2026-12-27
+
+**Objective.** 100k+ followers each on Instagram, X, YouTube and TikTok, and the Seven Nights email list they feed. The Threshold course opens at 100k. No paid offer has launched. The founder has 5 hours a week and $250 a month.
+
+**Phase.** First weeks of publishing. The first review window runs 2026-12-16 to 2027-03-25, with a Day 14 baseline read due 2026-12-29 (`strategy/CHANNEL_GROWTH_ENGINE.md` section 8).
+
+**Live**
+- **YouTube:** episode 1 of *Dream Coherence Conversations* (published 2026-12-18) and its 12 Shorts. **X:** the same 12 clips; the account has Premium+. **Instagram:** six of them as Reels.
+- **First numbers (2026-12-24):** 2,741 Shorts views, 79% from two clips that open a question. X averaged about 17 views a post. Log: `strategy/METRICS_DASHBOARD.md`.
+- **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. Source: the `dreamcoherence/site` repository.
+- **Seven Nights:** each letter goes at 3:33 PM US Eastern, and Night One the day after signup (2026-12-27).
+
+**The streams**
+
+| Stream | State | Governed by |
+|---|---|---|
+| Conversations | Weekly. Next recording 2026-12-29 | `operations/EPISODE_RUNBOOK.md` |
+| Dreamt | Adopted. First anthology in revision; launch date with the founder | `content/drafts/DREAMT_PUBLISHING_KIT.md` |
+| Excavations | Eight drafts waiting for the founder's keep. None approved | `strategy/EXCAVATIONS.md` |
+| One Question, Foundation carousels | Proposed (E2, E3). Not started | `strategy/CONTENT_ENGINE.md` |
+| Daily X insight | Waiting for fresh founder speech. Canon-line versions rejected 2026-12-18 | `strategy/CHANNEL_PLAYBOOKS.md` section 3 |
+| Golden artifacts | Retired 2026-12-20 | `strategy/GOLDEN_ARTIFACTS.md` |
+
+**Bottleneck.** The founder's hours. The streams at full cadence need more Reel places and more of his time than the week holds (S1, `strategy/CHANNEL_PLAYBOOKS.md` section 6).
+
+**Open for the founder**
+- **S1:** which streams lead, and which run lighter.
+- **S2:** how posts lead people to Seven Nights, given that clip copy carries no promotion.
+- **LK1:** the locked brand voice file still assigns an older line to the social bios (`DECISION_LOG.md`, 2026-12-27).
+- Everything else still open is in the reconciled list in `DECISION_LOG.md`.
+
+**Not set up yet.** A first TikTok post (`@dream.coherence` is connected in Riverside), the podcast feed episode for episode 1, Buffer, and the X reply sheet (needs an API token).
+
+---
+
+*Below is the state as recorded on 2026-12-15, kept for the record. Where it differs from the section above, the section above wins.*
+
 ## Status (updated 2026-12-15)
 
 Dream Coherence has not launched a paid offer. The 10/10 launch did not happen and is retired (founder ruling, 2026-12-15).

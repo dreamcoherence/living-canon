@@ -12,13 +12,16 @@
 
 The rule that follows: **create and rule in conversation → commit to GitHub → refresh the Project mirror.** If the mirror and the repo ever disagree, the repo wins, except that the newest founder ruling in conversation wins over both until it is committed (that is the stale-layer trap and its cure: commit rulings promptly).
 
+**Since 2026-12-15** the work runs in Claude project threads that read `main` directly, so there is no mirror to refresh. The mirror steps in this guide apply only if a claude.ai Project mirror is in use again.
+
 ## 2. The folder map, with what each folder is *for*
 
 ```
 living-canon/
-├── WRITING_OS.md            ← v2. The writing constitution. Governs all copy.
-├── CRITICAL_PATH_V2.md      ← The plan to 10/10.
-├── LAUNCH_CHECKLIST.md      ← The living ledger. Check, date, commit.
+├── MAKING_OS.md             ← The making constitution (was WRITING_OS). Governs all copy.
+├── CURRENT_STATE.md         ← Where things stand now. Read first.
+├── CRITICAL_PATH_V2.md      ← Historical: the retired plan to 10/10.
+├── LAUNCH_CHECKLIST.md      ← Historical: the ledger for that plan.
 ├── COHERENCE_LOG.md         ← Rulings. The newest locked ruling always wins.
 ├── DECISION_LOG.md          ← Decisions with rationale.
 │
@@ -48,8 +51,8 @@ living-canon/
 ├── assets/                  ← Brand files: mark_master.svg (source of truth),
 │                              avatar/banner PNGs (exports), OG images.
 │
-├── site/                    ← The website source (or its own repo if
-│                              deployment prefers; either is fine, one truth).
+├── site/                    ← Stale early copy. The live source is the
+│                              dreamcoherence/site repository. Never deploy this.
 │   └── netlify/functions/   ← subscribe.js, drip.js, unsubscribe.js, lib/
 │
 ├── metrics/                 ← Monthly Search Console exports and platform

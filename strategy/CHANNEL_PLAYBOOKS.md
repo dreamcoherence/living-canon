@@ -1,6 +1,6 @@
 # Channel Playbooks
 
-**Version 1.7. 2026-12-17 (no name labels; publication QC pointer). v1.6 2026-12-17 (Instagram included for episode 1 clips). v1.5 2026-12-16 (clip curation bar per channel). v1.4 2026-12-16 (posting plan for episode 1; Instagram starts the week of 21 December). v1.3 2026-12-16 (X subject ruled X1; TikTok desktop condition; conversation rules for X and name labels). v1.2 2026-12-16: X daily insight added to section 3; section 6 X volumes revised. v1.1 2026-12-15: section 6 rewritten as four streams, binding volumes, weekly rhythm. Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
+**Version 1.8. 2026-12-27 (section 6 volumes reconciled with the episode runbook, posting window, Dreamt and Excavations; TikTok and publishing route as operated). v1.7 2026-12-17 (no name labels; publication QC pointer). v1.6 2026-12-17 (Instagram included for episode 1 clips). v1.5 2026-12-16 (clip curation bar per channel). v1.4 2026-12-16 (posting plan for episode 1; Instagram starts the week of 21 December). v1.3 2026-12-16 (X subject ruled X1; TikTok desktop condition; conversation rules for X and name labels). v1.2 2026-12-16: X daily insight added to section 3; section 6 X volumes revised. v1.1 2026-12-15: section 6 rewritten as four streams, binding volumes, weekly rhythm. Working register. Living tier. The per-channel deep dive the founder asked for on 2026-12-15, and the production system that posts several times a day. Sits under `strategy/CHANNEL_GROWTH_ENGINE.md`; where the two differ on cadence or volume, this file is newer and wins. Confidence tags: high, moderate, low.**
 
 ---
 
@@ -63,8 +63,8 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 - **Posting:** superseded 2026-12-16 by the daily insight below: 1 insight a day plus at most 1 bank line.
 - **Formats:** single lines (the aphorism is native here); one long post a week unfolding an idea; native clips 3 to 4 a week; quote-posts of guests.
 - **Avoid:** anything likely to be muted or reported. One mute outweighs many likes.
-- **Links:** Seven Nights in the bio and in a reply under the best post of the day.
-- **Premium:** not required. The open code shows no Premium multiplier in For You scoring per one reading (low); it does prioritize replies. Revisit at 1,000 followers if replies are the main engine.
+- **Links:** Seven Nights in the bio. Clip copy carries no promos (founder, 2026-12-17). Clip posts currently carry the episode link; moving it to a reply is a proposal waiting on the founder (weekly brief, 2026-12-24).
+- **Premium:** the account has Premium+ (Riverside, 2026-12-27: 25,000 characters a post, video up to 10 minutes), so the 280-character and 140-second limits no longer apply. The earlier view, for the record: not required. The open code shows no Premium multiplier in For You scoring per one reading (low); it does prioritize replies. Revisit at 1,000 followers if replies are the main engine.
 
 ### The daily insight (v1.2, 2026-12-16)
 
@@ -78,7 +78,7 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 
 **The rules for the daily insight**
 
-1. One post a day, every day, at a fixed time (9:15 AM Guayaquil). It is the anchor; everything else on X is secondary to it.
+1. One post a day, every day, at a fixed time inside the posting window, 11:30 AM to 3:30 PM US Eastern (founder, 2026-12-19; replaces 9:15 AM). It is the anchor; everything else on X is secondary to it.
 2. Under 5 sentences. No links, no hashtags, no thread.
 3. Unexpected: it overturns a default assumption, or says a familiar thing from an angle no one uses. If it could appear on a generic mindfulness account, it is cut.
 4. From experience: every insight traces to a founder seed (Recognition Seed Law). Claude may shape a seed into the post; Claude may not originate the insight.
@@ -92,15 +92,17 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 | The conversation: the founder's own turns, shaped | 2 to 3 |
 | Transmissions | 1 to 2 |
 | **The seed walk**: one 10-minute Riverside Solo recording a week, saying aloud 7 things noticed that week about lucidity, dreams, or attention | 5 to 7 |
-| The canon (Foundation, practice files, Lexicon), re-said as insight | reserve for gaps |
+| The canon, re-said as insight | None. The founder rejected canon lines as insights on 2026-12-18 ("not deep or interesting enough to post"). A day without fresh material has no insight |
 
 Claude drafts the week's 7 from these, the founder approves them in the weekly pass, and Buffer posts one a day. Verbatim lines that pass as-is can carry `auto_ok` in the bank; shaped insights are approved drafts, never `auto_ok`.
 
-**Starter drafts:** `content/drafts/X_DAILY_INSIGHT_01.md` (14 drafts derived from canon text, for founder flags; none posts until approved).
+**Starter drafts:** `content/drafts/X_DAILY_INSIGHT_01.md` (14 drafts derived from canon text; the approach was rejected 2026-12-18, kept as a record).
 
 **What changes on X:** the daily insight replaces the 2 to 3 bank posts a day. X now carries 1 insight a day, at most 1 further bank line a day spaced 6 hours away, 3 to 4 native clips a week, and the daily replies. Fewer posts, one subject, sharper signal.
 
-## 4. TikTok (automated mirror)
+## 4. TikTok (mirror, scheduled through Riverside)
+
+**As operated, 2026-12-27.** TikTok is back in (founder, 2026-12-19). The account is `@dream.coherence`, and it is connected in Riverside with public posting available (checked 2026-12-27; nothing posted through it yet). Claude can schedule clips there after the founder's go, which meets his first instruction that TikTok be automated. TikTok Studio on his Mac is the fallback. Check the first post for TikTok's own caption text covering ours.
 
 **Founder condition, 2026-12-16:** TikTok stays only if it runs from the MacBook with no phone work. It does: Buffer publishes to TikTok from the desktop, and tiktok.com/upload accepts uploads from a browser. If Buffer's TikTok publishing ever requires finishing on the phone, TikTok is dropped.
 
@@ -116,13 +118,13 @@ Claude drafts the week's 7 from these, the founder approves them in the weekly p
 
 ## 6. The plan: four streams, one week
 
-**v1.1, 2026-12-15. Founder restated the streams on 2026-12-15. This section supersedes v1.0 section 6 and `strategy/CHANNEL_GROWTH_ENGINE.md` section 7 (weekly engine) and section 7a's time table. Volumes below are the binding ones.**
+**v1.1, 2026-12-15. Founder restated the streams on 2026-12-15. This section supersedes v1.0 section 6 and `strategy/CHANNEL_GROWTH_ENGINE.md` section 7 (weekly engine) and section 7a's time table. Volumes below are the binding ones.** *Updated 2026-12-27: the volumes table and the notes under it.*
 
 ### The four streams
 
 | Stream | What it is | Founder input | Yields a week |
 |---|---|---|---|
-| **1. Conversations** | One 60-minute Riverside conversation, published whole as the podcast and YouTube episode | 60 min recording plus 15 min setup and solo intro | 1 full episode, 3 to 10 vertical clips (founder's range; Claude ranks, founder keeps), 1 highlight cut for YouTube, 10 to 15 verbatim lines for the bank, 1 carousel, the Sunday letter |
+| **1. Conversations** | One 60-minute Riverside conversation, published whole as the podcast and YouTube episode | 60 min recording plus 15 min setup and solo intro | 1 full episode, up to 12 vertical clips (`operations/EPISODE_RUNBOOK.md`, which follows the founder's direction of 2026-12-19 to repeat episode 1 weekly; his earlier range was 3 to 10. Claude ranks, founder keeps), 1 highlight cut for YouTube, 10 to 15 verbatim lines for the bank, 1 carousel, the Sunday letter |
 | **2. Transmissions** | Short pieces the founder records on the phone from interesting places: one recognition, spoken where it is alive | 2 to 3 recordings, about 10 min each including setup | 2 to 3 native vertical videos (each is already a Reel, Short, and TikTok), 2 to 3 bank lines |
 | **3. Custom Instagram** | Carousels and Stories made for Instagram, not cut from video | None beyond approval | 2 carousels (from bank lines, canon, and the week's recognitions; designed in Canva on the brand kit), daily Stories from outtakes |
 | **4. Custom X and replies** | Original X posts and the daily reply practice | 15 min a day on replies; the weekly 10-minute seed walk | 1 daily insight (section 3), at most 1 bank line a day, 8 to 12 replies a day drafted by Claude and posted by the founder |
@@ -147,17 +149,28 @@ Fallback ingest when Riverside is not convenient: a Google Drive folder named `D
 
 ### What goes out each week (binding)
 
-| Channel | Per week | From |
+**These are ceilings, not quotas.** A slot stays empty before it is filled with something weak (section 0).
+
+| Channel | At most, per week | From |
 |---|---|---|
-| Instagram | 7 Reels, 2 carousels, Stories daily; clips from episode 1 onward (founder, 2026-12-17), curated on-wedge | 4 to 5 conversation clips, 2 to 3 transmissions; stream 3 |
-| YouTube | 2 long-form (full episode, highlight cut), 4 Shorts | stream 1; best clips and transmissions. The full episode posts only here (and as the podcast) |
-| TikTok | 7 to 10 clips | every vertical clip and transmission |
-| X | 1 daily insight, up to 1 bank line a day, 3 to 4 native clips, replies | seed walk, conversation, transmissions, bank |
-| Threads | 1 a day | bank |
+| Instagram | 7 Reels (one a day, founder 2026-12-19), 2 carousels, Stories | On-wedge conversation clips (episode 1 used 6 of 12), One Question, transmissions, Dreamt; carousels from Dreamt, Foundation or Night Notes |
+| YouTube | 1 full episode, 1 highlight cut, up to 12 Shorts | Conversation clips first, then One Question and transmissions. The full episode posts only here and on the podcast feed |
+| X | Up to 12 clips, 1 insight a day when there is fresh founder speech, Dreamt, 1 Excavations dig if kept, replies | Conversation, seed walk, `DREAMT_PUBLISHING_KIT.md`, `EXCAVATIONS.md` |
+| TikTok | Every vertical clip | Scheduled through Riverside after the founder's go |
+| Threads | Not running | Waits for Buffer |
 
-About 40 posts a week across the channels, 5 to 7 a day (v1.2: X narrowed to the daily insight). Lower than v1.0's 60, because the founder set 3 to 10 clips per episode, and lower volume of stronger clips is the better trade (section 0). YouTube runs at about 67% Shorts, above the 25 to 40% range in the only large study (correlational); revisit at month 3.
+**Timing.** Every post goes out between 11:30 AM and 3:30 PM US Eastern: 11:30, 1:30 and 3:25. One clip per slot with all its platforms, at most three clips a day (`operations/PUBLICATION_QC.md`).
 
-### The weekly rhythm (Guayaquil time; recording day follows the first conversation, Wednesday 16 December)
+**Known limit, open for the founder (S1, 2026-12-27).** The series do not all fit at full cadence.
+- **Reels:** 6 conversation clips, 3 One Question answers and 2 transmissions make 11 for 7 places, before Dreamt.
+- **Founder time:** the table below already spends all 300 minutes. It does not count posting Instagram carousels by hand (Riverside cannot), reading and answering Excavations drafts, or replying in the first hour of a Dreamt launch.
+- **Until he rules,** the weekly run shows the clash in the keep-or-cut list and does not pick a winner.
+
+YouTube at 12 Shorts to 2 long-form is far above the 25 to 40% range in the only large study (correlational). Revisit at month 3 with our own numbers.
+
+### The weekly rhythm (Guayaquil time)
+
+**The recording day moves** with the guest (16 December was a Wednesday, 29 December is a Tuesday). The episode's own days count from the recording, per `operations/EPISODE_RUNBOOK.md`. The Thursday run stays on Thursday and works with whatever has been recorded. Buffer is not connected, so "loads Buffer" below means scheduling through Riverside.
 
 | When | Founder | Claude |
 |---|---|---|

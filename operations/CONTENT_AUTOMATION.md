@@ -2,6 +2,17 @@
 
 **Living tier. Version 1.0, 2026-12-15. How the posting system runs off the curated canon, what is automated, what stays human, and what X's rules allow. Sits under `strategy/CHANNEL_PLAYBOOKS.md` section 6.**
 
+## As operated, 2026-12-27
+
+- **Buffer is not connected.** Riverside schedules YouTube, X, Instagram Reels and, since TikTok was connected, `@dream.coherence` (checked 2026-12-27). It cannot post Instagram carousels, and X thread replies take video only.
+- **X has Premium+** (checked 2026-12-27): long posts and video up to 10 minutes.
+- **Nothing auto-posts.** G5 allows approved bank lines on X without per-post approval, but the founder rejected canon lines and tightened quotes as X insights on 2026-12-18. The pool stays off unless he reopens it, and every post needs his go (`operations/PUBLICATION_QC.md`).
+- **The recording day moves.** The run stays on Thursday and uses whatever has been recorded.
+- **Dreamt and Excavations** never enter the bank or any automated pool (`strategy/CONTENT_ENGINE.md` section 1).
+- **Volumes** are in `strategy/CHANNEL_PLAYBOOKS.md` section 6. Before writing copy, the run reads `operations/CRAFT_AND_CALIBRATION.md`.
+
+Where the sections below differ, this block wins.
+
 ## The strongest counterargument
 
 The founder asked for Claude to reply on X for him. X's automation rules (help.x.com, checked 2026-12-15) say that **AI reply bots require X's prior written approval**, that replies triggered by keyword searches are not permitted, and that automated replies go only to people who asked for contact first, one per interaction, with an opt-out. An unapproved reply bot risks the account, and replies are the one place the founder's real presence builds the relationship that grows X. So: **Claude drafts replies; the founder posts them.** (High confidence on the rule text; X can change it.)

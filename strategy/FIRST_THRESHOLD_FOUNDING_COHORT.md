@@ -1,5 +1,7 @@
 # First Threshold Founding Cohort
 
+**Superseded, 2026-12-27. Kept as a record; do not run from this file.** The 10/10 launch is retired and the Threshold course opens at 100k followers (founder, 2026-12-15). Its length and price are not settled.
+
 ## Launch date
 
 10/10

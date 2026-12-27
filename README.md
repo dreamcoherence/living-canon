@@ -8,7 +8,7 @@ Its working architecture reads every experience through three simultaneous dimen
 
 Its first public cycle is **The First Threshold: Eight Passages in Dream Coherence**. The works are Passages; each carries a recognition. "Recognition" remains the inner event of seeing and the name of the atomic seed bank. Lineage sources are attributed in `research/SOURCE_NOTES/`.
 
-Start here: REPO_GUIDE (operations/REPO_GUIDE.md) explains the structure and the working protocol. MAKING_OS.md governs all copy and every made thing. CRITICAL_PATH_V2.md is the plan. LAUNCH_CHECKLIST.md is the living ledger.
+Start here: REPO_GUIDE (operations/REPO_GUIDE.md) explains the structure and the working protocol. MAKING_OS.md governs all copy and every made thing. CURRENT_STATE.md says where things stand. strategy/CHANNEL_GROWTH_ENGINE.md is the plan. CRITICAL_PATH_V2.md and LAUNCH_CHECKLIST.md are the record of the retired 10/10 launch.
 
 The newest locked ruling always wins. Superseded files live in /archive, moved, never deleted.
 

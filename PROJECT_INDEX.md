@@ -8,20 +8,23 @@
 - `canon/CONSTITUTION.md`
 - `canon/SEVEN_AXIOMS.md`
 - `canon/voice/VOICE_AXIOMS_LOCKED.md`
-- `archive/superseded/CRITICAL_PATH_TO_10_10.md`
 - `operations/CLAUDE_OPERATING_SYSTEM.md`
 - `strategy/INVITATION_OS.md`
 - `strategy/CHANNEL_GROWTH_ENGINE.md` (current objective and weekly engine, 2026-12-15)
 - `strategy/FOUNDER_PRESENCE_PROTOCOL.md`
 - `strategy/CHANNEL_PLAYBOOKS.md` (per-channel playbooks and daily production system)
 - `strategy/AUDIENCE_PERSONAS.md` (three circles, five personas, channel blend; ruled 2026-12-19)
-- `strategy/GOLDEN_ARTIFACTS.md` (seeings made into sendable poems and Gold edition cards; proposed 2026-12-19). Drafts: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Renderer: `operations/automation/golden/render.py`
+- `strategy/CONTENT_ENGINE.md` (the law of public lines, territories, and the list of series)
+- `content/drafts/DREAMT_SERIES_01.md` and `content/drafts/DREAMT_PUBLISHING_KIT.md` (the Dreamt series, adopted 2026-12-20)
+- `strategy/GOLDEN_ARTIFACTS.md` (retired 2026-12-20; a record of what the founder rejected). Drafts: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Renderer: `operations/automation/golden/render.py`
 - `strategy/EXCAVATIONS.md` (the metaphysics stream: one question about reality a week, dug from a checked source; added 2026-12-27). First set: `content/drafts/EXCAVATIONS_01.md`
 - `operations/CRAFT_AND_CALIBRATION.md` (read before any public writing: what the founder keeps and rejects, how to say what the work is, replies, practice instructions; added 2026-12-27)
 - `operations/CONTENT_AUTOMATION.md` (content bank, weekly queue, daily reply sheet, X rules)
 - `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, recorded to published; bar in `operations/PUBLICATION_QC.md`)
 - `content/published/2026-11_STUDIO_RECORD.md` (November carousels, verbatim from Instagram, design patterns)
 - `operations/intake/` (external handoff intake reports)
+
+Historical, not a plan: `CRITICAL_PATH_V2.md`, `LAUNCH_CHECKLIST.md`, `operations/WEEKLY_OPERATIONAL_CADENCE.md`, `strategy/WEEKLY_RECOGNITION_ENGINE.md`.
 
 ## Foundational work: also read
 

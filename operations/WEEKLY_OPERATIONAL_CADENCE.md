@@ -1,5 +1,7 @@
 # Dream Coherence. Weekly Operational Cadence.
 
+**Superseded, 2026-12-27. Kept as a record; do not run from this file.** It describes the May 2026 plan: faceless, no podcast, YouTube or TikTok, 20 or more founder hours a week. The current rhythm is `strategy/CHANNEL_PLAYBOOKS.md` section 6 and `operations/EPISODE_RUNBOOK.md`.
+
 **Version 1.2. May 2026. The week-by-week rhythm of operations. The minimal viable founder time. Updated as the rhythm matures.**
 
 This file holds the operating rhythm of the field. It names what runs when, who does what (founder or infrastructure), and how the week is structured so the field's output stays consistent across years without depending on heroics in any single week.

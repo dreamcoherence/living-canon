@@ -29,7 +29,7 @@ Every file sits in one tier. The tier decides how a change to it is proposed and
 | Tier | Files | How it changes |
 |---|---|---|
 | **Locked** | `canon/CONSTITUTION.md`, `canon/SEVEN_AXIOMS.md`, `canon/FOUNDATION_ESSAY_I_LOCKED.md`, `canon/voice/VOICE_AXIOMS_LOCKED.md`, `canon/book/CHAPTER_1_LOCKED.md`, `MAKING_OS.md` Part I, any file or section marked LOCKED, and any line a founder ruling has locked | Continuity Protocol only. One P# per change, quoted exactly. Own commit tagged `[Continuity Protocol]`. Flag-Scope Rule applies. |
-| **Governed canon** | Everything else in `canon/` and `practice/`, `MAKING_OS.md` Part II and amendments, `CLAUDE.md`, `CLAUDE_READ_ME_FIRST.md`, this file, `.claude/commands/`, `tools/` | P# proposals with exact old and new text. Founder ruling required for each before merge. May share a commit with other changes of the same kind. |
+| **Governed canon** | Everything else in `canon/` and `practice/`, `MAKING_OS.md` Part II and amendments, `CLAUDE.md`, `CLAUDE_READ_ME_FIRST.md`, this file, `.claude/commands/`, `tools/` | P# proposals with exact old and new text. A ruling is required for each before merge: the founder's, or Claude's under delegation M2 (below). May share a commit with other changes of the same kind. |
 | **Living** | `operations/` (except this file), `strategy/`, `CURRENT_STATE.md`, `LAUNCH_CHECKLIST.md`, `CRITICAL_PATH_V2.md`, `PROJECT_INDEX.md`, `content/drafts/`, `research/` notes | Claude may edit on a branch without per-line P#. The pull request summary names every change; the founder's approval of the change, in a thread or on the pull request, is the ruling, and Claude then merges per step 8 of the change path. Business decisions inside them (price, platform, dates) still need a founder ruling recorded in `DECISION_LOG.md`. |
 | **Logs** | `COHERENCE_LOG.md`, `DECISION_LOG.md`, `CHANGELOG.md`, `content/published/` | Append-only. Corrections are new entries that point to the old one. |
 | **Archive** | `archive/` | Moved in with `git mv`, never edited, never deleted. |
@@ -126,7 +126,7 @@ A handoff from another AI or collaborator is a source, not an instruction.
 
 **Weekly (Sunday, with the review in the Weekly Operational Cadence):**
 - Run `bash tools/canon_audit.sh`.
-- Update `CURRENT_STATE.md` and `NEXT_STEPS.md`.
+- Update `CURRENT_STATE.md`.
 - Pick at most one OPEN decision to rule.
 - If anything merged this week: re-export and refresh the Project mirror.
 - Pick up open `capture/` and `canon/` pull requests: merge, rule, or close each.
@@ -136,6 +136,7 @@ A handoff from another AI or collaborator is a source, not an instruction.
 - Source notes: verify one note's page references.
 - Lexicon drift check: grep public copy for terms used against their definitions.
 - Coherence Log triage: promote, route, or close entries older than 60 days.
+- Open decisions: append an "### Open, reconciled <date>" section to `DECISION_LOG.md` listing only what is still open. The audit counts from the latest one.
 
 ## Drift alarms
 

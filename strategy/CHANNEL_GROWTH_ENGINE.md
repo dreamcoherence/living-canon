@@ -8,6 +8,14 @@
 
 **Baseline (2026-12-15):** Instagram 14 followers, X 7, YouTube no channel yet, TikTok unconfirmed. Seven Nights live on dreamcoherence.com.
 
+**What is current, 2026-12-27.** This file holds the goal, the reasoning, the metrics and the review windows. For anything operational, newer files win:
+- **Volumes, series and the founder's hours:** `strategy/CHANNEL_PLAYBOOKS.md` section 6
+- **Posting window, copy and links:** `operations/PUBLICATION_QC.md`
+- **The weekly episode:** `operations/EPISODE_RUNBOOK.md`
+- **Who each channel leads with:** `strategy/AUDIENCE_PERSONAS.md` section 3
+
+Three things below no longer hold as written. TikTok now schedules through Riverside like the other channels. Riverside does the scheduling everywhere, because Buffer is not connected. Clip copy carries no Seven Nights promotion (founder, 2026-12-17), so "every platform points to it" currently means the bio link.
+
 This file is the operating plan for that directive. The vision, ontology, voice, aesthetic, and safety canon are unchanged and govern everything here. This file changes what the engine produces and how it is distributed, not what the work is.
 
 ---

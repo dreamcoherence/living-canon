@@ -1,5 +1,7 @@
 # X Daily Insight, Draft Set 01
 
+**Rejected approach, 2026-12-18. Do not schedule any of these.** The founder turned down insights cut from canon lines as "not deep or interesting enough to post". Kept as a calibration record.
+
 **Status: DRAFT, 2026-12-16. For founder flags. Nothing here posts until approved in the weekly pass.** Rules: `strategy/CHANNEL_PLAYBOOKS.md` section 3, The daily insight. Subject: lucidity in waking life.
 
 Each draft is derived from founder-authored canon (source named), shaped to under 5 sentences. They are a reserve and a calibration set for voice. The weekly flow draws first from the seed walk, conversations, and transmissions.
