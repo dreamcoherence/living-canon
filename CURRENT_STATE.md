@@ -21,6 +21,7 @@
 | Conversations | Weekly. Next recording 2026-12-29 | `operations/EPISODE_RUNBOOK.md` |
 | Dreamt | Adopted. First anthology in revision; launch date with the founder | `content/drafts/DREAMT_PUBLISHING_KIT.md` |
 | Excavations | Eight drafts waiting for the founder's keep. None approved | `strategy/EXCAVATIONS.md` |
+| Voices | Adopted 2026-12-27, one a week in place of a conversation clip. Two clips cut, waiting for the founder's keep | `strategy/VOICES.md` |
 | One Question, Foundation carousels | Proposed (E2, E3). Not started | `strategy/CONTENT_ENGINE.md` |
 | Daily X insight | Waiting for fresh founder speech. Canon-line versions rejected 2026-12-18 | `strategy/CHANNEL_PLAYBOOKS.md` section 3 |
 | Golden artifacts | Retired 2026-12-20 | `strategy/GOLDEN_ARTIFACTS.md` |
