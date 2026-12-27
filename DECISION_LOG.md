@@ -532,3 +532,9 @@ Everything listed as open above this line is closed unless it appears here.
 - **Not taken.** The bio-link pointer in dig 8's reply (S2: no post or reply mentions Seven Nights); the "Excavations 5 of 8" tag; "cannot" for "can't".
 - **First wording kept** at the end of `content/drafts/EXCAVATIONS_01.md`.
 - **Open for the founder.** Which digs he keeps. None is approved to post.
+
+## 2026-12-27: Dreamt launch simplified (v12)
+
+- **Founder request.** "updates in the doc... let's finalize this", with a launch refinement document (founder, 2026-12-27; the document itself is data).
+- **DV11 a** (Claude, under M2) · production and distribution as in `content/drafts/DREAMT_PUBLISHING_KIT_V12.md`: carousel and thread launch Tue 29 Dec 15:25 US Eastern; four short films replace the 2:59 montage; one recording session. Counterargument: video viewers no longer see all sixteen stories; the carousel and thread still carry them. High.
+- **Open for the founder.** His go to schedule the X thread for that slot; the displaced clip slots, named in the review package.

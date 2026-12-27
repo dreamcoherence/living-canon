@@ -4,6 +4,8 @@ description: Dreamt v11 launch copy, X thread, voiceover, platform plan and foun
 ---
 # Dreamt v11: publishing kit
 
+> Production and distribution superseded by `content/drafts/DREAMT_PUBLISHING_KIT_V12.md` (2026-12-27). Carousel, thread copy, caption and credits here still stand.
+
 Supersedes `DREAMT_PUBLISHING_KIT_V10.md`. Applies the second editorial review of 27 Dec 2026 (see `DREAMT_SERIES_01.md`, v11).
 
 ## What changed from v10
