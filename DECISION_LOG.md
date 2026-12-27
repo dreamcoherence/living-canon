@@ -585,3 +585,9 @@ Everything listed as open above this line is closed unless it appears here.
 - **Founder direction** (2026-12-27, 21:19 to 21:20 UTC): find a theme; curate "dreammates" or "coherent dreamers", perhaps unnamed; Ellington is the model because he speaks "to his gift and talent as a dream"; blend it into a feeling that belongs to the canon; the Kennedy quote "needs to be mashed up with epic imagery". He gave one of his own earlier videos as the visual reference.
 - **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` 1.1 section 0: the theme wording, the Ellington test, the look and the closing credit. All four are Claude's readings of his direction and wait for his reaction.
 - **Consequence.** Kennedy and Bach do not pass the test. Kennedy stays as a possible opener; Bach is held.
+
+## 2026-12-27: VO3, the voices look is rebuilt
+
+- **Founder ruling** (2026-12-27, on the second Kennedy cut): "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence".
+- **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` 1.2 replaces the cut-out, gold-ink and animated-word look of VO2. The new look is Claude's reading and waits for his reaction.
+- **Lesson.** Real sources can still read as AI when the finishing removes the evidence that they are objects. The second cut also broke `MAKING_OS.md` B5 (no default zooms, glow or animated type), which was not read before it was made.
