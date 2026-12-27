@@ -1,4 +1,4 @@
-# Episode runbook: one conversation a week, recorded to published
+# Episode runbook: one conversation a week, invited to published
 
 Status: standard operating procedure (founder direction, 2026-12-19: "everything we've done with this episode we'll be recreating once a week ... from post production on the video itself to the framing and copy and publication").
 Tier: Living (`operations/`).
@@ -9,14 +9,14 @@ This file is the order of operations. The QC file is the bar each step must clea
 
 ## The aim
 
-Every week, one conversation becomes a world-class full episode, a podcast episode, and about twelve vertical clips. The founder spends his time in the conversation and on three short approvals, not on rounds of correction. Episode 1 took about forty founder messages of correction; the target from episode 2 on is three touchpoints.
+Every week, one conversation becomes a world-class full episode, a podcast episode, and 2 to 12 vertical clips, as many as the conversation earns (founder, 2026-12-27). The founder spends his time in the conversation and on three short approvals, not on rounds of correction. Episode 1 took about forty founder messages of correction; the target from episode 2 on is three touchpoints after the recording.
 
-## Founder touchpoints (the only three)
+## Founder touchpoints after the recording (the only three)
 
 | # | When | What he sees | What he gives |
 |---|---|---|---|
-| T1 | Day 2 | One review page: full-episode title, thumbnail, cold open line, the 12 clips (each with its 720p preview, cover, Short title, and five caption options with a pick marked) | Picks or his own rough lines; any clip cut |
-| T2 | Day 3 | The publishing sheet: every post with platform, account, exact copy, privacy, and time | "go" |
+| T1 | Day 2 | One review page: full-episode title, thumbnail, cold open line, the clips, up to 12 (each with its 720p preview, cover, Short title, and five caption options with a pick marked) | Picks or his own rough lines; any clip cut |
+| T2 | Day 3 | The publishing sheet: every post with platform, account, exact copy, privacy, and time | "go". It is asked for only once the guest has said yes (section 5a) |
 | T3 | Any time | Nothing, unless a standing rule has to change | A ruling, which goes into this file the same day |
 
 Everything else is decidable and is decided by Claude. The skin look, cover style, caption style, and posting cadence are already ruled; they are not re-asked each week.
@@ -28,12 +28,42 @@ Day 0 is the recording. Weekdays below are relative.
 | Day | Work | Output |
 |---|---|---|
 | 0 | Record in Riverside. Confirm both tracks and pick the right ones (episode 1 had two host tracks; one was the right one). | Recording id logged |
-| 0 to 1 | Full-episode edit and the 12 clip edits | Edits exported without captions |
+| 0 to 1 | Full-episode edit and the clip edits | Edits exported without captions |
 | 1 | Finishing: skin, captions, loudness, covers, thumbnail. Triple check. | Finals in project files `studio/episode-NN/` |
-| 2 | Copy drafted against the bar. Review page built. T1. | Locked copy file |
-| 3 | Uploads, scheduling sheet, T2. Full episode goes live in the window. | Schedule log |
-| 3 to 9 | Clips post on the cadence below, finishing before the next episode's full release | Live posts |
-| 4 | YouTube Studio extras, podcast feed episode, guest kit | Episode closed |
+| 2 | Copy drafted against the bar. Review page built. T1. The guest's private review goes out (section 5a). | Locked copy file |
+| Guest's yes | Uploads, scheduling sheet, T2. Full episode goes live in the window. Day 3 at the earliest. | Schedule log |
+| Next 6 days | Clips post on the cadence below, finishing before the next episode's full release | Live posts |
+| Day after release | YouTube Studio extras, podcast feed episode, guest kit | Episode closed |
+
+The guest's yes can take a week. Keep one finished episode ahead, so that a slow answer never leaves a week empty and nobody is hurried.
+
+## Before the recording
+
+Founder direction, 2026-12-27: "basically just need to book guest, do some light prep, have convo, and you do the rest." Names, addresses, outreach notes and prep are private. They stay out of this repository, in project files `studio/guests/` and private documents.
+
+| Step | Claude | Founder |
+|---|---|---|
+| Choose | Keeps a researched shortlist: audience read on the person's own page, why now, the question only they can answer, the route in | Picks names |
+| Invite | Drafts a short email with one opening that could only have been written to this person, and a link to the invitation page | Approves and sends each one |
+| Follow up | Drafts one note after ten days and one more two weeks later, then rests the name for six months | Sends |
+| Book | On a yes, drafts the confirmation and the calendar invite: 90 minutes, one guest link, time in both time zones | Approves. An invite notifies the guest |
+| Meet first | Offers a short call when the guest does not know the founder | Has the call if wanted |
+| Guest notes | Drafts a few themes for the guest, about a week ahead. They may strike, change or add | Sends |
+| Light prep | One private page, two days ahead: the heart of it, who they are, six questions, where to be careful, the close | Reads it in five minutes |
+| Studio check | The day before: guest link opens the guest view, the plan records at full quality, the invite carries one link only | Nothing, unless something fails |
+
+**What every guest is promised.** The words are on the invitation page (`invitation.html` in `dreamcoherence/site`). Change them there first, then here.
+
+1. 60 to 90 minutes of their time. 90 are booked, about 50 to 60 are conversation, and the start and close are spacious.
+2. Nothing is posted without their permission. They see the episode and every clip first, and anything they would rather leave out comes out.
+3. Roughly 2 to 12 clips, depending on the conversation, theirs to use.
+4. They are tagged in everything they appear in, and we point to whatever they choose.
+5. The raw files, if they want them.
+6. Sharing it together is welcome. Nothing is expected.
+
+**Craft of the invitation.** Name something specific they made and the question it opens. Never claim the founder has read, watched or felt something he has not said. Never pitch the advisory, the course or the list, in the invitation or at any later step. The handle is @dreamcoherence on Instagram, X and YouTube, and @dream.coherence on TikTok.
+
+**Shape of the 90 minutes.** Arrive (about 15): hello, sound, light, a breath, what they would love to talk about. Talk (50 to 60). Close (about 15): what to point people to, handles, how they like their name, and the permission promise said aloud. The guest may be invited beforehand to bring a dream or an image that has stayed with them. It is optional, and it follows the same permission rule.
 
 ## Step by step
 
@@ -41,7 +71,7 @@ Day 0 is the recording. Weekdays below are relative.
 
 - Riverside studio `b-hs-studio-7c7jq`. Each episode is its own project.
 - After the call: list the recording's tracks and confirm which is the host and which the guest before any edit.
-- Get the guest's release, X handle, Instagram handle, and preferred name spelling the same day. Put them in the episode's record.
+- Get the guest's X handle, Instagram handle, preferred name spelling, and what to point people to, the same day. Permission to publish comes later, once they have seen the edit (section 5a). Put them in the episode's record.
 
 ### 2. Full-episode edit
 
@@ -59,7 +89,7 @@ Day 0 is the recording. Weekdays below are relative.
 
 ### 3. Clip selection and edits
 
-- Pull about 24 candidate moments from the transcript; keep 12, six from each speaker where the conversation allows.
+- Pull about 24 candidate moments from the transcript; keep 2 to 12, only those that stand on their own, balanced between the speakers where the conversation allows. Two strong clips beat twelve that include padding.
 - A clip is one complete thought: it opens on a clean sentence and ends on a finished one. 30 to 90 seconds.
 - Placement by platform (founder, 2026-12-16):
   - YouTube Shorts and X: anything lucid and compelling, adjacent topics (AI, science) welcome when framed through lucidity.
@@ -103,6 +133,14 @@ Per platform:
 - Full episode: title "[Title] | [Guest] | Dream Coherence Conversations" (no "AI" in titles), description with the series line once, chapters, and the guest's handles.
 - X announcement of the full episode: one line that provokes the episode's question, the guest's tag, the link.
 
+### 5a. The guest's permission (a gate, not a courtesy)
+
+1. After T1, the guest gets a private review: the full episode, every clip with its caption and cover, and what we plan to point people to. Claude prepares it; the founder sends it.
+2. The guest answers yes, or names changes. What they want out comes out, without argument. A changed clip goes back to them.
+3. Their written yes covers the exact files and captions they saw, and is logged in the episode record with its date. A later change to either needs a fresh yes.
+4. **Until that yes is logged, nothing is scheduled, uploaded as public, or teased,** including clips of the founder alone from that conversation. Silence is not a yes. Nudge once after five days and once after ten, then ask the founder.
+5. If a guest changes their mind after release, tell the founder the same day and stop everything still scheduled.
+
 ### 6. Scheduling and publication
 
 Cadence (founder rulings 2026-12-19):
@@ -111,7 +149,7 @@ Cadence (founder rulings 2026-12-19):
 - **Alternate voices:** host, guest, host, guest.
 - **At most three clips a day** (11:30, 1:30, 3:25), and one Instagram Reel a day.
 - **Holidays:** keep posting clear of major holidays (episode 1 was pulled forward to finish before Christmas).
-- Default weekly spread for 12 clips across the six days after the full release: two a day (11:30 and 2:30), with Reels on alternate days. Adjust to finish before the next episode's release.
+- Default weekly spread for a full set of 12 clips across the six days after the full release: two a day (11:30 and 2:30), with Reels on alternate days. Adjust to finish before the next episode's release.
 
 Release day:
 1. Full episode on YouTube in the window. Confirm status COMPLETED before anything else (a 7.5 GB upload went live 5 to 10 minutes after its slot).
@@ -127,11 +165,11 @@ Mechanics (Riverside MCP):
 - Riverside cannot send Instagram Collab invites. If the founder wants the guest as collaborator, he adds it in the app when the Reel posts.
 - Log every upload id in the episode's `SCHEDULE_LOG.md` in project files, and keep the public preview page in step.
 
-### 7. After release (day 4)
+### 7. After release (the next day)
 
 - YouTube Studio (Riverside cannot do these): upload the corrected SRT, add to the "Dream Coherence Conversations" playlist, end screen, tags.
 - Podcast: create the episode on the Riverside podcast (feed `f0b9e91d...`), -16 LUFS audio, same title and description. After the first episode, connect Spotify and Apple through `hosting_connect_platform`.
-- Guest kit: Drive folder with the full episode link, 720p clips, covers, and the show notes. The founder shares the link (link-sharing from here is blocked).
+- Guest kit: Drive folder with the full episode link, 720p clips, covers, the show notes, and the raw files if the guest asked for them. The founder shares the link (link-sharing from here is blocked).
 - Pull first-week numbers per clip (`social_list_uploads` with `includeViews`) into the episode record, so clip choice and copy learn from results.
 
 ## Lessons from episode 1 (what cost rounds)

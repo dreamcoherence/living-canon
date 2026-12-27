@@ -112,6 +112,7 @@ The bar the founder chose: "Hold life like a bird: firmly enough to carry it, ge
 - **Cadence (founder, 2026-12-19):** one clip per slot with all of its platforms together; host and guest alternate; each clip gets its own space ("doesn't conflate one with another"); one Instagram Reel a day; nothing over major holidays. The full order of operations is `operations/EPISODE_RUNBOOK.md`.
 - To move, publish early, or re-word a scheduled post, change it in place with `social_update_upload`; it keeps the cover. Riverside cannot send Instagram Collab invites.
 
+- **Guest permission first (founder, 2026-12-27).** Nothing from a conversation is scheduled or posted until the guest's written yes to those exact files and captions is logged (`operations/EPISODE_RUNBOOK.md` section 5a).
 - Show a final summary before every post: platform, account handle, exact copy, privacy, and time. Get the founder's explicit go. A post that has gone out cannot be edited or deleted through Riverside; the founder deletes on the platform.
 - Riverside does these:
   - X takes caption-only posts, image posts, and video posts.

@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-27, the guest system)
+
+- `operations/EPISODE_RUNBOOK.md`: starts at choosing the guest; six promises; guest permission gate (section 5a); 2 to 12 clips. `operations/PUBLICATION_QC.md`: the same gate. Rulings GS1 to GS4 in `DECISION_LOG.md`.
+
 ### Canon (2026-12-27, the essence)
 
 - `canon/ESSENCE.md` added: what the work is for, and how the song of the soul, vision, golden thread, collective dream, and coherence relate.
