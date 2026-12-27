@@ -21,7 +21,7 @@
 - `strategy/EXCAVATIONS.md` (the metaphysics stream: one question about reality a week, dug from a checked source; added 2026-12-27). First set: `content/drafts/EXCAVATIONS_01.md`
 - `operations/CRAFT_AND_CALIBRATION.md` (read before any public writing: what the founder keeps and rejects, how to say what the work is, replies, practice instructions; added 2026-12-27)
 - `operations/CONTENT_AUTOMATION.md` (content bank, weekly queue, daily reply sheet, X rules)
-- `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, recorded to published; bar in `operations/PUBLICATION_QC.md`)
+- `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, guest invited to episode published; bar in `operations/PUBLICATION_QC.md`)
 - `content/published/2026-11_STUDIO_RECORD.md` (November carousels, verbatim from Instagram, design patterns)
 - `operations/intake/` (external handoff intake reports)
 
