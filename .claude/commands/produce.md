@@ -7,7 +7,7 @@ If no input is named, find it: list Riverside recordings and compare them with `
 | What arrived | Lane | What comes out |
 |---|---|---|
 | Riverside recording with a guest | **Conversation.** `operations/EPISODE_RUNBOOK.md` | Full episode, podcast audio, 2 to 12 clips, thumbnail, guest kit |
-| Founder alone on video (phone or studio), any length | **Transmission.** Steps 2 to 8 below | 1 to 3 vertical clips, bank lines |
+| Founder alone on video (phone or studio), any length | **Transmission.** Steps 2 to 9 below | 1 to 3 vertical clips, bank lines |
 | His answer to a deck question | **One Question.** Same steps, hook is the question as asked | 1 clip, bank lines |
 | Voice note or seed walk | **Speech.** Transcribe, then `strategy/CHANNEL_PLAYBOOKS.md` section 3 | Bank lines; X insights, five options a line |
 | A line he typed | **His line.** Keep his words, tighten only | Five options, one marked |
@@ -38,10 +38,17 @@ Look for the moment that is happening, not the moment that is explained. Opening
 ## 6. Build the sheet
 Save Riverside's `social_list_uploads` for the coming weeks, then run `operations/automation/plan.py`. It sets the slots, keeps one Reel a day, alternates voices, adds the tags and refuses anything that breaks a ruling. If it lists a FIX, fix it; do not route around it.
 
-## 7. One approval
+## 7. Watch it as a person
+Founder, 2026-12-27: nothing we make may carry a "vestige or trace of feeling AI created." The measured checks cannot see this, so it is its own step, done on the finished piece and before he sees anything.
+- Go through the piece start to finish as a stranger would, then read the title, hook, caption and cover together, aloud.
+- Hold it against what he has kept and what he has rejected: `operations/CRAFT_AND_CALIBRATION.md`, and the aesthetic standard once it is written there.
+- For each public line, point to where he said it. A line nobody said needs a reason to exist.
+- If it could have come from anyone, or says less than the silence would, hold it back. Tell him what was held and why, in one line.
+
+## 8. One approval
 Send one message: the clips, the covers, the sheet, and the one thing most likely to be wrong. His "go" covers the sheet exactly as shown. Anything cut from a conversation, his own clips included, also waits for the guest's written yes (`guest.approved`, the date it came; runbook section 5a).
 
-## 8. After "go"
+## 9. After "go"
 1. Upload finals and covers to Riverside, put their ids in the job file, run `plan.py` again, and send `schedule.json` as it stands.
 2. Read the queue back and check every row against the sheet.
 3. Save finals, covers, job file and sheet to project files `studio/<job>/`. Add the recording ids to `studio/intake.json`.
