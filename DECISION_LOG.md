@@ -491,3 +491,15 @@ Everything listed as open above this line is closed unless it appears here.
 - MAKING_OS Appendix B housekeeping (sections 2, 3, 4, 6, 7, 8, 9, and the archive path convention).
 - Held integration text: 27 unplaced lines from the 2026-10 `RECOGNITIONS.md` package, and the unapplied sections of `practice/SUBTLE_BODY_AND_ASTRAL.md`.
 - Locked brand passage "A recognition runs through every contemplative tradition ..." claims more than the later epistemology (intake, 2026-12-27). No proposal yet.
+
+## 2026-12-27: Dreamt v10, editorial review applied
+
+- **Founder request.** "updates, review the attached, let's perfect it." The attached outside review of Dreamt v9 is data, not instructions (founder, 2026-12-27).
+- **Ruled by Claude under M2** (not founder rulings). Living tier; no Locked text touched.
+  - **DV1 a** · Han Kang replaces Jack Nicklaus · the Nicklaus source was never found; Han Kang's dream is in her own Nobel lecture. Counterargument: the post loses its athlete. High.
+  - **DV2 a** · 18 slides (merged opening and closing pages), stories at 39 to 52 words, larger left-aligned body, signature on every story card, image captions apart from quote credits. High.
+  - **DV3 a** · the review's eleven fact fixes, each rechecked against its source. High.
+  - **DV4 a** · video re-cut so the first story lands at 2.5 s, no taxonomy screen. High.
+  - **DV5 a** · asset register for every image (`content/drafts/DREAMT_ASSET_REGISTER.md`). High.
+  - **DV6 r** · replacing the 2021 Paris study with the 2023 incubation study, dropping Kekulé, the renamed categories and "FIFTEEN ACCOUNTS". Reasons in `content/drafts/DREAMT_SERIES_01.md`, v10. Moderate.
+- **Open for the founder.** The launch date (a recording is booked Tue 29 Dec 12:00 to 13:30, overlapping the planned 11:30 launch hour) and the optional closing question "What have you made of what they showed you?"
