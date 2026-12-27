@@ -12,6 +12,8 @@ The book voice (`12_OPENING_LOCKED.md`) and the brand voice (this v2) are two re
 
 ## Where Each Compression Lives
 
+**Surfaces, amended 2026-12-27.** Social bios and the search and share description carry the line approved 2026-12-19: "Become lucid within the dream of life. A living practice of awareness, freedom, and flourishing." The website hero is the one ruled 2026-12-19: "There is a way reality wishes to live through you. / Dream Coherence is the practice of realizing it." The passages below stay locked as written, and the signature line stays in the footer.
+
 **The one-line.** The social bio. The footer of the newsletter. The opening of the about page. The signature line that gets quoted, screenshot, shared.
 
 **The short paragraph.** The website hero. The about page opening. The first paragraph of any orienting transmission.
