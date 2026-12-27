@@ -3,7 +3,7 @@
 Status: standard operating procedure (founder direction, 2026-12-19: "everything we've done with this episode we'll be recreating once a week ... from post production on the video itself to the framing and copy and publication").
 Tier: Living (`operations/`).
 Built from: episode 1 with Matthew Pirkowski (recorded 2026-12-16, full episode live 2026-12-18, last clip 2026-12-22).
-Companion standards: `operations/PUBLICATION_QC.md` (the triple check, faces, copy, publishing rules), `operations/automation/video/README.md` (scripts and C+ parameters), `strategy/CONTENT_ENGINE.md` (the law of public lines).
+Companion standards: `operations/PUBLICATION_QC.md` (the triple check, faces, copy, publishing rules), `operations/automation/video/README.md` (the finishing tool, its job file, and C+ parameters), `.claude/commands/produce.md` (the route for everything that is not an episode), `strategy/CONTENT_ENGINE.md` (the law of public lines).
 
 This file is the order of operations. The QC file is the bar each step must clear. Where they differ, the QC file wins and this file is corrected.
 
@@ -99,16 +99,17 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 
 ### 4. Finishing (scripts in `operations/automation/video/`)
 
-1. Skin: C+ on the host's face only (frequency separation, parameters in the scripts README). The guest gets a light bilateral smoothing in clips (0.6) and is left untouched in the full episode unless he asks. No new look is applied without the A/B/C comparison in the QC file.
-2. Captions: corrected SRT to ASS (`toass.py`), EB Garamond SemiBold 60, white, soft Night halo, no box, bottom line about y 1474.
-3. Hook: `hook.py "Text" hook.png` (one line whenever it fits within 1000 px; `--two` otherwise), then `hookburn.sh` for the opening seconds at y 330 (one line) or 300 (two lines). Check every clip with `cropcheck.py`: the hook reads whole in the 4:5 and 3:4 crops and touches no face.
-4. Encode: `fin.sh` burns captions and runs two-pass loudnorm to -14 LUFS, -1.5 dBTP, 48 kHz, x264 CRF 17. Podcast audio goes to -16 LUFS.
-5. Covers: score frames with face blendshapes (`score2.py`, `pick.py`), choose by eye from the top five (smile, relaxed brows, level eyes, square to camera), build with `cover3.py`. Never the same frame twice.
-6. Long-form thumbnail with `thumb16.py`: both faces, five words or fewer.
-7. Run all three QC passes on the rendered files. Record each pass in the episode record.
+Rebuilt 2026-12-27 as one tool, `dc.py`, driven by one job file per episode. Run `dc.py setup` before the recording day, not on it.
+
+1. `dc.py cards`: the opening sting with the guest's first name, the end card, the vertical end frame.
+2. `dc.py clip`: C+ on the host's face only, light smoothing (0.6) on a guest in clips, captions, hook, loudness, and the measured part of the QC, in one run. No new look is applied without the A/B/C comparison in the QC file.
+3. `dc.py episode`: the same for the full episode, with the guest untouched unless they ask, plus podcast audio at -16 LUFS.
+4. `dc.py frames`, then `dc.py cover`: choose by eye from the ranked sheet (smile, relaxed brows, level eyes, square to camera). Never the same frame twice.
+5. `dc.py thumb`: both faces, five words or fewer.
+6. Look at every sheet in `qc/` and listen to the joins. The tool measures; it does not see or hear. Record each pass in the episode record.
 
 Machine notes, learned the hard way:
-- Processes started in the background die when a session turn ends. Run long renders as resumable chunks (`c4chunk.sh`) inside one turn, several in parallel.
+- Processes started in the background die when a session turn ends. Run long renders inside one turn; `dc.py` works in one-minute pieces and picks up where it stopped, so run the same command again.
 - Project files reject anything over about 500 MB. Big finals go to Riverside as recording uploads (up to 10 GB, 64 MiB parts, uploaded in parallel). The Drive connector caps at about 7 MB a file, so guest review copies are 720p.
 - Signed upload URLs and tokens live only in `/tmp`. They are never committed.
 
@@ -142,6 +143,8 @@ Per platform:
 5. If a guest changes their mind after release, tell the founder the same day and stop everything still scheduled.
 
 ### 6. Scheduling and publication
+
+`operations/automation/plan.py` applies everything in this section and writes both the sheet the founder approves and the exact Riverside calls. Do not place posts by hand.
 
 Cadence (founder rulings 2026-12-19):
 - **Window:** every post goes out between 11:30 AM and 3:30 PM US Eastern (same clock as Guayaquil, UTC-5). Riverside posts up to five minutes late, so the last slot is 3:25 PM.

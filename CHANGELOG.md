@@ -6,7 +6,15 @@
 
 - `operations/THE_HUMAN_HAND.md` added: the aesthetic standard, a last look for every piece, and a running record of readings. Pointers in `CLAUDE.md`, `CLAUDE_READ_ME_FIRST.md`, `operations/CRAFT_AND_CALIBRATION.md`, `operations/PUBLICATION_QC.md`, `operations/CONTENT_AUTOMATION.md`.
 - `tools/traces.py` added: marks machine-sounding sentence habits. It never blocks.
-- Rulings HH1 to HH3 in `DECISION_LOG.md`.
+- `/produce` steps 4 and 7 point to it.
+- Rulings HH1 to HH4 in `DECISION_LOG.md`.
+
+### Operations (2026-12-27, one route from upload to posting sheet)
+
+- `.claude/commands/produce.md` added (`/produce`): any recording, clip, line or idea goes in; one approval comes out.
+- `operations/automation/video/dc.py`, `look.py`, `terms.json`: the episode 1 scripts rebuilt as one tool that runs in any container. The old scripts are in git history.
+- `operations/automation/plan.py`: builds the posting sheet and the exact Riverside calls from a job file, and refuses what breaks a ruling.
+- Rulings CE1 to CE5 in `DECISION_LOG.md`.
 
 ### Operations (2026-12-27, the guest system)
 

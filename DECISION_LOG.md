@@ -593,6 +593,7 @@ Everything listed as open above this line is closed unless it appears here.
   - **HH1 a** · new `operations/THE_HUMAN_HAND.md` (Living) · (none) -> the standard, the last look, the record of readings. Counterargument: there are already many rules, and work that passed them was rejected. Answered by keeping it to things that can be pointed at in a piece, and by testing it on our own work first. Moderate.
   - **HH2 a** · `CLAUDE.md`, after the craft file line · (none) -> "Before making anything the founder will see, in any medium, open `operations/THE_HUMAN_HAND.md`; for images, film and layout also `MAKING_OS.md` B5 to B8. Before showing it, give it the last look in section 5. No trace of machine making is a standing rule (founder, 2026-12-27)." And item 12 in the `CLAUDE_READ_ME_FIRST.md` list. High.
   - **HH3 a** · new `tools/traces.py` · (none) -> a reader for sentence habits, advisory only. Tested 2026-12-27: it marked the live Seven Nights letters 14 times per 100 sentences and their revision 5 times, but it could not tell the kept captions (18) from the rejected poems (15). So it never blocks. High.
+  - **HH4 a** · `.claude/commands/produce.md` steps 4 and 7 · "the aesthetic standard once it is written there" -> open `operations/THE_HUMAN_HAND.md` before cutting, give the last look before he sees it, log his reaction. Completes CE5. High.
 - **Open for the founder.**
   - True color and plain paper in the Dreamt carousel, in place of sepia and generated paper texture.
   - Whether the house style (cream ground, large italic serif, small capitals, centred) should change, now that it is a common look for generated design.
@@ -602,3 +603,15 @@ Everything listed as open above this line is closed unless it appears here.
 - **Founder ruling** (2026-12-27, on the second Kennedy cut): "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence".
 - **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` 1.2 replaces the cut-out, gold-ink and animated-word look of VO2. The new look is Claude's reading and waits for his reaction.
 - **Lesson.** Real sources can still read as AI when the finishing removes the evidence that they are objects. The second cut also broke `MAKING_OS.md` B5 (no default zooms, glow or animated type), which was not read before it was made.
+
+## 2026-12-27: One route from upload to posting sheet
+
+- **Founder direction** (2026-12-27): "we want to have everything automated as much as possible we can't be reinventing the wheel every idea / content clip or upload should go through this engine we are creating and you should know exactly what to do with it."
+- **What was missing.** Eight phone videos uploaded the same day had gone unnoticed. The episode 1 finishing scripts were in the repository but could not run outside the container they were written in: paths, models, fonts and libraries were missing. Posting sheets were built by hand.
+- **Ruled by Claude under M2** (not founder rulings). No Locked text touched.
+  - **CE1 a** · new `.claude/commands/produce.md`, and one line in `CLAUDE.md` · (none) -> anything meant for the channels goes through `/produce`, which names the lane, the steps and the single approval. Counterargument: one route can flatten different kinds of work. Answered by the lane table; Dreamt and Excavations keep their own files. High.
+  - **CE2 a** · `operations/automation/video/` · thirteen scripts -> one tool and one job file. The approved C+ look is unchanged: 0.03 levels of 255 apart on average on the same frames. High.
+  - **CE3 a** · same place · for a phone video in daylight, C+ at half strength and kept inside the outline of his face. Less treatment than the approved look, never more. The founder has not seen it yet; his first outdoor clips are the test. Moderate.
+  - **CE4 a** · `operations/automation/plan.py` · sheets by hand -> built from the job file, with the window, one Reel a day, holidays, tags, caption length, S2 and the guest gate enforced. High.
+  - **CE5 a** · `.claude/commands/produce.md` step 7 · measured checks, then his approval -> a read of the finished piece as a person, against his keeps and rejections, before he sees it. From the founder's direction of 2026-12-27: "every output, has no vestige or trace of feeling AI created." The aesthetic criteria are being worked out separately and are not written here. High.
+- **Not changed.** Nothing posts without the founder's go. Replies, likes, follows and messages are never automated.

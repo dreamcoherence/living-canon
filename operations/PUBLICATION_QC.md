@@ -18,6 +18,8 @@ Earlier standing rules this procedure carries (founder, 2026-12-16):
 
 ## How the three passes work
 
+Since 2026-12-27 `dc.py` measures loudness, peak, sample rate, size, frame count, caption width, and text over a face on every render, and refuses to pass a file that fails. It also lists silences, frozen or black picture, and suspect captions to look at. Everything else below still needs eyes and ears.
+
 Each piece passes three separate checks. Each check is done on the rendered export, never on the editor preview. A failure at any pass sends the piece back to the edit, and all three passes run again on the new export.
 
 ### Pass 1: Sound
@@ -51,7 +53,7 @@ Each piece passes three separate checks. Each check is done on the rendered expo
   - Bottom: no text below 1500 px of 1920, where the caption, username and buttons sit on Instagram and YouTube.
   - Right: captions stay left of 940 px of 1080, the icon column.
 - [ ] No text over a face. Check a still every 5 seconds through the clip.
-- [ ] Crop check: `cropcheck.py` sheet for every clip. The hook reads whole in the 4:5 and 3:4 panels.
+- [ ] Crop check: the `qc/` sheet for every clip. The hook reads whole in the 4:5 and 3:4 panels.
 - [ ] Titles, descriptions, and hooks match the clip's actual words. They make no claim the clip does not support.
 - [ ] Copy passes `tools/dc_lint.py`: no em dashes, no killed phrases, and the lexicon is respected. Public copy says "live the dream awake" and "lucid"; it does not say "waking up" or "awakening".
 - [ ] Facts that someone says on camera and that the copy repeats are checked. Example: a page count, a quote's attribution, a date.
@@ -66,7 +68,7 @@ This section is drawn from the Visual Canon studio manual (16 December 2026, `as
 
 | Touch point | Standard |
 |---|---|
-| Hook (first seconds of a clip) | Fraunces Italic, Moon `#F0EFE8` with a thin Night outline, centered, one line where it fits within 1000 px, else two. Top at y 330 (one line) or 300 (two). Burned at finishing with `hook.py` and `hookburn.sh`, never a Riverside overlay. Shown during the opening, then cleared. |
+| Hook (first seconds of a clip) | Fraunces Italic, Moon `#F0EFE8` with a thin Night outline, centered, one line where it fits within 1000 px, else two. Top at y 330 (one line) or 300 (two). Burned at finishing by `dc.py`, never a Riverside overlay. Shown during the opening, then cleared. |
 | Captions | Set by hand, not by the editor's auto style: corrected text, sentence capitals, typographic quotes and apostrophes. EB Garamond SemiBold 60 px on a 1080×1920 frame, white, with a soft Night `#0A0E1A` halo (2.6 px outline, lightly blurred) and a soft shadow, no box. The halo keeps the words readable over patterned clothing without a background. Two lines at most, wrapped by measured width (790 px max), breaking after punctuation where it can and never leaving a small word at a line end. Bottom line sits at about y 1474, above the 1500 px line and below the chins. Burned in at render from a checked subtitle file. |
 | Sting and end card | Night field, the mark from `assets/DC_mark_master.svg` in Soft Gold `#D8B978`, and an Inter label in tracked capitals. |
 | Mark | Always the master path. The metallic spiral image (`assets/visual-canon/DC_avatar_metallic.png`) is the avatar treatment only. Never trace it, rotate it, add glow, or put a wordmark inside it. |
