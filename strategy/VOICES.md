@@ -1,6 +1,30 @@
 # Voices: other people on the dreamlike nature of reality
 
-**Version 1.0, 2026-12-27. Living tier. Working register.** Founder request (2026-12-27): "clips of amazing people expressing their excellence in the context of dreams and coherence." Founder ruling the same day (VO1): one a week, cleared voices first. The name is Claude's working name.
+**Version 1.1, 2026-12-27. Living tier. Working register.** Founder request (2026-12-27): "clips of amazing people expressing their excellence in the context of dreams and coherence." Founder ruling the same day (VO1): one a week, cleared voices first. The name is Claude's working name.
+
+## 0. Theme and look (founder direction, 2026-12-27)
+
+In his words: "curate amazing 'dreammates' or dream artists or coherent dreamers or maybe we don't even need to name it", and Ellington is perfect because he speaks "to his gift and talent as a dream". Then "blend it into a vibe/tone/contour/feeling/essence that brings it into the dream coherence canon". Of the first Kennedy sample: "it can't just be on a page of him ... it needs to be mashed up with epic imagery."
+
+**Theme (Claude's wording, his to change): people whose gift is a dream, saying so themselves.** No series name in public.
+
+**The Ellington test.** All three, or it is not a Voice:
+
+1. The person has a real gift, already proven.
+2. They speak in the first person, about that gift, as dreaming.
+3. The passage turns: it ends somewhere it did not begin.
+
+Someone who only talks about dreams, however well, belongs in Excavations. Kennedy fails the second point and is kept as the possible opener for the look. Bach fails it too.
+
+**Look**, from the founder's reference (a speaker cut out in front of old plates that change behind him):
+
+- The speaker is cut out in cool black and white and hardly moves. The face is never altered.
+- Behind them, real artifacts change on the spoken words: manuscripts, star maps, engravings, photographs. Public domain by preference, each one recorded.
+- Old plates share one ink, aged gold on Night. Full color is held back and arrives once, on the turn.
+- One breath of plain Night before the turn.
+- Words land as they are spoken, above the head, in EB Garamond, with the word that matters large.
+- At the end the speaker dissolves and the dream stays. Closing credit: "Duke Ellington, dreaming." then place and year.
+- The images follow the meaning of the sentence. A plate that is only decoration comes out.
 
 ## 1. What it is
 
@@ -20,7 +44,7 @@ A page of other people's clips can hurt growth. Since 2026-04-30 Instagram stops
 ## 3. The form
 
 1. 12 to 30 seconds, one unbroken passage. No splice that joins two separate thoughts. If it needs a cut to work, choose another passage.
-2. Captions follow the voice word for word. No hook and no music. A closing credit: name, place, year.
+2. Captions follow the voice word for word. No hook and no music. The closing credit follows section 0.
 3. The post caption names the speaker, place, year, source and licence, and says what was changed. No interpretation.
 4. Nothing implies that the speaker endorses Dream Coherence. Never in an ad or on a sales page.
 5. Keep slides, film stills and music inside a recording out of frame and out of the sound. A licence on a talk may not cover them.
@@ -42,8 +66,8 @@ Fair use is a defence, not a permission, and does not stop an automatic claim. W
 
 | Voice | Passage | Status, 2026-12-27 |
 |---|---|---|
-| John F. Kennedy, Irish Parliament, 1963 | [JFK Library audio](https://jfklibrary.org/Asset-Viewer/lPAi7jx2s0i7kePPdJnUXA.aspx), 17:29 | Public domain. Sample cut, with the founder |
-| Joscha Bach, 35C3, 2018 | [4:02](https://www.youtube.com/watch?v=e3K5UxWRRuY&t=242s) | CC BY. Cut, with the founder. His slides are cropped out |
+| John F. Kennedy, Irish Parliament, 1963 | [JFK Library audio](https://jfklibrary.org/Asset-Viewer/lPAi7jx2s0i7kePPdJnUXA.aspx), 17:29 | Public domain. Version 2 cut in the section 0 look, with the founder. Fits the look, not the theme |
+| Joscha Bach, 35C3, 2018 | [4:02](https://www.youtube.com/watch?v=e3K5UxWRRuY&t=242s) | CC BY. Plain cut made, held: it does not pass the Ellington test. His slides are cropped out |
 | Tenzin Wangyal Rinpoche, 2017 | [19:17](https://www.youtube.com/watch?v=i8mMzPXKUzs&t=1157s) | CC BY. Needs the original file from Ligmincha |
 | Nida Chenagtsang, 2018 | [7:28](https://www.youtube.com/watch?v=7jFXYGm_wkI&t=448s) | CC BY. Weakest: hard to follow, and he warns minutes later about psychosis |
 | David Lynch, Brisbane, 2015 | [29:37](https://www.youtube.com/watch?v=jGd6lnYTTY8&t=1777s) | Ask QAGOMA, then his estate. Strongest passage found |
@@ -54,6 +78,8 @@ Fair use is a defence, not a permission, and does not stop an automatic claim. W
 | Wayne Shorter, Osaka, 2014 | [5:24](https://www.youtube.com/watch?v=Py7B9sZF6Do&t=324s) | Ask International Jazz Day and his estate |
 | James Turrell, 2013 | [3:41](https://www.youtube.com/watch?v=k0TTtAqv2OI&t=221s) | Ask the Charlie Rose show and his studio |
 | Jorge Luis Borges | [23:53](https://www.youtube.com/watch?v=fAM2NJnv3Dk&t=1433s) | Owner not traced |
+| Salvador Dalí, 1965 | [about 5:04](https://www.youtube.com/watch?v=-qyuJI-_LAs&t=304s): his work as the careful execution of his dreams | Passes the test. Reelin' In The Years licenses the footage |
+| Sun Ra | [0:10](https://www.youtube.com/watch?v=oo_ccxHJRTA&t=10s) | Passes the test on a first reading. Owner not traced |
 | Alan Watts, "dream any dream" | | Avoid. [Not being licensed](https://help.alanwatts.org/article/4-guidelines-for-licensing-alan-watts) |
 | Any TED talk | | Avoid. [No clips allowed](https://www.ted.com/about/programs-initiatives/ted-talks/ted-talks-usage-policy) |
 
