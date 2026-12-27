@@ -43,7 +43,7 @@ Google, Frankenstein and "Yesterday" all began as dreams.
 In 1996, Larry Page, twenty-three, woke from a dream: download the whole web, and keep only the links. He wrote through the night. That idea led to Google.
 Paul McCartney woke with a whole melody in his head. For weeks he asked friends if they knew it. No one did. It became "Yesterday".
 In 1816, Mary Shelley, eighteen, lay awake with her eyes shut, and saw a student kneeling beside the thing he had made. Frankenstein.
-And in France, a country postman day-dreamed of a palace on his rounds. In 1879 he tripped on a strange stone, and began to build. Thirty-three years later, it stood.
+And in France, a postman with no training daydreamed of a palace, then built it himself, in his vegetable garden, from stones he found on his route. It took him thirty-three years. It's still there.
 How have dreams shaped your life?
 
 DURER
@@ -59,10 +59,11 @@ In 2021, seven years after the dream, the novel was published: We Do Not Part.
 In 2024, giving her Nobel lecture, she told the dream again.
 
 CHEVAL
-For years, a country postman in France walked his rounds alone, imagining a palace. "In imagination," he said, "I built it up day by day."
-In 1879, aged forty-three, Ferdinand Cheval tripped on an oddly shaped stone, put it in his pocket, and began.
-He carried stones home, and built by hand, for thirty-three years.
-The palace he imagined still stands.
+Ferdinand Cheval was a postman in a small village in France. Walking his route, he passed the time daydreaming of a palace.
+One day in 1879, he tripped on a stone so strange that he put it in his pocket. The next day he went back, and found more, even more beautiful.
+He said to himself: since nature is willing to do the sculpture, I will do the masonry and the architecture.
+He had no training. He gathered stones along his route, carried them home, and built in his vegetable garden. It took him thirty-three years.
+The palace is real. You can walk through it today.
 ```
 
 Script refinements from the v11 singles: Dürer's "He painted it anyway" removed (unsupported); Han Kang's chronology states 2021 publication without implying seven unbroken years of drafting; Cheval ends on the palace standing, without visitor claims or hour counts.
