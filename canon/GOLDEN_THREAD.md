@@ -20,9 +20,15 @@ The Golden Thread is not generic purpose.
 
 It is the distinct movement of reality through one incarnation.
 
-It may appear as dharma, calling, soul-song, creative necessity, life direction, vocation, service, or contribution.
+It may appear as dharma, calling, creative necessity, life direction, vocation, service, or contribution.
 
 It is the pattern formed over time as attention, longing, talent, encounter, and choice coalesce. It is not whatever one wants, nor every affinity, intuition, or recurring pattern. Its direction is usually cumulative, becoming visible only after apparent detours.
+
+## The song, the vision, and the thread
+
+The **song of the soul** is a person's distinct dream, the life only this one can live. The **vision** is as much of that song as can be seen now, clearly enough to act on. The **golden thread** is the song's continuity through time: how it passes from vision into days, and how one life's dream joins the dream it shares with others.
+
+So the thread is followed in two motions. It is received, through the noticing described below. It is also woven: a vision is given a shape, an act is chosen, the world answers, and the vision is revised in the light of the answer. A thread that is only listened for stays a longing. See `canon/ESSENCE.md`.
 
 ## The human promise
 
@@ -34,9 +40,10 @@ This includes:
 - discerning their distinct dharma,
 - recognizing the song of their soul,
 - finding the work only they can tend,
+- developing a vision for that life and turning it into reality,
 - participating in the alchemy that gives rise to the greatest grace and flourishing of their incarnation.
 
-The promise is orientation and discernment. It is never certainty of destiny.
+The promise is orientation, discernment, and practice in giving a vision form. It is never certainty of destiny, and never a guaranteed result.
 
 ## How it is found
 
@@ -47,6 +54,8 @@ Not by branding oneself.
 Not by choosing a purpose from the mind.
 
 It is found through attunement: noticing what repeats, what opens, what carries energy, what returns in dreams, what life keeps asking, what beauty reveals, what the body knows, what the heart cannot abandon.
+
+What attunement finds can then be given a shape. Developing a vision means describing what has been heard, plainly enough to test, which is different from inventing a purpose and enforcing it.
 
 Noticing is where discernment begins, not where it ends. Conditioning, compulsion, and fantasy also repeat and also feel meaningful. Repetition alone is not evidence.
 
@@ -113,7 +122,7 @@ Reject destiny certainty, flattering grandiosity, highest-timeline language, pro
 
 ## Product implication
 
-Every major offering should help someone move from confusion to orientation.
+Every major offering should help someone move from confusion to orientation, and from orientation into a life that shows it.
 
 Dream Coherence competes with confusion.
 

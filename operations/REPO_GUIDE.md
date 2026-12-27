@@ -25,7 +25,8 @@ living-canon/
 ├── COHERENCE_LOG.md         ← Rulings. The newest locked ruling always wins.
 ├── DECISION_LOG.md          ← Decisions with rationale.
 │
-├── canon/                   ← Locked transmission text: Foundation essay,
+├── canon/                   ← ESSENCE.md (what the work is for), governing
+│                              doctrine, and locked transmission text: Foundation essay,
 │                              Seven Nights letters, seed-bank. Changes only
 │                              via Continuity Protocol (P# proposals).
 │

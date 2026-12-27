@@ -4,6 +4,10 @@
 
 Translate the dream yoga inheritance into Dream Coherence practice without falsely claiming lineage authority.
 
+## What the night gives the life
+
+Dream practice serves the dream a person is living. Recall brings back material that waking plans leave out. Lucidity trains, in the clearest place there is, the same recognition that lets a life be taken part in on purpose. What the night shows is brought to the day as something to consider, never as an instruction (`canon/ESSENCE.md`; `practice/PRACTICE_OS.md`, Vision and thread).
+
 ## Stage 1: Recall
 
 Train the morning bridge.

@@ -72,6 +72,11 @@ A recognition enters Candidate the moment it surfaces, in whatever form it arriv
 *The few recognitions endure because each generation rediscovers them, so when the seeing grows simpler the language grows simpler with it.*
 — The discipline of throwing away one's own best writing, stated as a recognition. Drawn from the second transmission. A genuine keeper at the level of method, and the principle that disqualifies the maximalist reading of both transmissions.
 
+### From the founder, 2026-12-27
+
+*The song of the soul is each person's distinct dream, and the golden thread is weaving that dream into existence.*
+Founder's words, lightly joined, from his statement of the essence. Source and full text: `canon/ESSENCE.md`. Not yet calibrated to voice.
+
 ### From the First Threshold handoff, 2026-10-23
 
 *Drawn from the 2026-10-23 First Threshold handoff. These lines were drafted in collaboration with AI and do not enter Locked until they pass the Rigor Map, the voice gate, and founder resonance. Lines marked [held elsewhere] are already stated in identity canon and need not be promoted here.*

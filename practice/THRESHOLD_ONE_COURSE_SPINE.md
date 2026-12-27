@@ -2,6 +2,8 @@
 
 **Version 1.0. June 2026. Working document. The teaching-and-practice architecture of the first threshold (the first paid offering): a ~30–45 day cohort practice container, opening autumn 2026, developed over the summer alongside the book. Crystallizing.**
 
+**Note, 2026-12-27.** The course opens at 100k followers, not autumn 2026, and its length is not settled. The module architecture below stands.
+
 **Version note (v1.1, 2026-06-09): the eight modules are now mapped across the four rungs of coherence (Noticing, Steadying, Acting, Abiding), the interior arc named in `29_OFFERINGS_LADDER.md`. The rungs are the measure of where a practitioner stands; the modules are the teaching that raises coherence. See *The arc* below.**
 
 This file holds the eight-module spine of the first threshold and maps each module to the book, the protocol, the daily practice, and the lineage anchors. The map is the point: the course and the book are two deliveries of one practice architecture, and this file is the connective tissue that keeps them coherent as both are built.
@@ -88,7 +90,7 @@ The eight modules are the **teaching architecture**. The Tenzin Wangyal foundati
 
 **Book.** Reality Coherence (Ch10), where waking and the field cohere; the golden-thread material; the dharma piece; the felt-sense of synchronicity and the thread. Named structurally back in Chapter 2 (the reader as prism) and unfolded here as lived.
 
-**Practice.** Tracking the thread; the felt-sense of synchronicity; articulating one's dharma; living from the thread.
+**Practice.** Tracking the thread; the felt-sense of synchronicity; articulating one's dharma as a vision and bringing it into the week (`practice/PRACTICE_OS.md`, Vision and thread); living from the thread.
 
 **Lineage.** Corbin's *mundus imaginalis* and the Sufi journey of the soul. The Vedantic *sutratma* (the thread-self). The alchemical *fil d'or*. Jung's individuation and the Self.
 

@@ -26,12 +26,13 @@ At the start of every chat, read:
 2. `CURRENT_STATE.md`
 3. `canon/CONSTITUTION.md`
 4. `canon/SEVEN_AXIOMS.md`
-5. `canon/LIVING_PATTERN.md`
-6. `canon/voice/VOICE_AXIOMS_LOCKED.md`
-7. `strategy/CHANNEL_GROWTH_ENGINE.md`
-8. `operations/CLAUDE_OPERATING_SYSTEM.md`
-9. `strategy/INVITATION_OS.md`
-10. `operations/CRAFT_AND_CALIBRATION.md` (before any public writing)
+5. `canon/ESSENCE.md`
+6. `canon/LIVING_PATTERN.md`
+7. `canon/voice/VOICE_AXIOMS_LOCKED.md`
+8. `strategy/CHANNEL_GROWTH_ENGINE.md`
+9. `operations/CLAUDE_OPERATING_SYSTEM.md`
+10. `strategy/INVITATION_OS.md`
+11. `operations/CRAFT_AND_CALIBRATION.md` (before any public writing)
 
 Then produce a Founder Brief.
 

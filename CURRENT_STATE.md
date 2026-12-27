@@ -2,7 +2,9 @@
 
 ## Where things stand, 2026-12-27
 
-**Objective.** 100k+ followers each on Instagram, X, YouTube and TikTok, and the Seven Nights email list they feed. The Threshold course opens at 100k. No paid offer has launched. The founder has 5 hours a week and $250 a month.
+**Essence.** Developing a vision for one's life and turning it into reality, by becoming lucid in the dream already being lived (founder, 2026-12-27; `canon/ESSENCE.md`). Worldview, lineages, dream recall, and lucid dreaming all serve it.
+
+**Objective.** 100k+ followers each on Instagram, X, YouTube and TikTok, and the Seven Nights email list they feed. The Threshold course opens at 100k. Private advisory with the founder is open (founder, 2026-12-27); its details are kept outside this public repository. The founder has 5 hours a week and $250 a month.
 
 **Phase.** First weeks of publishing. The first review window runs 2026-12-16 to 2027-03-25, with a Day 14 baseline read due 2026-12-29 (`strategy/CHANNEL_GROWTH_ENGINE.md` section 8).
 
@@ -27,6 +29,7 @@
 
 **Open for the founder**
 - **S1:** which streams lead, and which run lighter.
+- **EL1:** one line in the Constitution's Public aim, to name the essence there (Locked; `DECISION_LOG.md`, 2026-12-27).
 - Everything else still open is in the reconciled list in `DECISION_LOG.md`.
 
 **Not set up yet.** A first TikTok post (`@dream.coherence` is connected in Riverside), the podcast feed episode for episode 1, Buffer, and the X reply sheet (needs an API token).

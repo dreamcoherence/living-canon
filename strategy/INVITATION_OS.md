@@ -10,7 +10,7 @@ It creates recognition, trust, and invitation.
 
 ## Core positioning
 
-Dream Coherence helps people orient themselves within the dream of life.
+Dream Coherence helps people orient themselves within the dream of life, develop a vision that is their own, and turn it into reality (`canon/ESSENCE.md`).
 
 It competes with confusion.
 
@@ -38,7 +38,7 @@ Recognition
 
 People do not buy abstract philosophy.
 
-They buy a path from confusion to orientation, from drift to lucidity, from disconnection to attunement, from scattered desire to Golden Thread, from life happening to them to life consciously participated in.
+They buy a path from confusion to orientation, from drift to lucidity, from disconnection to attunement, from scattered desire to Golden Thread, from life happening to them to life consciously participated in, from a dream they carry to a dream they are living.
 
 ## Content law
 

@@ -1,5 +1,7 @@
 # Dream Coherence. Master Overview. v1.2 Build.
 
+**Superseded, 2026-12-27. Kept as a record; do not run from this file.** It maps the May 2026 build and its upload steps. What the work is for: `canon/ESSENCE.md`. Where things stand: `CURRENT_STATE.md`.
+
 **May 2026. The Dream Coherence v1.2 build. Supersedes v1.1 completely. Deepens the architecture with comprehensive lineage expansion, the subtle body and astral dimension as a working layer, crystallizing language replacing "locked," and outcome-anchored phase architecture. Designed as a clean delete-and-upload operation.**
 
 This file maps the v1.2 build and names what changed from v1.1. Read this first.

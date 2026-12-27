@@ -1,6 +1,6 @@
 # Dream Coherence. Lexicon.
 
-**Version 1.4. October 2026. v1.4 (2026-10-23) integrates The First Threshold handoff: adds Ground, Current, Communion, Standpoint, Person, and Passage; refines Coherence and Lucidity while keeping lucidity as root (founder rulings P1 to P8, 2026-10-23; P9 applied per recommendation, reversible by founder letter; Current remains provisional pending Rigor Map); brings Awareness, Body, Identity, Subtle Body, and Witness into register discipline. Prior note: Version 1.3. June 2026. The working definitions of the key terms the work uses. The standalone reference for content production, course material, the book's glossary, and anyone outside the project trying to understand the work. Crystallizing — terms refine as the work matures. v1.3 re-roots Coherence as graded lucidity, the standing degree of lucidity in the waking dream, with the five domains as where it is raised and their alignment as its signature.**
+**Version 1.5. December 2026. v1.5 (2026-12-27) adds Collective Dream, Golden Thread, Song of the Soul, and Vision, gives Dream its second sense, and says how coherence shows in a life, from the founder's statement of the essence (`canon/ESSENCE.md`); lucidity remains the root of Coherence. Prior note: v1.4 (2026-10-23) integrates The First Threshold handoff: adds Ground, Current, Communion, Standpoint, Person, and Passage; refines Coherence and Lucidity while keeping lucidity as root (founder rulings P1 to P8, 2026-10-23; P9 applied per recommendation, reversible by founder letter; Current remains provisional pending Rigor Map); brings Awareness, Body, Identity, Subtle Body, and Witness into register discipline. Prior note: Version 1.3. June 2026. The working definitions of the key terms the work uses. The standalone reference for content production, course material, the book's glossary, and anyone outside the project trying to understand the work. Crystallizing — terms refine as the work matures. v1.3 re-roots Coherence as graded lucidity, the standing degree of lucidity in the waking dream, with the five domains as where it is raised and their alignment as its signature.**
 
 The lexicon holds the operational meanings of the terms the work uses. Each term has a Brand Voice definition (for public-facing surfaces) and, where the term needs more precision, a Sovereign Voice definition (for the book and the deepest transmissions). The two are coherent; they differ in density and register, not in meaning.
 
@@ -50,9 +50,17 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ## Coherence
 
-**Brand Voice.** Your standing degree of lucidity in the waking dream. From Latin *cohaerere*, to cling together. Not alignment as a static state but lucidity raised into a level of being: how awake you are within the dream of your life. It is built across body, attention, identity, conduct, relationship, dream, and time, and felt as their coordination. Coherence holds tension, grief, and disagreement without coming apart. It widens what a life is free to do; it does not dictate what the world returns.
+**Brand Voice.** Your standing degree of lucidity in the waking dream. From Latin *cohaerere*, to cling together. Not alignment as a static state but lucidity raised into a level of being: how awake you are within the dream of your life. It is built across body, attention, identity, conduct, relationship, dream, and time, and felt as their coordination. Coherence holds tension, grief, and disagreement without coming apart. It widens what a life is free to do; it does not dictate what the world returns. A coherent life is one in which the song of the soul can be heard throughout.
 
 **Sovereign Voice.** Coherence is lucidity that has become a standing condition rather than a passing flicker. The domains of a life are where it is raised. Their coordination is its signature: a life that remains related to Ground, Current, and Communion as experience changes. Coherence coordinates difference; it does not erase it. It is therefore not a switch between asleep and awake but a degree raised one increment at a time, from wherever one stands. Recognition may be immediate. Coherence is cultivated. It is, in the language of dream, what older work named a level of being.
+
+---
+
+## Collective Dream
+
+**Brand Voice.** *(2026-12-27.)* The world we dream together: the shared life that every person's dream takes part in and none of them owns.
+
+**Sovereign Voice.** The collective dream is Communion seen as a world. Language, culture, institutions, and the living earth are met there, along with other people's visions, which are as real as one's own. The term makes no claim of a group mind, or of a reality settled by agreement.
 
 ---
 
@@ -82,7 +90,7 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ## Dream
 
-**Brand Voice.** The total field of lived experience — waking life, sleeping dreams, symbolic pattern, identity, and the responsiveness of the world. Not "the dream world" as opposed to "the real world"; the recognition that experience itself has the structure of dreaming.
+**Brand Voice.** The total field of lived experience — waking life, sleeping dreams, symbolic pattern, identity, and the responsiveness of the world. Not "the dream world" as opposed to "the real world"; the recognition that experience itself has the structure of dreaming. In a second sense, *a* dream is the particular life a person is here to live, as in "your dream"; the precise term for that is Song of the Soul.
 
 **Sovereign Voice.** Dream is the form awareness takes when awareness becomes content. Both waking and sleeping dreams are awareness dreaming itself, at different intensities of identification.
 
@@ -101,6 +109,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 **Brand Voice.** The living context in which experience appears and responds. The whole of what is, considered as a single responsive presence rather than as separate objects.
 
 **Sovereign Voice.** The field is awareness as the medium of all appearance. Not background. Not container. The very thing within which and as which all experience occurs.
+
+---
+
+## Golden Thread
+
+**Brand Voice.** *(2026-12-27.)* The strand that runs through a life and gathers it. It carries a person's distinct dream into their days, and joins that life to every other. It is followed and woven at once.
+
+**Sovereign Voice.** The golden thread is the song of the soul in its continuity through time. Foundation names both sides: the gold is at once received and still being woven. Followed far enough, it proves continuous with everything, so that the gathering of a life and the gathering of the world are one motion. Held as inquiry and tested as such. See `canon/GOLDEN_THREAD.md`.
 
 ---
 
@@ -176,6 +192,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ---
 
+## Song of the Soul
+
+**Brand Voice.** *(2026-12-27.)* Each person's distinct dream: the life only they can live, sounding beneath the lives they were handed.
+
+**Sovereign Voice.** The song is the particular way reality wishes to become itself through one life. Dharma is the lineage word for the same thing. It is heard before it is understood, and no single vision, vocation, or achievement exhausts it. Poetic disclosure, not a fact about an entity called the soul; read plainly, it is the direction a life shows over time.
+
+---
+
 ## Standpoint
 
 **Brand Voice.** *(2026-10-23.)* Where experience is met from: the first-person orientation of a life.
@@ -224,6 +248,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ---
 
+## Vision
+
+**Brand Voice.** *(2026-12-27.)* The life you can see from here and are willing to bring about. The song of the soul in a form clear enough to act on.
+
+**Sovereign Voice.** Vision is imagination in the service of the song. It is a working image: vivid enough to live from, specific enough to be corrected, and open to revision as the world answers. Developing a vision and turning it into reality is the practical heart of the work. In this sense the word means neither a mystical apparition nor a forecast.
+
+---
+
 ## Witness
 
 **Brand Voice.** The awareness that sees thought, emotion, and image without being consumed by them. Not an internal observer standing apart: awareness including what is happening, the response to it, and one's own participation.
@@ -253,6 +285,7 @@ Some terms relate closely:
 - **Subconscious** and **Superconscious** are not separate territories; they are layers of the same awareness, differentiated by what they hold (unresolved pattern below, higher ordering above). Both operate within the astral and mental body layers.
 - **Dream** and **Coherence** combine in the project's name: the recognition that experience is dreamlike (Dream), and the standing degree of lucidity one holds within it (Coherence).
 - **Lucidity** and **Coherence** are root and measure: lucidity is the recognition itself, flickering or sustained; coherence is lucidity raised to a standing level of being and integrated across embodiment, identity, conduct, relationship, dream, and time. Lucidity is the root; coherence is how much of it stands, and how far it reaches.
+- **Song of the Soul**, **Vision**, **Golden Thread**, and **Coherence** describe one life from four sides: the dream that is distinctly its own, the part of it that can be seen and acted on now, its passage through time into the shared world, and how fully the life holds together around it. **Dharma** is the lineage word for the song.
 - **Ground**, **Current**, and **Communion** are three simultaneous dimensions of one experience: Awareness as present and knowing, Awareness differentiating, and the shared world of other beings. Ground is Awareness named by role.
 - **Standpoint**, **Identity**, **Person**, and **Ground** are kept distinct: where experience is met from, the changing organization of a life, the responsible continuity that lives it, and the awareness it is known within.
 - **Practice** and **Recognition** are not the same. Recognition is already the case. Practice cultivates the conditions for the recognition to stabilize.

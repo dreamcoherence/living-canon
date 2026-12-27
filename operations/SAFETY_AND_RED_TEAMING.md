@@ -146,6 +146,7 @@ Before launching any practice or product, ask:
 | Coherence suppresses difference | Coordination of difference | Ground Current Communion |
 | Universal truth erases difference | Universal address, register-honest claims | Epistemology, Voice |
 | Dream symbolism becomes authority | Symbols orient without predicting; Golden Thread tests | Golden Thread, Dream Yoga |
+| Vision becomes a verdict on those whose lives did not turn out | No guaranteed vision; circumstance and other people's freedom named as real causes | Essence, Rigor Map 13 |
 | Regulation becomes ableist | Body as condition and instrument; co-regulation | Ontology, this file |
 | The Turn claims false novelty | Emphasis and synthesis, not invention | Lineage Map |
 | Framework becomes unfalsifiable | Rigor Map breaking points per claim | Rigor Map, Canon OS |

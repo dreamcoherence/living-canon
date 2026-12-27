@@ -1,5 +1,7 @@
 # Website OS
 
+**Note, 2026-12-27.** The site was rebuilt and shipped 2026-12-20 from the `dreamcoherence/site` repository. The purpose, homepage job, and voice below still hold; the structure and launch advice are a record.
+
 ## Purpose
 
 The website should be a threshold, not a brochure.

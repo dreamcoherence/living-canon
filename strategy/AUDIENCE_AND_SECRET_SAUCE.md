@@ -203,3 +203,9 @@ Founder rulings of 2026-12-15 change two parts of v1.1. The rest of this file st
 ## v1.3 Note (2026-12-19): personas
 
 `strategy/AUDIENCE_PERSONAS.md` (ruled 2026-12-19, A1 to A6) sharpens this file's ICP and dream follower into three circles (Builders, Imaginal, Dreamers) around one center, with five working personas and a blend led by one circle per channel. It adds the Lucid Builder and the Night Explorer, and reframes the disillusioned seeker as the Imaginal Seeker. The wedge, the ICP, the dream follower and the telos in this file are unchanged.
+
+---
+
+## v1.4 Note (2026-12-27): what the authorship is for
+
+The wedge says how: recognize the dream in order to author it on purpose. The founder's statement of the essence says what for: a vision for one's life, turned into reality through this path (`canon/ESSENCE.md`). Every reader in this file is reaching for some part of that. The nondual reader has the recognition and lacks the life; the manifestation reader has the wish and lacks the discernment to know whose wish it is. What joins them here is a dream that is distinctly their own, seen clearly and given form among other people. The wedge and its locked line are unchanged.

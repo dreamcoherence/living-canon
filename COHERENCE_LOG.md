@@ -388,6 +388,8 @@ An external handoff (First Threshold Canon Handoff v1.0, 77 pp.) read in full an
 
 **[2026-12-20]** *Class: Inquiry (external origin, open).* "Scientific theories are permission to understand the world in a particular way. And telling people that their dreams are random invites them to close off that part of themselves. Telling them their dreams are meaningful permits them to inhabit their story, to inhabit more of themselves" (Adam Haar Horowitz, quoted in The New York Times, 2026-12-14). It converges with Rigor Map 6 (identity participates in shaping perception), applied to a theory about dreams: what a culture holds the dream to be changes what the dream can be for the one dreaming. Not a recognition (Recognition Seed Law). Open question for the founder: does this land as something of his own about how the work's view of waking life changes what waking life can be? If so, his words go to `canon/RECOGNITIONS.md` Candidate. Intake: `operations/intake/2026-12-20-nyt-why-do-we-dream.md`.
 
+**[2026-12-27]** *Class: Recognition (founder).* "the song of the soul is each person's distinct dream, the golden thread is weaving that dream into existence, as well as interfacing with the collective dream, and dream coherence is about weaving the golden threads so the song of the soul can shine in its glory." The three terms had lived apart: the thread as inquiry, the song as a course title, coherence as a degree of lucidity. He relates them as one act. Integrated the same day in `canon/ESSENCE.md`. Open inquiry: Foundation speaks of one thread in a life, and his sentence has threads in the plural. The canon currently reads the plural as many lives in one weave. Applies to: Golden Thread, Lexicon, Passage VII.
+
 ## Integrated entries
 
 [None yet.]

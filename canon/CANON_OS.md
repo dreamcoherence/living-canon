@@ -10,16 +10,19 @@ Canon precedes content.
 
 1. Constitution
 2. Seven Axioms
-3. Epistemology and Ontology
-4. Ground, Current, Communion
-5. Golden Thread
-6. Founding Document / Foundation
-7. Path of Clear Light
-8. First Threshold
-9. Atomic Recognitions
-10. Practices
-11. Essays
-12. Content
+3. The Essence
+4. Epistemology and Ontology
+5. Ground, Current, Communion
+6. Golden Thread
+7. Founding Document / Foundation
+8. Path of Clear Light
+9. First Threshold
+10. Atomic Recognitions
+11. Practices
+12. Essays
+13. Content
+
+The Essence (`canon/ESSENCE.md`) states what the work is for. Its claims are still held to the registers in Epistemology.
 
 Content never edits the canon directly.
 

@@ -265,7 +265,7 @@ The public literary expression of `canon/GOLDEN_THREAD.md`. Not a replacement ca
 
 **Governing question.** How does reality uniquely wish to become itself through this life?
 
-**Territory owned.** Calling, recurrence, vocation, contribution, direction; the deeper qualities beneath object-specific desire; consonance among vitality, dreams, love, capacity, service, consequence, and reality's responses; the create-receive polarity.
+**Territory owned.** The song of the soul and the vision that gives it a livable form; calling, recurrence, vocation, contribution, direction; the deeper qualities beneath object-specific desire; consonance among vitality, dreams, love, capacity, service, consequence, and reality's responses; the create-receive polarity.
 
 **Discernment criteria.** As in `GOLDEN_THREAD.md`.
 
