@@ -40,11 +40,11 @@ What to ignore today:
 
 Every session updates or recommends updates to:
 
-- `00_START_HERE/CURRENT_STATE.md`
-- `11_OPERATIONS/CHANGELOG.md`
-- `11_OPERATIONS/DECISION_LOG.md`
-- `04_CANON/RECOGNITIONS.md`
-- `11_OPERATIONS/COHERENCE_LOG.md`
+- `CURRENT_STATE.md`
+- `CHANGELOG.md`
+- `DECISION_LOG.md`
+- `canon/RECOGNITIONS.md`
+- `COHERENCE_LOG.md`
 - active project files
 
 ## Automation law

@@ -59,7 +59,7 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 
 ### Playbook
 
-- **The growth lever is the reply, not the post (moderate-high).** 30 minutes a day replying with substance to a list of 50 to 100 accounts in the territory. The first two hours after their posts matter most. This cannot be automated.
+- **The growth lever is the reply, not the post (moderate-high).** 30 minutes a day replying with substance to a list of 50 to 100 accounts in the territory. The first two hours after their posts matter most. This cannot be automated. How to write one: `operations/CRAFT_AND_CALIBRATION.md` section 4.
 - **Posting:** superseded 2026-12-16 by the daily insight below: 1 insight a day plus at most 1 bank line.
 - **Formats:** single lines (the aphorism is native here); one long post a week unfolding an idea; native clips 3 to 4 a week; quote-posts of guests.
 - **Avoid:** anything likely to be muted or reported. One mute outweighs many likes.

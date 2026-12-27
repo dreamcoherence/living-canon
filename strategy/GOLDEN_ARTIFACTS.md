@@ -39,6 +39,8 @@ It is "golden" in two senses: it is the Gold edition visually (section 7), and i
 | Every answer is a door into a larger room. | Attention shapes what it touches and the one who attends. |
 | Aim so high that every step is still on the way. | Practice does not create what is deepest in a life. It clears what was covering it. |
 
+**Note, 2026-12-27: this diagnosis did not hold. Set 01 met it and was rejected in full. Current reading: `operations/CRAFT_AND_CALIBRATION.md` section 1.**
+
 **Diagnosis (moderate, from twelve kept and ten rejected).** Every kept line has a **concrete object** (bird, keel, door, step) doing the thinking. Every rejected line has an **abstract noun** doing it (familiarity, perception, attention, practice), and most restate a canon sentence the reader could have read in Foundation. The kept lines also **move**: something is carried, taken, entered. The rejected lines describe.
 
 So a golden artifact must have:
