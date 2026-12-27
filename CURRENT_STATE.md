@@ -28,7 +28,6 @@
 **Open for the founder**
 - **S1:** which streams lead, and which run lighter.
 - **S2:** how posts lead people to Seven Nights, given that clip copy carries no promotion.
-- **LK1:** the locked brand voice file still assigns an older line to the social bios (`DECISION_LOG.md`, 2026-12-27).
 - Everything else still open is in the reconciled list in `DECISION_LOG.md`.
 
 **Not set up yet.** A first TikTok post (`@dream.coherence` is connected in Riverside), the podcast feed episode for episode 1, Buffer, and the X reply sheet (needs an API token).

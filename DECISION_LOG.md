@@ -503,3 +503,7 @@ Everything listed as open above this line is closed unless it appears here.
   - **DV5 a** · asset register for every image (`content/drafts/DREAMT_ASSET_REGISTER.md`). High.
   - **DV6 r** · replacing the 2021 Paris study with the 2023 incubation study, dropping Kekulé, the renamed categories and "FIFTEEN ACCOUNTS". Reasons in `content/drafts/DREAMT_SERIES_01.md`, v10. Moderate.
 - **Open for the founder.** The launch date (a recording is booked Tue 29 Dec 12:00 to 13:30, overlapping the planned 11:30 launch hour) and the optional closing question "What have you made of what they showed you?"
+
+## 2026-12-27: LK1 ruled (Continuity Protocol)
+
+- **LK1 a** (founder, decision card, 2026-12-27 20:13 UTC: "Yes, add the note"). `canon/voice/BRAND_VOICE_PUBLIC_CRYSTALLIZATION_V2.md`, under "Where Each Compression Lives": the surfaces note is added exactly as proposed in the alignment pass entry above. No locked passage is changed. LK1 is closed; S1 and S2 stay open.
