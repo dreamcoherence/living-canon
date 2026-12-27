@@ -524,3 +524,11 @@ Everything listed as open above this line is closed unless it appears here.
   - **DV9 a** · six narration corrections and three single-story scripts. High.
   - **DV10 r** · the alternative cover line, the caption triplet, and a horizontal YouTube film at launch. Moderate.
 - **Open for the founder.** Launch date; whether to hand-build an illustrated X thread (about 30 min) instead of the scheduled text thread.
+
+## 2026-12-27: Excavations, second draft after an outside review
+
+- **Source.** The founder shared an outside review of the eight digs ("what do you think about this from Ray"). It is data. He has not ruled on it.
+- **Applied by Claude under M2** (not founder rulings; Living tier, drafts). Taken from the review: one long post instead of a thread, no closing question on digs 3 and 5, founder clips for digs 1, 7 and 8 only. Claude's own: release order 1, 7, 5, 4, 6, 2, 3, 8; clips on Thursdays, clear of Dreamt; dig 8 reopened so it stands alone, and "What surprised us" removed.
+- **Not taken.** The bio-link pointer in dig 8's reply (S2: no post or reply mentions Seven Nights); the "Excavations 5 of 8" tag; "cannot" for "can't".
+- **First wording kept** at the end of `content/drafts/EXCAVATIONS_01.md`.
+- **Open for the founder.** Which digs he keeps. None is approved to post.

@@ -21,7 +21,7 @@
 3. **The limit.** What it does not show, said inside the piece in plain words.
 4. **What is left open.** The question the next dig, the reader, or the founder takes up. It must be a real question that someone could answer. If the ending works without one, leave it out.
 
-**Length.** 90 to 190 words, in paragraphs under 280 characters, so one text serves as a thread, a long post, or carousel slides.
+**Length.** 90 to 190 words, in paragraphs under 280 characters, so one text serves as a long post or carousel slides.
 
 **Voice.** Plain, curious, exact. Nothing is recited. The passage is the model for how a dig moves, never for how it is worded.
 
@@ -47,15 +47,15 @@ The engine's law is that Claude finds and asks, and the founder sees. This strea
 
 | Channel | Form | When |
 |---|---|---|
-| **X** (home) | The dig as a short thread, with an image of the source page on the first post | One a week, Wednesdays, 11:30 AM to 3:30 PM US Eastern |
-| **Instagram, TikTok, Shorts** | The founder answering that dig's question, 45 to 90 seconds | When recorded; one a week at most |
+| **X** (home) | The dig as one long post (the account has Premium+), with an image of the source page. No link and no series tag in the post; the first reply gives the source only | One a week, Wednesdays, 11:30 AM to 3:30 PM US Eastern |
+| **Instagram, TikTok, Shorts** | The founder answering that dig's question, 45 to 90 seconds. In the first set: digs 1, 7 and 8 | The Thursday after the dig, clear of Dreamt's Friday |
 | **YouTube** | The eight digs of a set as one solo teaching, 10 to 15 minutes | Once per set |
 | **Instagram carousel** | Source page, then the dig over four or five slides | Only for digs that did well on X |
 | **Sunday letter** | The dig, with what readers answered | Optional |
 
-X is home because its lead circle is the Builders (`strategy/AUDIENCE_PERSONAS.md`), who argue with a claim and pass on a good objection. The daily insight's "no thread" rule still covers the daily insight. The two series do not share a slot: a dig replaces that day's insight.
+X is home because its lead circle is the Builders (`strategy/AUDIENCE_PERSONAS.md`), who argue with a claim and pass on a good objection. The two series do not share a slot: a dig replaces that day's insight.
 
-**Fit with Dreamt.** Dreamt shows that dreams take part in making the world. Excavations asks what that says about the world. Dreamt posts Tuesdays and Fridays from 4 January 2027, so digs take Wednesdays, starting 6 January if the first is kept. Post the seed passage first, then dig 1.
+**Fit with Dreamt.** Dreamt shows that dreams take part in making the world. Excavations asks what that says about the world. Dreamt posts Tuesdays and Fridays from 4 January 2027, so digs take Wednesdays, starting 6 January if the first is kept. Post the seed passage first, then dig 1. Release order for the first set: 1, 7, 5, 4, 6, 2, 3, 8, so the best objection comes second and no post depends on an earlier one.
 
 **Founder time.** About 10 minutes a week: read one dig, answer one question on camera. It comes out of the question-deck time already in the five hours.
 
