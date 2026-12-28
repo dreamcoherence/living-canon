@@ -638,3 +638,16 @@ Everything listed as open above this line is closed unless it appears here.
 
 - **Founder request** (2026-12-28), on a Rick Rubin compilation: "there are a handful of great lines from this video that would make for a great dream coherence short... can you do it?"
 - **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` section 5 gains one row, class Ask first. The compilation is a third party's upload; the source is the Jay Shetty Podcast. The passage was read in captions, not heard. Nothing has been cut or posted.
+
+## 2026-12-28: Patch pack taken in, and the long reply
+
+- **Founder words** (2026-12-28). On a long X reply published that day: "spot on in terms of dream coherence philosophy". On the pack: "updated the github with anything useful for content creation, lineage development, etc" (read as a request to update it). Intake: `operations/intake/2026-12-28-patch-pack.md`.
+- **Not founder rulings.** The pack calls its X voice rules founder rulings. He has not confirmed that, so none is logged as his.
+- **Ruled by Claude under M2.** No Locked text touched.
+  - **PK1 a** · `canon/LEXICON.md`, Lucidity, Sovereign Voice, after "while it is being dreamed." · (none) -> "In a dream at night a single mind holds the scene, so lucidity can look like instant control. Waking life is shared, so there lucidity shows as coherence: perception, inner speech, and choice gathering around a vision, among others who are free." Trigger: founder's judgment of the reply. Counterargument: many lucid dreamers cannot control the scene either, hence "can look like". High.
+  - **PK2 a** · `practice/PRACTICE_OS.md`, under Vision and thread · (none) -> "Daily Reality Authorship, an optional daily form", as it stands in the file. Trigger: external source. Counterargument: a second untested practice beside the first. Answered by keeping it optional and out of the daily practice until he tries it. Moderate.
+  - **PK3 a** · `operations/CRAFT_AND_CALIBRATION.md` sections 3, 4 and 7 · two worldview checks, two reply rules, the long reply, one calibration row. High on the row, moderate on the long-reply form (one case).
+  - **PK4 a** · `research/CONCEPT_NOTES/TERM_COLLISIONS.md` · two rows: Lucid in waking life; Awareness as fundamental ("panpsychism"). High.
+  - **PK5 a** · `strategy/EXCAVATIONS.md` section 8 · "The shared room" as an unchecked dig, with a question for the founder. Moderate.
+  - **PK6 a** · `strategy/CHANNEL_PLAYBOOKS.md`, `operations/CONTENT_AUTOMATION.md`, `strategy/METRICS_DASHBOARD.md` · replies go first to large rising threads and aligned peers, logged as a first reading. Moderate.
+- **Closed.** "X clip posts: move the episode link into a reply" was withdrawn 2026-12-27 and leaves the open list.

@@ -1,6 +1,6 @@
 # Craft and Calibration
 
-**Version 1.0, 2026-12-27. Living tier. Working register: nothing here is public copy unless marked approved.** Read this before writing anything the public will see: a post, a reply, a caption, a page, an email, a practice, or an answer to "what is Dream Coherence?" It is the short route into the voice files, not a replacement for them. Law stays in `MAKING_OS.md`, `canon/voice/`, and `canon/LEXICON.md`. Built from the founder's rulings on record and the collaborator guide of 2026-12-27 (intake: `operations/intake/2026-12-27-collaborator-guide.md`).
+**Version 1.1, 2026-12-28 (long replies, two worldview checks). Living tier. Working register: nothing here is public copy unless marked approved.** Read this before writing anything the public will see: a post, a reply, a caption, a page, an email, a practice, or an answer to "what is Dream Coherence?" It is the short route into the voice files, not a replacement for them. Law stays in `MAKING_OS.md`, `canon/voice/`, and `canon/LEXICON.md`. Built from the founder's rulings on record and the collaborator guide of 2026-12-27 (intake: `operations/intake/2026-12-27-collaborator-guide.md`).
 
 ## 1. What the record shows
 
@@ -53,6 +53,8 @@ Three things keep the articulation true:
 
 - **Both halves, every time.** Recognition without authorship becomes a retreat from life. Authorship without recognition becomes control. Do not let caution soften the second half into mere receptivity.
 - **The wager is said wholeheartedly and called a wager.** That awareness is fundamental is the school's stance. A dream does not prove it, and no practice depends on it (`canon/EPISTEMOLOGY_AND_RIGOR.md`).
+- **Waking lucidity is an art of coherence, not instant control.** A dream at night is held by one mind, so its scenery can turn in a moment. Waking life is shared: other people, consequence, time. Being lucid here shows in how perception, inner speech and small choices gather around a vision. This is the clearest answer when someone asks whether life can be manipulated like a lucid dream (published reply, 2026-12-28; the founder called it "spot on in terms of dream coherence philosophy").
+- **Neither finished nor obedient.** Do not describe the world as a completed scene waiting to be noticed. Do not describe it as a thing that rearranges itself on request. Attention takes part in composing lived experience; it does not command the whole (`canon/ONTOLOGY.md`, Agency without omnipotence).
 - **Other people are real.** Someone else's freedom, evidence, and refusal belong inside the picture. A dream about a person is never information about that person.
 
 ## 4. Replies and quote posts
@@ -68,6 +70,16 @@ Replies are the growth lever on X (`strategy/CHANNEL_PLAYBOOKS.md` section 3), a
 5. Do not agree with more than you mean to. If the post carries a shaky claim about brains, physics, or guaranteed results, answer the part that stands and do not repeat the rest.
 6. Leave out the brand, the link, and any hint of recruiting.
 7. Read the post and the reply together. Every "this" and "it" must point at something. Match their register: plain or playful is often right.
+8. Speak from the work. In a live reply, do not lean on a name, a book or a tradition to carry the point. If the thought belongs to someone, credit them or leave it out. This is for replies only: Dreamt, Excavations, Voices, guest tags and credited Goddard lines keep their sources.
+9. It lands on the first read, in plain English. Do not hand the author a tidy summary of their own post.
+
+**A long reply** is for the rare piece that is already asking our question, by someone who could become a peer, a collaborator or a guest. One published case so far (section 7), so treat this as a model to test.
+
+1. Find the hinge: the one line in their piece that everything else turns on. Open there.
+2. Take it one step further than they did. In the model, their piece asked whether waking life can be changed the way a lucid dream can. The step was that waking life is shared, which makes lucidity an art of coherence instead of control.
+3. If they told you about a hard stretch, answer only the meaning they have already found in it. In the model, the writer had named the turn before we did. Never tell someone what their suffering was for, and never call it an awakening on their behalf.
+4. Promise nothing. "The right people arrive when" is a guarantee in soft clothes. Say what tends to change in the person: what they notice, attempt and sustain.
+5. End on one question they would enjoy answering, about what they will make or do next.
 
 **A quote post** speaks to our own readers. Keep the original thought intact and say what follows from it: what it changes in a life, what distinction it now needs, or what practice would give it form. If the addition is a more polished paraphrase, repost without comment or skip it.
 
@@ -123,6 +135,7 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 | 2026-12-27 | "While you are dreaming, the dream is simply the world. If you realize you are dreaming, nothing in it has to change, and yet you can now take part in it on purpose. Dream Coherence asks whether waking life allows the same shift." (Claude's wording) | Liked: "this is really good ... let's build content around this". Not yet approved as a post | A shared experience, one step, an open question. Copy how it moves, not its words |
 | 2026-12-27 | Kennedy's "dream of things that never were" over one still portrait | "the kennedy quote is cool but it can't just be on a page of him" | A strong line on a still is not yet a piece. Show what the words are about, on the words |
 | 2026-12-27 | Second Kennedy cut: him cut out over tinted plates, animated capitals, Apollo and Earthrise | "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence" | Real sources do not make a piece feel human. The finish did the damage. Leave the edges, the scratches and the differences in |
+| 2026-12-28 | Long reply, published on X, to an artist's article asking whether waking life can be changed the way a lucid dream can. Core: "In sleep, a single mind holds the room ... Waking life carries other real people, real consequence, and the weight of time. That does not make it less lucid. It makes lucidity an art of coherence rather than instant control." | "spot on in terms of dream coherence philosophy" | The distinction is the find: shared life turns lucidity from control into coherence. It opens on their hinge and ends on a question about what they will make. Two sentences go further than the canon and are not models: synchronicity and "the right people arriving" given as results of awareness, and "you never confuse the two again." No audience response yet |
 
 ## 8. Last pass
 

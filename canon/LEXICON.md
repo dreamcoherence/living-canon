@@ -148,7 +148,7 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 **Brand Voice.** The capacity to recognize experience while participating in it. Not detachment. Not dissociation. The middle state in which the dream is recognized as the dream and entered fully anyway. Lucidity comes in degrees: a first flicker of recognition, then steadier presence, then agency within the dream. A level raised, not a state switched on.
 
-**Sovereign Voice.** Lucidity is intimacy without captivity. The seeing that does not stop participation. The participation that does not lose the seeing. Lucidity is graded, and its standing degree, raised across the domains of a life, is what the work names coherence. In Foundation's words: the degree to which the dream is known as dreaming while it is being dreamed.
+**Sovereign Voice.** Lucidity is intimacy without captivity. The seeing that does not stop participation. The participation that does not lose the seeing. Lucidity is graded, and its standing degree, raised across the domains of a life, is what the work names coherence. In Foundation's words: the degree to which the dream is known as dreaming while it is being dreamed. In a dream at night a single mind holds the scene, so lucidity can look like instant control. Waking life is shared, so there lucidity shows as coherence: perception, inner speech, and choice gathering around a vision, among others who are free.
 
 ---
 

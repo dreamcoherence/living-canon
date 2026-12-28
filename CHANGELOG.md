@@ -2,6 +2,11 @@
 
 ## Unreleased, 2026-12-15
 
+### Canon and operations (2026-12-28, patch pack)
+
+- Lexicon, Lucidity: waking lucidity is coherence rather than instant control, because waking life is shared. Practice OS: Daily Reality Authorship, optional and untested.
+- `operations/CRAFT_AND_CALIBRATION.md` v1.1: long replies, two worldview checks. Two Term Collisions rows, one Excavations idea, first X reply reading. Rulings PK1 to PK6 in `DECISION_LOG.md`.
+
 ### Operations (2026-12-27, the human hand)
 
 - `operations/THE_HUMAN_HAND.md` added: the aesthetic standard, a last look for every piece, and a running record of readings. Pointers in `CLAUDE.md`, `CLAUDE_READ_ME_FIRST.md`, `operations/CRAFT_AND_CALIBRATION.md`, `operations/PUBLICATION_QC.md`, `operations/CONTENT_AUTOMATION.md`.

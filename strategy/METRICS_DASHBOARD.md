@@ -56,3 +56,9 @@ $20k+/month.
 - **Circle sample and per-territory follows.** Not available yet (no follower export; views only).
 - **Decision triggers (AUDIENCE_PERSONAS section 7).** None can be evaluated yet; the first read is due 2027-01-31.
 - **Posting gap.** Nothing scheduled from 23 to 28 December. Dreamt launches 29 December.
+
+### 2026-12-28 (X replies, first reading)
+
+- **Reported by a patch pack the founder shared, not checked against X analytics here.** Across 113 published posts, replies under large, rising threads (50,000+ impressions) brought 2,823 of 3,446 mature impressions (82%) and 7 of 8 bookmarks. Replies under smaller accounts averaged 0 to 3.
+- **How to read it.** It supports replies as the lever. It does not say how many replies the 2,823 came from, so one or two hits could explain it. Followers were 10 on this date, so reach has not yet become follows.
+- **Next.** In the Thursday run, log each reply with the size of the parent thread, impressions, profile visits and follows, so the claim can be tested.
