@@ -50,7 +50,7 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 | Meet first | Offers a short call when the guest does not know the founder | Has the call if wanted |
 | Guest notes | Drafts a few themes for the guest, about a week ahead. They may strike, change or add | Sends |
 | Light prep | One private page, two days ahead: the heart of it, who they are, six questions, where to be careful, the close | Reads it in five minutes |
-| Studio check | The day before: guest link opens the guest view, the plan records at full quality, the invite carries one link only | Nothing, unless something fails |
+| Studio check | When the invite is made, and again the day before: open the invite's link in a browser that is not signed in to Riverside. It must read "Welcome to" the studio. "This studio is not live yet" means it is a host link, and the guest would be shut out. The invite carries one link only, with no Google Meet beside it | Nothing, unless something fails |
 
 **What every guest is promised.** The words are on the invitation page (`invitation.html` in `dreamcoherence/site`). Change them there first, then here.
 
@@ -137,14 +137,16 @@ Per platform:
 ### 5a. The guest's permission (a gate, not a courtesy)
 
 1. After T1, the guest gets a private review: the full episode, every clip with its caption and cover, and what we plan to point people to. Claude prepares it; the founder sends it.
+   - **One Drive folder per guest**, holding the clips and covers (720p, under 7 MB each) and one document with the captions and the episode link. The founder turns on link sharing, because it is blocked from here.
+   - **The full episode** is too large for that route. It goes to YouTube as **unlisted**, which only someone with the link can open. T1 asks the founder's go for this one upload. It is never used as the release: the approved episode is uploaded fresh, and the founder deletes the unlisted copy.
 2. The guest answers yes, or names changes. What they want out comes out, without argument. A changed clip goes back to them.
-3. Their written yes covers the exact files and captions they saw, and is logged in the episode record with its date. A later change to either needs a fresh yes.
+3. Claude looks for the reply in the founder's mailbox each day until it comes. If the guest answers somewhere else, the founder says so in the thread. Their written yes covers the exact files and captions they saw, and is logged in the guest's record and as `guest.approved` in the job file, with its date. A later change to either needs a fresh yes.
 4. **Until that yes is logged, nothing is scheduled, uploaded as public, or teased,** including clips of the founder alone from that conversation. Silence is not a yes. Nudge once after five days and once after ten, then ask the founder.
 5. If a guest changes their mind after release, tell the founder the same day and stop everything still scheduled.
 
 ### 6. Scheduling and publication
 
-`operations/automation/plan.py` applies everything in this section and writes both the sheet the founder approves and the exact Riverside calls. Do not place posts by hand.
+`operations/automation/plan.py` applies everything in this section and writes both the sheet the founder approves and the exact Riverside calls. Do not place posts by hand. For a conversation, run it with `--release`: the full episode takes 11:30, its X announcement is on the sheet, the clips start at 1:30, and all of it is refused until the guest's yes is logged.
 
 Cadence (founder rulings 2026-12-19):
 - **Window:** every post goes out between 11:30 AM and 3:30 PM US Eastern (same clock as Guayaquil, UTC-5). Riverside posts up to five minutes late, so the last slot is 3:25 PM.

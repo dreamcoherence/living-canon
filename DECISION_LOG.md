@@ -624,3 +624,12 @@ Everything listed as open above this line is closed unless it appears here.
   - **DV13 a** · slide 18 · the palace facade -> the stone Cheval tripped on in 1879, now set in the palace (Waltercolor, CC BY-SA 4.0). The body already tells the stone; the picture now shows it. High.
   - **DV14 a** · Cheval credit line · the interview year stays off. The Wide World Magazine volume 42 runs November 1918 to April 1919, and page 245 falls about three issues in, so neither "1918" nor "1919" is confirmed from here. Moderate.
 - **Not changed.** The X thread scheduled for Monday 28 December, 11:11 AM Eastern, which uses text only.
+
+## 2026-12-28: The guest path, walked end to end
+
+- **Founder direction** (2026-12-28): "make sure the podcast invite / guest system / post production plan is dialed and ready for me when i attend to it".
+- **What the walk found.** A calendar invite carried a host link that shuts a guest out. The permission gate in `plan.py` covered the clips and left out the full episode and its announcement. The runbook promised the guest a private review of the full episode with no route that could carry a file that size.
+- **Ruled by Claude under M2, Living tier** (not founder rulings). No Locked text touched.
+  - **GS5 a** · `operations/EPISODE_RUNBOOK.md`, studio check · "guest link opens the guest view" -> the link is opened signed out, when the invite is made and again the day before, with the two screens named. High.
+  - **GS6 a** · same file, section 5a · no delivery route -> a Drive folder for the clips, and an unlisted YouTube upload for the full episode, on the founder's go at T1. Counterargument: unlisted is still an upload before the guest's yes. Answered by naming it to the founder first, keeping it to people with the link, and deleting it after release. Moderate.
+  - **GS7 a** · `operations/automation/plan.py` · clips only -> `--release` puts the full episode and its X announcement on the sheet and holds both to the guest's yes. Tested with and without a logged yes. High.

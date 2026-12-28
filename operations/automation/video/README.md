@@ -22,7 +22,7 @@ One JSON file per episode or batch, kept in project files at `studio/<job>/job.j
   "name": "Conversations 02", "number": 2, "prefix": "dcc-ep02", "out": "out", "guest_first": "First",
   "host": "lenses",
   "guest": {"name": "First Last", "x": "@handle", "instagram": "@handle", "tiktok": "@handle", "approved": "2027-01-04"},
-  "episode": {"src": "full.mp4", "title": "...", "thumb_title": "..."},
+  "episode": {"src": "full.mp4", "title": "...", "thumb_title": "...", "description": "...", "announce": "one line for X"},
   "episode_url": "https://youtu.be/...",
   "clips": [
     {"id": "01", "speaker": "host", "src": "01.mp4", "srt": "01.srt",
@@ -40,7 +40,8 @@ One JSON file per episode or batch, kept in project files at `studio/<job>/job.j
 - `hook_y`: where the hook starts, when his head fills the top of the frame. About 1190 puts it on the chest, above the captions.
 - `guest.approved`: the date of the guest's written yes (runbook, section 5a). `plan.py` refuses every clip of a conversation without it, his own included.
 - `captions_final`: true keeps the caption breaks exactly as written in the SRT.
-- `session`, `cover_media`: Riverside ids, filled in after upload, before the final `plan.py` run.
+- `episode.description`, `episode.announce`: the YouTube description and the line that opens the X announcement. `plan.py --release` needs both; it adds the guest's handle itself.
+- `session`, `cover_media` (clips and `episode`): Riverside ids, filled in after upload, before the final `plan.py` run.
 
 ## What it does
 
