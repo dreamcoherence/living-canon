@@ -62,7 +62,7 @@ X posting runs through Buffer, so it needs no X API access and costs nothing bey
 Every morning, a fresh scheduled session:
 
 1. reads the latest posts from a curated list of 50 to 100 accounts in the territory (consciousness, dreaming, contemplative practice, active inference, the guests), using X's API;
-2. picks 8 to 12 posts worth a real reply: recent (under 2 hours where possible), substantive, and in the wedge;
+2. picks 8 to 12 posts worth a real reply: recent (under 2 hours where possible), substantive, and in the wedge. Prefer large threads that are still rising (about 50,000 impressions or more), and keep one or two places for aligned peers of any size;
 3. drafts one reply for each in the founder's voice: specific to the post, no links, no self-promotion, lint-clean, to the standard in `operations/CRAFT_AND_CALIBRATION.md` section 4;
 4. publishes them to a private page as cards, each with a one-tap link (`x.com/intent/post?in_reply_to=…&text=…`) that opens X with the reply filled in. The founder edits if needed and presses Post. Target: 15 minutes.
 

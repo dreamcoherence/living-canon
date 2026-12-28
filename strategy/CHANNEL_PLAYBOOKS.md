@@ -59,11 +59,11 @@ X open-sourced its ranking system in 2026. Readings of the code agree on directi
 
 ### Playbook
 
-- **The growth lever is the reply, not the post (moderate-high).** 30 minutes a day replying with substance to a list of 50 to 100 accounts in the territory. The first two hours after their posts matter most. This cannot be automated. How to write one: `operations/CRAFT_AND_CALIBRATION.md` section 4.
+- **The growth lever is the reply, not the post (moderate-high).** 30 minutes a day replying with substance to a list of 50 to 100 accounts in the territory. The first two hours after their posts matter most. This cannot be automated. How to write one: `operations/CRAFT_AND_CALIBRATION.md` section 4. Where: large threads that are still rising, plus the few peers whose work is already asking our question (first reading, `strategy/METRICS_DASHBOARD.md`, 2026-12-28).
 - **Posting:** superseded 2026-12-16 by the daily insight below: 1 insight a day plus at most 1 bank line.
 - **Formats:** single lines (the aphorism is native here); one long post a week unfolding an idea; native clips 3 to 4 a week; quote-posts of guests.
 - **Avoid:** anything likely to be muted or reported. One mute outweighs many likes.
-- **Links:** Seven Nights in the bio, and nowhere else (founder, S2, 2026-12-27). Clip copy carries no promos (founder, 2026-12-17). Clip posts currently carry the episode link; moving it to a reply is a proposal waiting on the founder (weekly brief, 2026-12-24).
+- **Links:** Seven Nights in the bio, and nowhere else (founder, S2, 2026-12-27). Clip copy carries no promos (founder, 2026-12-17). Clip posts currently carry the episode link; moving it to a reply was proposed 2026-12-24 and withdrawn 2026-12-27, because newer readings showed no typical link penalty for small accounts (moderate).
 - **Premium:** the account has Premium+ (Riverside, 2026-12-27: 25,000 characters a post, video up to 10 minutes), so the 280-character and 140-second limits no longer apply. The earlier view, for the record: not required. The open code shows no Premium multiplier in For You scoring per one reading (low); it does prioritize replies. Revisit at 1,000 followers if replies are the main engine.
 
 ### The daily insight (v1.2, 2026-12-16)

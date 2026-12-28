@@ -53,6 +53,18 @@ The stages above clear and steady the one who practices. This is where that clar
 
 An act not done and a vision that changed are both observations. The practice pairs the image with its obstacle because picturing the outcome alone can drain the effort it needs (`canon/RIGOR_MAP.md` entry 13).
 
+### Daily Reality Authorship, an optional daily form
+
+For days between the weekly sessions. Drafted 2026-12-28, first version, untested: the founder tries it before it is taught or added to the daily practice.
+
+- **Cue.** Five minutes in the morning, before messages, with a notebook or a voice memo.
+- **Action.** Say or write three plain sentences in the present tense about the part of the vision you are living today. Change any word that is vague, borrowed, or defending something. Then name what is most likely to get in the way, and one act that still fits.
+- **Stopping point.** Read the sentences aloud once. The act has a time. Close the notebook.
+- **Smallest version.** One true sentence, spoken aloud, and one act.
+- **After a gap.** Begin with today. A flat morning is an observation.
+
+The sentences direct attention and choice. They do not guarantee the day (`canon/RIGOR_MAP.md` entries 12 and 13).
+
 ## Protocol development loop
 
 1. Practice.

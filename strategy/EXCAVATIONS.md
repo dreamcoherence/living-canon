@@ -74,3 +74,4 @@ Nothing here is usable until its source is read.
 - **The signal.** Sleeping lucid dreamers move their eyes in an agreed pattern, and the lab sees it (LaBerge and others, 1981).
 - **Goddard's version.** "Consciousness is the one and only reality," met as a bet, for the Imaginal circle. Credited, within Rigor Map 12.
 - **Where the dream goes.** Deep sleep, and what it does to the idea that awareness is always present. The hardest case for our own wager.
+- **The shared room** (added 2026-12-28). In a dream one mind holds the room; in the day many do. What does lucidity become when the room is shared? Needs a primary source before it is a dig: a recorded lucid dream where the dreamer tries to change another figure and cannot would be the strongest. Question for the founder on camera: "Where in your life did you stop trying to control something and find you could take part in it?"
