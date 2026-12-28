@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Turn a finished job into a posting sheet that already obeys the standing rules.
 
-  plan.py JOB.json --start 2026-12-30 [--per-day 2] [--skip 2027-01-01 ...] [--queue QUEUE.json]
+  plan.py JOB.json --start 2026-12-30 [--per-day 2] [--skip 2027-01-01 ...] [--queue QUEUE.json] [--release]
 
 Writes SCHEDULE.md (what the founder approves) and schedule.json (the exact
 arguments for Riverside's social_upload_create) into the job's "out" folder.
@@ -33,6 +33,13 @@ ACCOUNTS = {"YouTube": "117353223592410300782", "X": "2063738418501165056", "Ins
 CHANNEL = "UCshj8aRQ6WJnYAHIK7QLEzw"
 HANDLE = {"YouTube": "@dreamcoherence (Short)", "X": "@dreamcoherence", "Instagram": "@dreamcoherence (Reel)",
           "TikTok": "@dream.coherence"}
+
+
+NO_YES = "no guest permission logged; set guest.approved to the date of their written yes"
+
+
+def approved(g):
+    return bool(re.match(r"\d{4}-\d\d-\d\d$", str(g.get("approved", ""))))
 
 
 def holiday(d):
@@ -81,6 +88,22 @@ def posts_for(job, c):
     return out
 
 
+def episode_problems(job):
+    """The full episode and its announcement wait for the same yes as the clips (runbook 5a)."""
+    e, g, bad = job.get("episode", {}), job.get("guest", {}), []
+    if g and not approved(g):
+        bad.append(NO_YES)
+    for k in ("title", "description", "announce"):
+        if not str(e.get(k, "")).strip():
+            bad.append(f"episode.{k} is empty")
+    if len(e.get("title", "")) > 100:
+        bad.append("episode title is over YouTube's 100 characters")
+    if g and not g.get("x"):
+        bad.append("announcement without the guest's X handle")
+    res = lint_text(" ".join([e.get("title", ""), e.get("announce", "")]))
+    return bad + [f"lint: {x}" for x in (res[0] if isinstance(res, tuple) else res)]
+
+
 def problems(job, c):
     bad, g, cap = [], job.get("guest", {}), c.get("caption", "")
     guest = c.get("speaker", "host") != "host"
@@ -96,8 +119,8 @@ def problems(job, c):
         bad.append("promotion in clip copy (rulings of 2026-12-17 and S2)")
     if guest and not (g.get("x") and g.get("instagram")):
         bad.append("guest clip without the guest's X and Instagram handles")
-    if g and not re.match(r"\d{4}-\d\d-\d\d$", str(g.get("approved", ""))):     # clips of the host alone too (runbook 5a)
-        bad.append("no guest permission logged; set guest.approved to the date of their written yes")
+    if g and not approved(g):     # clips of the host alone too (runbook 5a)
+        bad.append(NO_YES)
     if not guest and g.get("x") and g["x"].lower() in cap.lower():
         bad.append("guest tag on a clip of the host alone")
     res = lint_text(everything)
@@ -112,6 +135,7 @@ def main():
     ap.add_argument("--per-day", type=int, default=2, choices=[1, 2, 3])
     ap.add_argument("--skip", nargs="*", default=[])
     ap.add_argument("--queue")
+    ap.add_argument("--release", action="store_true", help="put the full episode and its announcement first")
     a = ap.parse_args()
     job = json.load(open(a.job))
     out = os.path.join(os.path.dirname(os.path.abspath(a.job)), job.get("out", "."))
@@ -129,6 +153,12 @@ def main():
                 if u.get("platform") == "INSTAGRAM":        # one Reel a day
                     reels.add(t.date())
     day, left, slots = dt.date.fromisoformat(a.start), list(clips), []
+    release, ep_bad = None, []
+    if a.release:       # full episode at 11:30, then clips from the 1:30 slot
+        while holiday(day) or day in skip or (day, SLOTS[0]) in taken:
+            day += dt.timedelta(1)
+        release, ep_bad = dt.datetime.combine(day, SLOTS[0], ET), episode_problems(job)
+        taken.add((day, SLOTS[0]))
     while left:
         if not holiday(day) and day not in skip:
             for s in [s for s in SLOTS if (day, s) not in taken][:a.per_day]:
@@ -142,6 +172,18 @@ def main():
         day += dt.timedelta(1)
     md = [f"# Posting sheet: {job.get('name', job.get('prefix', ''))}", "", "Nothing posts until Brian says go. Times are US Eastern.", ""]
     calls = []
+    if release:
+        e, g = job.get("episode", {}), job.get("guest", {})
+        ann = "\n\n".join([e.get("announce", "").strip(), f"with {g.get('x', '')}\n[YouTube link, once live]"])
+        md += [f"## {release:%a %b} {release.day}, {release:%I:%M %p} · Full episode", "", "**YouTube** @dreamcoherence, public",
+               *(f"> {l}" for l in [e.get("title", ""), *e.get("description", "").split("\n")]), "",
+               "**X** @dreamcoherence, posted by Claude once the episode reads COMPLETED", *(f"> {l}" for l in ann.split("\n")), ""]
+        md += [x for p in ep_bad for x in (f"FIX: {p}", "")]
+        calls.append(dict(clip="full", call=dict(
+            platform="YouTube", studioId=STUDIO, platformAccountId=ACCOUNTS["YouTube"], scheduledAt=release.isoformat(),
+            sessionId=e.get("session", "UPLOAD FIRST"), thumbnailMediaId=e.get("cover_media", "UPLOAD FIRST"),
+            youtubeData=dict(channelId=CHANNEL, title=e.get("title", ""), description=e.get("description", ""),
+                             privacyStatus="public", youtubePlatform="YOUTUBE"))))
     for t, c in slots:
         md += [f"## {t:%a %b} {t.day}, {t:%I:%M %p} · {c['title']}".replace(", 0", ", "), ""]
         for plat, data, text in posts_for(job, c):
@@ -157,6 +199,8 @@ def main():
     open(f"{out}/SCHEDULE.md", "w").write("\n".join(md))
     json.dump(calls, open(f"{out}/schedule.json", "w"), indent=1, ensure_ascii=False)
     print("\n".join(md))
+    if ep_bad:
+        sys.exit("the full episode needs a fix before the sheet goes to Brian")
     if bad:
         sys.exit(f"{len(bad)} clip(s) need a fix before the sheet goes to Brian")
 
