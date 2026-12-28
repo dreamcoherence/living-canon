@@ -691,3 +691,9 @@ Everything listed as open above this line is closed unless it appears here.
 - First Threshold editorial set: public subtitle, Passage I opening and hinge, citation form, edition of the "Recognition Sutras."
 - Doctrine still to settle: the place of nondual Shaiva Tantra; the Universal Truth Axiom; the Constitution definition wording (rec: leave) and Lexicon P9; the locked brand passage "A recognition runs through every contemplative tradition ...".
 - Audits not yet done: Foundation alignment (annotate, do not revise); Nahua and Aboriginal Dreaming living traditions; held integration text (27 unplaced lines from the 2026-10 `RECOGNITIONS.md` package, and the unapplied sections of `practice/SUBTLE_BODY_AND_ASTRAL.md`).
+
+## 2026-12-28: S1 ruled, what leads the week
+
+- **S1** (founder, decision card, 2026-12-28 22:51 UTC: "Conversations and your own films"). The card said: "These get the Reel places first. Dreamt, Voices and Excavations post when a piece is ready. One Question and Foundation carousels wait." S1 is closed. **E2** and **E3** are held, not rejected.
+- **Applied** in `strategy/CHANNEL_PLAYBOOKS.md` section 6, `strategy/CONTENT_ENGINE.md` section 7 and `CURRENT_STATE.md`. VO1's one a week for Voices now reads as at most one a week (Claude's reading of the two rulings together, high).
+- **Consequence to watch.** Weekly output now depends on the founder recording. A week with no conversation and no film leaves places empty, and they stay empty before they are filled with something weak.

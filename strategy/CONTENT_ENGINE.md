@@ -107,15 +107,15 @@ The founder asked for a library that is congruent over time and distinct piece b
 | Series | Format | Source | Channels | Cadence |
 |---|---|---|---|---|
 | **Dream Coherence Conversations** | Full episode, 3 to 10 clips | Conversations | YouTube long and Shorts, X, Instagram (on-wedge) | Weekly |
-| **One Question** | Founder answers one deck question to camera | Question deck | Reels, Shorts, X video | 3 a week |
+| **One Question** | Founder answers one deck question to camera | Question deck | Reels, Shorts, X video | Waiting (S1, 2026-12-28) |
 | **Field Notes** | Transmission from a place, named by place and idea | Transmissions | Reels, Shorts, X video | 2 a week |
-| **Foundation** | Carousel: one Foundation passage in sequence, numbered, verbatim | Locked canon | Instagram carousel, X image | 1 a week (24 weeks for the whole essay) |
+| **Foundation** | Carousel: one Foundation passage in sequence, numbered, verbatim | Locked canon | Instagram carousel, X image | Waiting (S1, 2026-12-28); was 1 a week, 24 weeks for the whole essay |
 | **Night Notes** | One small practice for sleep and dreams | Practice canon | Instagram carousel, Stories, X | 1 a week |
 | **The daily insight** | Under 5 sentences on one subject | Fresh founder speech only (seed walk, conversations, transmissions) | X | Daily when there is material; none is written to fill a day |
 | **The Sunday letter** | The week's best seeing, with the episode | All of the above | Email | Weekly |
 | **Dreamt** (adopted 2026-12-20, DR1) | One famous creation that began in a dream: the maker's own words, the real artifact as the image, sources in the caption | Primary sources | Instagram and X; the anthology also as Reel, Short and TikTok | Per `content/drafts/DREAMT_PUBLISHING_KIT_V12.md` |
-| **Excavations** (added 2026-12-27) | One question about the nature of reality, dug from a checked source; the founder answers its question on camera | Primary sources, the Rigor Map, founder answers | X first; founder answers on Reels, Shorts, TikTok | 1 a week |
-| **Voices** (added 2026-12-27) | Someone else's recorded voice on the dreamlike nature of reality, one unbroken passage | Cleared recordings (`strategy/VOICES.md`) | Reels, Shorts, X, TikTok | 1 a week, in place of a conversation clip |
+| **Excavations** (added 2026-12-27) | One question about the nature of reality, dug from a checked source; the founder answers its question on camera | Primary sources, the Rigor Map, founder answers | X first; founder answers on Reels, Shorts, TikTok | When a dig is kept, at most 1 a week (S1) |
+| **Voices** (added 2026-12-27) | Someone else's recorded voice on the dreamlike nature of reality, one unbroken passage | Cleared recordings (`strategy/VOICES.md`) | Reels, Shorts, X, TikTok | When a clip is kept, at most 1 a week, in place of a conversation clip (S1) |
 
 Numbering makes the library legible over years: "Conversations 01", "One Question 01", "Field Notes 01", "Foundation 1 of 24", "Night Notes 01".
 
