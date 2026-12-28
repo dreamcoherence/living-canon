@@ -651,3 +651,8 @@ Everything listed as open above this line is closed unless it appears here.
   - **PK5 a** · `strategy/EXCAVATIONS.md` section 8 · "The shared room" as an unchecked dig, with a question for the founder. Moderate.
   - **PK6 a** · `strategy/CHANNEL_PLAYBOOKS.md`, `operations/CONTENT_AUTOMATION.md`, `strategy/METRICS_DASHBOARD.md` · replies go first to large rising threads and aligned peers, logged as a first reading. Moderate.
 - **Closed.** "X clip posts: move the episode link into a reply" was withdrawn 2026-12-27 and leaves the open list.
+
+## 2026-12-28: A standing log of taste
+
+- **Founder direction** (2026-12-28): "you can have a standing log of our taste / tone / vibe / intentions / et al".
+- **HH5 a, ruled by Claude under M2.** The log he reads is a private page, "Our taste", outside this repository. `operations/THE_HUMAN_HAND.md` section 6 and `operations/CRAFT_AND_CALIBRATION.md` section 7 stay the working record here. Two rows added to section 6. No Locked text touched.

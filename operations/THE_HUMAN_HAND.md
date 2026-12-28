@@ -69,6 +69,8 @@ Append-only. One row for each piece read closely, and one for each founder react
 | 2026-12-27 | Seven Nights letters, revision 1 | A sleeping man answers eight minus six; "go and find your keys"; 5 marks per 100 | Waiting for his read |
 | 2026-12-27 | Dreamt carousel, true color answer | Chose true color over the sepia duotone | "Yes, true color"; v13 set rendered from the sources as found, Cheval shown by the stone he tripped on |
 | 2026-12-27 | Dark room film, first cut (2:03) | Claude cut his own teaching as "abstract", chose two minutes before knowing the material, and left 25 seconds of black. Neat, and empty of him | "sloppy and lazy and weak"; "it's not contextually aware, it leaves out some of the best parts"; "you left out so much good things". Remade long, to be pared down with him. For his own footage: keep who, why and since when; his elevated speech is the content; start with more, then cut |
+| 2026-12-28 | Dark room films, second to sixth cuts | Mountains laid over a line about prayer; three quick cuts through one slow passage; a shot used twice; a clipped word | "random"; "fragmented"; "over-produced"; "if the flow is naturally good don't cut it". When he speaks slowly, keep the take whole. Then: "other than that it's good" |
+| 2026-12-27 | Dreamt, the Cheval story as first told | Handsome sentences that left out who, where and why | "i don't understand what's happening or what the context is". A stranger has to be able to follow it before it can move them |
 
 ## 7. What only he can give
 
