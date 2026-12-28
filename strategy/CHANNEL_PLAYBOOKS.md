@@ -153,19 +153,20 @@ Fallback ingest when Riverside is not convenient: a Google Drive folder named `D
 
 | Channel | At most, per week | From |
 |---|---|---|
-| Instagram | 7 Reels (one a day, founder 2026-12-19), 2 carousels, Stories | On-wedge conversation clips (episode 1 used 6 of 12), One Question, transmissions, Dreamt; carousels from Dreamt, Foundation or Night Notes |
-| YouTube | 1 full episode, 1 highlight cut, up to 12 Shorts | Conversation clips first, then One Question and transmissions. The full episode posts only here and on the podcast feed |
+| Instagram | 7 Reels (one a day, founder 2026-12-19), 2 carousels, Stories | On-wedge conversation clips (episode 1 used 6 of 12) and the founder's films first; then Dreamt and Voices when ready |
+| YouTube | 1 full episode, 1 highlight cut, up to 12 Shorts | Conversation clips and the founder's films first. The full episode posts only here and on the podcast feed |
 | X | Up to 12 clips, 1 insight a day when there is fresh founder speech, Dreamt, 1 Excavations dig if kept, replies | Conversation, seed walk, `DREAMT_PUBLISHING_KIT_V12.md`, `EXCAVATIONS.md` |
 | TikTok | Every vertical clip | Scheduled through Riverside after the founder's go |
 | Threads | Not running | Waits for Buffer |
 
 **Timing.** Every post goes out between 11:30 AM and 3:30 PM US Eastern: 11:30, 1:30 and 3:25. One clip per slot with all its platforms, at most three clips a day (`operations/PUBLICATION_QC.md`).
 
-**Known limit, open for the founder (S1, 2026-12-27).** The series do not all fit at full cadence.
-- **Reels:** 6 conversation clips, 3 One Question answers and 2 transmissions make 11 for 7 places, before Dreamt.
-- **Founder time:** the table below already spends all 300 minutes. It does not count posting Instagram carousels by hand (Riverside cannot), reading and answering Excavations drafts, or replying in the first hour of a Dreamt launch.
-- **Voices** (VO1, 2026-12-27) takes one conversation clip's place each week, so it adds nothing to the count.
-- **Until he rules,** the weekly run shows the clash in the keep-or-cut list and does not pick a winner.
+**What leads (founder, S1, 2026-12-28: "Conversations and your own films").** The series do not all fit at full cadence, so Reel places fill in this order:
+1. Conversation clips and the founder's own films. In a week without enough of them, the order moves on; nothing weak is posted to hold a place.
+2. Dreamt, Voices and Excavations answers, only when a piece is finished and kept. None has a weekly quota. A Voices clip still takes one conversation clip's place, at most one a week (VO1).
+3. One Question (E2) and the Foundation carousels (E3) wait. They come back when the founder asks, or when his hours grow.
+
+**His time** goes the same way: recording first, then the approval pass, then replies. Drafts from the other series come to him in the weekly list, not one by one.
 
 YouTube at 12 Shorts to 2 long-form is far above the 25 to 40% range in the only large study (correlational). Revisit at month 3 with our own numbers.
 

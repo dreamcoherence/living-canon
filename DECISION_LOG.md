@@ -696,3 +696,9 @@ Everything listed as open above this line is closed unless it appears here.
 
 - **Founder ruling, by decision card.** "Yes, put it live": the Dialogue page on dreamcoherence.com replaces instant booking with "Write to Brian", a private note. Live the same day (`dreamcoherence/site` PR 5). This supersedes ruling C6 on the page's detail line. The approved title and the lines "Some doors open only in conversation." and "Bring what is real. That is the only preparation." stand.
 - **Not ruled by this.** The terms of private advisory and the founder's public title are still open with him, and stay outside this repository.
+
+## 2026-12-28: S1 ruled, what leads the week
+
+- **S1** (founder, decision card, 2026-12-28 22:51 UTC: "Conversations and your own films"). The card said: "These get the Reel places first. Dreamt, Voices and Excavations post when a piece is ready. One Question and Foundation carousels wait." S1 is closed. **E2** and **E3** are held, not rejected.
+- **Applied** in `strategy/CHANNEL_PLAYBOOKS.md` section 6, `strategy/CONTENT_ENGINE.md` section 7 and `CURRENT_STATE.md`. VO1's one a week for Voices now reads as at most one a week (Claude's reading of the two rulings together, high).
+- **Consequence to watch.** Weekly output now depends on the founder recording. A week with no conversation and no film leaves places empty, and they stay empty before they are filled with something weak.
