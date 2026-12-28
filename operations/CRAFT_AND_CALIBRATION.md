@@ -49,7 +49,7 @@ Use the approved words for the surface. Do not compose a new definition where on
 
 The last three sentences were added 2026-12-27 from the founder's statement of the essence (`canon/ESSENCE.md`). For a single sentence in a briefing: Dream Coherence is the practice of developing a vision for your life and turning it into reality, by becoming lucid in the dream you are already living.
 
-Three things keep the articulation true:
+Five things keep the articulation true:
 
 - **Both halves, every time.** Recognition without authorship becomes a retreat from life. Authorship without recognition becomes control. Do not let caution soften the second half into mere receptivity.
 - **The wager is said wholeheartedly and called a wager.** That awareness is fundamental is the school's stance. A dream does not prove it, and no practice depends on it (`canon/EPISTEMOLOGY_AND_RIGOR.md`).

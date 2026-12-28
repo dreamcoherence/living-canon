@@ -42,6 +42,7 @@ Save Riverside's `social_list_uploads` for the coming weeks, then run `operation
 ## 7. Watch it as a person
 Founder, 2026-12-27: nothing we make may carry a "vestige or trace of feeling AI created." The measured checks cannot see this, so it is its own step, done on the finished piece and before he sees anything.
 - Go through the piece start to finish as a stranger would, then read the title, hook, caption and cover together, aloud.
+- Ask the essence question: does it help someone hear their song, see it as a vision, or bring it into the world (`canon/ESSENCE.md`)? Wonder and beauty count.
 - Hold it against what he has kept and what he has rejected: `operations/CRAFT_AND_CALIBRATION.md`, and the last look in `operations/THE_HUMAN_HAND.md` section 5. When he reacts, add a row to its section 6.
 - For each public line, point to where he said it. A line nobody said needs a reason to exist.
 - If it could have come from anyone, or says less than the silence would, hold it back. Tell him what was held and why, in one line.
