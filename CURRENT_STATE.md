@@ -26,15 +26,14 @@
 | The founder's own films (transmissions) | First set published 2026-12-28 | `.claude/commands/produce.md` |
 | Excavations | Eight drafts waiting for the founder's keep. None approved | `strategy/EXCAVATIONS.md` |
 | Voices | Adopted 2026-12-27, one a week in place of a conversation clip. A longer film of several voices is in revision; nothing is posted, and some sources still need permission | `strategy/VOICES.md` |
-| One Question, Foundation carousels | Proposed (E2, E3). Not started | `strategy/CONTENT_ENGINE.md` |
+| One Question, Foundation carousels | Waiting (S1). Not started | `strategy/CONTENT_ENGINE.md` |
 | Daily X insight | Waiting for fresh founder speech. Canon-line versions rejected 2026-12-18 | `strategy/CHANNEL_PLAYBOOKS.md` section 3 |
 | Golden artifacts | Retired 2026-12-20 | `strategy/GOLDEN_ARTIFACTS.md` |
 
-**Bottleneck.** The founder's hours. The streams at full cadence need more Reel places and more of his time than the week holds (S1, `strategy/CHANNEL_PLAYBOOKS.md` section 6).
+**Bottleneck.** The founder's hours. The streams at full cadence need more than the week holds, so conversations and his own films lead, and the rest post when a piece is ready (founder, S1, 2026-12-28; `strategy/CHANNEL_PLAYBOOKS.md` section 6).
 
 **Open for the founder**
-- **S1:** which streams lead, and which run lighter.
-- Everything else still open is in the reconciled list in `DECISION_LOG.md`.
+- Everything still open is in the reconciled list in `DECISION_LOG.md`.
 
 **Not set up yet.** The podcast feed episode for episode 1, Buffer, and the X reply sheet (needs an API token).
 
