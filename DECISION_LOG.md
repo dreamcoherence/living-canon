@@ -624,3 +624,8 @@ Everything listed as open above this line is closed unless it appears here.
   - **DV13 a** · slide 18 · the palace facade -> the stone Cheval tripped on in 1879, now set in the palace (Waltercolor, CC BY-SA 4.0). The body already tells the stone; the picture now shows it. High.
   - **DV14 a** · Cheval credit line · the interview year stays off. The Wide World Magazine volume 42 runs November 1918 to April 1919, and page 245 falls about three issues in, so neither "1918" nor "1919" is confirmed from here. Moderate.
 - **Not changed.** The X thread scheduled for Monday 28 December, 11:11 AM Eastern, which uses text only.
+
+## 2026-12-28: Rick Rubin added to the Voices register
+
+- **Founder request** (2026-12-28), on a Rick Rubin compilation: "there are a handful of great lines from this video that would make for a great dream coherence short... can you do it?"
+- **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` section 5 gains one row, class Ask first. The compilation is a third party's upload; the source is the Jay Shetty Podcast. The passage was read in captions, not heard. Nothing has been cut or posted.
