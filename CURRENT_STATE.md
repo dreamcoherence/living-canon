@@ -1,15 +1,18 @@
 # Current State
 
-## Where things stand, 2026-12-27
+## Where things stand, 2026-12-28
 
 **Essence.** Developing a vision for one's life and turning it into reality, by becoming lucid in the dream already being lived (founder, 2026-12-27; `canon/ESSENCE.md`). Worldview, lineages, dream recall, and lucid dreaming all serve it.
 
-**Objective.** 100k+ followers each on Instagram, X, YouTube and TikTok, and the Seven Nights email list they feed. The Threshold course opens at 100k. Private advisory with the founder is open (founder, 2026-12-27); its details are kept outside this public repository. The founder has 5 hours a week and $250 a month.
+**Objective.** Next milestone: 10k followers on each channel (founder, 2026-12-27). Long-term: 100k+ followers each on Instagram, X, YouTube and TikTok, and the Seven Nights email list they feed. The Threshold course opens at 100k. Private advisory with the founder is open (founder, 2026-12-27); its details are kept outside this public repository. The founder has 5 hours a week and $250 a month.
 
 **Phase.** First weeks of publishing. The first review window runs 2026-12-16 to 2027-03-25, with a Day 14 baseline read due 2026-12-29 (`strategy/CHANNEL_GROWTH_ENGINE.md` section 8).
 
 **Live**
-- **YouTube:** episode 1 of *Dream Coherence Conversations* (published 2026-12-18) and its 12 Shorts. **X:** the same 12 clips; the account has Premium+. **Instagram:** six of them as Reels.
+- **YouTube:** episode 1 of *Dream Coherence Conversations* (published 2026-12-18) and its 12 Shorts. **X:** the same 12 clips; the account has Premium+. **Instagram:** six of them as Reels. **TikTok:** `@dream.coherence` began 2026-12-28; the 12 clips run two a day to 2027-01-03, none on New Year's Day.
+- **Dark room films (2026-12-28):** the full film and a 49-second Short on YouTube, Parts 1 and 2 on Instagram and TikTok, the 49 seconds on X.
+- **Dreamt:** the X thread went out 2026-12-28.
+- **Followers, 2026-12-28 (public pages):** Instagram 15, X 10, YouTube 7, TikTok 0.
 - **First numbers (2026-12-24):** 2,741 Shorts views, 79% from two clips that open a question. X averaged about 17 views a post. Log: `strategy/METRICS_DASHBOARD.md`.
 - **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. Source: the `dreamcoherence/site` repository.
 - **Seven Nights:** each letter goes at 3:33 PM US Eastern, and Night One the day after signup (2026-12-27). People reach it through the profile link only; no post mentions it (founder, S2, 2026-12-27).
@@ -19,9 +22,10 @@
 | Stream | State | Governed by |
 |---|---|---|
 | Conversations | Weekly. Next recording 2026-12-29 | `operations/EPISODE_RUNBOOK.md` |
-| Dreamt | Adopted. First anthology in revision; launch date with the founder | `content/drafts/DREAMT_PUBLISHING_KIT.md` |
+| Dreamt | Adopted. X thread live. Instagram gets one post, a Reel or the carousel; the Reel waits for the founder's four voice takes | `content/drafts/DREAMT_PUBLISHING_KIT_V12.md` |
+| The founder's own films (transmissions) | First set published 2026-12-28 | `.claude/commands/produce.md` |
 | Excavations | Eight drafts waiting for the founder's keep. None approved | `strategy/EXCAVATIONS.md` |
-| Voices | Adopted 2026-12-27, one a week in place of a conversation clip. Two clips cut, waiting for the founder's keep | `strategy/VOICES.md` |
+| Voices | Adopted 2026-12-27, one a week in place of a conversation clip. A longer film of several voices is in revision; nothing is posted, and some sources still need permission | `strategy/VOICES.md` |
 | One Question, Foundation carousels | Proposed (E2, E3). Not started | `strategy/CONTENT_ENGINE.md` |
 | Daily X insight | Waiting for fresh founder speech. Canon-line versions rejected 2026-12-18 | `strategy/CHANNEL_PLAYBOOKS.md` section 3 |
 | Golden artifacts | Retired 2026-12-20 | `strategy/GOLDEN_ARTIFACTS.md` |
@@ -32,7 +36,7 @@
 - **S1:** which streams lead, and which run lighter.
 - Everything else still open is in the reconciled list in `DECISION_LOG.md`.
 
-**Not set up yet.** A first TikTok post (`@dream.coherence` is connected in Riverside), the podcast feed episode for episode 1, Buffer, and the X reply sheet (needs an API token).
+**Not set up yet.** The podcast feed episode for episode 1, Buffer, and the X reply sheet (needs an API token).
 
 ---
 

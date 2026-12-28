@@ -126,7 +126,7 @@ Every major offering should help someone move from confusion to orientation, and
 
 Dream Coherence competes with confusion.
 
-Its product is orientation.
+Its product is orientation, and the practice of living by it.
 
 ## Public expression
 

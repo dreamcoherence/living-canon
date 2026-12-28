@@ -4,7 +4,7 @@ description: Launch plan, per-platform copy and voiceover script for the Dreamt 
 ---
 # Dreamt: publishing kit (v9, 2026-12-20)
 
-> Superseded by `content/drafts/DREAMT_PUBLISHING_KIT_V10.md` (2026-12-27). Kept for the record.
+> Superseded (2026-12-27). The current plan is `content/drafts/DREAMT_PUBLISHING_KIT_V12.md`. Kept for the record.
 
 Assets: project files `studio/dreamt-01/v9/` (20 carousel slides 4:5, vertical slides 9:16, Reel 2:58, captions). Renderer: `operations/automation/dreamt/ex.py`.
 

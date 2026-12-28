@@ -16,7 +16,7 @@
 - `strategy/CHANNEL_PLAYBOOKS.md` (per-channel playbooks and daily production system)
 - `strategy/AUDIENCE_PERSONAS.md` (three circles, five personas, channel blend; ruled 2026-12-19)
 - `strategy/CONTENT_ENGINE.md` (the law of public lines, territories, and the list of series)
-- `content/drafts/DREAMT_SERIES_01.md` and `content/drafts/DREAMT_PUBLISHING_KIT.md` (the Dreamt series, adopted 2026-12-20)
+- `content/drafts/DREAMT_SERIES_01.md` and `content/drafts/DREAMT_PUBLISHING_KIT_V12.md` (the Dreamt series, adopted 2026-12-20)
 - `strategy/GOLDEN_ARTIFACTS.md` (retired 2026-12-20; a record of what the founder rejected). Drafts: `content/drafts/GOLDEN_ARTIFACTS_01.md`. Renderer: `operations/automation/golden/render.py`
 - `strategy/EXCAVATIONS.md` (the metaphysics stream: one question about reality a week, dug from a checked source; added 2026-12-27). First set: `content/drafts/EXCAVATIONS_01.md`
 - `strategy/VOICES.md` (clips of other people on the dreamlike nature of reality: form, rights classes, register; added 2026-12-27)

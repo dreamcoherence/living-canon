@@ -8,7 +8,15 @@ Governed canon, added 2026-12-27 from the founder's statement of that date, whic
 
 **Dream Coherence is the practice of developing a vision for your life and turning that vision into reality, by becoming lucid in the dream you are already living.**
 
-The first half names what the practice is for. The second names how it is done, and why this path differs from planning a life well. A plan takes the planner and the world as settled. This work begins earlier, with the recognition that experience has the nature of a dream: composed as it is lived, through attention, expectation, memory, and who one takes oneself to be. Someone who sees the composing can take part in it on purpose.
+What it adds up to is the coherence of that dream: a life in which its own song can be heard throughout.
+
+The first half of the sentence names what the practice is for. The second names how it is done, and why this path differs from planning a life well. A plan usually takes the planner and the world as settled. This work begins earlier, with the recognition that experience has the nature of a dream: composed as it is lived, through attention, expectation, memory, and who one takes oneself to be. Someone who sees the composing can take part in it on purpose.
+
+## Where it begins
+
+**In the heart.** The founder, 2026-12-28: "dream coherence begins in the heart ... we center in the heart, abide in presence there, and let the beauty unfold from that nexus."
+
+The heart here is the felt center where a person is present before they have an opinion about it. It is the same place from which the song is heard, so listening for a vision starts by coming to rest there, and returning there is how a vision already underway is checked. It is a contemplative location, tested by sitting in it. It rests on no claim about heart rhythm (`canon/RIGOR_MAP.md` entry 11), and it certifies nothing by itself: what is felt there still meets the tests in `canon/GOLDEN_THREAD.md`.
 
 ## How the parts belong together
 
@@ -26,10 +34,10 @@ In one passage:
 
 Four relations keep this exact.
 
-- **The song is deeper than any vision of it.** A vision is a working image. It can be wrong, outgrown, or borrowed from someone else, and it is revised without the song being lost. The tests are in `canon/GOLDEN_THREAD.md`.
+- **The song is deeper than any vision of it.** A vision is a working image. It can be wrong, outgrown, or borrowed from someone else, and it is revised without the song being lost. So it is carried in the way of the line the founder chose: "Hold life like a bird: firmly enough to carry it, gently enough that it stays." The tests are in `canon/GOLDEN_THREAD.md`.
 - **The thread is both found and made.** Foundation holds the two together: "the gold is at once received and still being woven." Listening alone leaves the vision unlived. Effort alone builds someone else's life.
 - **Lucidity remains the root of coherence.** A life can be well organized around a dream its owner has never examined. Coherence is lucidity standing, and a life gathered around its song is what that looks like from outside (`canon/LEXICON.md`, Coherence).
-- **The weaving happens among other people.** Their dreams are as real as one's own. A vision that needs others to be props in it has failed a test (`canon/ONTOLOGY.md`, Shared world and other beings).
+- **The weaving happens among other people.** Their dreams are as real as one's own. This is why waking lucidity differs from a night dream's. One mind holds the scene at night, so lucidity there can look like instant control. The day is shared, so lucidity in it shows as coherence: perception, inner speech, and choice gathering around a vision (`canon/LEXICON.md`, Lucidity). A vision that needs others to be props in it has failed a test (`canon/ONTOLOGY.md`, Shared world and other beings).
 
 ## What each strand of the work gives
 

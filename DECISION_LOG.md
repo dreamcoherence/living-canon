@@ -656,3 +656,38 @@ Everything listed as open above this line is closed unless it appears here.
 
 - **Founder direction** (2026-12-28): "you can have a standing log of our taste / tone / vibe / intentions / et al".
 - **HH5 a, ruled by Claude under M2.** The log he reads is a private page, "Our taste", outside this repository. `operations/THE_HUMAN_HAND.md` section 6 and `operations/CRAFT_AND_CALIBRATION.md` section 7 stay the working record here. Two rows added to section 6. No Locked text touched.
+
+## 2026-12-28: Second alignment check, and the heart
+
+- **Founder request** (2026-12-28), on the alignment pass and on the essence: "check to ensure this is as good as possible and potentially merge with other threads tracking this intention".
+- **Founder direction** (2026-12-28, on the meditation guide): "dream coherence begins in the heart. from there we tap into the perfect nature ... we center in the heart, abide in presence there, and let the beauty unfold from that nexus." No canon file said this.
+- **Ruled by Claude under M2** (not founder rulings). No Locked text touched.
+  - **AH1 a** · `canon/ESSENCE.md` · (none) -> "Where it begins", the heart, with his words and its limits. Counterargument: heart language is common in this field and close to heart-coherence claims. Answered by naming it a contemplative location and pointing to Rigor Map 11. The gloss around his words is Claude's. High on adding it, moderate on the gloss.
+  - **AH2 a** · same file · (none) -> one sentence after the core sentence, naming coherence, which his source passage says "we ultimately are after". The core sentence is unchanged. High.
+  - **AH3 a** · same file, fourth relation · (none) -> why waking lucidity shows as coherence and not instant control, carried up from the Lexicon (PK1). High.
+  - **AH4 a** · same file, first relation · (none) -> the kept bird line, on how to hold a vision. Applying it to a vision is Claude's reading. Moderate.
+  - **AH5 a** · same file · "A plan takes" -> "A plan usually takes". High.
+  - **AH6 a** · `canon/GOLDEN_THREAD.md`, Product implication · "Its product is orientation." -> "Its product is orientation, and the practice of living by it." The old line stopped at half the essence. High.
+  - **AH7 a** · `.claude/commands/produce.md` step 7 · (none) -> the essence question. `operations/CRAFT_AND_CALIBRATION.md` section 3 · "Three things" -> "Five things". High.
+- **Living tier, drift.** `CURRENT_STATE.md` brought to 2026-12-28. Pointers to the Dreamt plan now go to the current version. TikTok described as live. Two compiled Python files removed from the repository.
+- **Checked.** The Instagram and YouTube profile links open dreamcoherence.com, whose home page holds the Seven Nights signup. TikTok shows the address as plain text; no link was found on its public page. X was not opened.
+
+### Open, reconciled 2026-12-28
+
+Everything listed as open above this line is closed unless it appears here.
+
+- **S1** · Which streams lead and which run lighter. **E2** (One Question) and **E3** (Foundation carousels) wait on it.
+- Dreamt: a Reel or the carousel on Instagram, and the four voice takes.
+- Excavations: which of the eight digs he keeps.
+- Voices: his keep, and which permission letters go out.
+- Seven Nights: the rewritten letters (Locked; his approval in words).
+- The meditation guide: his keep, and how people receive it, since S2 rules out promotion in posts and comment-to-DM.
+- Vision and thread, and its daily form: his first trial. Neither is taught, merged or extended before it.
+- Whether this repository becomes private.
+- The look: **W3, W4** (deferred by the founder until "we have greater insight") and whether the house style changes (cream ground, large italic serif, small capitals).
+- **G4** · Channel weighting, and **G7** · the paid test to Seven Nights.
+- **G9** · Pointer from MAKING_OS B8 to the Founder Presence Protocol, with the MAKING_OS Appendix B housekeeping (sections 2, 3, 4, 6, 7, 8, 9, and the archive path convention).
+- Course cadence, duration and price; and "First Threshold" naming both the public cycle and the paid container.
+- First Threshold editorial set: public subtitle, Passage I opening and hinge, citation form, edition of the "Recognition Sutras."
+- Doctrine still to settle: the place of nondual Shaiva Tantra; the Universal Truth Axiom; the Constitution definition wording (rec: leave) and Lexicon P9; the locked brand passage "A recognition runs through every contemplative tradition ...".
+- Audits not yet done: Foundation alignment (annotate, do not revise); Nahua and Aboriginal Dreaming living traditions; held integration text (27 unplaced lines from the 2026-10 `RECOGNITIONS.md` package, and the unapplied sections of `practice/SUBTLE_BODY_AND_ASTRAL.md`).
