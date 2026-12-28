@@ -14,7 +14,7 @@
 - **Dreamt:** the X thread went out 2026-12-28.
 - **Followers, 2026-12-28 (public pages):** Instagram 15, X 10, YouTube 7, TikTok 0.
 - **First numbers (2026-12-24):** 2,741 Shorts views, 79% from two clips that open a question. X averaged about 17 views a post. Log: `strategy/METRICS_DASHBOARD.md`.
-- **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. Source: the `dreamcoherence/site` repository.
+- **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. The Dialogue page takes a private note to the founder in place of instant booking (2026-12-28). Source: the `dreamcoherence/site` repository.
 - **Seven Nights:** each letter goes at 3:33 PM US Eastern, and Night One the day after signup (2026-12-27). People reach it through the profile link only; no post mentions it (founder, S2, 2026-12-27).
 
 **The streams**
