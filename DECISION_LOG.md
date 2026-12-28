@@ -633,3 +633,8 @@ Everything listed as open above this line is closed unless it appears here.
   - **GS5 a** · `operations/EPISODE_RUNBOOK.md`, studio check · "guest link opens the guest view" -> the link is opened signed out, when the invite is made and again the day before, with the two screens named. High.
   - **GS6 a** · same file, section 5a · no delivery route -> a Drive folder for the clips, and an unlisted YouTube upload for the full episode, on the founder's go at T1. Counterargument: unlisted is still an upload before the guest's yes. Answered by naming it to the founder first, keeping it to people with the link, and deleting it after release. Moderate.
   - **GS7 a** · `operations/automation/plan.py` · clips only -> `--release` puts the full episode and its X announcement on the sheet and holds both to the guest's yes. Tested with and without a logged yes. High.
+
+## 2026-12-28: Rick Rubin added to the Voices register
+
+- **Founder request** (2026-12-28), on a Rick Rubin compilation: "there are a handful of great lines from this video that would make for a great dream coherence short... can you do it?"
+- **Applied by Claude under M2, Living tier.** `strategy/VOICES.md` section 5 gains one row, class Ask first. The compilation is a third party's upload; the source is the Jay Shetty Podcast. The passage was read in captions, not heard. Nothing has been cut or posted.

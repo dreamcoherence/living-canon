@@ -80,6 +80,7 @@ Fair use is a defence, not a permission, and does not stop an automatic claim. W
 | James Turrell, 2013 | [3:41](https://www.youtube.com/watch?v=k0TTtAqv2OI&t=221s) | Ask the Charlie Rose show and his studio |
 | Jorge Luis Borges | [23:53](https://www.youtube.com/watch?v=fAM2NJnv3Dk&t=1433s) | Owner not traced |
 | Salvador Dalí, 1965 | [about 5:04](https://www.youtube.com/watch?v=-qyuJI-_LAs&t=304s): his work as the careful execution of his dreams | Passes the test. Reelin' In The Years licenses the footage |
+| Rick Rubin, Jay Shetty Podcast | [1:23:02](https://www.youtube.com/watch?v=60pHJXUjaJY&t=4982s): he reads an old dream journal years later. Found 2026-12-28 through a compilation the founder sent, which leaves this passage out | Passes the turn and the first person; closest to the theme of any living voice so far. Ask the podcast and Rubin. New episodes moved to Netflix and Spotify in 2026, so the owner of this one must be confirmed |
 | Sun Ra | [0:10](https://www.youtube.com/watch?v=oo_ccxHJRTA&t=10s) | Passes the test on a first reading. Owner not traced |
 | Alan Watts, "dream any dream" | | Avoid. [Not being licensed](https://help.alanwatts.org/article/4-guidelines-for-licensing-alan-watts) |
 | Any TED talk | | Avoid. [No clips allowed](https://www.ted.com/about/programs-initiatives/ted-talks/ted-talks-usage-policy) |
