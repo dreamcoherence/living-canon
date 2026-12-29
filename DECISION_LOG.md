@@ -798,3 +798,12 @@ Everything listed as open above this line is closed unless it appears here.
   - **GC20 a** · `canon/RIGOR_MAP.md` · adds 16, the world shows more than itself. High.
 - **Living tier.** Corbin source note (theophanic table in place of the theurgy paragraph), term collisions, catalog entry, intake correction, pointer in `canon/RECOGNITIONS.md`.
 - **Open for the founder.** Whether "showing" is the right plain word.
+
+## 2026-12-29: Foundation, the founder's revision
+
+- **Asked (founder, 2026-12-29).** "we also want to update the foundation essay, sharing the attached version to pull from ... triple check and ensure it's a clear leap forward in the prose before posting". The revised text went live at dreamcoherence.com/foundation the same day.
+- **Ruled a (founder, 2026-12-29, decision card: "Yes, lock the new version").** Locked text, by Continuity Protocol. Exact text is in the diff.
+  - **FE1 a** · `canon/FOUNDATION_ESSAY_I_LOCKED.md` · the essay of 2026-07 -> the founder's revision, word for word from his PDF. Old text kept whole in `archive/superseded/FOUNDATION_ESSAY_I_2026-07.md`. Counter: "the secret is withheld from no one: each night, it is told in full" is lost, and other pieces drew on it. High.
+  - **FE2 a** · `MAKING_OS.md` section 6 and `operations/CRAFT_AND_CALIBRATION.md` · "the nature of the world; the second, the work of a life" -> "the nature of the world, the second the work of a life". Counter: punctuation only. High.
+  - **FE3 a** · `MAKING_OS.md` section 2, Reserved Terms · "grace appears exactly once, as the culmination of Movement VII" -> "grace belongs to one passage only, the culmination of Movement VII". The word now appears twice there. High.
+- **Ruled by Claude under M2 (not a founder ruling).** **FE4 a** · `canon/ESSENCE.md`, `canon/LEXICON.md`, `research/RESOURCE_CATALOG.md` · the quoted line "at once received and still being woven" -> "though the gold was given, the weaving was entrusted", or dated. Counter: the older line is the more compact. High.
