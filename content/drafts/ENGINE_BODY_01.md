@@ -9,7 +9,7 @@
 | Stock | Count | Where | Status |
 |---|---|---|---|
 | Founder lines from episode 1, timestamped, territory-tagged | 26 | `content/bank/bank.jsonl`, ids `ep01-01` to `ep01-26` | Candidate. One (`ep01-14`) is shaped from a disfluent sentence and stays manual. |
-| Foundation lines, verbatim | 55 | bank ids `fnd-01` to `fnd-55` | Candidate. Locked canon, so auto-postable once kept. |
+| Foundation lines, verbatim | 49 | bank ids `fnd-01` to `fnd-55` | Candidate. Locked canon, so auto-postable once kept. |
 | Locked recognitions | 10 | bank ids `rec-locked-01` to `10` | Approved. |
 | Episode 1 clips | 12 | episode thread | In QC. |
 | Daily insight drafts | 14 | `content/drafts/X_DAILY_INSIGHT_01.md` | Draft. |
@@ -91,28 +91,30 @@ The locked essay, verbatim, one numbered carousel a week ("Foundation 1 of 24").
 |---|---|---|---|
 | 1 | ¶1 | The first and only time | T1 |
 | 2 | ¶2 | The everywhere in which every where appears | T1 |
-| 3 | ¶3 | Arriving already ancient | T5 |
+| 3 | ¶3 | Hands long gone | T5 |
 | 4 | ¶4 | The feeling of again | T1 |
 | 5 | ¶5 | A perfuming | T1 |
-| 6 | ¶6 to ¶7 | Each night, it is told in full | T3 |
-| 7 | ¶8 | Within it, it was everything | T3 |
-| 8 | ¶9 | Lucidity is the dawn | T3 |
-| 9 | ¶10 | Entire, radiant with presence | T1 |
+| 6 | ¶6 to ¶7 | A world that has never been | T3 |
+| 7 | ¶8 | The silence in the next room | T3 |
+| 8 | ¶9 | The conversation goes on | T3 |
+| 9 | ¶10 | A day's climb | T1 |
 | 10 | ¶11 | Promises still bind | T1 |
-| 11 | ¶12 | Creation met from within | T1 |
-| 12 | ¶13 | Entered on purpose | T1 |
-| 13 | ¶14 | What it never meets passes by unlived | T2 |
+| 11 | ¶12 | The wager | T1 |
+| 12 | ¶13 | Before the first word | T1 |
+| 13 | ¶14 | Someone still listening | T2 |
 | 14 | ¶15 | A loom | T2 |
-| 15 | ¶16 | Refined anywhere, carried everywhere | T2 |
+| 15 | ¶16 | All the way into silence | T2 |
 | 16 | ¶17 | Something a life becomes | T5 |
-| 17 | ¶18 | The clearing of a spring | T5 |
-| 18 | ¶19 to ¶20 | The task ends; the deepening remains | T5 |
-| 19 | ¶21 to ¶22 | What a life can hold | T5 |
-| 20 | ¶23 to ¶24 | Lucidity decides what that power serves | T1 |
+| 17 | ¶18 to ¶19 | The clearing of a spring | T5 |
+| 18 | ¶20 | Already moving | T5 |
+| 19 | ¶21 to ¶22 | The apprenticeship in listening | T5 |
+| 20 | ¶23 to ¶24 | Wings | T1 |
 | 21 | ¶25 | Bearings and music | T6 |
-| 22 | ¶26 to ¶27 | Something has always been calling | T5 |
-| 23 | ¶28 to ¶29 | The golden thread | T5 |
-| 24 | ¶30 to ¶32 | Now it is met | T1 |
+| 22 | ¶26 to ¶27 | The past, too, can sing | T5 |
+| 23 | ¶28 to ¶30 | The Golden Thread | T5 |
+| 24 | ¶31 to ¶33 | Now it is met | T1 |
+
+*(Renumbered 2026-12-29 for the revised essay, 33 paragraphs.)*
 
 Rule for the series: it is the essay, so it carries no hooks, no music trend, and no call to action. It is the library's anchor, not its reach engine (moderate on reach).
 

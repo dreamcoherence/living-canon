@@ -4,7 +4,7 @@
 
 ### Canon (2026-12-29, Foundation revised)
 
-- The Foundation essay is replaced by the founder's revision; the earlier text is archived. Lines that quote it follow. Rulings FE1 to FE4 in `DECISION_LOG.md`.
+- The Foundation essay is replaced by the founder's revision; the earlier text is archived. Lines that quote it follow, including the protected lines in `MAKING_OS.md`, the content bank and the Dreamt drafts. Rulings FE1 to FE6 in `DECISION_LOG.md`.
 
 ### Canon and research (2026-12-29, the founder's saved posts)
 
