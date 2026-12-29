@@ -28,7 +28,7 @@ It is the pattern formed over time as attention, longing, talent, encounter, and
 
 The **song of the soul** is a person's distinct dream, the life only this one can live. The **vision** is as much of that song as can be seen now, clearly enough to act on. The **golden thread** is the song's continuity through time: how it passes from vision into days, and how one life's dream joins the dream it shares with others.
 
-So the thread is followed in two motions. It is received, through the noticing described below. It is also woven: a vision is given a shape, an act is chosen, the world answers, and the vision is revised in the light of the answer. A thread that is only listened for stays a longing. See `canon/ESSENCE.md`.
+So the thread is followed in two motions. It is received, through the noticing described below. It is also woven: a vision is given a shape, an act is chosen, the world answers, and the vision is revised in the light of the answer. A thread that is only listened for stays a longing. See `canon/ESSENCE.md`, and `canon/THE_HEART_AND_IMAGINATION.md` for the two centers the thread runs between.
 
 ## The human promise
 

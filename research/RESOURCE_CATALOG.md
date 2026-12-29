@@ -341,7 +341,7 @@ Inhabit the felt sense of the wish fulfilled rather than the felt sense of the w
 
 ### Assumption as creative power
 
-The assumption one inhabits, the deep settled sense of what is already so, shapes what becomes available. Goddard's own teaching is stronger than a structural reading, and the catalog states it as he did: a persisted assumption becomes fact in the world. The work holds that strong form as his wager, a sibling to its own (`canon/RIGOR_MAP.md` entry 12), and practices the layer that can be tested: assumption shapes perception, action, and participation in what unfolds. Source note: `research/SOURCE_NOTES/NEVILLE_GODDARD.md` (2026-12-19).
+The assumption one inhabits, the deep settled sense of what is already so, shapes what becomes available. Goddard's own teaching is stronger than a structural reading, and the catalog states it as he did: a persisted assumption becomes fact in the world. The work holds that strong form as his wager, a sibling to its own (`canon/RIGOR_MAP.md` entry 12), and practices the layer that can be tested: assumption shapes perception, action, and participation in what unfolds. Source note: `research/SOURCE_NOTES/NEVILLE_GODDARD.md` (2026-12-19; read again from the books, 2026-12-29).
 
 ### Imaginal revision (Goddard)
 
@@ -589,6 +589,20 @@ A candidate Coherence Log entry surfaces from this catalog entry: the phrase *th
 **Routing decision.** Rigor Map (proposals P1 to P3 on claims 5 and 8), Practice (P4), term collisions, content engine. Intake report: `operations/intake/2026-12-20-nyt-why-do-we-dream.md`.
 
 **Date entered.** 2026-12-20.
+
+---
+
+## 15. Henry Corbin, *Alone with the Alone: Creative Imagination in the Sufism of Ibn Arabi* (1969; Mythos printing 1998)
+
+**What it is.** A study of how prayer, love, and imagination work in Ibn Arabi, with Suhrawardi and Proclus close behind. Scholarship written by someone who is also persuaded.
+
+**What the work takes.** A vision answers as well as being held. The song and the life make each other, like the two focuses of an ellipse. The heart as the organ of imagination. Interpretation as raising. Praise, for what the older words glorification and theurgy pointed to. Developed in `canon/THE_HEART_AND_IMAGINATION.md`.
+
+**What it leaves.** The personal Lord of Islam is not turned into a higher self. The imaginal world is not presented as fact.
+
+**Handling.** Quote with page and name. Ibn Arabi is met here through Corbin, and scholars differ with him, so write "Corbin's Ibn Arabi." Source note: `research/SOURCE_NOTES/CORBIN_ALONE_WITH_THE_ALONE.md`.
+
+**Date entered.** 2026-12-29.
 
 ---
 

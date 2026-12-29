@@ -77,6 +77,11 @@ A recognition enters Candidate the moment it surfaces, in whatever form it arriv
 *The song of the soul is each person's distinct dream, and the golden thread is weaving that dream into existence.*
 Founder's words, lightly joined, from his statement of the essence. Source and full text: `canon/ESSENCE.md`. Not yet calibrated to voice.
 
+### From the founder, 2026-12-29
+
+*The glorification of God is the realization of the Self is the awakening of the dream and the dynamic dance of consciousness and the context in which it's creating and communing.*
+Founder's words, on what Corbin is pointing to. It touches the locked position, so it is held here unpromoted. A reading in plain language is in `canon/THE_HEART_AND_IMAGINATION.md`, Praise.
+
 ### From the First Threshold handoff, 2026-10-23
 
 *Drawn from the 2026-10-23 First Threshold handoff. These lines were drafted in collaboration with AI and do not enter Locked until they pass the Rigor Map, the voice gate, and founder resonance. Lines marked [held elsewhere] are already stated in identity canon and need not be promoted here.*

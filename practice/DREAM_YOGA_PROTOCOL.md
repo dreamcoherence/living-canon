@@ -16,6 +16,21 @@ Before movement, speech, or phone, turn toward the night.
 
 Write image, feeling, fragment, symbol, or absence.
 
+### Reading a dream
+
+To read a dream is to raise it toward what it means, and then bring one thing back down (`canon/THE_HEART_AND_IMAGINATION.md`, Interpretation). Drafted 2026-12-29, untested as written.
+
+- **Cue.** The dream is already on paper.
+- **Tell it** in the present tense, once, without explaining.
+- **Find where it was brightest.** One image. Name its quality in a word or two.
+- **Raise it.** Ask where that quality is alive in your waking life, or where it is missing.
+- **Bring it down.** One small act today that gives the quality somewhere to live.
+- **Stopping point.** One sentence of meaning, and one act or none.
+- **Smallest version.** The brightest image, copied out by hand.
+- **After a gap.** Begin with the last dream you remember, however old.
+
+Leave symbol dictionaries closed and make no forecast from it. A dream about another person is read for what it shows the dreamer. When someone else helps with the reading, they offer, and the dreamer says what is true. Keep the image. It will give something else next year.
+
 ## Stage 2: Day Lucidity
 
 Use waking experience to train dream recognition.
@@ -47,7 +62,7 @@ Repeat the intention for as long as it stays settled. When repeating it turns in
 When lucidity arises:
 
 - stabilize,
-- look at hands or ground,
+- look at hands or ground, or take hold of something that stands still, a table or a tree (Goddard's method, *Out of This World*, ch. 3),
 - remember the dreamlike nature,
 - ask the dream what it is showing,
 - practice shaping gently,

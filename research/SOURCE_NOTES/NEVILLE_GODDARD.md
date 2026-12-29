@@ -1,14 +1,13 @@
 # Source Note: Neville Goddard
 
-**Status:** SOURCE-DEPENDENT until every field marked TO VERIFY is completed. No claim from this note is promoted to canon or quoted publicly before verification. Opened 2026-12-19 on founder direction: Goddard's perspective on manifestation is "profound and important and relevant to our work."
+**Status:** SOURCE-DEPENDENT for fields still marked TO VERIFY. Read again 2026-12-29 in a supplied collected edition (section at the end). No claim from this note is promoted to canon or quoted publicly before verification. Opened 2026-12-19 on founder direction: Goddard's perspective on manifestation is "profound and important and relevant to our work."
 
 ## Bibliographic identity and edition
 
 Neville Lancelot Goddard (1905 to 1972), born in Barbados, taught in New York and Los Angeles. Primary texts for this note:
 
 - *Feeling Is the Secret* (1944). Checked against a public-domain PDF (Global Grey edition), 2026-12-19.
-- *The Power of Awareness* (1952). TO VERIFY: chapter "Assumptions Harden into Fact" and the line below.
-- *Awakened Imagination* (1954); *The Law and the Promise* (1961). TO VERIFY before quotation.
+- *The Power of Awareness* (1952); *Awakened Imagination* (1954); *The Law and the Promise* (1961). Checked 2026-12-29 in the collected edition, quoted by chapter because it has no page numbers.
 - Lectures (1960s, transcribed). Lecture transcripts circulate in many unofficial versions; quote only from a checked text.
 
 ## Primary or secondary status
@@ -24,7 +23,9 @@ Checked in *Feeling Is the Secret* (2026-12-19):
 - Ch. 2, Sleep: "Your subconscious gives form to your desires only when you feel your wish fulfilled."
 - Ch. 2, Sleep: "It is in sleep and in prayer, a state akin to sleep, that man enters the subconscious".
 
-TO VERIFY: "An assumption, though false, if persisted in will harden into fact" (*The Power of Awareness*); "Imagination creates reality" (lectures); "The world is yourself pushed out" (lectures, wording varies).
+Verified 2026-12-29: "an assumption, though false, if persisted in, will harden into fact" (*The Power of Awareness*, ch. 4; also *Awakened Imagination*, ch. 1). "Imagining creates reality" (*The Law and the Promise*, ch. 1; note Imagin*ing*).
+
+TO VERIFY: "The world is yourself pushed out" is not in the collected edition. If it is his, it is from a lecture. Do not quote it.
 
 ## Verified concepts
 
@@ -80,4 +81,32 @@ His strong claims are quoted as his, in his words, never restated as Dream Coher
 
 ## Claims requiring primary verification
 
-The three TO VERIFY quotations above, page numbers for all quotations, and the Abdullah attribution.
+"The world is yourself pushed out"; page numbers for all quotations; Abdullah, who appears in the books only as "my friend Abdullah" (*Awakened Imagination*, ch. 2).
+
+## Second reading, 2026-12-29
+
+*The Neville Goddard Deluxe Collection* (Noah Press reprint, epub, supplied by the founder). The shorter books and *The Power of Awareness* were read through. *The Law and the Promise* and *Freedom for All* were read in part. The rest was searched by subject. The file stays out of this repository.
+
+**What the first note missed**
+
+- **Of and from.** One lives "not as an onlooker thinking of the end, but as a partaker thinking from the end" (*Awakened Imagination*, ch. 2). This is the center of his method.
+- **Forgiveness is the test.** "The supreme test of Sonship is the forgiveness of sin." "The test that your imagination is Christ Jesus, the Son of God, is your ability to forgive sin" (*Awakened Imagination*, ch. 1). Revision exists for this.
+- **Frequency.** "It is the frequency, not the length of time, that makes it natural" (*The Power of Awareness*, ch. 22).
+- **Inner speech.** Tomorrow is prepared in the conversations held inside today (*Awakened Imagination*, ch. 5). It meets our "inner speech" in the Lexicon entry for Lucidity.
+- **A lucid dreaming method.** On surprising himself dreaming he takes hold of a chair, a table, a stairway, or a tree, commands himself to awake, and is "no longer the servant of my vision but its master" (*Out of This World*, ch. 3). Added to `practice/DREAM_YOGA_PROTOCOL.md` stage 5.
+- **Night review in reverse**, from getting into bed back to getting up, to train attention (*The Power of Awareness*, ch. 6).
+- **Desire as address.** "God speaks to you through the medium of your basic desires" (*Freedom for All*, ch. 7). He adds that desires change when the conception of oneself changes, which our discernment tests need.
+- **The dream.** "The universe which we study with such care is a dream, and we the dreamers of the dream" (*The Search*). His later telos is to wake from it. Ours is to live it awake.
+- **Grace above technique.** *The Law and the Promise*, ch. 15, sets the Promise over the Law. He did not think method was the summit.
+
+**Not imported**
+
+- Influencing a person without their knowledge; the subject "has no power to resist," with the one exception of a state he could not wish true of another (*Prayer: The Art of Believing*). The exception does not supply consent.
+- Failure as weakness of consciousness (*The Power of Awareness*, ch. 24); feeling as the cause of all disease (*Feeling Is the Secret*, ch. 1).
+- A refused burial explained as the dead soldier's own wish (*Seedtime and Harvest*, ch. 4).
+- A testimonial in *The Law and the Promise* in which a man who asked for food is helped in imagination only. Imagination does not replace the meal.
+- Vibration and magnetism as mechanism; the subconscious as wife.
+
+**Caution on quotations within Goddard.** He quotes Blake, Scripture and others from memory, sometimes loosely and without credit. Check each against its original before use.
+
+**With Corbin.** Goddard teaches how to live from the wish. Corbin teaches how to hear whose wish it is. See `canon/THE_HEART_AND_IMAGINATION.md`.

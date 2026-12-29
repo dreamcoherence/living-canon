@@ -69,3 +69,4 @@ No product should be built unless it answers:
 4. How does it connect to the larger method?
 5. Can AI produce 80% of the operational material?
 6. What must the founder personally supply?
+7. Does it lead people to their own song, or to ours?

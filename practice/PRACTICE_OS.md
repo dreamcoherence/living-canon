@@ -24,6 +24,10 @@ Repattern the assumed self.
 
 I Am inquiry, assumption practice, revision, future-state embodiment, self-concept audit. Assumption, living from the end, and revision are Neville Goddard's methods (`research/SOURCE_NOTES/NEVILLE_GODDARD.md`).
 
+**Living from the end.** Stand inside the scene instead of watching yourself in it. Return to it often. Goddard is plain that frequency matters more than length: a state grows natural by being gone back to.
+
+**Revision.** In the evening, take one moment of the day that went badly and imagine it again as you wish it had gone, beginning with your own part. Stop when you can picture the other person without tightening, or after five minutes. Smallest version: one sentence you wish you had said. After a gap, begin with today. Its purpose in Goddard is forgiveness. The record of what happened stays true. If someone was harmed, revision prepares the apology and does not stand in for it. Traumatic memory belongs with trained support.
+
 ### 4. Dream Coherence
 
 Bring sleep dreams into the path.
@@ -64,6 +68,22 @@ For days between the weekly sessions. Drafted 2026-12-28, first version, unteste
 - **After a gap.** Begin with today. A flat morning is an observation.
 
 The sentences direct attention and choice. They do not guarantee the day (`canon/RIGOR_MAP.md` entries 12 and 13).
+
+## Heart and answer
+
+A sitting that lets a vision ask for something (`canon/THE_HEART_AND_IMAGINATION.md`). Drafted 2026-12-29, first version, untested: the founder tries it before it is taught. It stands apart from Vision and thread and changes nothing there.
+
+- **Cue.** Once a day, seated, before the first message or after the last.
+- **Rest.** Let attention settle behind the breastbone until the breath is easy there.
+- **Enter.** Let one scene come from the life you are drawn toward. Step into it. Feel the floor.
+- **Ask.** Let the scene look back at you. Ask it, "What do you ask of me today?" Then wait three breaths without helping.
+- **Take.** Accept the first answer that is small, harms nobody, and can be done today. Leave any answer that flatters you, hurries you, or tells you what someone else should do.
+- **Stopping point.** One act, or ten minutes, whichever comes first. No answer is an observation.
+- **In the evening.** One line on what you did and what the day did with it. Include it when the day said no.
+- **Smallest version.** A hand on the chest, one breath, the question.
+- **After a gap.** Begin with today.
+
+Leave it aside while sleep is short, or when images are arriving with orders in them (`operations/SAFETY_AND_RED_TEAMING.md`).
 
 ## Protocol development loop
 

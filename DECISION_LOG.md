@@ -707,3 +707,23 @@ Everything listed as open above this line is closed unless it appears here.
 
 - **VT1** (Claude, under M2; Living). The founder's dark room notes of 2026-12-28 go into the shared tools: the clear-skin look for films where he is alone on screen, each shot learning its own light, and a second listener (`listen.py`) that finds clipped or missing words before he sees a file. A full episode is now encoded once, in pieces that survive a stop. C+ for conversations is unchanged.
 - **Fixed.** Files passed through the skin step came out about 2 levels in 255 darker everywhere, too little to notice. New files do not.
+
+## 2026-12-29: Goddard and Corbin, read from the books
+
+- **Direction (founder, 2026-12-29).** Assimilate the Goddard collection "properly" and Corbin's book "distilled into dream coherence language." Intake: `operations/intake/2026-12-29-goddard-and-corbin.md`. No Locked file is touched.
+- **Ruled by Claude under M2 (not founder rulings).** Old text is quoted where text was replaced. Everything else is added.
+  - **GC1 a** · `canon/THE_HEART_AND_IMAGINATION.md` · (none) -> new Governed file. Rationale: the canon used both writers as credits and had no account of heart, answer, or interpretation. Counter: another canon file, when fewer is better. Kept because seven files now point to one place. Moderate to high.
+  - **GC2 a** · `canon/ESSENCE.md` · "Four relations keep this exact." -> "Five relations keep this exact.", with "The song and the life make each other"; pointer in Where it begins. Counter: the founder's source statement does not say it. It agrees with his approved line on the way reality wishes to live through you. High.
+  - **GC3 a** · `canon/LEXICON.md` v1.5 -> v1.6 · adds Heart, Imagination, Interpretation, Praise. Counter: more reserved words to keep. High.
+  - **GC4 a, provisional** · `canon/LEXICON.md` · adds Perfect Nature. Counter: the guide of that name is unfinished and may settle on other words. If so, the guide wins. Moderate.
+  - **GC5 a** · `canon/RIGOR_MAP.md` 8 and 12 · pages, the forgiveness test, and two new failure points (steering a named person; failure as a defect). High.
+  - **GC6 a** · `canon/RIGOR_MAP.md` · adds 14 (the heart as a place of knowing) and 15 (the calling and the life make each other, a wager). High for 14, moderate for 15.
+  - **GC7 a** · `canon/ONTOLOGY.md`, `canon/GOLDEN_THREAD.md`, `canon/CANON_OS.md`, `canon/LINEAGE_MAP_FORTIFIED.md` · pointers; Suhrawardi and Proclus named; further divergences from Goddard. High.
+  - **GC8 a** · `practice/PRACTICE_OS.md` stage 3 · living from the end and revision defined; both had only been named. Revision ends in forgiveness and never replaces repair. High.
+  - **GC9 a, untested** · `practice/PRACTICE_OS.md` · adds Heart and answer. Counter: a third untried practice. It stands apart from Vision and thread, which is unchanged, and is not taught before the founder's trial. Moderate.
+  - **GC10 a, untested** · `practice/DREAM_YOGA_PROTOCOL.md` · adds Reading a dream; stage 5 gains taking hold of something that stands still. High.
+  - **GC11 a** · `practice/THRESHOLD_ONE_COURSE_SPINE.md` module 7, lineage line. High.
+  - **GC12 a** · `canon/RECOGNITIONS.md` Candidate · the founder's sentence of 2026-12-29, in his words, unpromoted because it touches the locked position. High.
+- **Living tier.** Both source notes rebuilt with chapters and pages; term collisions; catalog entry 15; `strategy/OFFER_LADDER.md` product law question 7; `PROJECT_INDEX.md`.
+- **Correction to our own notes.** "The world is yourself pushed out" was not found in the Goddard collection and is not to be quoted. The line usually given as "Imagination creates reality" reads "Imagining creates reality" in *The Law and the Promise*.
+- **Open for the founder.** His trial of Heart and answer; the wording of Perfect Nature; whether the sentence goes further.
