@@ -71,13 +71,35 @@ Ibn Arabi tells of a man who was given a cup of milk in a dream and made himself
 - Waking life can be read the same way. One asks what it is giving one to know.
 - **Raise your own. Never assign.** Goddard tells of a soldier killed in Korea whose burial was refused at home because he was an Indian, and who was then buried at Arlington with full honors. The burial "had to be refused," he says, for the man to have the hero's death he dreamed of. That is a reading used to excuse a wrong. Nobody's suffering is read to them as a meaning they chose (`canon/ONTOLOGY.md`, Suffering boundary).
 
+## Showing
+
+Corbin's word is **theophanic**. A theophany is an appearing of the divine, and for his Ibn Arabi the whole of creation is one. The imagination that can see it is the same imagination that is making it, at work in a person. This is the center of the book, and the founder's word for what he wants carried over (2026-12-29).
+
+The plain word here is **showing**. The world shows more than itself. A woman at a bus stop shakes the rain from her umbrella and turns, and for a second you see how entirely she is there. She has not changed. She was showing all along.
+
+Four things follow.
+
+**Waking life is met the way a dream is.** Because the world is a showing, Corbin writes, it asks to be interpreted, as dreams do, and a consciousness "awakened to the true nature of the world" can go further than its facts (p. 208). This is the nearest thing in the book to our own first claim. To be lucid in the day is to notice that it is showing something.
+
+**What shows takes the shape of the one who sees.** The form of every theophany answers to the form of the consciousness it comes to (p. 232). Light in colored glass takes the color. So nobody sees the whole, and another person's seeing is no threat to yours. Each showing also widens the one who receives it, and makes room for the next (p. 207).
+
+**You are one of the places it shows.** Ibn Arabi's path for each being is that its Lord is manifest "in him, to him and by him," and that he thereby becomes "what he should be" (p. 257). Seeing the light in a face is half of it. Being a face is the other half.
+
+**The same image can go dark.** Once the sign is taken for the whole of what it shows, it stops showing. Corbin calls that idolatry (p. 187). It happens to teachers and lovers, and to visions of one's own life.
+
+This gives the founder's sentence its ground. "The glorification of God" is the showing. "The realization of the Self" is what becomes of the one it shows through. "The awakening of the dream" is the world seen as a showing. The dance of consciousness and its context is the third point above: what appears and the one it appears to keep shaping each other. The passage on page 257 already joins the first two in one act.
+
+The objection is serious. A mind under strain also finds that everything is showing it something. The difference can be checked. In a true showing the person at the bus stop becomes more herself, and you want nothing from her. When strangers and license plates carry messages meant for you, that is a reason to sleep, eat, and talk to someone (`operations/SAFETY_AND_RED_TEAMING.md`). And nobody is loved well as a window. The woman with the umbrella has her own errand.
+
+The luminous realm (`canon/LEXICON.md`) is our own picture of this shared world as it shows. It remains ours and is not to be credited to Corbin.
+
 ## Praise
 
 The heliotrope turns with the sun, and Proclus called the turning a hymn. "Each thing prays according to the rank it occupies in nature," he wrote, and sings praise as far as it is able. A plant is able to turn.
 
-This is what the old word *theurgy* comes to in our language. The Greek means divine work. The word here is **praise**: to live what you are so fully that it shows where it came from. A table made with whole attention is praise. So is an apology that costs something. It summons nothing. Corbin's Ibn Arabi says the greatest knowers declined to use the heart's power over things, and that when they did create, the creating was not theirs alone.
+Corbin tells the story because the flower shows its sun by turning toward it. In his words it has a theophanic function. The word here is **praise**: to live what you are so fully that it shows where it came from. Showing is what the world does. Praise is a person joining in. A table made with whole attention is praise. So is an apology that costs something. It summons nothing. Corbin's Ibn Arabi says the greatest knowers declined to use the heart's power over things, and that when they did create, the creating was not theirs alone.
 
-This gives the founder's sentence its plain reading. When a life is lived as itself, the source of it is made visible, the one living it is made real, and the dream comes awake to what it is. Those are one event, seen from three sides.
+So the founder's sentence can be said plainly. When a life is lived as itself, the source of it is made visible, the one living it is made real, and the dream comes awake to what it is. Those are one event, seen from three sides.
 
 ## The tests
 
@@ -97,8 +119,11 @@ Certainty, intensity, and lost sleep pass none of these.
 - That an image lived from inside changes what is noticed and attempted: practice-testable.
 - That the heart is a place of knowing: a contemplative finding, corrected by the tests (`canon/RIGOR_MAP.md` entry 14). It says nothing about the organ of flesh.
 - That a life and its source bring each other about: metaphysical wager, lineage-supported. No practice depends on it.
+- That the world is a showing: poetic disclosure, and as metaphysics a wager (`canon/RIGOR_MAP.md` entry 16). That a person or a day can be seen with more in it: practice-testable.
 - Perfect Nature, praise, song: poetic disclosure.
 
 ## Source: the founder, 2026-12-29
 
 > the active imagination, the powers of the heart, the Perfect Nature, and making theurgy as he describes relevant and distilled into dream coherence language... essentially the experience he's pointing to is one we are to reanimate in our own language, the glorification of God is the realization of the Self is the awakening of the dream and the dynamic dance of consciousness and the context in which it's creating and communing...
+
+His correction, the same day: "theophanic is the word i meant not theurgy." His first message is left as he wrote it. Read *theophanic* where it says *theurgy*.
