@@ -85,7 +85,7 @@ His strong claims are quoted as his, in his words, never restated as Dream Coher
 
 ## Second reading, 2026-12-29
 
-*The Neville Goddard Deluxe Collection* (Noah Press reprint, epub, supplied by the founder). The shorter books and *The Power of Awareness* were read through. *The Law and the Promise* and *Freedom for All* were read in part. The rest was searched by subject. The file stays out of this repository.
+*The Neville Goddard Deluxe Collection* (Noah Press reprint, epub, supplied by the founder). The shorter books and *The Power of Awareness* were read through first; the remaining books, read in part at first, were finished the same day (third pass, below). The file stays out of this repository.
 
 **What the first note missed**
 
@@ -106,6 +106,28 @@ His strong claims are quoted as his, in his words, never restated as Dream Coher
 - A refused burial explained as the dead soldier's own wish (*Seedtime and Harvest*, ch. 4).
 - A testimonial in *The Law and the Promise* in which a man who asked for food is helped in imagination only. Imagination does not replace the meal.
 - Vibration and magnetism as mechanism; the subconscious as wife.
+
+**Third pass, 2026-12-29: the remaining books read in full**
+
+*The Law and the Promise*, *Freedom for All*, *He Breaks the Shell*, *Your Faith Is Your Fortune*, *I Know My Father*, *At Your Command*. What they add:
+
+- **I AM before the wish.** Attention leaves the problem and rests on "just being", unconditioned, until one feels "faceless and formless"; only then is the quality felt (*At Your Command*; *Your Faith Is Your Fortune*, ch. 3). Three steps: "I AM; I AM free; I really AM!" (*Your Faith*, ch. 6). His central early method, missing from our first two readings. Now in `practice/PRACTICE_OS.md` stage 3.
+- **Greater than any conception.** "You are and always will be greater than any conception you will ever have of yourself" (*Your Faith*, ch. 4).
+- **Of and as.** To be aware, to be aware of something, "to be aware as" (*Freedom for All*, ch. 2). In thinking of, "there is always subject and object"; "We can't commit ourselves to what we do not love" (*The Law and the Promise*, ch. 8).
+- **Amnesty first.** Before meditation, "free every man in the world from blame" (*At Your Command*). His reason, that each person's self-conception is their reward, is not carried over.
+- **The prophet.** He tells what "can be built up", and nothing inevitable (*The Law and the Promise*, ch. 4), with Blake's note on Watson, p. 14 (matched to the annotation as published online by ASU Libraries, 2026-12-29).
+- **Rest afterward.** Forced stillness is "a quiet tension, which is nothing more than compressed anxiety" (*Your Faith*, ch. 27).
+- **No masters.** "Only slaves have masters" (*Your Faith*, ch. 4). It supports test 6.
+- **An image that asks.** Goddard opens *The Law and the Promise*, ch. 9, with Blake on making "a Friend & Companion of one of these Images of wonder, which always entreats him to leave mortal things". The image entreats the viewer. Goddard uses the passage only for entering the image, so the third way of holding a vision still rests on Corbin, with Blake as a second witness. Original not yet checked (*A Vision of the Last Judgment*).
+
+**Also not imported**
+
+- "No matter what happens to man in this world, it is never an accident" (*At Your Command*); the law by which the rich grow richer called "most just and merciful".
+- Any wish accepted because it is wanted: "Do you really want it? ... That is all that is necessary" (*At Your Command*). This is the gap Corbin fills.
+- Denial that germs, drugs, or diet have effects. Never used, in any setting.
+- Testimonials as evidence: race wins, a jury and a pupil changed by imagining them, healings, the *Titanic* foreseen in a novel.
+
+**Who said it.** In *The Law and the Promise*, ch. 6, Goddard credits "An assumption, though false, if persisted in, will harden into fact" to Anthony Eden. Elsewhere he states it as his own conviction. No original in Eden was found on 2026-12-29. Cite it as Goddard's wording, with the book and chapter, and do not call it his coinage.
 
 **Caution on quotations within Goddard.** He quotes Blake, Scripture and others from memory, sometimes loosely and without credit. Check each against its original before use.
 

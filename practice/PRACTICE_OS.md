@@ -24,7 +24,9 @@ Repattern the assumed self.
 
 I Am inquiry, assumption practice, revision, future-state embodiment, self-concept audit. Assumption, living from the end, and revision are Neville Goddard's methods (`research/SOURCE_NOTES/NEVILLE_GODDARD.md`).
 
-**Living from the end.** Stand inside the scene instead of watching yourself in it. Return to it often. Goddard is plain that frequency matters more than length: a state grows natural by being gone back to.
+**I Am inquiry.** Sit and say inwardly, "I am," and add nothing after it. When a problem, a role, or a wish finishes the sentence, let it go and begin again. Stay with the plain fact of being here. Only then, if there is a quality to live from, let it join: I am, I am free. Goddard teaches this order in his early books, the bare "I am" first and the wish second, so that the wish is met by someone who is already whole without it. Stop after five minutes. Smallest version: one breath, "I am," unfinished. After a gap, begin with that breath. If you begin to feel unreal or far from your body, open your eyes, feel your feet, and leave it for another day.
+
+**Living from the end.** Stand inside the scene instead of watching yourself in it. Return to it often. Goddard is plain that frequency matters more than length: a state grows natural by being gone back to. Before you begin, let everyone in the scene off the hook, yourself included. When it feels lived, leave it and rest. Checking for results is the wish again.
 
 **Revision.** In the evening, take one moment of the day that went badly and imagine it again as you wish it had gone, beginning with your own part. Stop when you can picture the other person without tightening, or after five minutes. Smallest version: one sentence you wish you had said. After a gap, begin with today. Its purpose in Goddard is forgiveness. The record of what happened stays true. If someone was harmed, revision prepares the apology and does not stand in for it. Traumatic memory belongs with trained support.
 

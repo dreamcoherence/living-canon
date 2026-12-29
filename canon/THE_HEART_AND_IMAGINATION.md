@@ -32,8 +32,10 @@ An image can be a window or a curtain, and the same image can be one on Monday a
 ## Three ways to hold a vision
 
 1. **Looking at it.** The vision is over there. This is where everyone starts, and where most visions stay.
-2. **Living from it.** Goddard's great distinction is between thinking *of* the end and thinking *from* it. The door is open, the coat is on the hook, someone is calling from the kitchen. From inside, a different next step looks natural.
+2. **Living from it.** Goddard's great distinction is between thinking *of* the end and thinking *from* it. The door is open, the coat is on the hook, someone is calling from the kitchen. From inside, a different next step looks natural. What carries a person across is love of the life itself. Nobody can stay long inside something they only think they ought to want.
 3. **Being asked by it.** Corbin's Ibn Arabi supplies what comes next. Prayer there is a conversation, and one waits for the answer. Held long enough, a vision answers back. It wants less of one thing. It wants a phone call made. It turns out to be about someone else.
+
+Goddard has a line that belongs here, and it goes further than the use he made of it: "You are and always will be greater than any conception you will ever have of yourself." Any vision is a conception. So it can be loved, lived from, and still be outgrown, and the song it came from is not lost when it changes.
 
 The second without the third is how a person builds, with great skill, a life they borrowed. The third without the second is a longing that never moves in. Dream Coherence asks for both. This is what the work adds to each source, and the reason the two were read together: **Goddard teaches how to live from the wish. Corbin teaches how to hear whose wish it is.**
 
@@ -63,6 +65,7 @@ Ibn Arabi tells of a man who was given a cup of milk in a dream and made himself
 
 **And what is raised comes back down as an act.** Joseph read Pharaoh's dream, and then he told him to store grain. On Jacob's ladder the angels go both ways. A reading that only rises is an ornament. One that only descends is advice. This return is our own addition. Ibn Arabi faults Joseph for looking for his dream's meaning in events, and we keep his warning: the meaning comes first.
 
+- **A seer, with no decree.** Blake wrote in the margin of a book that a prophet says "If you go on So, the result is So," and that a prophet is "a Seer not an Arbitrary Dictator." An interpreter may say where a road appears to lead. The person can still turn, and is told so.
 - The dreamer decides whether a reading is true. The interpreter offers.
 - An image is never used up. Like a score, it is played again, and it gives something else in another year.
 - Waking life can be read the same way. One asks what it is giving one to know.
