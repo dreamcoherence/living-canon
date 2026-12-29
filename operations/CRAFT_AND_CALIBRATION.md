@@ -41,7 +41,7 @@ Use the approved words for the surface. Do not compose a new definition where on
 | Signature, site footer | Recognize the dream in order to author it on purpose. | Locked |
 | Where it leads | The freedom it leads to is not an exit. It is the freedom to live this dream awake, and to dream it well. | Locked |
 | The central question | How does reality uniquely wish to become itself through this life? | Locked |
-| The name | The first word names the nature of the world; the second, the work of a life. | Locked (Foundation) |
+| The name | The first word names the nature of the world, the second the work of a life. | Locked (Foundation, revised 2026-12-29) |
 
 **The shape of the idea, for conversation and for briefing others** (Claude's working explanation, not approved copy):
 
