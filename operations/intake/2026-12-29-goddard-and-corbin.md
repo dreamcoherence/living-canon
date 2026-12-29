@@ -40,3 +40,7 @@ Steering a named person by imagination. Failure as a defect of consciousness. Il
 - His trial of Heart and answer (`practice/PRACTICE_OS.md`).
 - The wording of Perfect Nature, once his meditation guide is settled.
 - Whether his sentence of 2026-12-29 stays a Candidate or goes toward a gate.
+
+## Correction, 2026-12-29
+
+The founder: "theophanic is the word i meant not theurgy." Finding 5 above answered the wrong word. *Theophanic* is now **showing** (`canon/THE_HEART_AND_IMAGINATION.md`, Showing), and praise stands for glorification alone. The text above is left as the record.

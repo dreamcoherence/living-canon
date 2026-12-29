@@ -46,7 +46,24 @@ Parts One and Two and the Epilogue read whole; most of the Introduction; selecte
 | Divine response | Company, then presence, then hearing the answer in all things | 251 |
 | Witness | The image testifies for or against the one who imagines it | 264 |
 
-**On theurgy.** The word hardly occurs in the book. It turns up in the notes on Proclus. What readers call Corbin's theurgy is made of two things: the Proclus pages, and the chapters on creative prayer. Our note says so, and our word is praise.
+**On theophanic, the book's central word** (corrected 2026-12-29; the founder meant *theophanic* where he first wrote *theurgy*, a word the book hardly uses). It and its relatives occur several hundred times.
+
+| Point | What the book says | Where |
+|---|---|---|
+| Creation | Creation is essentially a theophany, and the imagination active in a person is the organ of it | 182 to 183 |
+| Veil | The image can grow opaque and trap us in idolatry, or grow transparent | 187 |
+| Growing capacity | Each theophany increases the capacity to receive a new one | 207 |
+| Waking and dream | Earthly life is of the same order as visions in dream; the world "consists of 'apparitions' which demand to be interpreted and transcended", by a consciousness "awakened to the true nature of the world" | 208 |
+| The measure of the seer | "the form of every theophany is correlative to the form of the consciousness to which it discloses itself" | 232 |
+| The work of the heart | "permitting things and beings to fulfil their theophanic function. And that is the only thing that counts" | 239 |
+| Each being's path | The Lord is manifest "in him, to him and by him", and he thereby realizes "what he should be" | 257 |
+| Beauty | "Beauty is the theophany par excellence" | 163 |
+| Body and spirit | Reconciled "on the theophanic plane", in love | 157 |
+| Each their own | Khidr leads each disciple to his own theophany | 61 |
+| Perfect Nature | Suhrawardi asks his Perfect Nature to show itself "in the most beautiful (or highest) of theophanies" | 274 |
+| Distinct from Incarnation | A theophany is a recurring event in the soul; Corbin sets it against a single event in history | 276, and note to 111 |
+
+Our word for it is *showing* (`canon/LEXICON.md`). Our plain word is smaller than his: he means God appearing, inside Islam, and we say so when we credit him.
 
 **Where we part from him**
 
