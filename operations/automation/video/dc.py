@@ -460,16 +460,28 @@ def look_for(job, c):
 def assemble(job, c, W):
     """Join pieces of raw exports named in "cut" and carry their captions onto the new timeline."""
     base, cues, joints, at, inp, chain = job["base"], [], [], 0, [], []
-    key = json.dumps([[k, os.path.getmtime(os.path.join(base, k["src"]))] for k in c["cut"]])
-    p0 = probe(os.path.join(base, c["cut"][0]["src"]))
+    key = json.dumps([c.get("voice"), VOICE] + [[k, os.path.getmtime(os.path.join(base, k["src"]))] for k in c["cut"]])
+    p0, n, overs = probe(os.path.join(base, c["cut"][0]["src"])), len(c["cut"]), []
     for i, k in enumerate(c["cut"]):
         a, b = float(k["from"]), float(k["to"])
         inp += ["-ss", a, "-t", b - a, "-i", os.path.join(base, k["src"])]
         d = round((b - a) * eval_fps(p0["fps"])) / eval_fps(p0["fps"])
-        chain.append(f"[{i}:v]fps={p0['fps']},scale={p0['W']}:{p0['H']},setsar=1,"
-                     f"{lift(k.get('light', 0))}trim=duration={d},setpts=PTS-STARTPTS[v{i}];"
-                     f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,apad,atrim=duration={d},"
-                     f"afade=t=in:d=0.04,afade=t=out:st={d - .04}:d=0.04[a{i}];")
+        near = "crop=trunc(iw*0.446)*2:trunc(ih*0.446)*2:(iw-ow)/2:(ih-oh)*0.3," if k.get("tight") else ""
+        size = f"fps={p0['fps']},{near}scale={p0['W']}:{p0['H']}:flags=lanczos,setsar=1"
+        o = k.get("over")
+        shot = f"[b{i}]" if o else f"[v{i}]"
+        chain.append(f"[{i}:v]{size},{lift(k.get('light', 0))}trim=duration={d},setpts=PTS-STARTPTS{shot};"
+                     f"[{i}:a]aresample=48000,aformat=channel_layouts=stereo,{VOICE if c.get('voice') else ''}apad,atrim=duration={d},"
+                     f"afade=t=in:d=0.04:curve=qsin,afade=t=out:st={d - .04}:d=0.04:curve=qsin[a{i}];")
+        if o:       # another real picture over his words: seconds into this piece, and how long it stays
+            s, length = float(o.get("at", 0)), float(o["length"])
+            if s + length > d + .02:
+                sys.exit(f"{c['id']}: the picture over {a} to {b} runs past the piece")
+            overs.append(["-ss", o["from"], "-t", length + .2, "-i", os.path.join(base, o["src"])])
+            chain.append(f"[{n + len(overs) - 1}:v]fps={p0['fps']},scale={p0['W']}:{p0['H']}:force_original_aspect_ratio=increase,"
+                         f"crop={p0['W']}:{p0['H']},setsar=1,setpts=PTS-STARTPTS+{s}/TB[o{i}];"
+                         f"[b{i}][o{i}]overlay=enable='between(t,{s},{s + length - .001})':eof_action=pass[v{i}];")
+            joints += [round((at + s) * eval_fps(p0["fps"])), round((at + s + length) * eval_fps(p0["fps"]))]
         for s, e, text in read_srt(os.path.join(base, k["srt"])) if k.get("srt") else []:
             if s < b - .1 and e > a + .1:
                 if s < a - .3 or e > b + .3:
@@ -477,9 +489,9 @@ def assemble(job, c, W):
                 cues.append((at + max(0, s - a), at + min(d, e - a), text))
         joints.append(round(at * eval_fps(p0["fps"])))
         at += d
-    n = len(c["cut"])
+    joints = sorted(set(joints))
     if not (os.path.exists(f"{W}/cut.mov") and os.path.exists(f"{W}/cut.key") and open(f"{W}/cut.key").read() == key):
-        ff(*inp, "-filter_complex", "".join(chain) + "".join(f"[v{i}][a{i}]" for i in range(n)) +
+        ff(*inp, *[x for o in overs for x in o], "-filter_complex", "".join(chain) + "".join(f"[v{i}][a{i}]" for i in range(n)) +
            f"concat=n={n}:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", 10,
            "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", f"{W}/cut.mov")
         with open(f"{W}/cut.mov.cuts", "w") as f:   # first frame of each shot, for look.py
@@ -487,6 +499,11 @@ def assemble(job, c, W):
         open(f"{W}/cut.key", "w").write(key)        # same cut again: keep it, and the finished skin with it
     write_srt([(s, e, [t]) for s, e, t in cues], f"{W}/cut.srt")
     c.update(src=f"{W}/cut.mov", srt=f"{W}/cut.srt")
+
+
+# the voice of the dark room films: a little body, less box, softer s, gentle levelling
+VOICE = ("highpass=f=75,afftdn=nr=8:nf=-45:tn=1,equalizer=f=140:t=q:w=1:g=2,equalizer=f=360:t=q:w=1.1:g=-2,"
+         "equalizer=f=3400:t=q:w=1:g=1.5,deesser=i=0.25,acompressor=threshold=-24dB:ratio=2:attack=12:release=180:makeup=1,")
 
 
 def lift(amount):

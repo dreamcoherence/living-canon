@@ -707,6 +707,7 @@ Everything listed as open above this line is closed unless it appears here.
 
 - **VT1** (Claude, under M2; Living). The founder's dark room notes of 2026-12-28 go into the shared tools: the clear-skin look for films where he is alone on screen, each shot learning its own light, and a second listener (`listen.py`) that finds clipped or missing words before he sees a file. A full episode is now encoded once, in pieces that survive a stop. C+ for conversations is unchanged.
 - **Fixed.** Files passed through the skin step came out about 2 levels in 255 darker everywhere, too little to notice. New files do not.
+- **VT2** (Claude, under M2; Living). A route from one raw video to a finished film in a morning: `listen.py takes`, and `tight`, `over` and `voice` in the job file. It answers the founder's ask of 2026-12-29 for a film recorded and published the same day.
 
 ## 2026-12-29: Goddard and Corbin, read from the books
 

@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
 """A second listener: transcribes a finished file on its own and lists every word that differs from the captions.
 
-  listen.py FILE.mp4 FILE.srt
+  listen.py FILE.mp4 FILE.srt      check a finished file against its captions
+  listen.py takes RAW.mp4          a raw one-person video: every sentence, numbered, with safe cut points and repeats marked.
+                                   Writes RAW.takes.json (pieces for "cut" in a job file) and RAW.srt.
 
 Founder, 2026-12-28, on a clipped "blankets": "you can't make those types of issues". A caption file says what should
 be there. This hears what is. It can guess a word whose end was cut, so still listen to each join it cannot vouch for.
@@ -76,14 +78,81 @@ def windows(x, longest=24):
         at = end
 
 
-def main(f, srt):
+def plain(w):
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
+def transcribe(f):
     import numpy as np
     model()
     raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", f, "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, np.float32)
     with ProcessPoolExecutor(os.cpu_count() or 4) as pool:
-        heard = [w for part in pool.map(hear, windows(np.frombuffer(raw, np.float32))) for w in part]
-    plain = lambda w: re.sub(r"[^a-z0-9]", "", w.lower().replace("’", "'"))
+        return x, [w for part in pool.map(hear, windows(x)) for w in part]
+
+
+def takes(f):
+    """Sentences with cut points in the quiet around them. The voice's own level says where a word really ends."""
+    import json
+    import numpy as np
+    x, heard = transcribe(f)
+    hop = 320                                                   # 20 ms
+    db = 20 * np.log10(np.sqrt((x[:len(x) // hop * hop].reshape(-1, hop) ** 2).mean(1)) + 1e-6)
+    floor, voice = np.percentile(db, 10), np.percentile(db, 85)
+    quiet = db < floor + .35 * (voice - floor)
+    at = lambda t: int(np.clip(t * 50, 0, len(db) - 1))
+
+    def ends(t, limit):                                         # first 160 ms of quiet after the last word began
+        i, stop = at(t + .08), at(limit)
+        while i < stop and not quiet[i:i + 8].all():
+            i += 1
+        return i / 50
+    sents, cur = [], []
+    for k, w in enumerate(heard):
+        cur.append(w)
+        gap = heard[k + 1][0] - w[0] if k + 1 < len(heard) else 9
+        if (w[1][-1:] in ".?!" and gap > .3) or gap > 2.5:
+            sents.append(cur)
+            cur = []
+    out, cues = [], []
+    for k, s in enumerate(sents):
+        nxt = sents[k + 1][0][0] if k + 1 < len(sents) else len(x) / 16000
+        end = min(ends(s[-1][0], nxt), nxt)
+        prev = out[-1]["end"] if out else 0
+        i = at(s[0][0])
+        while i > at(prev) and not quiet[max(0, i - 3):i].all():
+            i -= 1                                              # back to where the first word really starts
+        a, b = max(prev, i / 50 - .1), min(end + .18, (end + nxt) / 2 if nxt > end else end)
+        if out:
+            out[-1]["to"] = round(min(out[-1]["to"], a), 2)
+        out.append({"from": round(a, 2), "to": round(b, 2), "end": end, "text": " ".join(w[1] for w in s),
+                    "shown": " ".join(w[1] + (f" [{n[0] - w[0]:.1f}]" if n and n[0] - w[0] > .9 else "")
+                                      for w, n in zip(s, s[1:] + [None])),
+                    "tight": not quiet[at(b)] or not quiet[at(a)]})
+        ph = [s[0]]
+        for w, n in zip(s, s[1:] + [None]):                     # captions follow his pauses
+            if n is None or (n[0] - w[0] > .8) or (w[1][-1:] in ",;:" and n[0] - w[0] > .45):
+                cues.append((ph[0][0], (end if n is None else min(ends(w[0], n[0]), n[0])), [" ".join(q[1] for q in ph)]))
+                ph = [n]
+            else:
+                ph.append(n)
+    keys = [[plain(w) for w in o["text"].split()] for o in out]
+    for k, o in enumerate(out):
+        for j in range(k + 1, min(k + 7, len(out))):
+            n = min(len(keys[k]), len(keys[j]))
+            if n > 2 and difflib.SequenceMatcher(None, keys[k][:n + 1], keys[j][:n + 1], False).ratio() > .65:
+                o["said_again_at"] = j + 1
+        print(f"{k + 1:3} {o['from']:7.2f} {o['to']:7.2f} {'TIGHT' if o['tight'] else '     '} "
+              f"{'again in ' + str(o['said_again_at']) if 'said_again_at' in o else '':12} {o.pop('shown')}")
+        del o["end"]
+    base = os.path.splitext(f)[0]
+    json.dump(out, open(base + ".takes.json", "w"), indent=1, ensure_ascii=False)
+    dc.write_srt(cues, base + ".srt")
+
+
+def main(f, srt):
+    heard = transcribe(f)[1]
     want = [(s, plain(w)) for s, e, t in dc.read_srt(srt) for w in re.split(r"[\s-]+", dc.fix_terms(t)) if plain(w)]
     have = [(t, plain(w)) for t, x in heard for w in re.split(r"[\s-]+", x) if plain(w)]
     m = difflib.SequenceMatcher(None, [w for _, w in want], [w for _, w in have], False)
@@ -101,4 +170,4 @@ def main(f, srt):
 if __name__ == "__main__":
     if len(sys.argv) != 3:
         sys.exit(__doc__)
-    main(*sys.argv[1:])
+    takes(sys.argv[2]) if sys.argv[1] == "takes" else main(*sys.argv[1:])
