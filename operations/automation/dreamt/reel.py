@@ -75,7 +75,7 @@ E=[('BY CHANCE','I had one of those dreams\nwhen I was 23 \u2026 what if\nwe cou
 ('AWAKE','To me, it was about becoming aware in your dreams.','Richard Linklater, on Waking Life','PopMatters, 2001',S+'linklater_crop.jpg','Photo: Sarah K Joyce, CC BY-SA 4.0, toned')]
 for i,e in enumerate(E): entry(i+1,*e[:5],out='T%02d.jpg'%(i+2),credit=(e[5] if len(e)>5 else None),head=HEADS[e[2]])
 im=paper(); d=ImageDraw.Draw(im)
-for i,(l,f,fill) in enumerate([('And the secret is withheld from no one:',gar(52,True),INK),('each night, it is told in full.',gar(52,True),INK)]):
+for i,(l,f,fill) in enumerate([('In sleep, the past gives up its threads',gar(52,True),INK),('to a world that has never been.',gar(52,True),INK)]):
     w=d.textlength(l,font=f); d.text((W/2-w/2,760+i*78),l,font=f,fill=fill)
 f=gar(32); w=d.textlength('Foundation',font=f); d.text((W/2-w/2,960),'Foundation',font=f,fill=MUTED)
 tc(d,'DREAM COHERENCE',1420,LAB,MUTED,5); im.save(O+'T14.jpg',quality=93)

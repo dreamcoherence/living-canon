@@ -4,7 +4,7 @@
 
 > While you are dreaming, the dream is simply the world. If you realize you are dreaming, nothing in it has to change, and yet you can now take part in it on purpose. Dream Coherence asks whether waking life allows the same shift.
 
-**On hold, 2026-12-29.** Founder, on this stream: "see if there's a reimagining of this that's actually useful for something". Claude's proposal, not ruled and untested: a ten-minute practice for a situation someone is stuck in, marking each part as added, never tested, or fixed. The checked sources below stay available for replies on X. Nothing posts on the schedule in section 6 while this is open.
+**On hold, 2026-12-29.** Founder, on this stream: "see if there's a reimagining of this that's actually useful for something". Claude's proposal, not ruled and untested: a ten-minute practice for a situation someone is stuck in, marking each part as added, never tested, or fixed. The checked sources below stay available for replies on X. Nothing posts on the schedule in section 6 while this is open. **Later the same day:** the practice was reviewed and dropped (EX2 in `DECISION_LOG.md`). The hold stays.
 
 ## 1. The strongest counterargument
 

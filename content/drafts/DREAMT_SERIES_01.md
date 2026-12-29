@@ -106,7 +106,7 @@ The series is framed as a book: a title page and contents to open it, an afterwo
 
 **Opening (4 cards).**
 1. Title page: DREAMT / *Works that began in sleep* / DREAM COHERENCE.
-2. Epigraph, Foundation (Locked, verbatim): "And the secret is withheld from no one: each night, it is told in full."
+2. Epigraph, Foundation (Locked, verbatim): "In sleep, the past gives up its threads to a world that has never been."
 3. Preface (Claude's shaping): "For as long as there are records, people have gone to sleep with nothing and woken with something. A temple plan. A symphony. A proof. A monster. A search engine. / This is a record of some of them, in their own words, beside the thing they brought back. / One a week."
 4. Contents, I to XII: Babbage, Shelley, Dürer, Richards, Page, Cheval, Meyer, Cameron, Wise Brown, Coleridge, Thutmose IV, Linklater.
 
@@ -130,7 +130,7 @@ The founder asked for a stress test "from every angle". v1 above is kept as the 
 | Doctrine (strongest objection) | Twelve stories of people pulling products out of sleep reads as "dreams are an idea mine". That is a productivity hack, not Dream Coherence, whose claim is that waking is dreamt too. | The contents now follow the teaching in three parts: By chance (6), On purpose (4), Awake (2). The series itself walks the reader from luck, to practice, to lucidity. |
 | Rigor | "The computer" overstates Babbage (his engine was never built). Cheval, Meyer, Cameron, Wise Brown, Coleridge each carry a sourcing or congruence problem (unverified, disputed, or opium). Dürer's piece has no title. | "The calculating engine"; "A dream, painted the next morning"; the five weaker entries move to later runs. |
 | Canon | Two of the five closing cards were Claude's doctrine sentences, which the content law forbids as public teaching. | The closing teaching is now only Foundation (Locked, verbatim). Claude writes one summary card that only describes the contents. |
-| Coherence | The opening epigraph ("each night, it is told in full") had no answering line. | Foundation's next move answers it: "Met with the same directness, waking experience tells the same secret." Opening and closing now rhyme. |
+| Coherence | The opening epigraph had no answering line. | Foundation answers it: "Whatever else the waking world may be, as it is lived it arrives precisely as a dream arrives." Opening and closing now rhyme. |
 | Scroll-stop | "Works that began in sleep" is elegant but abstract. | Cover names three things everyone knows: "Google, Frankenstein, Satisfaction, and other works that began in sleep". |
 | Copy | "For as long as there are records" (tense); the noun list (temple, symphony, proof) matched nothing in the contents; "One a week" locks a cadence before it is ruled. | Tense fixed; list now maps to entries (painting, machine, monster, riff, search engine); cadence line removed. |
 | Platform | X has no carousels. | X runs each post as a short text thread with the artifact image on the first post. |
@@ -138,7 +138,7 @@ The founder asked for a stress test "from every angle". v1 above is kept as the 
 
 ### v2 opening (4 cards)
 1. DREAMT / *Google, Frankenstein, Satisfaction, and other works that began in sleep* / DREAM COHERENCE. (Claude)
-2. "And the secret is withheld from no one: each night, it is told in full." Foundation (Locked, verbatim).
+2. "In sleep, the past gives up its threads to a world that has never been." Foundation (Locked, verbatim).
 3. "For as long as there have been records, people have gone to sleep with nothing and woken with something. A painting. A machine. A monster. A riff. A search engine. / Here are twelve of them, in their own words, beside what they brought back." (Claude)
 4. Contents:
    - By chance: 1 The Dream Stele (Thutmose IV, c. 1401 BC); 2 A dream, painted the next morning (Albrecht Dürer, 1525); 3 The calculating engine (Charles Babbage, 1812); 4 Frankenstein (Mary Shelley, 1816); 5 Satisfaction (Keith Richards, 1965); 6 Google (Larry Page, 1996).
@@ -147,8 +147,8 @@ The founder asked for a stress test "from every angle". v1 above is kept as the 
 
 ### v2 closing (4 cards)
 1. "Some met it by chance. / Some learned to ask. / A few woke up inside it." (Claude; describes the contents, teaches nothing)
-2. "Met with the same directness, waking experience tells the same secret." Foundation (Locked, verbatim).
-3. "A dream met as brute fact is weathered. A dream met as dreaming opens: how things are seen is already how they are being shaped, and the shaping, once recognized, can be entered on purpose." Foundation (Locked, verbatim).
+2. "Whatever else the waking world may be, as it is lived it arrives precisely as a dream arrives." Foundation (Locked, opening of the sentence).
+3. "A dream met as brute fact is weathered. A dream met as dreaming opens." Foundation (Locked, verbatim).
 4. "Live the dream awake." (founder's banner line) / DREAM COHERENCE.
 
 ### Newly verified sources for the On purpose entries
@@ -174,7 +174,7 @@ Why someone sends this post to a friend, in order of strength:
 1. Surprise about the familiar. Google, Frankenstein and "Satisfaction" began in sleep. Everyone knows the thing; almost no one knows the origin. This is the send.
 2. Safe to send. Every line is the maker's own words with a source, so sending it never embarrasses the sender. This is our edge: the genre ("inventions that came from dreams") is crowded and full of myths (Kekulé's snake, Howe's needle). Our posts are the version that holds up.
 3. Identity. Builders, writers and musicians send it to each other ("this is you").
-4. A turn at the end. The last slide (Foundation: "the secret is withheld from no one: each night, it is told in full") makes the list mean something. Trivia gets a like; a turn gets a save.
+4. A turn at the end. The last slide (Foundation: "In sleep, the past gives up its threads to a world that has never been") makes the list mean something. Trivia gets a like; a turn gets a save.
 
 ### What this changed (strongest objection first)
 - The v2 opening was a book's title page, epigraph, preface and contents. It delivered no payoff, so a stranger who swiped had nothing to send. Rebuilt as one 14-slide anthology post: cover, one line from each of the twelve in their own words, the Foundation epigraph last. It spends some of each later post's surprise; accepted, because the first post gets the widest test distribution, and each later post goes deeper (full passage, the artifact, the story) than one line can.

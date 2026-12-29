@@ -8,7 +8,7 @@
 
 **A massive body of work and a distinct sage voice pull against each other, and the canon already chose.** `canon/RECOGNITIONS.md` says a recognition "is never fanned out into eleven formats by machine," Axiom V says the work "is not manufactured. It is stewarded," and the Recognition Seed Law makes AI-originated insight an invalid source. The 2026 market says the same thing from outside: "AI slop" mentions rose about ninefold in a year with negative sentiment peaking at 54% (Meltwater), the share of people who prefer AI creator content fell from 60% to 26% (Billion Dollar Boy, via Digiday, January 2026), and Instagram's head announced ranking changes that reward originality and verified authentic content (high, on the direction; moderate, on the figures). An engine that writes sage lines for the founder would be both a canon breach and the exact thing the audience has learned to scroll past.
 
-**So volume cannot come from Claude writing more. It comes from capturing more of the founder's own seeing, cheaply, and cutting it well.** The founder spoke about 6,300 words in episode 1 alone. The locked Foundation essay holds about 3,000 more. One week of the founder talking for about 100 minutes yields 40 to 60 pieces that are verifiably his. That is the engine.
+**So volume cannot come from Claude writing more. It comes from capturing more of the founder's own seeing, cheaply, and cutting it well.** The founder spoke about 6,300 words in episode 1 alone. The locked Foundation essay holds about 2,100 more. One week of the founder talking for about 100 minutes yields 40 to 60 pieces that are verifiably his. That is the engine.
 
 ---
 
@@ -81,7 +81,7 @@ Sage insight is found, not generated. The method is a filter applied to the foun
 
 | Source | Founder time | Yield | Notes |
 |---|---|---|---|
-| **Locked canon (Foundation, Locked recognitions)** | 0, already written | 55 Foundation lines, 10 recognitions | Verbatim only. In the bank: `fnd-01` to `fnd-55` (candidates), `rec-locked-*` (approved). Carousels and quote cards. |
+| **Locked canon (Foundation, Locked recognitions)** | 0, already written | 49 Foundation lines, 10 recognitions | Verbatim only, from the essay as revised 2026-12-29. In the bank: `fnd-01` to `fnd-55` (candidates, 6 retired), `rec-locked-*` (approved). Carousels and quote cards. |
 | **Conversations** (weekly, 60 min) | 75 min | 3 to 10 clips, 20 to 30 bank lines, 1 full episode | Episode 1 mined: 26 founder lines with timestamps. |
 | **The question deck** (new) | 2 to 3 min per answer | 1 Reel and Short each, 1 to 2 insights | Claude writes the questions from the zeitgeist map; the founder answers on camera wherever he is. This is the multiplier. See section 6. |
 | **Transmissions** (phone, places) | 5 to 10 min each | 1 native vertical video each, 1 to 2 bank lines | Unchanged. |

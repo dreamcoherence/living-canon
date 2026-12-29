@@ -24,7 +24,7 @@
 | Conversations | Weekly. Next recording 2026-12-29 | `operations/EPISODE_RUNBOOK.md` |
 | Dreamt | Adopted. X thread live. Instagram gets one post, a Reel or the carousel; the Reel waits for the founder's four voice takes | `content/drafts/DREAMT_PUBLISHING_KIT_V12.md` |
 | The founder's own films (transmissions) | First set published 2026-12-28 | `.claude/commands/produce.md` |
-| Excavations | Eight drafts waiting for the founder's keep. None approved | `strategy/EXCAVATIONS.md` |
+| Excavations | On hold (2026-12-29). Eight drafts, none approved; their checked sources serve replies on X | `strategy/EXCAVATIONS.md` |
 | Voices | Adopted 2026-12-27, one a week in place of a conversation clip. A longer film of several voices is in revision; nothing is posted, and some sources still need permission | `strategy/VOICES.md` |
 | One Question, Foundation carousels | Waiting (S1). Not started | `strategy/CONTENT_ENGINE.md` |
 | Daily X insight | Waiting for fresh founder speech. Canon-line versions rejected 2026-12-18 | `strategy/CHANNEL_PLAYBOOKS.md` section 3 |

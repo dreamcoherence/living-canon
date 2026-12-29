@@ -799,6 +799,30 @@ Everything listed as open above this line is closed unless it appears here.
 - **Living tier.** Corbin source note (theophanic table in place of the theurgy paragraph), term collisions, catalog entry, intake correction, pointer in `canon/RECOGNITIONS.md`.
 - **Open for the founder.** Whether "showing" is the right plain word.
 
+## 2026-12-29: Foundation, the founder's revision
+
+- **Asked (founder, 2026-12-29).** "we also want to update the foundation essay, sharing the attached version to pull from ... triple check and ensure it's a clear leap forward in the prose before posting". The revised text went live at dreamcoherence.com/foundation the same day.
+- **Ruled a (founder, 2026-12-29, decision card: "Yes, lock the new version").** Locked text, by Continuity Protocol. Exact text is in the diff.
+  - **FE1 a** · `canon/FOUNDATION_ESSAY_I_LOCKED.md` · the essay of 2026-07 -> the founder's revision, word for word from his PDF. Old text kept whole in `archive/superseded/FOUNDATION_ESSAY_I_2026-07.md`. Counter: "the secret is withheld from no one: each night, it is told in full" is lost, and other pieces drew on it. High.
+  - **FE2 a** · `MAKING_OS.md` section 6 and `operations/CRAFT_AND_CALIBRATION.md` · "the nature of the world; the second, the work of a life" -> "the nature of the world, the second the work of a life". Counter: punctuation only. High.
+  - **FE3 a** · `MAKING_OS.md` section 2, Reserved Terms · "grace appears exactly once, as the culmination of Movement VII" -> "grace belongs to one passage only, the culmination of Movement VII". The word now appears twice there. High.
+- **Ruled by Claude under M2 (not a founder ruling).** **FE4 a** · `canon/ESSENCE.md`, `canon/LEXICON.md`, `research/RESOURCE_CATALOG.md` · the quoted line "at once received and still being woven" -> "though the gold was given, the weaving was entrusted", or dated. Counter: the older line is the more compact. High.
+
+## 2026-12-29: The stuck-situation practice, reviewed and dropped
+
+- **Asked (founder, 2026-12-29).** On "The message, the glass, the stone": "review this before i spend time on it doesn't feel valuable just yet".
+- **EX2 a, ruled by Claude under M2 (not a founder ruling).** The practice proposed under EX1 -> dropped. It never entered a practice file. Reasons: on five hard situations worked on paper it helped with two, and only by saying "ask them"; it had nothing for a choice between two goods or for emptiness after success, and was unkind to grief; with its stories removed it is ordinary cognitive therapy, with nothing that needs a dream. Counter: a desk check by its own author is weak evidence, and a real sitting might have shown more. High on dropping it now.
+- **Still open, for the founder.** Whether Excavations returns in any form. EX1's hold stands.
+
+## 2026-12-29: What follows from the revised Foundation
+
+- **Ruled (founder, 2026-12-29).** "if you can empirically say the new foundation article is better than yes anything else that emanates from that foundation should reflect the better version".
+- **The evidence, and its limit.** Counted on both texts: 2,903 words -> 2,116; average sentence 18.4 words -> 11.9; longest sentence 51 words -> 33; colons and semicolons 90 -> 1; machine-sounding marks (`tools/traces.py`) 13 per 100 sentences -> 7. Two claims a skeptic could break are gone ("where it points, reality is pointing"; the thread proving "continuous with everything"), and the central claim is now called a wager. These measure clarity and honesty. No reader has been tested, so they do not prove that people prefer it. High on the counts, moderate that readers will.
+- **FE5 a** (applied under the ruling above) · `MAKING_OS.md` section 6, protected lines -> the revised essay's exact words. Three lines enter, four leave and are named there. Counter: a list marked unchanged since v1 is edited. It exists so that Foundation is quoted exactly, and old wording would break that. High.
+- **FE6 a, ruled by Claude under M2** · `canon/GOLDEN_THREAD.md` and `canon/LEXICON.md` (Grace) quote the new words. High.
+- **Living tier.** The content bank's 55 Foundation lines: 25 replaced, 7 repunctuated, 6 retired, 17 unchanged. Foundation carousel plan renumbered. Dreamt epigraph is now "In sleep, the past gives up its threads to a world that has never been." The recognition "the gathering of your life and the gathering of the world are one motion" stands: it is locked on its own in `canon/RECOGNITIONS.md`.
+- **Waiting.** The live Seven Nights letters still hold phrases from the earlier essay. Their rewrite, which holds none, awaits the founder's read.
+
 ## 2026-12-29: Faces, covers and the catalogue
 
 - **FC1** (founder, 2026-12-29). "nothing needs to be done to... any guests face." The light smoothing on guests in clips ends. His own skin: "clear and shine-free... like bronze and beautiful and natural no distortions no hiccups", with episode 1 as the reference, done from now on without asking.

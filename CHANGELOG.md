@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Canon (2026-12-29, Foundation revised)
+
+- The Foundation essay is replaced by the founder's revision; the earlier text is archived. Lines that quote it follow, including the protected lines in `MAKING_OS.md`, the content bank and the Dreamt drafts. Rulings FE1 to FE6 in `DECISION_LOG.md`.
+
 ### Operations (2026-12-29, faces, covers and the catalogue)
 
 - `look.py`: new `bronze` look for the host, and `SOURCE.host` files that say whose shot it is, so a guest's face is never treated.
