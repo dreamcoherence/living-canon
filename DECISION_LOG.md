@@ -787,3 +787,10 @@ Everything listed as open above this line is closed unless it appears here.
 - **EX1 a, ruled by Claude under M2 (not a founder ruling).** `strategy/EXCAVATIONS.md` and `content/drafts/EXCAVATIONS_01.md` · weekly posts from 6 January -> on hold · nothing was approved to post, and a dated schedule would mislead other work. Counter: he may have wanted the stream kept and only improved; his word restores it. Moderate to high.
 - **Open, for the founder.** Whether the weekly essays are dropped, and whether the practice proposed in their place is worth keeping. It enters no practice file until he has used it.
 - **Living tier.** One reaction row in `operations/CRAFT_AND_CALIBRATION.md` section 7.
+
+## 2026-12-29: Faces, covers and the catalogue
+
+- **FC1** (founder, 2026-12-29). "nothing needs to be done to... any guests face." The light smoothing on guests in clips ends. His own skin: "clear and shine-free... like bronze and beautiful and natural no distortions no hiccups", with episode 1 as the reference, done from now on without asking.
+- **FC2** (founder, 2026-12-29). On YouTube's thumbnail experiments: "let's start doing this". Every full episode is prepared with three covers.
+- **FC3** (founder, 2026-12-29). Episodes should be searchable and have "a good catalogue feel"; he likes the frame "Conversations · 02" with the title.
+- **Ruled by Claude under M2 (not a founder ruling). FC4 a** · `operations/EPISODE_RUNBOOK.md` section 5b · (none) -> one fixed form for title, description, tags, playlist and feed. Counter: the number is left out of the YouTube title, and a collector may want it there. It is on the cover, in the description and in the feed. Moderate to high.
