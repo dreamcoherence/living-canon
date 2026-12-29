@@ -6,6 +6,8 @@ Written as one argument, but each must stand alone, because most people will mee
 
 **Second draft, 2026-12-27.** Revised by Claude after an outside review the founder shared. Release order changed; numbers stay as names. The first wording of every changed passage is at the end of this file.
 
+**On hold, 2026-12-29.** The founder asked for "a reimagining of this that's actually useful for something". Claude proposes dropping the weekly posts. The dates below are not in force.
+
 ## Release order
 
 | Date | Dig | With it |
