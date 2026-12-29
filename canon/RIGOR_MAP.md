@@ -208,6 +208,19 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Prohibited inflation:** "God needs you in particular." "You were chosen."
 - **Route:** Canon (Essence, Heart and Imagination, Golden Thread). Added 2026-12-29.
 
+## 16. The world shows more than itself
+
+- **Register:** Poetic disclosure in practice. Metaphysical wager, lineage-supported, when said of reality (Corbin, pp. 182 to 194, 207 to 208, 232, 257).
+- **Strongest counterargument:** People find meaning in noise. To say the world is showing something may only describe the habit of the one looking.
+- **Support:** The repeatable report that a face or an ordinary object, attended to without a use for it, is seen with more in it. Agreement among contemplative and artistic traditions that this seeing can be cultivated. Neither shows what the source is.
+- **Where it breaks:** When it becomes messages meant for one person, when a person is made into a symbol, when one sign is taken for the whole, or when suffering is called a showing.
+- **Confidence:** High that the seeing can be cultivated. Wager for the metaphysics.
+- **Refined claim:** Attended to lucidly, this world can be seen as a showing. What is seen depends in part on the one who sees.
+- **Ethics and safety:** High. Ideas of reference, especially with lost sleep.
+- **Permitted public language:** "Look at one face today as if it were showing you something."
+- **Prohibited inflation:** "Everything is a sign." "The universe is sending you this." "God appeared to me as you."
+- **Route:** Canon (Heart and Imagination, Lexicon). Added 2026-12-29.
+
 ---
 
 ## Queued claims (from Coherence Log)
