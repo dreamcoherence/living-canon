@@ -3,8 +3,11 @@
 
   dc.py setup                         fetch models and fonts, install packages (once per container)
   dc.py captions in.srt out.srt       re-time and wrap captions to the house rules, fix known names
+  dc.py draft JOB.json [ID ...]       rough cut in seconds, before any finishing: small file, plan, every join
+  dc.py joins FILE.mp4                the frame before and after every cut in any finished file
   dc.py clip JOB.json [ID ...]        finish vertical clips: skin, captions, hook, sound, QC
-  dc.py episode JOB.json              finish the full episode: skin, sound, podcast audio, QC
+  dc.py episode JOB.json [12:30 ...]  finish the full episode: skin, sound, podcast audio, QC
+                                      with times: only 20 seconds from each, to look at before the long run
   dc.py frames JOB.json ID            rank cover frames, skin already applied; choose by eye
   dc.py cover JOB.json ID FRAME [DY]  vertical cover from a chosen frame
   dc.py thumb JOB.json FRAME.png      long-form thumbnail
@@ -518,6 +521,39 @@ def eval_fps(r):
     return int(a) / int(b)
 
 
+def plan_notes(job, c):
+    """What the cut list itself can show before anything is rendered."""
+    notes, seen = [], []
+    for i, k in enumerate(c["cut"], 1):
+        o = k.get("over")
+        if o:
+            notes += [f"piece {i}: the picture over his words has no \"{w}\"" for w in ("why", "source") if not o.get(w)]
+        for kind, x, a, b in [("his picture", k, float(k["from"]), float(k["to"]))] + \
+                ([("the picture over his words", o, float(o["from"]), float(o["from"]) + float(o["length"]))] if o else []):
+            f = os.path.normpath(os.path.join(job["base"], x["src"]))
+            notes += [f"piece {i}: {kind} was already used in piece {j}, {os.path.basename(f)} {max(a, s):.1f}s to {min(b, e):.1f}s"
+                      for j, g, s, e in seen if g == f and a < e - .04 and b > s + .04]
+            seen.append((i, f, a, b))
+    return notes
+
+
+def draft(job, c):
+    """The cut before the finish: judge the order, the pictures and the joins while a change still costs seconds."""
+    if not c.get("cut"):
+        return print(f"clip {c['id']}: no \"cut\" list, nothing to draft")
+    W, D = f"{job['out']}/work/{c['id']}", f"{job['out']}/draft"
+    os.makedirs(W, exist_ok=True)
+    os.makedirs(D, exist_ok=True)
+    print(f"draft {c['id']}: {c['title']}")
+    for x in plan_notes(job, c):
+        print("  look:", x)
+    assemble(job, c, W)
+    ff("-i", c["src"], "-vf", "scale=-2:960", "-c:v", "libx264", "-preset", "veryfast", "-crf", 26, "-pix_fmt", "yuv420p",
+       "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", f"{D}/{c['id']}.mp4")
+    n = joins(c["src"], f"{D}/{c['id']}-joins.jpg", cut_frames(c["src"]))
+    print(f"  {D}/{c['id']}.mp4, {n} joins on the sheet")
+
+
 def finish_clip(job, c):
     cid, W = c["id"], f"{job['out']}/work/{c['id']}"
     os.makedirs(W, exist_ok=True)
@@ -537,6 +573,43 @@ def finish_clip(job, c):
     return qc(out, c["src"], cues, box and (box, secs), f"{job['out']}/qc/{cid}")
 
 
+def sample_episode(job, at, secs=20):
+    """The episode's own finish on its hardest moments, before an hour of rendering is spent on a wrong look."""
+    e, W = job["episode"], f"{job['out']}/sample"
+    os.makedirs(W, exist_ok=True)
+    p, ok = probe(e["src"]), True
+    fps = eval_fps(p["fps"])
+    for t in at:
+        s = 0
+        for x in t.split(":"):
+            s = s * 60 + float(x)
+        first, name = round(s * fps), t.replace(":", "-")
+        if first >= p["frames"]:
+            sys.exit(f"{t} is past the end of the episode")
+        f = f"{W}/{name}-source.mov"
+        ff("-ss", f"{first / fps:.4f}", "-t", secs, "-i", e["src"], "-c:v", "libx264", "-preset", "veryfast", "-crf", 10,
+           "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", f)
+        for ext in (".cuts", ".host"):      # what the edit says about each shot, moved onto the sample's own clock
+            if os.path.exists(f + ext):
+                os.remove(f + ext)
+            if not os.path.exists(e["src"] + ext):
+                continue
+            if ext == ".cuts":
+                got = [int(x) - first for x in open(e["src"] + ext).read().split()]
+                text = " ".join(str(x) for x in got if 0 < x < secs * fps)
+            else:
+                rows = [q.split() for q in open(e["src"] + ext) if q.strip()]
+                now = [r for r in rows if int(r[0]) <= first][-1:]
+                text = "".join(f"{max(0, int(r[0]) - first)} {r[1]}\n" for r in now + [r for r in rows if first < int(r[0]) < first + secs * fps])
+            open(f + ext, "w").write(text)
+        v = treat(f, f"{W}/{name}", e.get("host", job.get("host", "lenses")), float(e.get("guest_smooth", 0)),
+                  float(e.get("skin", job.get("skin", 1))))
+        render(f, v, f"{W}/{name}.mp4")
+        ok &= qc(f"{W}/{name}.mp4", f, None, None, f"{W}/qc/{name}")
+    print(f"  look at the sheets in {W}/qc: faces before and after, and the guest's must not have changed")
+    return ok
+
+
 def finish_episode(job):
     e = job["episode"]
     v = treat(e["src"], f"{job['out']}/work/episode", e.get("host", job.get("host", "lenses")),
@@ -549,6 +622,40 @@ def finish_episode(job):
 
 
 # ---------------------------------------------------------------- the measured part of the triple check
+
+def cut_frames(src):
+    """First frame of each shot: from the cut list when there is one, otherwise found in the picture."""
+    if os.path.exists(src + ".cuts"):
+        return [int(x) for x in open(src + ".cuts").read().split()]
+    r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", src, "-an", "-vf", "scale=320:-2,select='gt(scene,0.25)',showinfo",
+                        "-f", "null", "-"], capture_output=True, text=True).stderr
+    return [round(float(t) * eval_fps(probe(src)["fps"])) for t in re.findall(r"pts_time:\s*([\d.]+)", r)]
+
+
+def joins(f, out, at):
+    """One sheet: the last frame of each shot beside the first frame of the next, at about phone size."""
+    from PIL import Image, ImageDraw
+    fps, pairs = eval_fps(probe(f)["fps"]), []
+    for n in at:
+        two = [grab(f, (n - back) / fps) for back in (1.25, .25)]
+        if all(two):
+            pairs.append((n / fps, two))
+    if not pairs:
+        return 0
+    w = 240 if pairs[0][1][0].height > pairs[0][1][0].width else 400
+    h = round(pairs[0][1][0].height * w / pairs[0][1][0].width)
+    cols = min(3, len(pairs))
+    cw, ch = 2 * w + 24, h + 30
+    sheet = Image.new("RGB", (cw * cols, ch * -(-len(pairs) // cols)), "white")
+    d = ImageDraw.Draw(sheet)
+    for i, (t, two) in enumerate(pairs):
+        x, y = i % cols * cw, i // cols * ch
+        d.text((x + 4, y + 8), f"{int(t // 60)}:{t % 60:05.2f}", fill="black")
+        for j, im in enumerate(two):
+            sheet.paste(im.resize((w, h)), (x + 4 + j * (w + 2), y + 26))
+    sheet.save(out, quality=88)
+    return len(pairs)
+
 
 def grab(src, t, vf=None):
     from PIL import Image
@@ -613,7 +720,13 @@ def qc(f, src=None, cues=None, hookbox=None, tag=None):
                     if b[0] < x + w * .85 and b[2] > x + w * .15 and b[1] < y + h and b[3] > y - up * h:
                         fail.append(f"{name} touches a face at {t:.0f}s")
         fail = list(dict.fromkeys(fail))
-    rep = dict(file=os.path.basename(f), passed=not fail, loudness=I, true_peak=TP, seconds=round(p["dur"], 2),
+    # a check that did not run is said out loud, never counted as passed
+    skipped = [] if src else ["frame count against the source"]
+    if cues is None:
+        skipped.append("captions")
+    if not (vertical and (cues or hookbox) and src):
+        skipped.append("text over a face")
+    rep = dict(file=os.path.basename(f), passed=not fail, not_checked=skipped, loudness=I, true_peak=TP, seconds=round(p["dur"], 2),
                fix=fail, look=look_at)
     if tag:
         os.makedirs(os.path.dirname(tag), exist_ok=True)
@@ -630,6 +743,8 @@ def qc(f, src=None, cues=None, hookbox=None, tag=None):
         for i, im in enumerate(ims):
             sheet.paste(im, (i % cols * cw, i // cols * ch))
         sheet.save(f"{tag}.jpg", quality=88)
+        if src and os.path.exists(src + ".cuts"):
+            joins(f, f"{tag}-joins.jpg", cut_frames(src))
         if src:     # before and after at face size
             import cv2
             import look
@@ -637,8 +752,7 @@ def qc(f, src=None, cues=None, hookbox=None, tag=None):
             for t in np.linspace(p["dur"] * .15, p["dur"] * .85, 4):
                 a, b = grab(src, t), grab(f, t)
                 fb = look.faces(cv2.cvtColor(np.asarray(a), cv2.COLOR_RGB2BGR)) if a and b else []
-                if fb:
-                    x, y, w, h = max(fb, key=lambda q: q[2])
+                for x, y, w, h in sorted(sorted(fb, key=lambda q: -q[2])[:2]):      # both speakers, when both are there
                     c = tuple(int(v) for v in (x - .15 * w, y - .4 * h, x + 1.15 * w, y + 1.1 * h))
                     pairs.append([i.crop(c).resize((400, 460)) for i in (a, b)])
             if pairs:
@@ -652,6 +766,8 @@ def qc(f, src=None, cues=None, hookbox=None, tag=None):
         print("  fix:", x)
     for x in look_at:
         print("  look:", x)
+    for x in skipped:
+        print("  not checked:", x)
     return not fail
 
 
@@ -728,6 +844,16 @@ def main(a):
         return print(__doc__)
     if a[0] == "setup":
         return setup()
+    if a[0] == "joins":
+        out = os.path.splitext(a[1])[0] + "-joins.jpg"
+        n = joins(a[1], out, cut_frames(a[1]))
+        return print(f"{n} joins, {out}" if n else "no cuts found")
+    if a[0] == "draft":     # needs no models or fonts
+        job = load(a[1])
+        for c in job["clips"]:
+            if not a[2:] or c["id"] in a[2:]:
+                draft(job, c)
+        return
     if not os.path.exists(f"{HOME}/fonts/DCGaramondSB.ttf"):
         setup()
     sys.path.insert(0, HERE)
@@ -743,7 +869,7 @@ def main(a):
         ok = [finish_clip(job, c) for c in job["clips"] if not a[2:] or c["id"] in a[2:]]
         sys.exit(not all(ok))
     elif a[0] == "episode":
-        sys.exit(not finish_episode(job))
+        sys.exit(not (sample_episode(job, a[2:]) if a[2:] else finish_episode(job)))
     elif a[0] == "frames":
         c = get(job, a[2])
         if c.get("cut"):

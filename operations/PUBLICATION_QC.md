@@ -38,7 +38,8 @@ Each piece passes three separate checks. Each check is done on the rendered expo
 - [ ] Color and light: neutral skin, true surfaces, measured contrast. Check against the source at the same frame.
 - [ ] Skin cleanup is checked at face crop, before and after. It should be visibly cleaner, with beard, eyes, glasses, hair, and background untouched. Nothing waxy.
 - [ ] No name labels, timestamps, clock, watermark, or editor overlay anywhere.
-- [ ] Stills at the first frame, the middle, the last frame, and every segment join.
+- [ ] Stills at the first frame, the middle, the last frame, and every segment join. For the joins, open `qc/<id>-joins.jpg`, or run `dc.py joins FILE.mp4` on a film cut elsewhere. Look across each pair for light, colour, size of the figure and direction of movement.
+- [ ] Read the `not checked` lines. Each one is done by eye or ear, or named to the founder. It is never reported as passed.
 - [ ] Long form only: the title sting and the end card both render.
 
 ### Pass 3: Words and placement

@@ -4,7 +4,10 @@ Tier: Living. Rebuilt 2026-12-27 from the episode 1 scripts, which only ran in t
 
 ```
 python3 dc.py setup                    # once per container, a few seconds: packages, face models, fonts
+python3 dc.py draft JOB.json 03        # rough cut in seconds, before any finishing, with a sheet of every join
+python3 dc.py joins FILE.mp4           # the same sheet for any film, cut anywhere
 python3 dc.py clip JOB.json            # every clip, or name ids: clip JOB.json 03 07
+python3 dc.py episode JOB.json 4:10 31:00   # first: 20 seconds from each time named, finished exactly as the episode will be
 python3 dc.py episode JOB.json         # full episode at -14 LUFS, podcast audio at -16
 python3 listen.py takes RAW.mp4        # a raw video of him alone: numbered sentences, safe cut points, repeats, an SRT
 python3 listen.py FILE.mp4 FILE.srt    # hears the finished file; lists every word that differs from the captions
@@ -40,6 +43,7 @@ One JSON file per episode or batch, kept in project files at `studio/<job>/job.j
   Add `"light": 0.07` to a piece shot against the light: it lifts the mid-tones and leaves black, white and colour balance alone.
   `"tight": true` frames a piece about 10% closer. Use it on every other piece of one long take, so a join reads as a change of shot.
   `"over": {"src": "dawn.mp4", "from": 39.6, "at": 2, "length": 3}` lays another real picture over his words, starting 2 seconds into the piece. Only where the words call for it, and never the same shot twice.
+  Give each one a `"why"` (the words of his it serves) and a `"source"` (whose picture, where from, on what terms). `draft` names any that lack them, and any shot used twice.
 - `voice`: true gives a phone recording the voice of the dark room films. Leave it off for Riverside conversations.
 - `skin`: how much of C+ to apply, 1 by default. Use 0.5 for a phone video in daylight, where the full amount flattens the sun on his face.
 - `hook_y`: where the hook starts, when his head fills the top of the frame. About 1190 puts it on the chest, above the captions.
@@ -52,14 +56,16 @@ One JSON file per episode or batch, kept in project files at `studio/<job>/job.j
 
 1. `listen.py takes RAW.mp4`. A number in brackets is a pause in seconds. "Again in 7" means he said it better, or at least again, in sentence 7. TIGHT means the cut point is not in silence: listen before cutting there.
 2. Copy the pieces he should keep into `cut`. In a slow, spoken passage keep the take whole, with its silences.
-3. `dc.py clip`, then `listen.py` on the result. Tested 2026-12-29 on one of his phone videos.
+3. `dc.py draft`. Watch it through once and look at the joins sheet. Change the order, the pictures and the cuts here, where a change costs seconds.
+4. `dc.py clip`, then `listen.py` on the result. Tested 2026-12-29 on one of his phone videos.
 
 ## What it does
 
 - **One final encode.** Skin is worked on in parallel pieces at near-lossless quality. Captions, hook and loudness go into a single x264 CRF 17 file. A stopped run picks up where it left off.
 - **Captions** are re-timed into whole sentences where they fit, two lines at most, 790 px wide, never broken after a small word. `terms.json` fixes known mishearings. They still need a read against the audio.
 - **Hook** at y 330, or two lines at y 300, inside the Instagram crops.
-- **Checks** (`qc/<id>.json`, a contact sheet, and a before-and-after face sheet). Fails on: loudness, peak, sample rate, size, frame count, caption width, text on a face. Asks for a look at: silence, black or frozen picture, fast captions, repeated words, sentence starts and endings. It cannot hear a clipped consonant or judge a smile.
+- **Checks** (`qc/<id>.json`, a contact sheet, and a before-and-after face sheet). Fails on: loudness, peak, sample rate, size, frame count, caption width, text on a face. Asks for a look at: silence, black or frozen picture, fast captions, repeated words, sentence starts and endings. A cut job also gets `qc/<id>-joins.jpg`: the frame before and after every join. Checks that did not run are listed as `not checked`, and a PASS does not cover them. It cannot hear a clipped consonant or judge a smile.
+- **Try the hardest moments before the long run.** Name three or four times: the guest alone, both on screen, the warmest light, the fastest movement. Look at `sample/qc/` for each. It took about a minute for one 20-second sample on four cores (2026-12-29), against an hour or more for an episode.
 - **A full episode is encoded once, in one-minute pieces,** then joined without touching the picture again. Any stop costs at most the pieces in progress. Measured 2026-12-29 on four minutes of episode 1 with four cores: it takes about as long as the episode plays. `listen.py` takes about five minutes an hour.
 - **When the picture switches to the other speaker** the look lets go on that frame, so it never lands on a guest.
 - **Colour.** The file is tagged and encoded as bt709. Episode 1's files carried no tag, so some players may show its colours slightly differently from new clips.

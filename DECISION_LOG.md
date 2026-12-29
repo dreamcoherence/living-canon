@@ -842,3 +842,13 @@ Everything listed as open above this line is closed unless it appears here.
   - **CB6 a** · `canon/GOLDEN_THREAD.md`, `canon/THE_HEART_AND_IMAGINATION.md`, `canon/LINEAGE_MAP_FORTIFIED.md`, `practice/PRACTICE_OS.md`, `practice/SUBTLE_BODY_AND_ASTRAL.md`, `practice/DREAM_YOGA_PROTOCOL.md`, `practice/THRESHOLD_ONE_COURSE_SPINE.md` · short pointers and two lineage lines. In the course they are candidates only. High.
 - **Living tier.** Two source notes, three term collision rows, a section in `operations/SAFETY_AND_RED_TEAMING.md`, `PROJECT_INDEX.md`, `COHERENCE_LOG.md`.
 - **For the founder.** Whether the dream is where spirit and body meet in his own experience; and the first trial of each.
+
+## 2026-12-29: Film guide taken in
+
+- **Asked (founder, 2026-12-29).** "assimilate best teachings here in our content creation... particularly videos for dream coherence", then "assimilate anything useful from original content to make our aims attained more effectively". Intake: `operations/intake/2026-12-29-ai-film-studio.md`.
+- **Ruled by Claude under M2 (not founder rulings).** No Locked file is touched.
+  - **P1 a** · `.claude/commands/produce.md` step 4 · (none) -> "For any film with pictures over his words, or more than one source: `dc.py draft` first. Watch it, look at the joins sheet, and settle order and pictures before finishing. A picture with no `"why"` comes out." Counter: one more step on a week with no spare hours. It takes seconds, and the dark room films went through six cuts. High.
+  - **P2 a** · same file, step 3 · "Openings, wonder and real scenes have travelled further than advice (Shorts, December 2026)." -> "His own films of something he was living through have travelled furthest on Instagram, and two open questions on Shorts. Read both as hints: the same clip had 1,024 views on Shorts and 42 on Instagram (December 2026)." Counter: the newer films were a day old, so these numbers will move. The line says hint. High on the counts, moderate on the reading.
+  - **P3 a** · `strategy/CHANNEL_GROWTH_ENGINE.md` section 8 · (none) -> patterns in views are hints until about 30 posts have watch time and follows. Counter: 30 is a judgment, and waiting too long is also a choice. Moderate.
+- **Living tier.** `dc.py`: `draft`, `joins`, the episode sample, `not checked` lines, both speakers on the face sheet. `PUBLICATION_QC.md`, `EPISODE_RUNBOOK.md`, the video README, `METRICS_DASHBOARD.md`, `CURRENT_STATE.md`.
+- **Declined.** Seven agent roles, generated landscapes and glowing lines, a silent cut as the foundation, a length fixed in advance.

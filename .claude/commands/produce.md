@@ -24,13 +24,14 @@ Read the whole transcript. Look at frames across the whole video: what is on scr
 **Leave out, always, unless he says yes to that exact moment:** where he lives or anything that locates it, family, health and medical claims, substances, money, other people's names or stories, and anything a guest asked to keep back. This repository is public, so describe such cuts in the thread, never here.
 
 ## 3. Choose
-Look for the moment that is happening, not the moment that is explained. Openings, wonder and real scenes have travelled further than advice (Shorts, December 2026). The first frame shows his face or the scene, never the back of a turn. One complete thought, 20 to 90 seconds, clean first sentence, finished last one. If several recordings tell one story, join them. Two strong clips beat six fair ones, and none is a valid answer.
+Look for the moment that is happening, not the moment that is explained. His own films of something he was living through have travelled furthest on Instagram, and two open questions on Shorts. Read both as hints: the same clip had 1,024 views on Shorts and 42 on Instagram (December 2026). The first frame shows his face or the scene, never the back of a turn. One complete thought, 20 to 90 seconds, clean first sentence, finished last one. If several recordings tell one story, join them. Two strong clips beat six fair ones, and none is a valid answer.
 
 ## 4. Cut and finish
 - Open `operations/THE_HUMAN_HAND.md` first, and `MAKING_OS.md` B5 to B8.
 - Two speakers, or layouts: cut in Riverside (Cut mode only), captions off, export 1080p at 48 kHz.
 - He is alone: export the recording once, then list the pieces to keep under `"cut"` in the job file. Trim pauses to about half a second, but leave the silences that carry the moment. Phone video in daylight: `"skin": 0.5`, and `"light"` on backlit pieces.
 - Correct the transcript text by ear and sense. Add every new mishearing to `operations/automation/video/terms.json`.
+- For any film with pictures over his words, or more than one source: `dc.py draft` first. Watch it, look at the joins sheet, and settle order and pictures before finishing. A picture with no `"why"` comes out.
 - `python3 operations/automation/video/dc.py setup`, then `clip`, `frames`, `cover`. Look at every sheet in `qc/`. PASS means the measured rules hold; the eye and ear still decide.
 
 ## 5. Write the copy
