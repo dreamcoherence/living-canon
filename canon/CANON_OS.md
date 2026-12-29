@@ -22,7 +22,7 @@ Canon precedes content.
 12. Essays
 13. Content
 
-The Essence (`canon/ESSENCE.md`) states what the work is for. Its claims are still held to the registers in Epistemology.
+The Essence (`canon/ESSENCE.md`) states what the work is for. Its claims are still held to the registers in Epistemology. The Heart and the Imagination (`canon/THE_HEART_AND_IMAGINATION.md`) sits below it.
 
 Content never edits the canon directly.
 

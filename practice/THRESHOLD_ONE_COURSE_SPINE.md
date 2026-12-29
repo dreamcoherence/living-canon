@@ -92,7 +92,7 @@ The eight modules are the **teaching architecture**. The Tenzin Wangyal foundati
 
 **Practice.** Tracking the thread; the felt-sense of synchronicity; articulating one's dharma as a vision and bringing it into the week (`practice/PRACTICE_OS.md`, Vision and thread); living from the thread.
 
-**Lineage.** Corbin's *mundus imaginalis* and the Sufi journey of the soul. The Vedantic *sutratma* (the thread-self). The alchemical *fil d'or*. Jung's individuation and the Self.
+**Lineage.** Corbin's *mundus imaginalis* and the Sufi journey of the soul. Goddard on living from a vision, Corbin on being answered by it (`canon/THE_HEART_AND_IMAGINATION.md`). The Vedantic *sutratma* (the thread-self). The alchemical *fil d'or*. Jung's individuation and the Self.
 
 ### 8. Liberated While Living.
 

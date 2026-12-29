@@ -1,6 +1,6 @@
 # Dream Coherence. Lexicon.
 
-**Version 1.5. December 2026. v1.5 (2026-12-27) adds Collective Dream, Golden Thread, Song of the Soul, and Vision, gives Dream its second sense, and says how coherence shows in a life, from the founder's statement of the essence (`canon/ESSENCE.md`); lucidity remains the root of Coherence. Prior note: v1.4 (2026-10-23) integrates The First Threshold handoff: adds Ground, Current, Communion, Standpoint, Person, and Passage; refines Coherence and Lucidity while keeping lucidity as root (founder rulings P1 to P8, 2026-10-23; P9 applied per recommendation, reversible by founder letter; Current remains provisional pending Rigor Map); brings Awareness, Body, Identity, Subtle Body, and Witness into register discipline. Prior note: Version 1.3. June 2026. The working definitions of the key terms the work uses. The standalone reference for content production, course material, the book's glossary, and anyone outside the project trying to understand the work. Crystallizing — terms refine as the work matures. v1.3 re-roots Coherence as graded lucidity, the standing degree of lucidity in the waking dream, with the five domains as where it is raised and their alignment as its signature.**
+**Version 1.6. December 2026. v1.6 (2026-12-29) adds Heart, Imagination, Interpretation, Perfect Nature (provisional), and Praise, from the founder's direction to assimilate Goddard and Corbin (`canon/THE_HEART_AND_IMAGINATION.md`). v1.5 (2026-12-27) adds Collective Dream, Golden Thread, Song of the Soul, and Vision, gives Dream its second sense, and says how coherence shows in a life, from the founder's statement of the essence (`canon/ESSENCE.md`); lucidity remains the root of Coherence. Prior note: v1.4 (2026-10-23) integrates The First Threshold handoff: adds Ground, Current, Communion, Standpoint, Person, and Passage; refines Coherence and Lucidity while keeping lucidity as root (founder rulings P1 to P8, 2026-10-23; P9 applied per recommendation, reversible by founder letter; Current remains provisional pending Rigor Map); brings Awareness, Body, Identity, Subtle Body, and Witness into register discipline. Prior note: Version 1.3. June 2026. The working definitions of the key terms the work uses. The standalone reference for content production, course material, the book's glossary, and anyone outside the project trying to understand the work. Crystallizing — terms refine as the work matures. v1.3 re-roots Coherence as graded lucidity, the standing degree of lucidity in the waking dream, with the five domains as where it is raised and their alignment as its signature.**
 
 The lexicon holds the operational meanings of the terms the work uses. Each term has a Brand Voice definition (for public-facing surfaces) and, where the term needs more precision, a Sovereign Voice definition (for the book and the deepest transmissions). The two are coherent; they differ in density and register, not in meaning.
 
@@ -136,11 +136,35 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ---
 
+## Heart
+
+**Brand Voice.** *(2026-12-29.)* The felt center where a person is present before they have an opinion about it. Where the practice begins, and where the song is heard.
+
+**Sovereign Voice.** The heart is the organ of the imagination: it takes the shape of what it holds, and helps bring that about. A contemplative location, with no claim about the organ of flesh. What is felt there is still tested. See `canon/THE_HEART_AND_IMAGINATION.md`.
+
+---
+
 ## Identity
 
 **Brand Voice.** The lived assumption of what one is, what is possible, and what life is allowed to become. Not only a belief; a configuration of body, attention, memory, emotion, imagination, and expectation that participates in shaping what is perceived.
 
 **Sovereign Voice.** Identity is the changing organization through which a person meets the world from a particular standpoint. The organization is not fixed; identity can revise. Revision of identity is one of the work's primary disciplines.
+
+---
+
+## Imagination
+
+**Brand Voice.** *(2026-12-29.)* The meeting place of what is felt and what is seen. The faculty through which a life is dreamed before it is lived, and taken part in while it is.
+
+**Sovereign Voice.** Fantasy gives its pleasure and asks for nothing. Imagination asks something of the one who imagines. It may be held three ways: looked at, lived from (Neville Goddard's distinction), and answered to (Henry Corbin's Ibn Arabi). See `canon/THE_HEART_AND_IMAGINATION.md` and `canon/RIGOR_MAP.md` entries 8 and 12.
+
+---
+
+## Interpretation
+
+**Brand Voice.** *(2026-12-29.)* Raising a dream, or a day, toward what it means, and bringing that back down as something to do.
+
+**Sovereign Voice.** The interpreter offers and the dreamer decides. An image is never used up by a reading. Interpretation makes no prediction, and never tells a person what their suffering was for. See `canon/THE_HEART_AND_IMAGINATION.md`.
 
 ---
 
@@ -168,6 +192,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ---
 
+## Perfect Nature
+
+**Brand Voice.** *(Provisional, 2026-12-29.)* What is already complete in you and is asking to be lived as you.
+
+**Sovereign Voice.** The wholeness from which the song of the soul sounds. It calls a life, and that life brings it into the world by answering. An old Hermetic name carried by Suhrawardi, credited to them and held here as contemplative disclosure. It is neither a separate being who sends messages nor a higher self that outranks the person.
+
+---
+
 ## Person
 
 **Brand Voice.** *(2026-10-23.)* The real, embodied, relational continuity through which experience is lived and answered for.
@@ -181,6 +213,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 **Brand Voice.** The method by which recognition becomes lived. The repeatable discipline that turns insight into capacity. Daily, weekly, lifelong.
 
 **Sovereign Voice.** Practice is the deliberate cultivation of the conditions in which recognition can stabilize. Practice does not produce the recognition; the recognition is already the case. Practice produces the body that can hold it.
+
+---
+
+## Praise
+
+**Brand Voice.** *(2026-12-29.)* Living what you are so fully that it shows where it came from.
+
+**Sovereign Voice.** The work's word for what older traditions called glorification, or theurgy. The heliotrope turns with the sun, and Proclus heard a hymn in it. It summons nothing and controls nothing. See `canon/THE_HEART_AND_IMAGINATION.md`.
 
 ---
 

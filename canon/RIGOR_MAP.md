@@ -107,8 +107,8 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 
 - **Register:** Phenomenological finding plus lineage-supported (Corbin, Jung).
 - **Strongest counterargument:** Imagination is simulation; calling it disclosure licenses treating fantasy as revelation.
-- **Support:** Rehearsal, mental imagery, and creative research; active imagination; the imaginal as a disciplined middle position. Dream incubation at sleep onset steers dream content and raised next-task creativity in a controlled study (Haar Horowitz et al. 2023); people who dreamed about an unsolved puzzle solved it more often, a correlational finding (Konkoly et al. 2026).
-- **Where it breaks:** When images are treated as evidence of external beings, events, or other minds.
+- **Support:** Rehearsal, mental imagery, and creative research; active imagination; the imaginal as a disciplined middle position (Corbin, *Alone with the Alone*, pp. 4, 179 to 183: true imagination held apart from fantasy, "the madman's corner stone" in Paracelsus). Dream incubation at sleep onset steers dream content and raised next-task creativity in a controlled study (Haar Horowitz et al. 2023); people who dreamed about an unsolved puzzle solved it more often, a correlational finding (Konkoly et al. 2026).
+- **Where it breaks:** When images are treated as evidence of external beings, events, or other minds. When an interpreter's reading outranks the dreamer's. When someone's suffering is given a meaning by another.
 - **Confidence:** Moderate.
 - **Refined claim:** Imagination is a faculty of participation. Its disclosures become trustworthy through embodiment, ethics, relationship, consequence, and time.
 - **Ethics and safety:** Moderate. Psychosis-adjacent risk with literalized imagery.
@@ -161,9 +161,9 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Register:** Lineage-supported metaphysical wager (elevated New Thought), sibling to entry 1. Practice layer: practice-testable.
 - **Strongest counterargument:** Imagining an outcome does not, on any evidence gathered so far, change events outside the body. Mental contrasting research suggests that dwelling on a fulfilled wish without facing obstacles can lower effort. Held literally, the claim makes every misfortune the sufferer's own assumption.
 - **Support:** Goddard's explicit metaphysics ("Consciousness is the one and only reality, not figuratively but actually," *Feeling Is the Secret*, 1944); the work's own locked recognition, "What is made of awareness answers to awareness, so to know the dream is to begin dreaming it"; imagery and rehearsal research for the practice layer; the hypnagogic threshold as a state where imagery is vivid and the will is quiet.
-- **Where it breaks:** When it is sold as a guaranteed technique, used to read another person's suffering as their assumption, or dressed in physics.
+- **Where it breaks:** When it is sold as a guaranteed technique, used to read another person's suffering as their assumption, or dressed in physics. When a particular person is imagined into compliance: Goddard taught this (*Prayer: The Art of Believing*, where the subject "has no power to resist" unless the wish is one he could not hold for someone else), and it is declined here. When failure is called a weakness of consciousness, which he also taught.
 - **Confidence:** High that the practices change state, perception, and action. Wager for the metaphysics, held with the same seriousness as entry 1, neither proved nor refuted.
-- **Refined claim:** Imagination is a creative power. Within the wager, what is assumed with feeling takes part in what a life becomes. The world it acts within is shared and also answers to others.
+- **Refined claim:** Imagination is a creative power. Within the wager, what is assumed with feeling takes part in what a life becomes. The world it acts within is shared and also answers to others. His own supreme test of imagination is whether it can forgive (*Awakened Imagination*, ch. 1).
 - **Ethics and safety:** Moderate. Guarded by the suffering boundary (Ontology) and the counterfeit list (Golden Thread).
 - **Permitted public language:** Goddard quoted and named as Goddard. "Imagination is creative." "Assume the feeling of the wish fulfilled," as a practice instruction. "Live from the end."
 - **Prohibited inflation:** "Guaranteed." "If it has not come, you did not believe enough." Physics as proof.
@@ -181,6 +181,32 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Permitted public language:** "Develop a vision for your life and practice bringing it into reality."
 - **Prohibited inflation:** "Your dream life is guaranteed." "If you can see it, it is already yours." "It has not happened because you are not coherent."
 - **Route:** Canon (Essence, Golden Thread, Lexicon), Practice (Practice OS, stage 5). Added 2026-12-27 from the founder's statement of the essence.
+
+## 14. The heart is a place of knowing
+
+- **Register:** Phenomenological finding plus lineage-supported (Ibn Arabi in Corbin, Part Two; Goddard, *The Power of Awareness*, ch. 14).
+- **Strongest counterargument:** Feeling certain is not knowing. People have been sincerely moved, from the center of the chest, toward terrible things. "The heart" also names wish, attachment, and fear.
+- **Support:** The repeatable report that attention rested there is less argumentative and more present; the agreement of several contemplative traditions on the location, though not on its meaning.
+- **Where it breaks:** When feeling is offered as proof, when it speaks about another person's life, or when it cannot be told no.
+- **Confidence:** Moderate as a contemplative finding. Low that what is felt there is reliable without tests.
+- **Refined claim:** The heart is a good place to listen from. What is heard there is tested in the open.
+- **Ethics and safety:** Moderate. Certainty with less sleep is a safety sign.
+- **Permitted public language:** "Begin in the heart." "Listen from there, then see what the day says."
+- **Prohibited inflation:** "Your heart is never wrong." "The heart's field attracts." Any claim about heart rhythm (entry 11).
+- **Route:** Canon (Essence, Heart and Imagination, Lexicon), Practice (Heart and answer). Added 2026-12-29.
+
+## 15. What calls a life and the life that answers make each other
+
+- **Register:** Metaphysical wager, lineage-supported (Corbin, pp. 121 to 129, 222). The practical reading is phenomenological.
+- **Strongest counterargument:** It makes the source of reality need a person, which flatters the person. A plainer account is that people form ideals and the ideals then shape them.
+- **Support:** The plainer account already gives the structure: a vision changes the one who holds it, and is changed by being lived. In Corbin's Ibn Arabi the relation is an ellipse with two focuses, and neither is removed.
+- **Where it breaks:** When it becomes election, when it becomes "I am God" said over other people, or when either center is dropped.
+- **Confidence:** High for the practical reading. Wager for the metaphysics.
+- **Refined claim:** The song calls the life, and only the life can give it a voice. Within the wager this holds of reality itself, equally for every life.
+- **Ethics and safety:** High. Grandiosity.
+- **Permitted public language:** "There is a way reality wishes to live through you." "The song and the life make each other."
+- **Prohibited inflation:** "God needs you in particular." "You were chosen."
+- **Route:** Canon (Essence, Heart and Imagination, Golden Thread). Added 2026-12-29.
 
 ---
 

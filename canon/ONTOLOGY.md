@@ -118,7 +118,7 @@ To understand contraction as a power of consciousness is not to call every form 
 
 ## Imagination, symbol, and state
 
-- Imagination is a faculty of participation. Its disclosures become trustworthy through embodiment, ethics, relationship, consequence, and time.
+- Imagination is a faculty of participation. Its disclosures become trustworthy through embodiment, ethics, relationship, consequence, and time. How to tell it from fantasy, and how a vision is answered as well as held: `canon/THE_HEART_AND_IMAGINATION.md`.
 - A symbol is not evidence of an external event. It is a form in which experience gathers meaning and invites relationship, discernment, and response.
 - State participates in what is noticed, interpreted, attempted, and enacted. It does not make a person the sole cause of what occurs.
 - Correspondence can disclose structural resonance. It does not prove identity, causation, or prediction.
