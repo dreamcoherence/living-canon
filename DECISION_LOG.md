@@ -744,3 +744,13 @@ Everything listed as open above this line is closed unless it appears here.
 - **FP1** (founder, 2026-12-29). The film with Duke Ellington, Rick Rubin, John F. Kennedy and the founder is the first post of 2027, on Saturday, January 2: "it should be a landmark post for us everything should be dialed every frame." He keeps the last look before it goes out.
 - **Founder's notes on the film** (2026-12-28 and 29). No dates on screen, in labels or credits. A frame from the dark room films was "out of context here". A cover with the hand-colored dancer "looks cheesy". He liked a reel that turns from a plain figure to bodies of light on the beat, "if aspects can be woven in".
 - **Claude's readings, not rulings.** Take the turn and the timing from a reference, and find real images for it (moderate). A picture can be right inside a film and wrong as its cover (moderate, one case).
+
+## 2026-12-29: The luminous realm
+
+- **LR1** (founder, 2026-12-29). "ultimately we want to depict 'the luminous realm' this is an invention of dream coherence to show the golden thread weaving the songs of souls in exquisite harmony." Said of the first gold-on-blue images for the illumination carousel, which "shouldn't look distinctly asian... build on this though... it's evoking an interesting dreamscape."
+- **Found first.** The phrase had two uses and no canon entry: the carousel of 2026-12-01 ("this world recognized as an expression of awareness") and the recording set (`strategy/FOUNDER_PRESENCE_PROTOCOL.md`). Both agree with LR1 and stand.
+- **Ruled by Claude under M2 (not founder rulings).** No Locked file is touched.
+  - **LR2 a** · `canon/LEXICON.md` v1.6 -> v1.7 · adds Luminous Realm: the collective dream as lucidity sees it, with the thread showing. Counter: the founder may mean a world of its own, more than a way of seeing this one. The published definition favors this reading; his word reverses it. Moderate to high.
+  - **LR3 a** · `canon/ESSENCE.md` · adds "What it looks like: the luminous realm", with four limits, and his words. Counter: a named realm invites escape from this one, and harmony can sound like a denial of suffering. The limits answer both. High.
+  - **LR4 a** · Corbin's imaginal world is a credited neighbor and not the source. Counter: his account is richer, and the difference may look like a way of claiming novelty. The founder calls ours an invention, and the two differ on where the world is. High.
+  - **LR5 a** · Harmony means distinct voices together, and "distinctly asian" is read as no single culture's idiom, church gold included. Counter: he named only one. Moderate.
