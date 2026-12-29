@@ -24,7 +24,7 @@
 - `operations/THE_HUMAN_HAND.md` (the aesthetic standard and the last look every piece gets before the founder sees it; added 2026-12-27). Tool: `tools/traces.py`
 - `operations/CONTENT_AUTOMATION.md` (content bank, weekly queue, daily reply sheet, X rules)
 - `operations/EPISODE_RUNBOOK.md` (weekly conversation episode, guest invited to episode published; bar in `operations/PUBLICATION_QC.md`)
-- `.claude/commands/produce.md` (`/produce`, the one route for any recording, clip, line or idea; added 2026-12-27). Tools: `operations/automation/video/dc.py` (finish and check a video; manual in that folder's `README.md`), `operations/automation/plan.py` (posting sheet)
+- `.claude/commands/produce.md` (`/produce`, the one route for any recording, clip, line or idea; added 2026-12-27). Tools: `operations/automation/video/dc.py` (finish and check a video; manual in that folder's `README.md`), `operations/automation/video/listen.py` (hears a finished file and finds clipped or missing words; added 2026-12-29), `operations/automation/plan.py` (posting sheet)
 - `content/published/2026-11_STUDIO_RECORD.md` (November carousels, verbatim from Instagram, design patterns)
 - `operations/intake/` (external handoff intake reports)
 

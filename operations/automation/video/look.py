@@ -14,7 +14,7 @@ import numpy as np
 
 HOME = os.environ.get("DC_HOME", os.path.expanduser("~/.dc-video"))
 CPLUS = dict(even=0.85, shine=0.85, knee=58, glint=0.6, hf_keep=0.72, sigma=24)
-_det = _lm = None
+_det = _lm = POINTS = None
 
 
 def faces(img):
@@ -52,6 +52,8 @@ def face_oval(img, b):
     if not r.face_landmarks:
         return None
     pts = np.array([(q.x * c.shape[1] + x0, q.y * c.shape[0] + y0) for q in r.face_landmarks[0]], np.float32)
+    global POINTS
+    POINTS = pts
     return cv2.convexHull(pts)[:, 0]
 
 
@@ -136,6 +138,40 @@ def retouch(img, box, st, p=CPLUS, strength=1.0, oval=None):
     return res
 
 
+TONE=dict(Cr=153., Cb=113.8, Y=140.)   # his own skin in the best-lit shot (IMG_0830), so every shot sits near it
+
+
+def tone(img, box, st, oval, amount=.6, learn=True):
+    """Bring his face part of the way to one skin tone and one brightness, with a wide soft edge."""
+    H, W = img.shape[:2]
+    x, y, w, h = [float(v) for v in box]
+    q = cv2.cvtColor(cv2.resize(img, (W // 4, H // 4), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2YCrCb)
+    hard = np.zeros(q.shape[:2], np.uint8)
+    cv2.fillConvexPoly(hard, (oval / 4).astype(np.int32), 1)
+    sk = (hard > 0) & (cv2.inRange(q, (50, 128, 75), (245, 180, 136)) > 0)
+    if sk.sum() < 80:
+        return img
+    v = np.median(q[sk].astype(np.float32), 0)
+    if "tone" not in st:
+        st["tone"] = v
+    elif learn:
+        st["tone"] = .96 * st["tone"] + .04 * v
+    Y, Cr, Cb = st["tone"]
+    dCr, dCb = np.clip((TONE["Cr"] - Cr) * amount, -9, 9), np.clip((TONE["Cb"] - Cb) * amount, -9, 9)
+    dY = np.clip((TONE["Y"] - Y) * amount, -8, 26)
+    # light falls wider than the face, so there is no edge to see; colour stays on skin
+    lm = cv2.GaussianBlur(hard.astype(np.float32), (0, 0), max(4., w / 4 * .11))
+    skin = cv2.inRange(q, (25, 128, 70), (250, 182, 137)).astype(np.float32) / 255
+    cm = cv2.GaussianBlur(skin, (0, 0), 2.5) * lm
+    lm, cm = (cv2.resize(m, (W, H), interpolation=cv2.INTER_LINEAR) for m in (lm, cm))
+    f = cv2.cvtColor(img, cv2.COLOR_BGR2YCrCb).astype(np.float32)
+    n = f[..., 0] / 255
+    f[..., 0] += dY * 4 * n * (1 - n) * lm
+    f[..., 1] += dCr * cm
+    f[..., 2] += dCb * cm
+    return cv2.cvtColor(np.clip(f, 0, 255).astype(np.uint8), cv2.COLOR_YCrCb2BGR)
+
+
 def soften_guest(img, amount):
     """Light smoothing for the guest's skin in clips (0.6 on episode 1)."""
     H, W = img.shape[:2]
@@ -148,14 +184,102 @@ def soften_guest(img, amount):
     return np.clip(img.astype(np.int16) + cv2.resize(delta, (W, H)), 0, 255).astype(np.uint8)
 
 
+CLEAN = dict(spots=.68, texture=.95, colour=.55, shine=.35)
+# landmark rings: right eye with brow, left eye with brow, lips, nostrils
+KEEP = ([33, 7, 163, 144, 145, 153, 154, 155, 133, 173, 157, 158, 159, 160, 161, 246], [70, 63, 105, 66, 107, 55, 65, 52, 53, 46],
+        [362, 382, 381, 380, 374, 373, 390, 249, 263, 466, 388, 387, 386, 385, 384, 398], [300, 293, 334, 296, 336, 285, 295, 282, 283, 276],
+        [61, 146, 91, 181, 84, 17, 314, 405, 321, 375, 291, 409, 270, 269, 267, 0, 37, 39, 40, 185], [98, 97, 2, 326, 327, 294, 64])
+
+
+def clean(img, box, st, oval, pts, strength=1., p=CLEAN, learn=True):
+    """Clear skin that still reads as skin: spots and blotches go, pores, lines, beard, eyes and lips stay."""
+    H, W = img.shape[:2]
+    x, y, w, h = box
+    x0, x1 = int(max(0, oval[:, 0].min() - .05 * w)), int(min(W, oval[:, 0].max() + .05 * w))
+    y0, y1 = int(max(0, oval[:, 1].min() - .05 * w)), int(min(H, oval[:, 1].max() + .05 * w))
+    if x1 - x0 < 80 or y1 - y0 < 80:
+        return img
+    src = img[y0:y1, x0:x1]
+    hh, ww = src.shape[:2]
+    f = 220. / w                                    # work at one size, whatever the framing
+    q = cv2.cvtColor(cv2.resize(src, None, fx=f, fy=f, interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2YCrCb)
+    at = lambda a: ((a - (x0, y0)) * f).astype(np.int32)
+    m = np.zeros(q.shape[:2], np.uint8)
+    cv2.fillConvexPoly(m, at(oval), 255)
+    m = cv2.erode(m, np.ones((5, 5), np.uint8))
+    for r in KEEP:
+        k = np.zeros_like(m)
+        cv2.fillConvexPoly(k, cv2.convexHull(at(pts[r])), 255)
+        m[cv2.dilate(k, np.ones((5, 5), np.uint8)) > 0] = 0
+    Q = cv2.GaussianBlur(q, (0, 0), 1.5).astype(np.float32)
+    sk = (m > 0) & (cv2.inRange(q, (40, 130, 75), (250, 180, 136)) > 0)
+    if sk.sum() < 200:
+        return img
+    v = np.array([np.percentile(Q[sk][:, 0], 55), np.median(Q[sk][:, 1]), np.median(Q[sk][:, 2]), np.percentile(Q[sk][:, 0], 82)])
+    st["skin"] = v if "skin" not in st else (.94 * st["skin"] + .06 * v if learn else st["skin"])
+    mid, mCr, mCb, hi = st["skin"]
+    # hair and deep shadow drop out softly
+    wide = cv2.GaussianBlur(Q[..., 0], (0, 0), 6)
+    soft = cv2.GaussianBlur((m / 255.).astype(np.float32) * np.clip((Q[..., 0] - .42 * mid) / (.2 * mid), 0, 1) *
+                            np.clip((Q[..., 1] - 129) / 6, 0, 1), (0, 0), 2.) * strength
+    # the beard keeps every hair: from the cheeks down, only bright, smooth skin is touched
+    n0, n1 = at(pts[2:3])[0].astype(np.float32), at(pts[152:153])[0].astype(np.float32)
+    ax = (n1 - n0) / max(1., float(np.hypot(*(n1 - n0))))
+    gy, gx = np.mgrid[0:q.shape[0], 0:q.shape[1]].astype(np.float32)
+    L = max(1., float(np.hypot(*(n1 - n0))))
+    t = ((gx - n0[0]) * ax[0] + (gy - n0[1]) * ax[1]) / L
+    side = np.abs((gx - n0[0]) * ax[1] - (gy - n0[1]) * ax[0]) / L
+    down = np.clip((t + .55) / .3, 0, 1) * np.maximum(np.clip((side - .22) / .12, 0, 1), np.clip((t - .12) / .1, 0, 1))
+    g = q[..., 0].astype(np.float32)
+    grain = cv2.GaussianBlur(np.abs(g - cv2.GaussianBlur(g, (0, 0), 1.6)), (0, 0), 4) / (mid / 130)
+    bare = np.clip((Q[..., 0] - .8 * mid) / (.14 * mid), 0, 1) * np.clip((3.4 - grain) / 1.4, 0, 1)
+    lit = np.clip((Q[..., 0] - .72 * mid) / (.14 * mid), 0, 1)
+    tint = soft * cv2.GaussianBlur(1 - down * (1 - lit), (0, 0), 2.)
+    soft = soft * cv2.GaussianBlur(1 - down * (1 - bare), (0, 0), 2.)
+    small = cv2.GaussianBlur(q, (0, 0), .8)
+    base = cv2.GaussianBlur(cv2.medianBlur(cv2.medianBlur(small, 13), 9), (0, 0), 1.5).astype(np.float32)
+    d = base - small.astype(np.float32)
+    d[..., 0] = np.clip(d[..., 0], -18, 18) * p["spots"]
+    d[..., 1:] = np.clip(d[..., 1:], -14, 14) * .9
+    d[..., 1] += (mCr - base[..., 1]) * p["colour"]
+    d[..., 2] += (mCb - base[..., 2]) * p["colour"]
+    ex = np.maximum(base[..., 0] - hi, 0)
+    d[..., 0] -= ex * p["shine"]
+    d[..., 0] *= soft
+    d[..., 1:] *= tint[..., None]
+    D = cv2.resize(d, (ww, hh), interpolation=cv2.INTER_CUBIC)
+    M = cv2.resize(soft, (ww, hh))
+    y8 = cv2.cvtColor(src, cv2.COLOR_BGR2YCrCb).astype(np.float32)
+    fine = y8 - cv2.GaussianBlur(y8, (0, 0), 1 / f)
+    out = y8 + D - fine * (1 - p["texture"]) * M[..., None]
+    res = img.copy()
+    res[y0:y1, x0:x1] = cv2.cvtColor(np.clip(out + .5, 0, 255).astype(np.uint8), cv2.COLOR_YCrCb2BGR)
+    return res
+
+
 class Tracker:
     """Applies the look frame by frame, following the face without jitter."""
 
-    def __init__(self, host="lenses", guest=0.0, strength=1.0):
-        self.host, self.guest, self.strength, self.oval = host, guest, strength, None
-        self.box, self.miss, self.n, self.st, self.hits = None, 0, 0, {}, 0
+    def __init__(self, host="lenses", guest=0.0, strength=1.0, cuts=(), frame=0):
+        self.host, self.guest, self.strength = host, guest, strength
+        self.cuts, self.frame, self.hits, self.thumb = set(cuts), frame, 0, None
+        self.fresh()
+
+    def fresh(self):
+        self.box, self.miss, self.n, self.st, self.oval, self.at, self.w = None, 0, 0, {}, None, None, None
+        self.clear = self.top = self.was = None
+        self.off = 0
 
     def __call__(self, img):
+        if self.frame in self.cuts:
+            self.fresh()            # a new shot has its own light
+        elif self.host not in ("only", "none"):
+            # a switch to the other speaker: let go at once, or his look lands on the guest for a second
+            now = cv2.resize(img, (32, 18), interpolation=cv2.INTER_AREA).astype(np.float32)
+            if self.thumb is not None and np.abs(now - self.thumb).mean() > 35:
+                self.fresh()
+            self.thumb = now
+        self.frame += 1
         if self.guest:
             img = soften_guest(img, self.guest)
         if self.host == "none":
@@ -169,38 +293,81 @@ class Tracker:
                 self.miss = 0
             else:
                 self.miss += 1
-                if self.miss > 12:
+                if self.miss > 12 and self.host != "only":
                     self.box = None
         self.n += 1
         if self.box is None:
             return img
+        if self.host != "only":
+            self.hits += 1
+            return retouch(img, tuple(self.box), self.st, strength=self.strength)
+        # alone on screen: when he turns to profile or the sun flares, carry the last outline along and fade
+        o = face_oval(img, self.box) if self.miss == 0 else None
+        # one bad outline in a run of good ones is a misread, not his face
+        if o is not None and self.oval is not None and self.off < 10:
+            was = self.oval + (self.box[:2] - self.at)
+            if max(np.abs(o.min(0) - was.min(0)).max(), np.abs(o.max(0) - was.max(0)).max()) > .22 * self.box[2]:
+                o, self.off = None, self.off + 1
+        if o is not None:
+            self.off = 0
+            self.oval, self.at, self.pts = o, self.box[:2].copy(), POINTS
+        good = o is not None
+        if self.w is None:
+            self.w = 1. if good else 0.
+        else:
+            self.w = float(np.clip(self.w + (1 if good else -1) / 16, 0, 1))
+        # sun straight into the lens lifts the blacks and hides the skin: leave those frames as they are
+        x, y, w, h = [int(max(0, v)) for v in self.box]
+        g = img[y:y + h, x:x + w][::4, ::4]
+        veil = float(np.percentile(g @ np.array([.114, .587, .299]), 5)) if g.size else 0.
+        clear = float(np.clip((68 - veil) / 16, 0, 1))
+        # a flare often lands on the brow first, while the beard is still dark: watch the upper half on its own
+        top = float(np.percentile(g[:len(g) * 45 // 100] @ np.array([.114, .587, .299]), 5)) if len(g) > 4 else 0.
+        if self.top is None:
+            self.top = self.was = top
+        burst, self.was = top - self.was > 18, top
+        if burst or self.clear == 0:
+            clear = min(clear, float(np.clip(1 - (top - self.top - 8) / 14, 0, 1)))
+        if clear > .95:
+            self.top = .95 * self.top + .05 * top
+        if self.clear is None or burst:
+            self.clear = clear                      # it arrives in one frame, so the retouch leaves in one
+        else:
+            self.clear = float(np.clip(clear, self.clear - 1 / 6, self.clear + 1 / 12))
+        k = self.w * self.clear
+        if k < .05 or self.oval is None:
+            return img
         self.hits += 1
-        if self.host == "only":
-            self.oval = o = face_oval(img, self.box)
-            if o is None:
-                return img
-        return retouch(img, tuple(self.box), self.st, strength=self.strength, oval=self.oval)
+        o = (self.oval + (self.box[:2] - self.at)).astype(np.float32)
+        img = tone(img, tuple(self.box), self.st, o, .7 * k, learn=clear > .95)
+        return clean(img, tuple(self.box), self.st, o, self.pts + (self.box[:2] - self.at), self.strength * k, learn=clear > .95)
 
 
 def worker(src, out, first, count, W, H, fps, host, guest, strength):
-    """Treat frames first..first+count of src. Two seconds of run-up settle the tracker."""
+    """Treat frames first..first+count of src. Two seconds of run-up settle the tracker.
+    An .mkv piece is near-lossless, for a later encode. An .mp4 piece is the finished picture."""
     cv2.setNumThreads(1)
     num, den = map(int, fps.split("/"))
     pre = min(first, round(2 * num / den))
     # an untagged HD file is bt709; ffmpeg would otherwise guess bt601 and shift the colour
     tag = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
                                    "stream=color_space", "-of", "csv=p=0", src], text=True).strip().strip(",")
-    fix = ["-vf", "scale=in_color_matrix=bt709"] if tag in ("", "unknown") else []
-    dec = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{max(0, (first - pre - .5) * den / num):.6f}",
+    exact = "flags=accurate_rnd+full_chroma_int+full_chroma_inp"      # without it every frame lands 2 levels darker
+    fix = ["-vf", "scale=" + ("in_color_matrix=bt709:" if tag in ("", "unknown") else "") + exact]
+    dec = subprocess.Popen(["ffmpeg", "-v", "error", "-ss", f"{max(0, (first - pre - .05) * den / num):.6f}",
                             "-i", src, *fix, "-frames:v", str(count + pre), "-f", "rawvideo", "-pix_fmt", "bgr24", "-"],
                            stdout=subprocess.PIPE)
-    tmp = out + ".part.mkv"
+    final = out.endswith(".mp4")
+    tmp = out + (".part.mp4" if final else ".part.mkv")
+    q = ["-preset", "faster", "-crf", "16", "-profile:v", "high", "-video_track_timescale", str(num * 512)] if final \
+        else ["-preset", "veryfast", "-crf", "10"]
     enc = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}",
-                            "-r", fps, "-i", "-", "-vf", "scale=out_color_matrix=bt709:out_range=tv",
+                            "-r", fps, "-i", "-", "-vf", f"scale=out_color_matrix=bt709:out_range=tv:{exact}",
                             "-colorspace", "bt709", "-color_primaries", "bt709", "-color_trc", "bt709",
-                            "-c:v", "libx264", "-preset", "veryfast", "-crf", "10",
+                            "-c:v", "libx264", "-threads", "1", *q,
                             "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
-    t, n = Tracker(host, guest, strength), 0
+    cuts = [int(x) for x in open(src + ".cuts").read().split()] if os.path.exists(src + ".cuts") else ()
+    t, n = Tracker(host, guest, strength, cuts, first - pre), 0
     while True:
         buf = dec.stdout.read(W * H * 3)
         if len(buf) < W * H * 3:

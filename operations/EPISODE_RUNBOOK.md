@@ -106,10 +106,11 @@ Rebuilt 2026-12-27 as one tool, `dc.py`, driven by one job file per episode. Run
 3. `dc.py episode`: the same for the full episode, with the guest untouched unless they ask, plus podcast audio at -16 LUFS.
 4. `dc.py frames`, then `dc.py cover`: choose by eye from the ranked sheet (smile, relaxed brows, level eyes, square to camera). Never the same frame twice.
 5. `dc.py thumb`: both faces, five words or fewer.
-6. Look at every sheet in `qc/` and listen to the joins. The tool measures; it does not see or hear. Record each pass in the episode record.
+6. `listen.py` on the finished episode and every clip, against its captions. Each place it lists is checked by ear or fixed before the founder sees the file. He caught a clipped "blankets" on 2026-12-28: "you can't make those types of issues."
+7. Look at every sheet in `qc/` and listen to the joins. The tool measures; it does not see or hear. Record each pass in the episode record.
 
 Machine notes, learned the hard way:
-- Processes started in the background die when a session turn ends. Run long renders inside one turn; `dc.py` works in one-minute pieces and picks up where it stopped, so run the same command again.
+- Processes started in the background die when a session turn ends. Run long renders inside one turn; `dc.py episode` works in one-minute pieces and picks up where it stopped, so run the same command again. Allow about the length of the episode.
 - Project files reject anything over about 500 MB. Big finals go to Riverside as recording uploads (up to 10 GB, 64 MiB parts, uploaded in parallel). The Drive connector caps at about 7 MB a file, so guest review copies are 720p.
 - Signed upload URLs and tokens live only in `/tmp`. They are never committed.
 

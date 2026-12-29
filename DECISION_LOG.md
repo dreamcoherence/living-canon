@@ -702,3 +702,8 @@ Everything listed as open above this line is closed unless it appears here.
 - **S1** (founder, decision card, 2026-12-28 22:51 UTC: "Conversations and your own films"). The card said: "These get the Reel places first. Dreamt, Voices and Excavations post when a piece is ready. One Question and Foundation carousels wait." S1 is closed. **E2** and **E3** are held, not rejected.
 - **Applied** in `strategy/CHANNEL_PLAYBOOKS.md` section 6, `strategy/CONTENT_ENGINE.md` section 7 and `CURRENT_STATE.md`. VO1's one a week for Voices now reads as at most one a week (Claude's reading of the two rulings together, high).
 - **Consequence to watch.** Weekly output now depends on the founder recording. A week with no conversation and no film leaves places empty, and they stay empty before they are filled with something weak.
+
+## 2026-12-29: Video tools, ready for a full episode
+
+- **VT1** (Claude, under M2; Living). The founder's dark room notes of 2026-12-28 go into the shared tools: the clear-skin look for films where he is alone on screen, each shot learning its own light, and a second listener (`listen.py`) that finds clipped or missing words before he sees a file. A full episode is now encoded once, in pieces that survive a stop. C+ for conversations is unchanged.
+- **Fixed.** Files passed through the skin step came out about 2 levels in 255 darker everywhere, too little to notice. New files do not.

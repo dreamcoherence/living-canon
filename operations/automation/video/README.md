@@ -6,6 +6,7 @@ Tier: Living. Rebuilt 2026-12-27 from the episode 1 scripts, which only ran in t
 python3 dc.py setup                    # once per container, a few seconds: packages, face models, fonts
 python3 dc.py clip JOB.json            # every clip, or name ids: clip JOB.json 03 07
 python3 dc.py episode JOB.json         # full episode at -14 LUFS, podcast audio at -16
+python3 listen.py FILE.mp4 FILE.srt    # hears the finished file; lists every word that differs from the captions
 python3 dc.py frames JOB.json 03       # eight ranked cover frames, skin already applied
 python3 dc.py cover JOB.json 03 out/frames/03_2.png 120
 python3 dc.py thumb JOB.json frame.png
@@ -49,6 +50,8 @@ One JSON file per episode or batch, kept in project files at `studio/<job>/job.j
 - **Captions** are re-timed into whole sentences where they fit, two lines at most, 790 px wide, never broken after a small word. `terms.json` fixes known mishearings. They still need a read against the audio.
 - **Hook** at y 330, or two lines at y 300, inside the Instagram crops.
 - **Checks** (`qc/<id>.json`, a contact sheet, and a before-and-after face sheet). Fails on: loudness, peak, sample rate, size, frame count, caption width, text on a face. Asks for a look at: silence, black or frozen picture, fast captions, repeated words, sentence starts and endings. It cannot hear a clipped consonant or judge a smile.
+- **A full episode is encoded once, in one-minute pieces,** then joined without touching the picture again. Any stop costs at most the pieces in progress. Measured 2026-12-29 on four minutes of episode 1 with four cores: it takes about as long as the episode plays. `listen.py` takes about five minutes an hour.
+- **When the picture switches to the other speaker** the look lets go on that frame, so it never lands on a guest.
 - **Colour.** The file is tagged and encoded as bt709. Episode 1's files carried no tag, so some players may show its colours slightly differently from new clips.
 
 Riverside exports only. Raw phone files can have a variable frame rate or HDR, and the tool refuses those.
@@ -57,6 +60,7 @@ Riverside exports only. Raw phone files can have a variable frame rate or HDR, a
 
 In `look.py`: `even` 0.85, `shine` 0.85 with its knee at the 58th percentile, `glint` 0.6, `hf_keep` 0.72, `sigma` 24. Compared with episode 1's code on the same frames the output differs by 0.03 levels of 255 on average and runs about eight times faster on four cores.
 
+- With `host: only` a different look runs (the dark room films, 2026-12-28): `tone` brings each shot near one skin colour, `clean` takes out spots and redness and keeps beard, pores and lines, and both fade out when he turns away or the sun hits the lens. It learns each shot afresh at the cuts. The founder chose C+ for conversations; that path is unchanged.
 - With `host: only` the look stays inside the outline of his face. Without that, on the first outdoor phone videos (2026-12-27), it tinted the clouds beside him.
 - The founder's face only. A guest is left alone in the full episode.
 - **Rejected 2026-12-17:** a highlight compressor. It read as grey. Shine eases into the surrounding skin colour and is never darkened.

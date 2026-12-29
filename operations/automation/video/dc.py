@@ -355,8 +355,10 @@ def cards(job):
 
 # ---------------------------------------------------------------- render
 
-def treat(src, work, host, guest, strength=1.0, piece=None):
-    """Skin pass in parallel pieces. Finished pieces are kept, so a stopped run resumes."""
+def treat(src, work, host, guest, strength=1.0, piece=None, final=False):
+    """Skin pass in parallel pieces. Finished pieces are kept, so a stopped run resumes.
+    final: the pieces are the finished picture, joined later without another encode."""
+    ext = "mp4" if final else "mkv"
     p, n = probe(src), os.cpu_count() or 4
     if p["fps"] != p["avg"] or p["trc"] in ("arib-std-b67", "smpte2084"):
         sys.exit(f"{src}: variable frame rate or HDR. Import it to Riverside and use the export.")
@@ -365,18 +367,18 @@ def treat(src, work, host, guest, strength=1.0, piece=None):
     os.makedirs(work, exist_ok=True)
     key = f"{os.path.getsize(src)} {os.path.getmtime(src)} {host} {guest} {strength} " + str(os.path.getmtime(f"{HERE}/look.py"))
     if not os.path.exists(f"{work}/key") or open(f"{work}/key").read() != key:
-        for f in glob.glob(f"{work}/p*.mkv*"):
+        for f in glob.glob(f"{work}/p[0-9]*.m*"):
             os.remove(f)
         open(f"{work}/key", "w").write(key)
     size = piece or -(-p["frames"] // n)
     jobs = [(i, min(size, p["frames"] - i)) for i in range(0, p["frames"], size)]
-    todo = [j for j in jobs if not os.path.exists(f"{work}/p{j[0]:07}.mkv")]
+    todo = [j for j in jobs if not os.path.exists(f"{work}/p{j[0]:07}.{ext}")]
     live, failed = [], False
     while todo or live:
         while todo and len(live) < n:
             i, c = todo.pop(0)
             live.append((i, c, subprocess.Popen(
-                [sys.executable, f"{HERE}/look.py", src, f"{work}/p{i:07}.mkv", str(i), str(c), str(p["W"]), str(p["H"]),
+                [sys.executable, f"{HERE}/look.py", src, f"{work}/p{i:07}.{ext}", str(i), str(c), str(p["W"]), str(p["H"]),
                  p["fps"], host, str(guest), str(strength)], stdout=subprocess.PIPE, stderr=open(f"{work}/log{i}", "w"), text=True)))
         i, c, proc = live.pop(0)
         so = proc.communicate()[0].split()
@@ -393,7 +395,7 @@ def treat(src, work, host, guest, strength=1.0, piece=None):
         print("  WARNING: his face was rarely found. If he is alone on screen use \"host\": \"only\"; "
               "in a two-speaker layout without the yellow lenses use \"left\" or \"right\".")
     with open(f"{work}/list", "w") as f:
-        f.writelines(f"file 'p{i:07}.mkv'\n" for i, _ in jobs)
+        f.writelines(f"file 'p{i:07}.{ext}'\n" for i, _ in jobs)
     return f"{work}/list"
 
 
@@ -405,6 +407,12 @@ def loud(src, target):
     return (f"loudnorm=I={target}:TP=-1.5:LRA=11:measured_I={m['input_i']}:measured_TP={m['input_tp']}:"
             f"measured_LRA={m['input_lra']}:measured_thresh={m['input_thresh']}:offset={m['target_offset']}:"
             "linear=true,aresample=48000")
+
+
+def join(src, video, out, target=-14):
+    """Finished pieces and levelled sound into one file. The picture is copied, never encoded again."""
+    ff("-f", "concat", "-safe", "0", "-i", video, "-i", src, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
+       "-af", loud(src, target), "-c:a", "aac", "-b:a", "256k", "-ar", 48000, "-movflags", "+faststart", out)
 
 
 def render(src, video, out, ass=None, hookpng=None, hook_top=0, hook_s=0, target=-14, crf=17):
@@ -451,7 +459,7 @@ def look_for(job, c):
 
 def assemble(job, c, W):
     """Join pieces of raw exports named in "cut" and carry their captions onto the new timeline."""
-    base, cues, at, inp, chain = job["base"], [], 0, [], []
+    base, cues, joints, at, inp, chain = job["base"], [], [], 0, [], []
     key = json.dumps([[k, os.path.getmtime(os.path.join(base, k["src"]))] for k in c["cut"]])
     p0 = probe(os.path.join(base, c["cut"][0]["src"]))
     for i, k in enumerate(c["cut"]):
@@ -467,12 +475,15 @@ def assemble(job, c, W):
                 if s < a - .3 or e > b + .3:
                     sys.exit(f"{c['id']}: the cut {a} to {b} splits the caption at {s:.2f}s: {text}")
                 cues.append((at + max(0, s - a), at + min(d, e - a), text))
+        joints.append(round(at * eval_fps(p0["fps"])))
         at += d
     n = len(c["cut"])
     if not (os.path.exists(f"{W}/cut.mov") and os.path.exists(f"{W}/cut.key") and open(f"{W}/cut.key").read() == key):
         ff(*inp, "-filter_complex", "".join(chain) + "".join(f"[v{i}][a{i}]" for i in range(n)) +
            f"concat=n={n}:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "veryfast", "-crf", 10,
            "-pix_fmt", "yuv420p", "-c:a", "pcm_s16le", f"{W}/cut.mov")
+        with open(f"{W}/cut.mov.cuts", "w") as f:   # first frame of each shot, for look.py
+            f.write(" ".join(str(x) for x in joints[1:]))
         open(f"{W}/cut.key", "w").write(key)        # same cut again: keep it, and the finished skin with it
     write_srt([(s, e, [t]) for s, e, t in cues], f"{W}/cut.srt")
     c.update(src=f"{W}/cut.mov", srt=f"{W}/cut.srt")
@@ -510,9 +521,9 @@ def finish_clip(job, c):
 def finish_episode(job):
     e = job["episode"]
     v = treat(e["src"], f"{job['out']}/work/episode", e.get("host", job.get("host", "lenses")),
-              float(e.get("guest_smooth", 0)), float(e.get("skin", job.get("skin", 1))), piece=1440)
+              float(e.get("guest_smooth", 0)), float(e.get("skin", job.get("skin", 1))), piece=1440, final=True)
     out = f"{job['out']}/{job.get('prefix', 'dcc')}-full.mp4"
-    render(e["src"], v, out)
+    (join if v.endswith("list") else render)(e["src"], v, out)
     ff("-i", e["src"], "-vn", "-af", loud(e["src"], -16), "-ar", 48000, "-c:a", "libmp3lame", "-b:a", "192k",
        out.replace(".mp4", "-podcast.mp3"))
     return qc(out, e["src"], None, None, f"{job['out']}/qc/full")
