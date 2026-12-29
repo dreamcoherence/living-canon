@@ -436,7 +436,9 @@ def render(src, video, out, ass=None, hookpng=None, hook_top=0, hook_s=0, target
 
 
 def load(path):
+    global CAP_BOTTOM
     job = json.load(open(path))
+    CAP_BOTTOM = job.get("cap_bottom", CAP_BOTTOM)      # 1550 at most: below that the apps draw their own words
     base = os.path.dirname(os.path.abspath(path))
     job["out"], job["base"] = os.path.join(base, job.get("out", ".")), base
     for c in job.get("clips", []) + ([job["episode"]] if "episode" in job else []):
