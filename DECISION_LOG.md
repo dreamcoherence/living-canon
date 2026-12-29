@@ -798,3 +798,9 @@ Everything listed as open above this line is closed unless it appears here.
   - **GC20 a** · `canon/RIGOR_MAP.md` · adds 16, the world shows more than itself. High.
 - **Living tier.** Corbin source note (theophanic table in place of the theurgy paragraph), term collisions, catalog entry, intake correction, pointer in `canon/RECOGNITIONS.md`.
 - **Open for the founder.** Whether "showing" is the right plain word.
+
+## 2026-12-29: The stuck-situation practice, reviewed and dropped
+
+- **Asked (founder, 2026-12-29).** On "The message, the glass, the stone": "review this before i spend time on it doesn't feel valuable just yet".
+- **EX2 a, ruled by Claude under M2 (not a founder ruling).** The practice proposed under EX1 -> dropped. It never entered a practice file. Reasons: on five hard situations worked on paper it helped with two, and only by saying "ask them"; it had nothing for a choice between two goods or for emptiness after success, and was unkind to grief; with its stories removed it is ordinary cognitive therapy, with nothing that needs a dream. Counter: a desk check by its own author is weak evidence, and a real sitting might have shown more. High on dropping it now.
+- **Still open, for the founder.** Whether Excavations returns in any form. EX1's hold stands.
