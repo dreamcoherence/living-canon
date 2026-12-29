@@ -728,3 +728,13 @@ Everything listed as open above this line is closed unless it appears here.
 - **Living tier.** Both source notes rebuilt with chapters and pages; term collisions; catalog entry 15; `strategy/OFFER_LADDER.md` product law question 7; `PROJECT_INDEX.md`.
 - **Correction to our own notes.** "The world is yourself pushed out" was not found in the Goddard collection and is not to be quoted. The line usually given as "Imagination creates reality" reads "Imagining creates reality" in *The Law and the Promise*.
 - **Open for the founder.** His trial of Heart and answer; the wording of Perfect Nature; whether the sentence goes further.
+
+## 2026-12-29: Goddard, the remaining books read in full
+
+- **Why.** The entry above rested on a partial reading of six Goddard books. They have now been read through. Only what changes or deepens the earlier work is added. No Locked file is touched.
+- **Ruled by Claude under M2 (not founder rulings).** All additions; no text removed.
+  - **GC13 a, untested** · `practice/PRACTICE_OS.md` stage 3 · "I Am inquiry", until now only named -> defined: bare "I am" first, the quality second, with a stopping point and a caution. Counter: resting in bare being can unsettle someone prone to feeling unreal, hence the caution. High on the source, moderate on the form.
+  - **GC14 a** · `practice/PRACTICE_OS.md`, Living from the end · let everyone off the hook before, rest after. Counter: more steps in a simple practice. Moderate to high.
+  - **GC15 a** · `canon/THE_HEART_AND_IMAGINATION.md`, Three ways · love is what carries a person from looking to living; no vision is as large as the one who holds it. Counter: Goddard meant the second to license any wish, and the file says our use goes further. High.
+  - **GC16 a** · `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation · the seer who names where a road leads and leaves the person free, from Blake. Counter: "where a road appears to lead" edges toward forecast. It is conditional and the person can turn. High.
+- **Living tier.** `research/SOURCE_NOTES/NEVILLE_GODDARD.md`: coverage corrected, third pass, further refusals, and a caution that Goddard himself credits "An assumption, though false" to Anthony Eden.
