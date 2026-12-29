@@ -14,7 +14,7 @@
 - **Dreamt:** the X thread went out 2026-12-28.
 - **Followers, 2026-12-28 (public pages):** Instagram 15, X 10, YouTube 7, TikTok 0.
 - **Numbers so far (2026-12-29):** Shorts 2,826 views, 76% from two clips. Instagram 1,616, of which the two dark room films drew 860 in about a day. The same clip can lead on one channel and trail on another, so no pattern is settled. X averages about 20 views a post. Log: `strategy/METRICS_DASHBOARD.md`.
-- **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. The founder's revised essay is live there and is the locked text since 2026-12-29 (FE1 to FE6). The Dialogue page takes a private note to the founder in place of instant booking (2026-12-28). Source: the `dreamcoherence/site` repository.
+- **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. The founder's revised essay is live there and is the locked text since 2026-12-29 (FE1 to FE6). The old public Beehiiv page is private since 2026-12-29; Beehiiv still keeps the subscriber list, and signup was tested after the change. The Dialogue page takes a private note to the founder in place of instant booking (2026-12-28). Source: the `dreamcoherence/site` repository.
 - **Seven Nights:** each letter goes at 3:33 PM US Eastern, and Night One the day after signup (2026-12-27). People reach it through the profile link only; no post mentions it (founder, S2, 2026-12-27).
 
 **The streams**
@@ -55,7 +55,7 @@ Dream Coherence has not launched a paid offer. The 10/10 launch did not happen a
 ### Baseline, 2026-12-15
 
 - Instagram @dreamcoherence: 14 followers.
-- X @dreamcoherence: 7 followers. Pinned post links to the Foundation essay on Beehiiv.
+- X @dreamcoherence: 7 followers. Pinned post links to the Foundation essay on Beehiiv (replaced since; the pinned post of 2026-12-28 links to dreamcoherence.com).
 - YouTube: no channel at @dreamcoherence (handle returned 404). Claimed by the founder 2026-12-15.
 - Riverside Pro set up 2026-12-15 (recording, hosting, clipping; connector linked to Claude).
 - TikTok: not yet confirmed. To claim @dreamcoherence.

@@ -28,3 +28,9 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - Doctrine still to settle: the place of nondual Shaiva Tantra; the Universal Truth Axiom; the Constitution definition wording (rec: leave) and Lexicon P9; the locked brand passage "A recognition runs through every contemplative tradition ...".
 - Audits not yet done: Nahua and Aboriginal Dreaming living traditions; held integration text (27 unplaced lines from the 2026-10 `RECOGNITIONS.md` package, and the unapplied sections of `practice/SUBTLE_BODY_AND_ASTRAL.md`).
 - **P3**, Murdoch, held until the book is read.
+
+## 2026-12-29: The old Beehiiv page
+
+- **BH1, founder ruling.** The founder approved hiding the old public Beehiiv page, and it was set to Private the same evening. Checked signed out: visitors see only a private notice, and the essay text is gone from the page. Signup on dreamcoherence.com was tested afterward: accepted, and the Orientation letter arrived. Known cost: a post on X from 2026-07-25 still links to the old address and now meets the private notice. Beehiiv offers redirects only on a paid plan.
+- **Ruled by Claude under M2.** One row in `operations/CRAFT_AND_CALIBRATION.md` section 7, and status lines in `CURRENT_STATE.md` and `operations/BEEHIIV_SETUP.md`. No Locked file is touched.
+- Added to the open list above: the founder's choice among the second set of lines about them for the About page.
