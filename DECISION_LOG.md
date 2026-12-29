@@ -807,3 +807,9 @@ Everything listed as open above this line is closed unless it appears here.
   - **FE2 a** · `MAKING_OS.md` section 6 and `operations/CRAFT_AND_CALIBRATION.md` · "the nature of the world; the second, the work of a life" -> "the nature of the world, the second the work of a life". Counter: punctuation only. High.
   - **FE3 a** · `MAKING_OS.md` section 2, Reserved Terms · "grace appears exactly once, as the culmination of Movement VII" -> "grace belongs to one passage only, the culmination of Movement VII". The word now appears twice there. High.
 - **Ruled by Claude under M2 (not a founder ruling).** **FE4 a** · `canon/ESSENCE.md`, `canon/LEXICON.md`, `research/RESOURCE_CATALOG.md` · the quoted line "at once received and still being woven" -> "though the gold was given, the weaving was entrusted", or dated. Counter: the older line is the more compact. High.
+
+## 2026-12-29: The stuck-situation practice, reviewed and dropped
+
+- **Asked (founder, 2026-12-29).** On "The message, the glass, the stone": "review this before i spend time on it doesn't feel valuable just yet".
+- **EX2 a, ruled by Claude under M2 (not a founder ruling).** The practice proposed under EX1 -> dropped. It never entered a practice file. Reasons: on five hard situations worked on paper it helped with two, and only by saying "ask them"; it had nothing for a choice between two goods or for emptiness after success, and was unkind to grief; with its stories removed it is ordinary cognitive therapy, with nothing that needs a dream. Counter: a desk check by its own author is weak evidence, and a real sitting might have shown more. High on dropping it now.
+- **Still open, for the founder.** Whether Excavations returns in any form. EX1's hold stands.
