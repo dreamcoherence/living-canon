@@ -81,6 +81,14 @@ Grandiose vocation is a warning sign, not a milestone. Watch for a calling that 
 - Entry material excludes forceful breath retention, extreme sleep disruption, sexual-energy techniques, forced circulation, initiatory practices, and energetic escalation.
 - Stronger energetic practices require separate safety review and qualified containment.
 
+## Chakra calibration and the three bodies
+
+- Nobody is told that a center is blocked, wounded, or closed, and nobody reads another person's centers. Any center may be skipped.
+- Attention to the chest can alarm someone with panic or a heart condition. Offer the feet, the hands, or a sound.
+- A bearing or a dream proposes. Medical, legal, and money decisions, and decisions about other people, are made in daylight with other evidence.
+- "Out of step" describes a week. It is never said of illness, poverty, or loss.
+- No alarms and no broken sleep for the sake of a dream.
+
 ## Substances and dreaming
 
 Peptides, supplements, and drugs are sold for vivid or lucid dreams. Dream Coherence recommends none of them and gives no doses. Intensity is not lucidity, and a more vivid dream is not a truer one. When someone asks, the answer is that the practices here need nothing taken, and that questions about a substance, or about medicine that has changed their dreams, belong with a doctor or pharmacist. (Added 2026-12-29.)

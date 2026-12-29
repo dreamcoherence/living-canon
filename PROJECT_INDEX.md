@@ -9,6 +9,7 @@
 - `canon/SEVEN_AXIOMS.md`
 - `canon/ESSENCE.md` (what the work is for, and how song, vision, thread, and coherence relate; added 2026-12-27)
 - `canon/THE_HEART_AND_IMAGINATION.md` (heart, imagination, interpretation, Perfect Nature, praise; from Goddard and Corbin, added 2026-12-29)
+- `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md` (two separate modalities for bringing a vision and a life together; added 2026-12-29, untested). Source notes: `CHAKRAS_AND_THE_HEART_LOTUS.md`, `THREE_BODIES_ANCESTORS.md`
 - `canon/voice/VOICE_AXIOMS_LOCKED.md`
 - `operations/CLAUDE_OPERATING_SYSTEM.md`
 - `strategy/INVITATION_OS.md`

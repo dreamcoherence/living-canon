@@ -55,7 +55,7 @@ The person is never told "you are God" in a way that ends the conversation. In t
 
 An old name, which Suhrawardi took from the Hermetic tradition, for the being who guides a particular soul and is tender toward it. He addresses it as his spiritual father and, in the same breath, as the child of his own thought.
 
-In this work, **your perfect nature is what is already complete in you and is asking to be lived as you.** The song of the soul is how it sounds in time. It is met in the heart, and it leads each person to their own life. It is held as poetic and contemplative disclosure, and it is not offered as a separate being who sends messages. The wording is provisional until the founder has finished the meditation guide of the same name.
+In this work, **your perfect nature is what is already complete in you and is asking to be lived as you.** The song of the soul is how it sounds in time. It is met in the heart, and it leads each person to their own life. It is held as poetic and contemplative disclosure, and it is not offered as a separate being who sends messages. The wording is provisional until the founder has finished the meditation guide of the same name. How it is stewarded in a life: `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`.
 
 ## Interpretation
 

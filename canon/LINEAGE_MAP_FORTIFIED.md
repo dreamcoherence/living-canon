@@ -85,6 +85,8 @@ Broader traditions and philosophical ground.
 - Advaita Vedanta (source note: `ADVAITA_AND_JIVANMUKTI.md`)
 - Nisargadatta Maharaj, of the Navnath line: the bare "I am" as the door, and the letting go of even that. Active in one practice, I Am inquiry. Divergence held: he sees the dream in order to be done with it; Dream Coherence sees it in order to live it awake. Source note: `NISARGADATTA_MAHARAJ.md`.
 - Yoga Vasistha, and the tenth-century Kashmiri *Mokshopaya* it grew from: the world as a dream, worlds inside worlds, people who are real to one another within the dream they share, and present effort set above fate. Contextual. Divergence held: its hero sees the dream in order to be free of it, though he goes on to rule; Dream Coherence sees it in order to live it awake. Source note: `YOGA_VASISTHA.md`.
+- The Upanishads on dream as the third state, between two worlds; Synesius of Cyrene on the imaginative spirit as the borderland of body and bodiless; Muhsin Fayz Kashani, in Corbin, on the world where spirits take body and bodies become spirit. Contextual: ancestors of the three bodies. Divergence held: they look to the dream for liberation, prophecy, or resurrection, and Dream Coherence turns it toward a life lived here with others. Source note: `THREE_BODIES_ANCESTORS.md`.
+- The heart lotus of the premodern Upanishads, and Simnani's seven subtle organs, in Corbin. Contextual: nearest old relatives of chakra calibration. The chakras themselves are used without a claim that our meanings are ancient. Source note: `CHAKRAS_AND_THE_HEART_LOTUS.md`.
 - mythological and folkloric traditions
 - Aboriginal Dreaming, held respectfully as witness, not source, and routed through the Indigenous audit
 - Greco-Roman dream incubation and oneirology

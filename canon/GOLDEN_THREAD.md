@@ -59,6 +59,10 @@ What attunement finds can then be given a shape. Developing a vision means descr
 
 Noticing is where discernment begins, not where it ends. Conditioning, compulsion, and fantasy also repeat and also feel meaningful. Repetition alone is not evidence.
 
+## Which part of the life has been left out
+
+A thread that seems lost has sometimes only been dropped by one of the three bodies. The days are full and the calling is silent; or it is heard and has no picture; or it is seen clearly and nothing is done. `practice/THREE_BODIES.md` gives the reading, and one small correction a week.
+
 ## Commitment
 
 Some of what a thread needs cannot be seen from outside it. The mountaineer W. H. Murray wrote that once a person definitely commits, "Providence moves too" (*The Scottish Himalayan Expedition*, 1951, p. 7). The passage is usually quoted as Goethe's and as a promise. It is neither. Murray's party had just paid their passage to Bombay. The commitment came first, in money and a date, and the help that followed was help for people who were going.
