@@ -81,3 +81,14 @@ Brief waking at sleep onset costs sleep; not for people with insomnia or fragile
 2. "Finger food for giants" in the trees supplementary tables.
 3. Horowitz's three-rabbits story in his own telling (talk, thesis, or interview), before it is used as a found story.
 4. Kekulé: whether the 1890 speech is the only source, and the current historians' view.
+
+## Added 2026-12-29: taking a question to bed
+
+Deirdre Barrett, "The 'Committee of Sleep': A Study of Dream Incubation for Problem Solving," *Dreaming* 3(2), 1993. Read through a reading tool at asdreams.org.
+
+- **What was done.** 76 college students chose a problem that mattered to them, wrote it out simply, and incubated on it nightly for a week, following William Dement's instructions.
+- **What was found.** About half (49%) recalled a dream they thought was on the problem; 34% of all of them thought it held a solution. Two independent judges, reading the dreams, put those figures at 51% and 25%. Personal questions did far better than academic ones, though only four students brought an academic one.
+- **Limits.** No control group is reported, the students were in a course on dreams and had just heard success stories, nobody checked whether the solutions were any good, and where a problem had two sides a dream could be read for either.
+- **Use.** Support for a practice (`practice/PRACTICE_OS.md` stage 4, Carrying a question into sleep). Never "your dreams will solve your problems" (Rigor Map 8).
+
+**The ancient form.** At Epidaurus the sick slept in a building called the abaton and hoped to be visited in a dream by Asclepius. The inscriptions that record the cures date from the later fourth century BCE (L. R. LiDonnici, *The Epidaurian Miracle Inscriptions*, 1995). They were put up by the sanctuary, so they are testimony and advertisement at once. They asked for healing; asking a question to think better by is our use of the night, and not theirs.

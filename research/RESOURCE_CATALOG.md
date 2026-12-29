@@ -606,6 +606,60 @@ A candidate Coherence Log entry surfaces from this catalog entry: the phrase *th
 
 ---
 
+## 16. *Yoga Vasistha* (Sanskrit; the *Mokshopaya* behind it, Kashmir, tenth century)
+
+**What it is.** A sage teaches the young Rama through long nested stories that the world is of the nature of a dream. Until this entry the canon held it by one phrase in the course spine.
+
+**What the work takes.** Two things it holds together that are usually split: the world is a dream, and present effort outranks fate. And a third: in a shared dream, each person is real to the others.
+
+**What it leaves.** Release from the world as the aim. "Unreal" said of people.
+
+**Handling.** Popular accounts add vibrational levels and a fifth dimension. Neither was found in the passages read. Position level B. Source note: `research/SOURCE_NOTES/YOGA_VASISTHA.md`.
+
+**Date entered.** 2026-12-29.
+
+---
+
+## 17. Pavel Florensky, *Iconostasis* (1922), opening chapter on dreams
+
+**What it is.** A Russian Orthodox priest and mathematician begins a book on icons with dreams, which he treats as the border where the visible world and the invisible one meet. In a dream, he argues, time can run from the end toward the beginning, so that everything in it exists for the sake of where it is going.
+
+**What the work takes.** A structural likeness to the way a vision works on a life: what is not yet lived gives shape to what is done today (`canon/THE_HEART_AND_IMAGINATION.md`, Being asked by it). Kept as an image.
+
+**What it leaves.** The claim that dream time really runs backward. The plainer account, that the sleeper assembles the story on waking, has not been excluded. His theology of icons is not ours to borrow.
+
+**Handling.** Not yet read directly: one photographed page (p. 43 of an English edition, TO VERIFY) and a scholar's summary (Michael Chase, "Pavel Florensky on space and time," *Schole* 9.1, 2015). No quotation until the chapter is read. Position level C. Possible dig: `strategy/EXCAVATIONS.md` section 8.
+
+**Date entered.** 2026-12-29.
+
+---
+
+## 18. Scott Barry Kaufman and Michael Levin, "God Might Give It to Prince": the receiver theory of genius (preprint, December 2026)
+
+**Source.** Preprints.org 202612.1538, version 1, posted 2026-12-15. Not peer reviewed. DOI 10.20944/preprints202612.1538.v1.
+
+**What it is.** A psychologist and a biologist propose that genes and development build receivers tuned to particular kinds of structure, and that genius is an event: a tuned mind takes in something few others do, and has the courage to carry it out.
+
+**What the work takes.** Company, from scientists, for a sentence Foundation already holds: the gold is at once received and still being woven. Their account also needs both halves, the receiving and the carrying out.
+
+**What it leaves.** The rarity. They are explaining a few exceptional people. The song of the soul is said of everyone. Their suggested mechanism, patterns that enter from outside physics, is a wager of their own and does not support ours.
+
+**Handling.** Say "a proposal by," never "science shows." Do not use it to tell anyone they are a receiver of anything: that is election by another door (`canon/GOLDEN_THREAD.md`, Counterfeits). Read here: roughly the first third. Predictions and objections come later in the paper and were not read. Position level C.
+
+**Date entered.** 2026-12-29.
+
+---
+
+## 19. Three lines, traced
+
+- **W. H. Murray, on commitment.** *The Scottish Himalayan Expedition* (Dent, London, 1951), p. 7. Circulates as Goethe. The couplet Murray adds at the end is not Goethe's either, in any strict sense: it comes from John Anster's very free English *Faust* of 1835. Used in `canon/GOLDEN_THREAD.md`, Commitment.
+- **C. G. Jung, on one's own pattern.** "If you fulfil the pattern that is peculiar to yourself, you have loved yourself." From the seminar on Nietzsche's *Zarathustra* (1934 to 1939): p. 173 in a photographed page, probably the abridged edition. Sources disagree on the page in the full edition (463 to 464, or 502). TO VERIFY. A close neighbor of the song of the soul, and it goes on to say what the unlived pattern does to the neighbors. In copyright.
+- **Meister Eckhart, on working without a why.** German Sermon 5b: works done for the sake of heaven, or even of God, are done from outside; life lives from its own ground and does not ask why. Near our Praise. It also corrects us: a vision can become a why that stands between a person and the work in their hands. A harsher line about "serfs and mercenaries" circulates beside it and was not traced.
+
+**Date entered.** 2026-12-29.
+
+---
+
 ## Discarded
 
 ### Wallace (Gomde 2014) — "great encompassment" as affirmation rhyme

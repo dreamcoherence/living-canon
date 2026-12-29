@@ -84,6 +84,7 @@ Broader traditions and philosophical ground.
 - Zen
 - Advaita Vedanta (source note: `ADVAITA_AND_JIVANMUKTI.md`)
 - Nisargadatta Maharaj, of the Navnath line: the bare "I am" as the door, and the letting go of even that. Active in one practice, I Am inquiry. Divergence held: he sees the dream in order to be done with it; Dream Coherence sees it in order to live it awake. Source note: `NISARGADATTA_MAHARAJ.md`.
+- Yoga Vasistha, and the tenth-century Kashmiri *Mokshopaya* it grew from: the world as a dream, worlds inside worlds, people who are real to one another within the dream they share, and present effort set above fate. Contextual. Divergence held: its hero sees the dream in order to be free of it, though he goes on to rule; Dream Coherence sees it in order to live it awake. Source note: `YOGA_VASISTHA.md`.
 - mythological and folkloric traditions
 - Aboriginal Dreaming, held respectfully as witness, not source, and routed through the Indigenous audit
 - Greco-Roman dream incubation and oneirology

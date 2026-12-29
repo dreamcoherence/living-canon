@@ -59,6 +59,12 @@ What attunement finds can then be given a shape. Developing a vision means descr
 
 Noticing is where discernment begins, not where it ends. Conditioning, compulsion, and fantasy also repeat and also feel meaningful. Repetition alone is not evidence.
 
+## Commitment
+
+Some of what a thread needs cannot be seen from outside it. The mountaineer W. H. Murray wrote that once a person definitely commits, "Providence moves too" (*The Scottish Himalayan Expedition*, 1951, p. 7). The passage is usually quoted as Goethe's and as a promise. It is neither. Murray's party had just paid their passage to Bombay. The commitment came first, in money and a date, and the help that followed was help for people who were going.
+
+So a vision is tested by one act that would be awkward to take back, sized to what can be afforded. After it, other people know what to offer, and the person begins to notice what belongs to the journey. How far the answer reaches beyond that is held as the wager is held. Two guards: those whose help never came did not write the book, and a boldness that spends someone else's security has failed criterion 5.
+
 ## Endings
 
 A turn in the thread usually begins as an ending. An identity that once held a life can become too small for it without ever having been wrong. Leaving it brings grief, including grief for a self that confined you, and an interval in which the old form has gone and the new one has not arrived. That grief belongs to the turn. It is not evidence against it, and it is not to be hurried. (Attributed: Bridges, *Transitions*, 1980, endings and the neutral zone; Ebaugh, *Becoming an Ex*, 1988.)
