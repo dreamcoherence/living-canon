@@ -1,6 +1,6 @@
 # Dream Coherence. Lexicon.
 
-**Version 1.8. December 2026. v1.8 (2026-12-29) adds Showing, for Corbin's *theophanic*, and corrects Praise, on the founder's correction. v1.7 (2026-12-29) adds Luminous Realm, from the founder's words of that date. v1.6 (2026-12-29) adds Heart, Imagination, Interpretation, Perfect Nature (provisional), and Praise, from the founder's direction to assimilate Goddard and Corbin (`canon/THE_HEART_AND_IMAGINATION.md`). v1.5 (2026-12-27) adds Collective Dream, Golden Thread, Song of the Soul, and Vision, gives Dream its second sense, and says how coherence shows in a life, from the founder's statement of the essence (`canon/ESSENCE.md`); lucidity remains the root of Coherence. Prior note: v1.4 (2026-10-23) integrates The First Threshold handoff: adds Ground, Current, Communion, Standpoint, Person, and Passage; refines Coherence and Lucidity while keeping lucidity as root (founder rulings P1 to P8, 2026-10-23; P9 applied per recommendation, reversible by founder letter; Current remains provisional pending Rigor Map); brings Awareness, Body, Identity, Subtle Body, and Witness into register discipline. Prior note: Version 1.3. June 2026. The working definitions of the key terms the work uses. The standalone reference for content production, course material, the book's glossary, and anyone outside the project trying to understand the work. Crystallizing — terms refine as the work matures. v1.3 re-roots Coherence as graded lucidity, the standing degree of lucidity in the waking dream, with the five domains as where it is raised and their alignment as its signature.**
+**Version 1.9. December 2026. v1.9 (2026-12-29) adds Calibration and Three Bodies, two separate modalities from the founder's direction of that date. v1.8 (2026-12-29) adds Showing, for Corbin's *theophanic*, and corrects Praise, on the founder's correction. v1.7 (2026-12-29) adds Luminous Realm, from the founder's words of that date. v1.6 (2026-12-29) adds Heart, Imagination, Interpretation, Perfect Nature (provisional), and Praise, from the founder's direction to assimilate Goddard and Corbin (`canon/THE_HEART_AND_IMAGINATION.md`). v1.5 (2026-12-27) adds Collective Dream, Golden Thread, Song of the Soul, and Vision, gives Dream its second sense, and says how coherence shows in a life, from the founder's statement of the essence (`canon/ESSENCE.md`); lucidity remains the root of Coherence. Prior note: v1.4 (2026-10-23) integrates The First Threshold handoff: adds Ground, Current, Communion, Standpoint, Person, and Passage; refines Coherence and Lucidity while keeping lucidity as root (founder rulings P1 to P8, 2026-10-23; P9 applied per recommendation, reversible by founder letter; Current remains provisional pending Rigor Map); brings Awareness, Body, Identity, Subtle Body, and Witness into register discipline. Prior note: Version 1.3. June 2026. The working definitions of the key terms the work uses. The standalone reference for content production, course material, the book's glossary, and anyone outside the project trying to understand the work. Crystallizing — terms refine as the work matures. v1.3 re-roots Coherence as graded lucidity, the standing degree of lucidity in the waking dream, with the five domains as where it is raised and their alignment as its signature.**
 
 The lexicon holds the operational meanings of the terms the work uses. Each term has a Brand Voice definition (for public-facing surfaces) and, where the term needs more precision, a Sovereign Voice definition (for the book and the deepest transmissions). The two are coherent; they differ in density and register, not in meaning.
 
@@ -37,6 +37,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 **Brand Voice.** The first instrument of the practice. The gate through which recognition becomes lived. Regulation, relationship, environment, and support shape how safely subtle experience can be integrated. Practice begins and returns here.
 
 **Sovereign Voice.** The body is awareness embodied as a specific vessel, capable of holding and transmitting what is being recognized. The body is not separate from awareness; the body is one of the forms awareness takes.
+
+---
+
+## Calibration
+
+**Brand Voice.** *(2026-12-29.)* Finding out which part of your nature you are looking from, and letting the other parts look too.
+
+**Sovereign Voice.** A bearing taken from the heart through the seven chakras, each of which orients a person to a certain part of their nature. A center is asked whether it is flowing or holding, and holding is heard as information. The life meanings we give the centers are our own words; the usual ones are modern. Calibration takes a reading of State at one moment. It ranks nobody and diagnoses nothing. See `practice/CHAKRA_CALIBRATION.md`.
 
 ---
 
@@ -296,6 +304,14 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ---
 
+## Three Bodies
+
+**Brand Voice.** *(2026-12-29.)* The physical body, which has the day; the dream body, which has the night and whatever can be seen that is not here yet; and the spiritual body, which has what a person knows without having been told. The dream is where the other two meet.
+
+**Sovereign Voice.** Coming down, the spirit knows, the dream shows, the body does. Going up, the body lives, the dream works it over, the spirit keeps. Dream coherence, seen from here, is the three living one life with someone awake in it. A simpler cut of the five working registers, made for steering a life and for creating with others. The Witness is the awareness in which the three are known, and is not one of them. "Spiritual body" is poetic disclosure: Perfect Nature felt from inside. The parts are old and credited; the way of working is ours. See `practice/THREE_BODIES.md`.
+
+---
+
 ## Threshold
 
 **Brand Voice.** A transition point where identity, perception, or state can shift. The moment between waking and sleeping, between one life chapter and another, between one identity and another.
@@ -346,6 +362,7 @@ Some terms relate closely:
 - **Ground**, **Current**, and **Communion** are three simultaneous dimensions of one experience: Awareness as present and knowing, Awareness differentiating, and the shared world of other beings. Ground is Awareness named by role.
 - **Standpoint**, **Identity**, **Person**, and **Ground** are kept distinct: where experience is met from, the changing organization of a life, the responsible continuity that lives it, and the awareness it is known within.
 - **Practice** and **Recognition** are not the same. Recognition is already the case. Practice cultivates the conditions for the recognition to stabilize.
+- **Calibration** and the **Three Bodies** are two modalities and are not merged. The first asks where a person is looking from now. The second asks where a life is going, and which body has been left out.
 - **Identity** and **State** are related; identity is the longer-arc configuration, state is the moment-to-moment expression.
 - **Dharma** and **Capacity** combine: dharma is what is to be expressed, capacity is what allows the expression.
 - **Witness** names awareness at the fifth working register of the subtle body model. The registers are nonhierarchical; the Witness is not a detached observer above the others.
