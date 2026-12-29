@@ -47,7 +47,7 @@
   3. the solo teaching (10 to 20 minutes), titled for search (dream recall, lucid dreaming, dream yoga, lucidity in daily life).
 - **Every Short links its source video** through YouTube's related-video link, and the last line names it.
 - **Titles:** guest name plus the idea; teachings by the exact question people search.
-- **Thumbnails:** one face, one short line, the luminous palette. Test and Compare once 5+ episodes are live.
+- **Thumbnails:** one face, one short line, the luminous palette. Every full episode carries three really different covers in YouTube's thumbnail experiment from episode 2 on (founder, 2026-12-29).
 - **First 30 seconds** of long-form restate the promise before anything else.
 - **Steer by:** click-through rate, average view duration, and subscribers per 1,000 views, read separately for Shorts and long-form.
 

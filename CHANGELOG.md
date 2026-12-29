@@ -6,6 +6,11 @@
 
 - The Foundation essay is replaced by the founder's revision; the earlier text is archived. Lines that quote it follow, including the protected lines in `MAKING_OS.md`, the content bank and the Dreamt drafts. Rulings FE1 to FE6 in `DECISION_LOG.md`.
 
+### Operations (2026-12-29, faces, covers and the catalogue)
+
+- `look.py`: new `bronze` look for the host, and `SOURCE.host` files that say whose shot it is, so a guest's face is never treated.
+- `operations/EPISODE_RUNBOOK.md` 5b: one catalogue form for every episode; three covers per full episode. Rulings FC1 to FC4 in `DECISION_LOG.md`.
+
 ### Canon and research (2026-12-29, the founder's saved posts)
 
 - Yoga Vasistha enters the Lineage Map with a source note. Golden Thread gains Commitment. Practice OS stage 4 gains Carrying a question into sleep, untested. Rigor Map 8 gains one study.

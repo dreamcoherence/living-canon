@@ -822,3 +822,10 @@ Everything listed as open above this line is closed unless it appears here.
 - **FE6 a, ruled by Claude under M2** · `canon/GOLDEN_THREAD.md` and `canon/LEXICON.md` (Grace) quote the new words. High.
 - **Living tier.** The content bank's 55 Foundation lines: 25 replaced, 7 repunctuated, 6 retired, 17 unchanged. Foundation carousel plan renumbered. Dreamt epigraph is now "In sleep, the past gives up its threads to a world that has never been." The recognition "the gathering of your life and the gathering of the world are one motion" stands: it is locked on its own in `canon/RECOGNITIONS.md`.
 - **Waiting.** The live Seven Nights letters still hold phrases from the earlier essay. Their rewrite, which holds none, awaits the founder's read.
+
+## 2026-12-29: Faces, covers and the catalogue
+
+- **FC1** (founder, 2026-12-29). "nothing needs to be done to... any guests face." The light smoothing on guests in clips ends. His own skin: "clear and shine-free... like bronze and beautiful and natural no distortions no hiccups", with episode 1 as the reference, done from now on without asking.
+- **FC2** (founder, 2026-12-29). On YouTube's thumbnail experiments: "let's start doing this". Every full episode is prepared with three covers.
+- **FC3** (founder, 2026-12-29). Episodes should be searchable and have "a good catalogue feel"; he likes the frame "Conversations · 02" with the title.
+- **Ruled by Claude under M2 (not a founder ruling). FC4 a** · `operations/EPISODE_RUNBOOK.md` section 5b · (none) -> one fixed form for title, description, tags, playlist and feed. Counter: the number is left out of the YouTube title, and a collector may want it there. It is on the cover, in the description and in the feed. Moderate to high.
