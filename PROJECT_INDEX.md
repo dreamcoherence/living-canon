@@ -46,7 +46,7 @@ For any session touching doctrine, definitions, or Passages:
 
 - `canon/GROUND_CURRENT_COMMUNION.md`
 - `canon/RIGOR_MAP.md`
-- `research/SOURCE_NOTES/` (template plus nine notes; `QUANTUM_MANIFESTATION_TRANSCRIPT.md` added 2026-12-18; `NEVILLE_GODDARD.md` added 2026-12-19; `DREAM_SCIENCE_FUNCTION_AND_ENGINEERING.md` added 2026-12-20; the Goddard and Corbin notes rebuilt from the books 2026-12-29; `NISARGADATTA_MAHARAJ.md` added 2026-12-29)
+- `research/SOURCE_NOTES/` (template plus nine notes; `QUANTUM_MANIFESTATION_TRANSCRIPT.md` added 2026-12-18; `NEVILLE_GODDARD.md` added 2026-12-19; `DREAM_SCIENCE_FUNCTION_AND_ENGINEERING.md` added 2026-12-20; the Goddard and Corbin notes rebuilt from the books 2026-12-29; `NISARGADATTA_MAHARAJ.md` and `YOGA_VASISTHA.md` added 2026-12-29)
 - `research/CONCEPT_NOTES/DIVINE_BELOVED_GODHEAD_AND_RELATIONAL_NONDUALITY.md`
 - `research/CONCEPT_NOTES/TERM_COLLISIONS.md` (added 2026-12-18: outside senses of our terms and how to cross them)
 - `research/CONCEPT_NOTES/AXIOMATIC_BUILD.md` (added 2026-12-19: the canon ordered as checkable premises, theorems, and wager)

@@ -763,3 +763,14 @@ Everything listed as open above this line is closed unless it appears here.
   - **NM2 a, untested** · `practice/PRACTICE_OS.md` stage 3 · (none) -> "The sentence left unfinished", a second ending to I Am inquiry. Counter: resting in bare being, and noticing that it lapses, can unsettle someone prone to feeling unreal. The existing caution governs it. Moderate.
   - **NM3 a** · The meditation guide is left as it is. It already begins with "I Am" alone and unfinished, and ends its mantra with the one who was saying it. A further step past "I Am" would work against the names. Counter: the founder may hear a line that is missing; his word reverses this. High.
 - **Living tier.** `research/SOURCE_NOTES/NISARGADATTA_MAHARAJ.md`, with three lines the founder sent the same day: Ramakrishna traced to a page, Robert Adams and Adyashanti not traced. Term collisions row for "I Am".
+
+## 2026-12-29: The founder's saved posts on X
+
+- **Asked (founder, 2026-12-29).** "go through all my bookmarks and make sure anything relevant for dream coherence is assimilated in the canon". Intake: `operations/intake/2026-12-29-saved-posts-on-x.md`. The list itself is private and stays out of this repository.
+- **Ruled by Claude under M2 (not founder rulings).** All additions. No Locked file is touched. Exact text is in the diff.
+  - **SP1 a** · `canon/LINEAGE_MAP_FORTIFIED.md`, Circle Four · (none) -> an entry for Yoga Vasistha. Counter: it was read in passages, in an old translation of a later version. The note says so, and the entry is Contextual. High on the gap, moderate on the summary.
+  - **SP2 a** · `canon/RIGOR_MAP.md` 8, Support · (none) -> Barrett 1993. Counter: no control group, and a self-selected class. It is called uncontrolled in the line. High.
+  - **SP3 a, untested** · `practice/PRACTICE_OS.md` stage 4 · (none) -> "Carrying a question into sleep". Counter: another untried practice beside three, and a dream can be taken as an instruction. It is marked as a proposal and is not taught before the founder's trial. Moderate.
+  - **SP4 a** · `canon/GOLDEN_THREAD.md` · (none) -> "Commitment", from W. H. Murray. Counter: "Providence moves too" is close to the promise this work refuses, and survivors tell the story. Both are answered in the text. Moderate to high.
+- **Living tier.** New `research/SOURCE_NOTES/YOGA_VASISTHA.md`; catalog entries 16 to 19; an addition to the dream science note; a source for "The shared room" and one new idea in `strategy/EXCAVATIONS.md` section 8; a Re-enchantment row in `strategy/CONTENT_ENGINE.md` section 2; "Substances and dreaming" in `operations/SAFETY_AND_RED_TEAMING.md`; `PROJECT_INDEX.md`.
+- **Numbering.** Pull request 87 (The Marginalian, still unruled) planned to use catalog entry 16. If it is ruled in, it takes the next free number.

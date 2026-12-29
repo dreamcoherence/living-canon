@@ -81,6 +81,10 @@ Grandiose vocation is a warning sign, not a milestone. Watch for a calling that 
 - Entry material excludes forceful breath retention, extreme sleep disruption, sexual-energy techniques, forced circulation, initiatory practices, and energetic escalation.
 - Stronger energetic practices require separate safety review and qualified containment.
 
+## Substances and dreaming
+
+Peptides, supplements, and drugs are sold for vivid or lucid dreams. Dream Coherence recommends none of them and gives no doses. Intensity is not lucidity, and a more vivid dream is not a truer one. When someone asks, the answer is that the practices here need nothing taken, and that questions about a substance, or about medicine that has changed their dreams, belong with a doctor or pharmacist. (Added 2026-12-29.)
+
 ## The shadow of coherence
 
 Coherence can harden into rigidity, or one person's order can be imposed on others. That is force, not coherence. Any increase in agency that diminishes love, freedom, humility, or answerability is not greater coherence. Coherence coordinates difference; enforced smoothness and emotional suppression are failures of it.

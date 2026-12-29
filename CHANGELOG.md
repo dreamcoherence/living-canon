@@ -2,6 +2,11 @@
 
 ## Unreleased, 2026-12-15
 
+### Canon and research (2026-12-29, the founder's saved posts)
+
+- Yoga Vasistha enters the Lineage Map with a source note. Golden Thread gains Commitment. Practice OS stage 4 gains Carrying a question into sleep, untested. Rigor Map 8 gains one study.
+- Catalog entries 16 to 19, a re-enchantment row in the content engine, and a safety line on substances sold for dreams. Rulings SP1 to SP4 in `DECISION_LOG.md`.
+
 ### Canon and operations (2026-12-28, patch pack)
 
 - Lexicon, Lucidity: waking lucidity is coherence rather than instant control, because waking life is shared. Practice OS: Daily Reality Authorship, optional and untested.

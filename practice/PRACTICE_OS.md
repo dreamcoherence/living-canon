@@ -38,6 +38,18 @@ Bring sleep dreams into the path.
 
 Dream journaling, incubation, reality checks, symbol tracking, lucid dreaming preparation. The state akin to sleep (Goddard): at the drowsy threshold before sleep, rest in the felt scene of the wish fulfilled until sleep takes it. Threshold incubation, in the form tested in the lab: hold one theme lightly as drowsiness comes, let the first images take it, and on a brief waking note what came before returning to sleep (Haar Horowitz et al. 2023; Lacaux et al. 2021). Skip it on nights when sleep is fragile.
 
+**Carrying a question into sleep.** The older form of incubation, and the one most people can use without waking themselves. Drafted 2026-12-29, first version, untested: the founder tries it before it is taught.
+
+- **Cue.** The light is about to go out, and one question is still open.
+- **Write it** in one plain sentence. Choose something you are living with, and ask what you are not seeing. A yes or no question gives the dream too little room.
+- **Let it become a picture.** A door, a table, a person's hands. Look at that, and put the notebook down. The question stays on the page.
+- **In the morning,** before messages, write whatever is there. Then read it beside the question, once.
+- **Stopping point.** One thing you had not considered, or none. Up to a week with the same question, then let it rest.
+- **Smallest version.** The question, said once in the dark.
+- **After a gap.** Ask again, or ask something else.
+
+What comes is a proposal. It is weighed in daylight with everything else you know, and it decides nothing about another person. In the one study of this form, the same dream could be read in favor of either choice (Barrett 1993; `research/SOURCE_NOTES/DREAM_SCIENCE_FUNCTION_AND_ENGINEERING.md`). Medical, legal, and safety questions go to the people who can answer them.
+
 ### 5. Reality Coherence
 
 Live from the integrated field.
