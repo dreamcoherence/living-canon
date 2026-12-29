@@ -738,3 +738,9 @@ Everything listed as open above this line is closed unless it appears here.
   - **GC15 a** · `canon/THE_HEART_AND_IMAGINATION.md`, Three ways · love is what carries a person from looking to living; no vision is as large as the one who holds it. Counter: Goddard meant the second to license any wish, and the file says our use goes further. High.
   - **GC16 a** · `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation · the seer who names where a road leads and leaves the person free, from Blake. Counter: "where a road appears to lead" edges toward forecast. It is conditional and the person can turn. High.
 - **Living tier.** `research/SOURCE_NOTES/NEVILLE_GODDARD.md`: coverage corrected, third pass, further refusals, and a caution that Goddard himself credits "An assumption, though false" to Anthony Eden.
+
+## 2026-12-29: The Ellington film opens 2027
+
+- **FP1** (founder, 2026-12-29). The film with Duke Ellington, Rick Rubin, John F. Kennedy and the founder is the first post of 2027, on Saturday, January 2: "it should be a landmark post for us everything should be dialed every frame." He keeps the last look before it goes out.
+- **Founder's notes on the film** (2026-12-28 and 29). No dates on screen, in labels or credits. A frame from the dark room films was "out of context here". A cover with the hand-colored dancer "looks cheesy". He liked a reel that turns from a plain figure to bodies of light on the beat, "if aspects can be woven in".
+- **Claude's readings, not rulings.** Take the turn and the timing from a reference, and find real images for it (moderate). A picture can be right inside a film and wrong as its cover (moderate, one case).
