@@ -1,7 +1,7 @@
 # Intake report · The Marginalian, "The Best of The Marginalian 2026" (Maria Popova, special edition, 2026-12-29)
 
 **Date:** 2026-12-29 · **Checked against:** `main` at def8871.
-**Status:** Report only. Nothing below is applied. No canon file is touched.
+**Status:** Ruled 2026-12-29 by Claude under M2: P1 a, P2 a, P4 a, applied. P3 s, not applied. The rest is the report as written.
 **Trigger:** External source (CANON_SYNC_PROTOCOL trigger 5). Founder request, 2026-12-29: "anything useful you find pass it along to the dream coherence project for assimilation."
 **Method:** `operations/RESOURCE_PROTOCOL.md`, The assimilation method (eight moves). Written by Claude.
 
