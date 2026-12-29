@@ -48,7 +48,7 @@ The eight modules are the **teaching architecture**. The Tenzin Wangyal foundati
 
 **Book.** Body Coherence (Ch5) and the subtle-body material in `SUBTLE_BODY_AND_ASTRAL.md`. The prana-follows-awareness, state-to-center map (brow waking, throat dream, heart deep sleep).
 
-**Practice.** Breath; central-channel work; the etheric-layer practices. Tenzin Wangyal body door and the channels.
+**Practice.** Breath; central-channel work; the etheric-layer practices. Tenzin Wangyal body door and the channels. Candidate, untested: the daily bearing (`practice/CHAKRA_CALIBRATION.md`).
 
 **Lineage.** Kashmir Shaiva (prana, the channels). Daoist (qi, the microcosmic orbit). Tibetan tsa-lung (channels and winds). Hermetic correspondence. Held at the file's stated honesty level — verifiable through practice, not asserted as physicalist proof.
 
@@ -90,7 +90,7 @@ The eight modules are the **teaching architecture**. The Tenzin Wangyal foundati
 
 **Book.** Reality Coherence (Ch10), where waking and the field cohere; the golden-thread material; the dharma piece; the felt-sense of synchronicity and the thread. Named structurally back in Chapter 2 (the reader as prism) and unfolded here as lived.
 
-**Practice.** Tracking the thread; the felt-sense of synchronicity; articulating one's dharma as a vision and bringing it into the week (`practice/PRACTICE_OS.md`, Vision and thread); living from the thread.
+**Practice.** Tracking the thread; the felt-sense of synchronicity; articulating one's dharma as a vision and bringing it into the week (`practice/PRACTICE_OS.md`, Vision and thread); living from the thread. Candidate, untested: the weekly correction (`practice/THREE_BODIES.md`).
 
 **Lineage.** Corbin's *mundus imaginalis* and the Sufi journey of the soul. Goddard on living from a vision, Corbin on being answered by it (`canon/THE_HEART_AND_IMAGINATION.md`). The Vedantic *sutratma* (the thread-self). The alchemical *fil d'or*. Jung's individuation and the Self.
 

@@ -55,6 +55,15 @@ Four things keep it exact.
 
 Its nearest neighbor is Henry Corbin's imaginal world, a place "where the spiritual takes body and the body becomes spiritual" (*Alone with the Alone*, p. 4). The likeness is that both are seen by imagination in its strong sense (`canon/THE_HEART_AND_IMAGINATION.md`). The difference is that Corbin's is a world between the senses and the intellect, real in its own order, and ours is this shared world seen lucidly, offered as poetic disclosure. The luminous realm is not to be attributed to Corbin or to the Sufi teachers he studied.
 
+## How it is steered
+
+Two ways of working came from the founder's direction of 2026-12-29. They are separate, and either can be used without the other.
+
+- **Chakra calibration** asks where a person is looking from. Seven parts of one nature take their turn at the same vision, beginning and ending in the heart, so that it becomes a vision the whole person can live (`practice/CHAKRA_CALIBRATION.md`).
+- **The three bodies** ask where a life is going. The spirit knows, the dream shows, the body does, and what the body lives goes back up the same way. Each day it is carried across, and each week one small correction is made (`practice/THREE_BODIES.md`).
+
+Both leave the song alone. What is corrected is our hearing of it, the picture, and the next act. That is the sense in which a person stewards their perfect nature: nothing is added to it, and the way is kept open.
+
 ## What each strand of the work gives
 
 The combination is the work. No strand is optional and none is the whole.
@@ -65,7 +74,7 @@ The combination is the work. No strand is optional and none is the whole.
 | Lineages and disciplines, bridged and credited | Tested methods, and correction from outside one's own mind |
 | Dream recall | Material from the life that waking plans leave out |
 | Lucid dreaming | The clearest place to practice knowing a dream while living it |
-| Attention and embodiment | The steadiness to hear the song, and a body able to carry it |
+| Attention and embodiment | The steadiness to hear the song, a body able to carry it, and a bearing on where one is looking from |
 | Imagination, assumption, revision | The vision made vivid enough to live from |
 | Golden Thread inquiry | Discernment between a calling and an old habit, fear, or fantasy |
 | Action, craft, contribution | The vision given form where others can meet it |

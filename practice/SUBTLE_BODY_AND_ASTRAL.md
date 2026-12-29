@@ -63,7 +63,7 @@ The etheric body is not separate from the physical body; in the lineage maps it 
 **Operational features.**
 - The felt energetic field around and within the physical body
 - The energy channels (the meridians, the nadis, the dantians)
-- The energy centers (the chakras in the Indian articulation, the dantians in the Chinese)
+- The energy centers (the chakras in the Indian articulation, the dantians in the Chinese). How we use the chakras: `practice/CHAKRA_CALIBRATION.md`
 - The cycles of energy through the day, the seasons, the life
 - The relationship between breath and energy
 - The energetic transmission between practitioners
@@ -143,6 +143,12 @@ The recognition of this register is the central transmission of the work. It is 
 - The Pratyabhijñā recognition practice
 - Self-remembering in the Gurdjieffian sense (the witness who can observe oneself in action)
 - The cultivation of the standpoint from which experience is met, without positing an inner observer behind the eyes
+
+---
+
+## The Three Bodies, a Simpler Cut
+
+For steering a life, `practice/THREE_BODIES.md` works with three: physical (Layers One and Two), dream (Layers Three and Four), and spiritual, which is Perfect Nature felt from inside. The Witness is not one of the three. It is the awareness in which they are known. The five registers stand as they are, and the three add no layer to them.
 
 ---
 

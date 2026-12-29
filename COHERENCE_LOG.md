@@ -392,6 +392,8 @@ An external handoff (First Threshold Canon Handoff v1.0, 77 pp.) read in full an
 
 **[2026-12-29]** *Class: Recognition (founder).* "the glorification of God is the realization of the Self is the awakening of the dream and the dynamic dance of consciousness and the context in which it's creating and communing." Said of Henry Corbin's Ibn Arabi, as an experience "we are to reanimate in our own language." Three traditions' final words, set as one event. Held in `canon/RECOGNITIONS.md` Candidate and given a plain reading in `canon/THE_HEART_AND_IMAGINATION.md`. Open inquiry: his sentence ends with the context as well as the consciousness, so the setting may belong to the event itself. Applies to: Passage VIII, Communion.
 
+**[2026-12-29]** *Class: Direction (founder).* "we want to use the chakras as a point of calibration... each chakra orients us to a certain part of our nature / and then the three body framework or solution is a distinct novel creation of dream coherence to cocreate." And then: "both of these approaches could become distinct and novel dream coherence modalities for aligning our visions with reality and managing the flow of life / stewarding the perfect nature." Integrated the same day in `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`. Open inquiry: that the dream body is where the other two meet is Claude's proposal, and whether his own experience says so is his to answer. Applies to: Essence, Lexicon, Practice OS.
+
 ## Integrated entries
 
 [None yet.]
