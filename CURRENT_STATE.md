@@ -1,6 +1,6 @@
 # Current State
 
-## Where things stand, 2026-12-28
+## Where things stand, end of 2026-12-29
 
 **Essence.** Developing a vision for one's life and turning it into reality, by becoming lucid in the dream already being lived (founder, 2026-12-27; `canon/ESSENCE.md`). Worldview, lineages, dream recall, and lucid dreaming all serve it.
 
@@ -9,31 +9,36 @@
 **Phase.** First weeks of publishing. The first review window runs 2026-12-16 to 2027-03-25, with a Day 14 baseline read due 2026-12-29 (`strategy/CHANNEL_GROWTH_ENGINE.md` section 8).
 
 **Live**
-- **YouTube:** episode 1 of *Dream Coherence Conversations* (published 2026-12-18) and its 12 Shorts. **X:** the same 12 clips; the account has Premium+. **Instagram:** six of them as Reels. **TikTok:** `@dream.coherence` began 2026-12-28; the 12 clips run two a day to 2027-01-03, none on New Year's Day.
+- **YouTube:** episode 1 of *Dream Coherence Conversations* (published 2026-12-18) and its 12 Shorts. **X:** the same 12 clips; the account has Premium+. **Instagram:** six of them as Reels. **TikTok:** `@dream.coherence` began 2026-12-28. Nothing more is scheduled there for now.
 - **Dark room films (2026-12-28):** the full film and a 49-second Short on YouTube, Parts 1 and 2 on Instagram and TikTok, the 49 seconds on X.
 - **Dreamt:** the X thread went out 2026-12-28.
 - **Followers, 2026-12-28 (public pages):** Instagram 15, X 10, YouTube 7, TikTok 0.
 - **Numbers so far (2026-12-29):** Shorts 2,826 views, 76% from two clips. Instagram 1,616, of which the two dark room films drew 860 in about a day. The same clip can lead on one channel and trail on another, so no pattern is settled. X averages about 20 views a post. Log: `strategy/METRICS_DASHBOARD.md`.
-- **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. The Dialogue page takes a private note to the founder in place of instant booking (2026-12-28). Source: the `dreamcoherence/site` repository.
+- **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. The founder's revised essay is live there and is the locked text since 2026-12-29 (FE1 to FE6). The Dialogue page takes a private note to the founder in place of instant booking (2026-12-28). Source: the `dreamcoherence/site` repository.
 - **Seven Nights:** each letter goes at 3:33 PM US Eastern, and Night One the day after signup (2026-12-27). People reach it through the profile link only; no post mentions it (founder, S2, 2026-12-27).
 
 **The streams**
 
 | Stream | State | Governed by |
 |---|---|---|
-| Conversations | Weekly. Next recording 2026-12-29 | `operations/EPISODE_RUNBOOK.md` |
+| Conversations | Weekly. Episode 2 recorded 2026-12-29 and in the edit, with a light touch (LT1), guests' faces untouched (FC1) and three covers (FC2). It publishes on the founder's go | `operations/EPISODE_RUNBOOK.md` |
 | Dreamt | Adopted. X thread live. Instagram gets one post, a Reel or the carousel; the Reel waits for the founder's four voice takes | `content/drafts/DREAMT_PUBLISHING_KIT_V12.md` |
-| The founder's own films (transmissions) | First set published 2026-12-28 | `.claude/commands/produce.md` |
+| The founder's own films (transmissions) | First set published 2026-12-28. A talk to camera is planned for 2026-12-30 | `.claude/commands/produce.md` |
 | Excavations | On hold (2026-12-29). Eight drafts, none approved; their checked sources serve replies on X | `strategy/EXCAVATIONS.md` |
-| Voices | Adopted 2026-12-27, one a week in place of a conversation clip. A longer film of several voices is in revision; nothing is posted, and some sources still need permission | `strategy/VOICES.md` |
+| Voices | Adopted 2026-12-27, one a week in place of a conversation clip. The film that opens with Duke Ellington is the first post of 2027, on January 2, once he approves it (FP1) | `strategy/VOICES.md` |
+| Illumination carousel, for the turn of the year | In progress. Two quotations chosen, the rest and the look await him. Its picture is the luminous realm (`canon/ESSENCE.md`) | `strategy/CONTENT_ENGINE.md` |
 | One Question, Foundation carousels | Waiting (S1). Not started | `strategy/CONTENT_ENGINE.md` |
 | Daily X insight | Waiting for fresh founder speech. Canon-line versions rejected 2026-12-18 | `strategy/CHANNEL_PLAYBOOKS.md` section 3 |
 | Golden artifacts | Retired 2026-12-20 | `strategy/GOLDEN_ARTIFACTS.md` |
 
 **Bottleneck.** The founder's hours. The streams at full cadence need more than the week holds, so conversations and his own films lead, and the rest post when a piece is ready (founder, S1, 2026-12-28; `strategy/CHANNEL_PLAYBOOKS.md` section 6).
 
+**Added to the canon 2026-12-29**
+- Goddard and Corbin from the books, with *theophanic* in the founder's sense, called Showing (GC1 to GC20); the luminous realm (LR1); Nisargadatta (NM1 to NM3); Yoga Vasistha and commitment (SP1 to SP4). Lexicon is at v1.9.
+- First versions of two separate modalities: `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`. Untested, and he has not reacted to them. Not taught, and not in the course.
+
 **Open for the founder**
-- Everything still open is in the reconciled list in `DECISION_LOG.md`.
+- Everything still open is in the latest reconciled list in `DECISION_LOG.md` (2026-12-29).
 
 **Not set up yet.** The podcast feed episode for episode 1, Buffer, and the X reply sheet (needs an API token).
 

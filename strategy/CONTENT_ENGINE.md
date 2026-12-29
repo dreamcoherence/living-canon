@@ -59,6 +59,8 @@ Every piece lives in one territory. Territories are not series; they are the map
 | T6 | **Inside out** | Coping collapse, trust, manifestation | ep01 inside-out theory of change, trust in life, next best step; Goddard, credited (RIGOR_MAP 12, PRACTICE_OS stages 3 and 4) | 15% |
 | T7 | **Dreaming together** | Loneliness | ep01 dreammates and co-dreaming; every conversation | 10% |
 
+T7, a guard: the feeling of being one with a group is real and brief. Victor Turner, who named it communitas, warned that when it is exaggerated it soon turns into rule by a strong hand (*The Ritual Process*, p. 129). Dreaming together never asks anyone to stay in that feeling or to give up their own no.
+
 T4 is capped at 10% across channels and stays off Instagram unless the clip holds the wedge (founder ruling, 2026-12-16).
 
 ---
