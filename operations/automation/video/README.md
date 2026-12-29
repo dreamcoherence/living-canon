@@ -38,7 +38,7 @@ One JSON file per episode or batch, kept in project files at `studio/<job>/job.j
 ```
 
 - `host`: how to find the founder's face. `lenses` looks for his yellow glasses. Use `only` when he is alone on screen, `left` or `right` for his half of a two-speaker layout when he is not wearing them, `none` to skip. Can be set per clip.
-- `guest_smooth`: light smoothing on a guest's clips, 0.6 by default, 0 in the full episode.
+- `guest_smooth`: leave it at 0, the default. No guest's face is treated (founder, 2026-12-29).
 - `cut`: instead of `src` and `srt`, a list of pieces to join: `{"src": "raw.mp4", "srt": "raw.srt", "from": 9.4, "to": 13.6}`. Captions follow the cut. A cut that would split a caption stops the run and names it.
   Add `"light": 0.07` to a piece shot against the light: it lifts the mid-tones and leaves black, white and colour balance alone.
   `"tight": true` frames a piece about 10% closer. Use it on every other piece of one long take, so a join reads as a change of shot.
@@ -79,6 +79,8 @@ In `look.py`: `even` 0.85, `shine` 0.85 with its knee at the 58th percentile, `g
 - With `host: only` a different look runs (the dark room films, 2026-12-28): `tone` brings each shot near one skin colour, `clean` takes out spots and redness and keeps beard, pores and lines, and both fade out when he turns away or the sun hits the lens. It learns each shot afresh at the cuts. The founder chose C+ for conversations; that path is unchanged.
 - With `host: only` the look stays inside the outline of his face. Without that, on the first outdoor phone videos (2026-12-27), it tinted the clouds beside him.
 - The founder's face only. A guest is left alone in the full episode.
+- **`bronze`, for conversations since episode 2** (founder, 2026-12-29: "clear and shine-free... like bronze and beautiful and natural no distortions no hiccups"; "nothing needs to be done to... any guests face"). C+ with lighter evening and more texture kept, held inside the outline of his face, a small warm shift, and his lenses, eyes and lips exactly as recorded. It follows his landmarks on every frame. Measured on clip 09, his skin is steadier from frame to frame than in the recording. Use `skin` 0.9.
+- **`SOURCE.host`** beside a source file says whose shot it is: one line per shot, `first_frame all|left|right|none`. Write it from the edit. With it nothing is guessed, and a guest cannot be touched. Without it, a face counts as his only if his lenses are yellower than his own forehead.
 - **Rejected 2026-12-17:** a highlight compressor. It read as grey. Shine eases into the surrounding skin colour and is never darkened.
 
 Episode 1's original scripts, including the hook repair, are in git history before 2026-12-27.

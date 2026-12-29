@@ -82,7 +82,7 @@ Library rule: covers keep one grid, one palette, and one type system, so the pro
 ## Faces: skin, light, and cover frames (founder rulings, 2026-12-17)
 
 - "No fakery no distortion": both speakers must look their best and still look like themselves.
-- The founder's standard for his own skin is "clear, non-shiny, blemish-free, luminous tan skin, with nothing unnatural." The approved treatment is C+, frequency separation that evens tone and eases shine into the skin's own colour. Its parameters are in `operations/automation/video/README.md`.
+- The founder's standard for his own skin is "clear, non-shiny, blemish-free, luminous tan skin, with nothing unnatural." The approved treatment is C+ (episode 1), refined on 2026-12-29 as `bronze`: warmer, with lenses, eyes and lips untouched. A guest's face is never treated (founder, 2026-12-29). C+ is frequency separation that evens tone and eases shine into the skin's own colour. Its parameters are in `operations/automation/video/README.md`.
 - Rejected: a de-shine that darkens highlights (it reads grey). Any look a viewer could notice as a filter is also out.
 - Before any change to skin treatment, show a three-way still comparison (A/B/C) at face crop, plus a 20-second sample. Do not process a whole episode on an unapproved look.
 - Cover and thumbnail frames: a relaxed smile, relaxed brows (no forehead lines or raised-brow veins), both eyes open, level, and looking at the lens or close to it, and the head roughly square to camera.

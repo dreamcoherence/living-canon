@@ -108,10 +108,10 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 Rebuilt 2026-12-27 as one tool, `dc.py`, driven by one job file per episode. Run `dc.py setup` before the recording day, not on it.
 
 1. `dc.py cards`: the opening sting with the guest's first name, the end card, the vertical end frame.
-2. `dc.py clip`: C+ on the host's face only, light smoothing (0.6) on a guest in clips, captions, hook, loudness, and the measured part of the QC, in one run. No new look is applied without the A/B/C comparison in the QC file.
-3. `dc.py episode`: the same for the full episode, with the guest untouched unless they ask, plus podcast audio at -16 LUFS.
+2. `dc.py clip`: the skin look on the host's face only, nothing on a guest's face (founder, 2026-12-29; `guest_smooth` stays 0), captions, hook, loudness, and the measured part of the QC, in one run. No new look is applied without the A/B/C comparison in the QC file.
+3. `dc.py episode`: the same for the full episode, with the guest untouched, plus podcast audio at -16 LUFS.
 4. `dc.py frames`, then `dc.py cover`: choose by eye from the ranked sheet (smile, relaxed brows, level eyes, square to camera). Never the same frame twice.
-5. `dc.py thumb`: both faces, five words or fewer.
+5. `dc.py thumb`: three covers that really differ, for YouTube's thumbnail test (both faces; the guest alone; the host alone, each with its own line of five words or fewer). The first is the default and has to stand by itself, because search, the TV app and the channel page show only that one.
 6. `listen.py` on the finished episode and every clip, against its captions. Each place it lists is checked by ear or fixed before the founder sees the file. He caught a clipped "blankets" on 2026-12-28: "you can't make those types of issues."
 7. Look at every sheet in `qc/` and listen to the joins. The tool measures; it does not see or hear. Record each pass in the episode record.
 
@@ -152,6 +152,23 @@ Per platform:
 4. **Until that yes is logged, nothing is scheduled, uploaded as public, or teased,** including clips of the founder alone from that conversation. Silence is not a yes. Nudge once after five days and once after ten, then ask the founder.
 5. If a guest changes their mind after release, tell the founder the same day and stop everything still scheduled.
 
+### 5b. The catalogue: one form for every episode (2026-12-29)
+
+A stranger finds an episode by the guest's name or by its question. Someone who liked one finds the next by the series name and the number. So these never vary:
+
+| Where | Form |
+|---|---|
+| Cover | DREAM COHERENCE CONVERSATIONS · NN, then the title in five words or fewer |
+| YouTube title | Title \| Guest Name \| Dream Coherence Conversations. No number here: it costs room and nobody searches it |
+| Podcast title | Title, with Guest Name. The show's name stays out, because the app prints it beside every episode. Season 1, episode NN, in their own fields |
+| First two lines of the description | Who the guest is and what they have done, with the full name and the plain words people search (lucid dreaming, consciousness). These lines show in search results |
+| Then | The question of the episode, the guest's own link, chapters in the speakers' words, the last conversation's link, the series line, three hashtags |
+| Series line | Dream Coherence Conversations, episode NN. |
+| Tags | Guest's name, dream coherence, dream coherence conversations, then five to eight subjects actually discussed |
+| Playlist | "Dream Coherence Conversations", set as a podcast in YouTube Studio with square art. Full episodes only, never clips |
+| Clip | Each Short's related video is set to its full episode in Studio |
+| File names | `dcc-epNN-full`, `dcc-epNN-clip-NN`. The corrected SRT goes up with the video |
+
 ### 6. Scheduling and publication
 
 `operations/automation/plan.py` applies everything in this section and writes both the sheet the founder approves and the exact Riverside calls. Do not place posts by hand. For a conversation, run it with `--release`: the full episode takes 11:30, its X announcement is on the sheet, the clips start at 1:30, and all of it is refused until the guest's yes is logged.
@@ -180,7 +197,7 @@ Mechanics (Riverside MCP):
 
 ### 7. After release (the next day)
 
-- YouTube Studio (Riverside cannot do these): upload the corrected SRT, add to the "Dream Coherence Conversations" playlist, end screen, tags.
+- YouTube Studio (Riverside cannot do these): upload the corrected SRT, add to the "Dream Coherence Conversations" playlist, end screen to the previous episode, tags. **Thumbnail experiment** (founder, 2026-12-29: "let's start doing this"): add the other two covers under the title at upload and leave the test alone for at least seven days. Full episodes only, on a computer.
 - Podcast: create the episode on the Riverside podcast (feed `f0b9e91d...`), -16 LUFS audio, same title and description. After the first episode, connect Spotify and Apple through `hosting_connect_platform`.
 - Guest kit: Drive folder with the full episode link, 720p clips, covers, the show notes, and the raw files if the guest asked for them. The founder shares the link (link-sharing from here is blocked).
 - Pull first-week numbers per clip (`social_list_uploads` with `includeViews`) into the episode record, so clip choice and copy learn from results.
@@ -196,6 +213,7 @@ Mechanics (Riverside MCP):
 | The guest felt it was over-cut | 351 filler cuts and more by hand | The light touch (section 2) |
 | Posts rescheduled three times | Cadence and window not yet ruled | Section 6 is now the standing cadence |
 | Wrong tags on solo clips | Guest tag applied to every clip | Tag the guest only on clips where the guest speaks |
+| Episode 2: the first review copy had the skin look on the guest's face for an hour | The look guessed who was on screen, and a warm lamp fooled it. Nobody compared the guest's face before and after | The edit writes whose shot each one is (`SOURCE.host`), and the look obeys it. View four guest frames before and after, every time |
 | Hooks cut off in the feed; seven clips re-rendered and re-scheduled | Hook overlay placed at the top of the 9:16 frame, outside the 4:5 feed crop | Hook burned at y 300 to 330, checked in the crops (section 4) |
 
 When the founder corrects anything, the correction goes into this file or `PUBLICATION_QC.md` in the same session, with the ruling in `DECISION_LOG.md`.

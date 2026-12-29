@@ -40,6 +40,6 @@ P1 and P2 change `.claude/commands/produce.md`. P3 is the same day's look at our
 
 On the founder's own finished dark room film, with the face models loaded: `joins` found 19 cuts in two minutes of film in about 30 seconds. `draft` made a three-piece cut with a picture over his words in 15 seconds, and named the missing reason, the missing source and the repeated shot. `clip` ran start to finish in under a minute and refused a hook that crossed his face. The episode sample carried the edit's shot list onto its own clock.
 
-On two 20-second samples from the episode 2 review copy, the sheet showed the skin look on the guest's face at once, the fault that had cost a full render. The look itself is corrected in pull request 96. The sample is how the next one gets caught.
+On two 20-second samples from the episode 2 review copy, the sheet showed the skin look on the guest's face at once, the fault that had cost a full render. The look was corrected the same day (pull request 96). With that fix the same two samples leave the guest untouched.
 
 Known limit: `joins` finds hard cuts by the change in picture, so on a film with no cut list it can miss a cut between two very similar shots.

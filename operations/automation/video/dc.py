@@ -18,6 +18,7 @@ JOB.json is described in README.md. Everything is written under the job's "out" 
 The bar is operations/PUBLICATION_QC.md; the measured part of it is qc() below.
 """
 import glob
+import hashlib
 import io
 import json
 import os
@@ -368,7 +369,7 @@ def treat(src, work, host, guest, strength=1.0, piece=None, final=False):
     if host == "none" and not guest:
         return src
     os.makedirs(work, exist_ok=True)
-    key = f"{os.path.getsize(src)} {os.path.getmtime(src)} {host} {guest} {strength} " + str(os.path.getmtime(f"{HERE}/look.py"))
+    key = f"{os.path.getsize(src)} {os.path.getmtime(src)} {host} {guest} {strength} " + hashlib.md5(open(f"{HERE}/look.py", "rb").read()).hexdigest() + (open(src + ".host").read() if os.path.exists(src + ".host") else "")
     if not os.path.exists(f"{work}/key") or open(f"{work}/key").read() != key:
         for f in glob.glob(f"{work}/p[0-9]*.m*"):
             os.remove(f)
@@ -438,7 +439,9 @@ def render(src, video, out, ass=None, hookpng=None, hook_top=0, hook_s=0, target
 
 
 def load(path):
+    global CAP_BOTTOM
     job = json.load(open(path))
+    CAP_BOTTOM = job.get("cap_bottom", CAP_BOTTOM)      # 1550 at most: below that the apps draw their own words
     base = os.path.dirname(os.path.abspath(path))
     job["out"], job["base"] = os.path.join(base, job.get("out", ".")), base
     for c in job.get("clips", []) + ([job["episode"]] if "episode" in job else []):
@@ -455,8 +458,7 @@ def get(job, cid):
 
 
 def look_for(job, c):
-    solo = c.get("speaker", "host") == "host"
-    return (c.get("host", job.get("host", "lenses")), float(c.get("guest_smooth", 0 if solo else .6)),
+    return (c.get("host", job.get("host", "lenses")), float(c.get("guest_smooth", 0)),
             float(c.get("skin", job.get("skin", 1))))
 
 

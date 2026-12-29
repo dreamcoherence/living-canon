@@ -64,12 +64,16 @@ def yellow_lenses(img, b):
     if p.size == 0:
         return False
     p = cv2.cvtColor(cv2.resize(p, (64, 32)), cv2.COLOR_BGR2YCrCb)
-    return ((p[..., 2] < 95) & (p[..., 0] > 90)).mean() > 0.06
+    # yellower than his own forehead, not only yellow: under a warm lamp a guest's whole face passes a fixed limit
+    # (episode 2, 2026-12-29: the look landed on the guest for the full hour)
+    f = img[max(0, y - int(h * .05)):max(1, y + int(h * .12)), max(0, x + int(w * .3)):x + int(w * .7)]
+    ref = np.median(cv2.cvtColor(f, cv2.COLOR_BGR2YCrCb)[..., 2]) if f.size else 115
+    return ((p[..., 2] < min(95, ref - 20)) & (p[..., 0] > 70)).mean() > 0.06
 
 
 def host_face(img, host):
     """host: 'lenses' (default), 'only' (he is alone on screen, lenses or not),
-    'left' or 'right' (his half of a two-speaker layout)."""
+    'left' or 'right' (his half of a two-speaker layout), 'all' (his own full-screen shot)."""
     fb = faces(img)
     mid = img.shape[1] / 2
     if host == "lenses":
@@ -135,6 +139,45 @@ def retouch(img, box, st, p=CPLUS, strength=1.0, oval=None):
     out = ycc + (out - ycc) * m[..., None]
     res = img.copy()
     res[y0:y1, x0:x1] = cv2.cvtColor(np.clip(out, 0, 255).astype(np.uint8), cv2.COLOR_YCrCb2BGR)
+    return res
+
+
+# the host in a conversation: shine off, colour warm and bronze, pores, lines, lips and lenses as recorded
+BRONZE = dict(even=0.45, shine=0.88, knee=64, glint=0.9, hf_keep=0.92, sigma=20, Cr=1.5, Cb=-3.5)
+
+
+def bronze(img, box, st, pts, strength=1.0, p=BRONZE):
+    """Shine-free, warm skin for the host. Works only on skin inside his own outline."""
+    x, y, w, h = [float(v) for v in box]
+    o = cv2.convexHull(pts.astype(np.float32))[:, 0].copy()
+    brow = y + h * .25                      # the landmarks stop short of the hairline, where most of the shine is
+    up = o[:, 1] < brow
+    o[up, 1] -= (brow - o[up, 1]) * .55
+    cx = (o[:, 0].min() + o[:, 0].max()) / 2
+    o[:, 0] = cx + (o[:, 0] - cx) * 1.03
+    out = retouch(img, tuple(box), st, p=p, oval=o)
+    x0, y0 = int(max(0, o[:, 0].min() - 8)), int(max(0, o[:, 1].min() - 8))
+    x1, y1 = int(min(img.shape[1], o[:, 0].max() + 8)), int(min(img.shape[0], o[:, 1].max() + 8))
+    a, b = img[y0:y1, x0:x1], out[y0:y1, x0:x1]
+    hh, ww = a.shape[:2]
+    m = np.zeros((hh // 2 + 1, ww // 2 + 1), np.uint8)
+    at = lambda q: ((q - (x0, y0)) / 2).astype(np.int32)
+    cv2.fillConvexPoly(m, cv2.convexHull(at(o)), 255)
+    for lid, brow_ in ((KEEP[0], KEEP[1]), (KEEP[2], KEEP[3])):     # his lenses and eyes stay exactly as recorded
+        c = pts[lid].mean(0)
+        c = c + (c - pts[[33, 133, 362, 263]].mean(0)) * .12        # a lens sits a little outside the eye
+        cv2.ellipse(m, tuple(int(v) for v in at(c + (0, w * .035))), (int(w * .19 / 2), int(w * .185 / 2)), 0, 0, 360, 0, -1)
+    cv2.fillConvexPoly(m, cv2.convexHull(at(pts[[168, 122, 351, 131, 360, 98, 327, 2]])), 255)    # the nose goes with the face
+    cv2.fillConvexPoly(m, cv2.convexHull(at(pts[KEEP[4]])), 0)
+    m = cv2.GaussianBlur(m, (0, 0), w / 90).astype(np.float32) / 255
+    q = cv2.resize(cv2.cvtColor(b, cv2.COLOR_BGR2YCrCb), (m.shape[1], m.shape[0]), interpolation=cv2.INTER_AREA).astype(np.float32)
+    k = np.clip((q[..., 1] - 134) / 10, 0, 1) * np.clip((q[..., 2] - 86) / 8, 0, 1)
+    k = cv2.resize(cv2.GaussianBlur(k, (0, 0), 2) * m, (ww, hh))[..., None] * strength
+    m = cv2.resize(m, (ww, hh))[..., None] * strength
+    f = cv2.cvtColor(b, cv2.COLOR_BGR2YCrCb).astype(np.float32) + np.array([0, p["Cr"], p["Cb"]], np.float32) * k
+    g = cv2.cvtColor(np.clip(f + .5, 0, 255).astype(np.uint8), cv2.COLOR_YCrCb2BGR)
+    res = img.copy()
+    res[y0:y1, x0:x1] = np.clip(a + (g.astype(np.float32) - a) * m + .5, 0, 255).astype(np.uint8)
     return res
 
 
@@ -260,17 +303,21 @@ def clean(img, box, st, oval, pts, strength=1., p=CLEAN, learn=True):
 class Tracker:
     """Applies the look frame by frame, following the face without jitter."""
 
-    def __init__(self, host="lenses", guest=0.0, strength=1.0, cuts=(), frame=0):
+    def __init__(self, host="lenses", guest=0.0, strength=1.0, cuts=(), frame=0, who=()):
         self.host, self.guest, self.strength = host, guest, strength
         self.cuts, self.frame, self.hits, self.thumb = set(cuts), frame, 0, None
+        self.who, self.side = list(who), host       # who: [(first frame, 'all' | 'left' | 'right' | 'none')], from the edit
         self.fresh()
 
     def fresh(self):
         self.box, self.miss, self.n, self.st, self.oval, self.at, self.w = None, 0, 0, {}, None, None, None
         self.clear = self.top = self.was = None
         self.off = 0
+        self.pts = None
 
     def __call__(self, img):
+        if self.who:            # the edit says whose shot this is, so nothing is guessed and a guest is never touched
+            self.side = [m for a, m in self.who if a <= self.frame][-1]
         if self.frame in self.cuts:
             self.fresh()            # a new shot has its own light
         elif self.host not in ("only", "none"):
@@ -282,10 +329,10 @@ class Tracker:
         self.frame += 1
         if self.guest:
             img = soften_guest(img, self.guest)
-        if self.host == "none":
+        if self.host == "none" or self.side == "none":
             return img
         if self.n % 2 == 0:
-            b = host_face(img, self.host)
+            b = host_face(img, self.side)
             if b:
                 b = np.array(b, np.float32)
                 jump = self.box is None or np.abs(b - self.box).max() > b[2] * .5
@@ -299,8 +346,20 @@ class Tracker:
         if self.box is None:
             return img
         if self.host != "only":
+            new = POINTS if face_oval(img, self.box) is not None else None
+            if new is not None:
+                step = np.abs(new - self.pts).max() if self.pts is not None else 1e9
+                # still face: steady the outline. moving face: follow it at once
+                a = float(np.clip(step / (.04 * self.box[2]), .45, 1))
+                self.pts = new if self.pts is None else self.pts + a * (new - self.pts)
+            if self.pts is None:
+                return img
+            seen = new is not None and self.miss == 0
+            self.w = (1. if seen else 0.) if self.w is None else float(np.clip(self.w + (1 if seen else -1) / 12, 0, 1))
+            if self.w == 0:
+                return img
             self.hits += 1
-            return retouch(img, tuple(self.box), self.st, strength=self.strength)
+            return bronze(img, tuple(self.box), self.st, self.pts, self.strength * self.w)
         # alone on screen: when he turns to profile or the sun flares, carry the last outline along and fade
         o = face_oval(img, self.box) if self.miss == 0 else None
         # one bad outline in a run of good ones is a misread, not his face
@@ -367,7 +426,8 @@ def worker(src, out, first, count, W, H, fps, host, guest, strength):
                             "-c:v", "libx264", "-threads", "1", *q,
                             "-pix_fmt", "yuv420p", tmp], stdin=subprocess.PIPE)
     cuts = [int(x) for x in open(src + ".cuts").read().split()] if os.path.exists(src + ".cuts") else ()
-    t, n = Tracker(host, guest, strength, cuts, first - pre), 0
+    who = [(int(q.split()[0]), q.split()[1]) for q in open(src + ".host")] if os.path.exists(src + ".host") else ()
+    t, n = Tracker(host, guest, strength, cuts, first - pre, who), 0
     while True:
         buf = dec.stdout.read(W * H * 3)
         if len(buf) < W * H * 3:
