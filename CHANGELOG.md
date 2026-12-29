@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-29, the old Beehiiv page)
+
+- The old public Beehiiv page is private. `CURRENT_STATE.md` and `operations/BEEHIIV_SETUP.md` say so. One row added to the taste record. Ruling BH1 in `DECISION_LOG.md`.
+
 ### Canon (2026-12-29, Foundation revised)
 
 - The Foundation essay is replaced by the founder's revision; the earlier text is archived. Lines that quote it follow, including the protected lines in `MAKING_OS.md`, the content bank and the Dreamt drafts. Rulings FE1 to FE6 in `DECISION_LOG.md`.

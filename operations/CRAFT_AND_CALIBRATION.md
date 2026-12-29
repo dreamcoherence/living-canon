@@ -140,6 +140,7 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 | 2026-12-29 | The eight Excavations drafts: checked sources, one step of argument, an open question | "see if there's a reimagining of this that's actually useful for something" | Claude's reading: accurate and interesting is not enough. A piece should leave the reader able to do something they could not do before |
 | 2026-12-29 | "The message, the glass, the stone", a ten-minute practice for a stuck situation (Claude's) | "review this before i spend time on it doesn't feel valuable just yet" | Claude's reading: it was sent to him untested, and a desk check would have dropped it. Before a practice reaches him, try it on hard cases, grief included, and take the stories off to see whether anything of ours is left |
 | 2026-12-29 | A 36-second Short cut from an interview that broke off before it finished | "doesn't make the cut we need to have higher standards for the quality of our publications" | One good sentence in weak footage is not a piece. Rank a set by strength, say which ones to hold, and post fewer |
+| 2026-12-29 | First three pairs of lines about the founder for the About page, built on places worked and years of practice | "none of those are good enough... try again" | Claude's reading: they read like a resume. Begin from what they were looking for, in their own words, and leave out credentials that do not serve the reader |
 
 ## 8. Last pass
 

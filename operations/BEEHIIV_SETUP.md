@@ -1,5 +1,7 @@
 # BEEHIIV_SETUP.md
 
+**Current, 2026-12-29:** the public Beehiiv website is set to Private on the founder's yes. The essay lives only at dreamcoherence.com/foundation, so "essay archive" below no longer applies. The subscriber list and the signup function are unaffected (tested the same day). To undo: Website, Settings, General, Private.
+
 **Architecture ruling this file implements (Option A, recommended): the owned Resend drip remains the Seven Nights engine. Beehiiv is list of record, Sunday broadcast channel, and essay archive. Total cost: $0. Option B (Beehiiv Scale, ~$49/mo) is documented at the end with its trigger conditions.**
 
 The constraint that forces the choice: Beehiiv's free Launch plan does not include automations. It supports exactly one welcome email on signup. Multi-email sequences require Scale. The zero-cost stack was built for this reason and it works; nothing about launch requires abandoning it.
