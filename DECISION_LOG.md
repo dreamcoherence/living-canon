@@ -788,6 +788,17 @@ Everything listed as open above this line is closed unless it appears here.
 - **Open, for the founder.** Whether the weekly essays are dropped, and whether the practice proposed in their place is worth keeping. It enters no practice file until he has used it.
 - **Living tier.** One reaction row in `operations/CRAFT_AND_CALIBRATION.md` section 7.
 
+## 2026-12-29: Theophanic, where the canon had theurgy
+
+- **Founder's correction (2026-12-29).** "theophanic is the word i meant not theurgy review and update the responses accordingly". It corrects the word GC1 and GC3 were built on. No Locked file is touched.
+- **Ruled by Claude under M2 (not founder rulings), carrying out the correction.**
+  - **GC17 a** · `canon/THE_HEART_AND_IMAGINATION.md` · (none) -> section Showing, and a reading of the founder's sentence on that ground. Counter: seeing everything as a sign is also what a mind under strain does. The section says how to tell. High on the source, moderate on the wording.
+  - **GC18 a** · same file, Praise · "This is what the old word *theurgy* comes to in our language. The Greek means divine work." -> "Corbin tells the story because the flower shows its sun by turning toward it. In his words it has a theophanic function." High.
+  - **GC19 a** · `canon/LEXICON.md` v1.7 -> v1.8 · adds Showing; Praise, "glorification, or theurgy" -> "glorification: a person taking part in Showing". Counter: one more reserved word, and he may prefer another. Moderate.
+  - **GC20 a** · `canon/RIGOR_MAP.md` · adds 16, the world shows more than itself. High.
+- **Living tier.** Corbin source note (theophanic table in place of the theurgy paragraph), term collisions, catalog entry, intake correction, pointer in `canon/RECOGNITIONS.md`.
+- **Open for the founder.** Whether "showing" is the right plain word.
+
 ## 2026-12-29: Faces, covers and the catalogue
 
 - **FC1** (founder, 2026-12-29). "nothing needs to be done to... any guests face." The light smoothing on guests in clips ends. His own skin: "clear and shine-free... like bronze and beautiful and natural no distortions no hiccups", with episode 1 as the reference, done from now on without asking.
