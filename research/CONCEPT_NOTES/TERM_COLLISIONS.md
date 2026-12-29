@@ -32,6 +32,7 @@ Precision in terms is precision in transmission (Lexicon, The Discipline). The w
 | **Perfect Nature** | A higher self; a guardian angel; a flawless personality | What is already complete in you and asking to be lived as you (Lexicon, provisional) | Nothing has to be made flawless. In Suhrawardi it is a guide, and he also calls it his child: it depends on being lived. |
 | **Interpretation** | Decoding; predicting; telling someone what they really mean | Raising an image toward its meaning, and returning with something to do. The dreamer decides (Lexicon, Interpretation) | Joseph is the usual picture of the interpreter, and he did predict. Our use keeps what he did next: he told Pharaoh to store grain. |
 | **Theurgy, glorification** | Ceremonial magic; commanding spirits; flattering a deity | Praise: living what you are so fully that it shows where it came from (Lexicon, Praise) | Begin with the heliotrope in Proclus, which prays by turning. Use "praise" in public and keep "theurgy" for scholarship. |
+| **I Am** | An affirmation to be completed ("I am wealthy"); a divine name; or, in Nisargadatta, the bare sense of being, which is itself let go of | The plain fact of being here, before any name (`practice/PRACTICE_OS.md`, I Am inquiry). A quality may join it afterward, or not | Let the sentence stand unfinished first. Whoever wants to complete it can, and will know who is speaking. |
 
 ## How a row is added
 

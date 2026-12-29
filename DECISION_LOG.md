@@ -754,3 +754,12 @@ Everything listed as open above this line is closed unless it appears here.
   - **LR3 a** · `canon/ESSENCE.md` · adds "What it looks like: the luminous realm", with four limits, and his words. Counter: a named realm invites escape from this one, and harmony can sound like a denial of suffering. The limits answer both. High.
   - **LR4 a** · Corbin's imaginal world is a credited neighbor and not the source. Counter: his account is richer, and the difference may look like a way of claiming novelty. The founder calls ours an invention, and the two differ on where the world is. High.
   - **LR5 a** · Harmony means distinct voices together, and "distinctly asian" is read as no single culture's idiom, church gold included. Counter: he named only one. Moderate.
+
+## 2026-12-29: Nisargadatta Maharaj
+
+- **Asked (founder, 2026-12-29).** "is nisargadatta maharaj properly embedded in our canon? specifically regarding the Perfect Nature resource". He was not: one name in an archived list.
+- **Ruled by Claude under M2 (not founder rulings).** All additions. No Locked file is touched.
+  - **NM1 a** · `canon/LINEAGE_MAP_FORTIFIED.md`, Circle Four · (none) -> an entry for him, with the divergence on the dream. Counter: he is read here in passages, and a lineage entry can suggest more. The note states what was read. High on the place, moderate on the summary.
+  - **NM2 a, untested** · `practice/PRACTICE_OS.md` stage 3 · (none) -> "The sentence left unfinished", a second ending to I Am inquiry. Counter: resting in bare being, and noticing that it lapses, can unsettle someone prone to feeling unreal. The existing caution governs it. Moderate.
+  - **NM3 a** · The meditation guide is left as it is. It already begins with "I Am" alone and unfinished, and ends its mantra with the one who was saying it. A further step past "I Am" would work against the names. Counter: the founder may hear a line that is missing; his word reverses this. High.
+- **Living tier.** `research/SOURCE_NOTES/NISARGADATTA_MAHARAJ.md`, with three lines the founder sent the same day: Ramakrishna traced to a page, Robert Adams and Adyashanti not traced. Term collisions row for "I Am".
