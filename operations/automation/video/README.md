@@ -6,6 +6,7 @@ Tier: Living. Rebuilt 2026-12-27 from the episode 1 scripts, which only ran in t
 python3 dc.py setup                    # once per container, a few seconds: packages, face models, fonts
 python3 dc.py clip JOB.json            # every clip, or name ids: clip JOB.json 03 07
 python3 dc.py episode JOB.json         # full episode at -14 LUFS, podcast audio at -16
+python3 listen.py takes RAW.mp4        # a raw video of him alone: numbered sentences, safe cut points, repeats, an SRT
 python3 listen.py FILE.mp4 FILE.srt    # hears the finished file; lists every word that differs from the captions
 python3 dc.py frames JOB.json 03       # eight ranked cover frames, skin already applied
 python3 dc.py cover JOB.json 03 out/frames/03_2.png 120
@@ -37,12 +38,21 @@ One JSON file per episode or batch, kept in project files at `studio/<job>/job.j
 - `guest_smooth`: light smoothing on a guest's clips, 0.6 by default, 0 in the full episode.
 - `cut`: instead of `src` and `srt`, a list of pieces to join: `{"src": "raw.mp4", "srt": "raw.srt", "from": 9.4, "to": 13.6}`. Captions follow the cut. A cut that would split a caption stops the run and names it.
   Add `"light": 0.07` to a piece shot against the light: it lifts the mid-tones and leaves black, white and colour balance alone.
+  `"tight": true` frames a piece about 10% closer. Use it on every other piece of one long take, so a join reads as a change of shot.
+  `"over": {"src": "dawn.mp4", "from": 39.6, "at": 2, "length": 3}` lays another real picture over his words, starting 2 seconds into the piece. Only where the words call for it, and never the same shot twice.
+- `voice`: true gives a phone recording the voice of the dark room films. Leave it off for Riverside conversations.
 - `skin`: how much of C+ to apply, 1 by default. Use 0.5 for a phone video in daylight, where the full amount flattens the sun on his face.
 - `hook_y`: where the hook starts, when his head fills the top of the frame. About 1190 puts it on the chest, above the captions.
 - `guest.approved`: the date of the guest's written yes (runbook, section 5a). `plan.py` refuses every clip of a conversation without it, his own included.
 - `captions_final`: true keeps the caption breaks exactly as written in the SRT.
 - `episode.description`, `episode.announce`: the YouTube description and the line that opens the X announcement. `plan.py --release` needs both; it adds the guest's handle itself.
 - `session`, `cover_media` (clips and `episode`): Riverside ids, filled in after upload, before the final `plan.py` run.
+
+## Same day, from one raw video
+
+1. `listen.py takes RAW.mp4`. A number in brackets is a pause in seconds. "Again in 7" means he said it better, or at least again, in sentence 7. TIGHT means the cut point is not in silence: listen before cutting there.
+2. Copy the pieces he should keep into `cut`. In a slow, spoken passage keep the take whole, with its silences.
+3. `dc.py clip`, then `listen.py` on the result. Tested 2026-12-29 on one of his phone videos.
 
 ## What it does
 
