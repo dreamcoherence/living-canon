@@ -780,3 +780,10 @@ Everything listed as open above this line is closed unless it appears here.
 - **LT1** (founder, 2026-12-29). The first guest felt episode 1 was over-cut and that it took away from the natural flow. "we want natural flow as much as possible just removing any parts on my side that sound stupid essentially". Cuts are his blunders, redundancies, and fluff that does not help the conversation.
 - **LT2** (founder, 2026-12-29). Clip ideas come to him first, with a title and what each speaks to, before they are cut.
 - **Living tier.** `operations/EPISODE_RUNBOOK.md` section 2 (light touch in place of automatic filler removal), section 3 (ideas first), lessons table.
+
+## 2026-12-29: Excavations on hold
+
+- **Asked (founder, 2026-12-29).** "see if there's a reimagining of this that's actually useful for something". Read as: the eight drafts do not do enough for a reader.
+- **EX1 a, ruled by Claude under M2 (not a founder ruling).** `strategy/EXCAVATIONS.md` and `content/drafts/EXCAVATIONS_01.md` · weekly posts from 6 January -> on hold · nothing was approved to post, and a dated schedule would mislead other work. Counter: he may have wanted the stream kept and only improved; his word restores it. Moderate to high.
+- **Open, for the founder.** Whether the weekly essays are dropped, and whether the practice proposed in their place is worth keeping. It enters no practice file until he has used it.
+- **Living tier.** One reaction row in `operations/CRAFT_AND_CALIBRATION.md` section 7.
