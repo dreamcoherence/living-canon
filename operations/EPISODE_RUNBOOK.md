@@ -76,8 +76,13 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 ### 2. Full-episode edit
 
 - Create the edit from the recording; set the two-speaker layout.
-- Run filler removal in **Cut** mode. Never Smart mode: on episode 1 it swapped 351 cuts for mutes and added seven minutes of dead air.
-- Then cut by transcript: stutters, false starts, restarts, and dead stretches. Leave a filler in where it overlaps the other speaker.
+- **The light touch (founder, 2026-12-29).** The first guest felt episode 1 was over-cut and lost its natural flow. "We want natural flow as much as possible just removing any parts on my side that sound stupid essentially." So:
+  - Cut the founder's blunders, his repeats, and fluff that does not help the conversation. When in doubt, it stays.
+  - No automatic filler removal. Ums, pauses, false starts that recover, and warmth between the two stay. A tidier sentence is not a reason to cut.
+  - The guest's words come out only for privacy, or when the founder's question that led to them comes out. Name every such cut to the founder, and to the guest before their yes.
+  - Read each cut once more against the founder's sentence above before rendering. Episode 2's first pass had 34 trims and 68 ums. That was tidying. The second had 17 trims and no ums.
+- Cut in the quiet between words. Listen to every join with `listen.py`'s ear on five seconds either side: a transcript's times are not good enough to cut by.
+- Pull each speaker alone in 4K: copy the edit, delete the other person's clip, set the full-screen layout, export at 2160p. Light, colour and voice level are then set per person, and the camera changes are ours.
 - Structure:
   - A cold open of one strong line from the conversation (episode 1: "hold it like a bird").
   - The sting: Night field, the master mark in Soft Gold, series label.
@@ -89,12 +94,13 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 
 ### 3. Clip selection and edits
 
+- Bring the founder the clip ideas first: title, who speaks, length, what it speaks to, and the exact words. Cut after he chooses (founder, 2026-12-29).
 - Pull about 24 candidate moments from the transcript; keep 2 to 12, only those that stand on their own, balanced between the speakers where the conversation allows. Two strong clips beat twelve that include padding.
 - A clip is one complete thought: it opens on a clean sentence and ends on a finished one. 30 to 90 seconds.
 - Placement by platform (founder, 2026-12-16):
   - YouTube Shorts and X: anything lucid and compelling, adjacent topics (AI, science) welcome when framed through lucidity.
   - Instagram: on-wedge only, curated more tightly. Episode 1 used 6 of 12.
-- Vertical edits in Riverside with Riverside captions **off** and **no hook overlay**. Filler Cut pass, then hand cuts. Export at 1080×1920 without captions or hook.
+- Vertical edits in Riverside with Riverside captions **off** and **no hook overlay**. Hand cuts only, by the light touch of section 2. Export at 1080×1920 without captions or hook.
 - The hook is burned locally at finishing (section 4), never placed as a Riverside overlay. Episode 1's overlays sat at y 30 to 306, above the Instagram feed crop, so viewers saw the hook only in full screen.
 
 ### 4. Finishing (scripts in `operations/automation/video/`)
@@ -185,7 +191,8 @@ Mechanics (Riverside MCP):
 | Six rounds on captions | Drafts written in Claude's register, away from the transcript | Section 5: start from the speaker's own sentence |
 | A rejected look | De-shine darkened highlights | Shine eased into skin colour; A/B/C before any new look |
 | Re-uploads of the full episode | Look changed after render | Approve the look on a 20-second sample first |
-| Seven minutes of dead air | Smart filler mode | Cut mode only |
+| Seven minutes of dead air | Smart filler mode | No automatic filler removal (section 2) |
+| The guest felt it was over-cut | 351 filler cuts and more by hand | The light touch (section 2) |
 | Posts rescheduled three times | Cadence and window not yet ruled | Section 6 is now the standing cadence |
 | Wrong tags on solo clips | Guest tag applied to every clip | Tag the guest only on clips where the guest speaks |
 | Hooks cut off in the feed; seven clips re-rendered and re-scheduled | Hook overlay placed at the top of the 9:16 frame, outside the 4:5 feed crop | Hook burned at y 300 to 330, checked in the crops (section 4) |

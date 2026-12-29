@@ -28,8 +28,8 @@ Each piece passes three separate checks. Each check is done on the rendered expo
 - [ ] True peak below -1 dBTP.
 - [ ] Sample rate is 48 kHz.
 - [ ] Listen to the first 10 seconds, the last 10 seconds, and every cut join in a clip (in long form, a sample of at least 10 joins). Check for clipped consonants, double words, and breaths cut mid-way.
-- [ ] Read the clip's transcript word by word before export. Run the editor's filler removal in Cut mode (never a mode that swaps cuts for mutes), then cut by hand what it missed: leftover ums, stutters, false starts, and phrases that add nothing to the sentence.
-- [ ] No ums, stutters, or false starts left that can be removed cleanly. Where a filler overlaps the other speaker, leave it in rather than cut into their voice.
+- [ ] Read the transcript word by word before export. Cut by hand, by the light touch of `EPISODE_RUNBOOK.md` section 2 (founder, 2026-12-29): blunders, repeats and fluff go, the natural flow stays. No automatic filler removal.
+- [ ] A clip may be a little tighter than the episode, since it has less time. Even there an um that carries a thought stays, and nobody's voice is cut into.
 - [ ] Wind and room noise are reduced only up to the point before the voice changes. There is no music unless the founder rules otherwise.
 
 ### Pass 2: Picture
