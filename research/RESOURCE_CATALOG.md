@@ -640,7 +640,7 @@ A candidate Coherence Log entry surfaces from this catalog entry: the phrase *th
 
 **What it is.** A psychologist and a biologist propose that genes and development build receivers tuned to particular kinds of structure, and that genius is an event: a tuned mind takes in something few others do, and has the courage to carry it out.
 
-**What the work takes.** Company, from scientists, for a sentence Foundation already holds: the gold is at once received and still being woven. Their account also needs both halves, the receiving and the carrying out.
+**What the work takes.** Company, from scientists, for a sentence Foundation held until its revision of 2026-12-29: the gold is at once received and still being woven. Their account also needs both halves, the receiving and the carrying out.
 
 **What it leaves.** The rarity. They are explaining a few exceptional people. The song of the soul is said of everyone. Their suggested mechanism, patterns that enter from outside physics, is a wager of their own and does not support ours.
 

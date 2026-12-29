@@ -116,7 +116,7 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 **Brand Voice.** *(2026-12-27.)* The strand that runs through a life and gathers it. It carries a person's distinct dream into their days, and joins that life to every other. It is followed and woven at once.
 
-**Sovereign Voice.** The golden thread is the song of the soul in its continuity through time. Foundation names both sides: the gold is at once received and still being woven. Followed far enough, it proves continuous with everything, so that the gathering of a life and the gathering of the world are one motion. Held as inquiry and tested as such. See `canon/GOLDEN_THREAD.md`.
+**Sovereign Voice.** The golden thread is the song of the soul in its continuity through time. Foundation names both sides: though the gold was given, the weaving was entrusted. Followed far enough, it proves continuous with everything, so that the gathering of a life and the gathering of the world are one motion. Held as inquiry and tested as such. See `canon/GOLDEN_THREAD.md`.
 
 ---
 
