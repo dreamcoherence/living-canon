@@ -774,3 +774,9 @@ Everything listed as open above this line is closed unless it appears here.
   - **SP4 a** · `canon/GOLDEN_THREAD.md` · (none) -> "Commitment", from W. H. Murray. Counter: "Providence moves too" is close to the promise this work refuses, and survivors tell the story. Both are answered in the text. Moderate to high.
 - **Living tier.** New `research/SOURCE_NOTES/YOGA_VASISTHA.md`; catalog entries 16 to 19; an addition to the dream science note; a source for "The shared room" and one new idea in `strategy/EXCAVATIONS.md` section 8; a Re-enchantment row in `strategy/CONTENT_ENGINE.md` section 2; "Substances and dreaming" in `operations/SAFETY_AND_RED_TEAMING.md`; `PROJECT_INDEX.md`.
 - **Numbering.** Pull request 87 (The Marginalian, still unruled) planned to use catalog entry 16. If it is ruled in, it takes the next free number.
+
+## 2026-12-29: The light touch in episode editing
+
+- **LT1** (founder, 2026-12-29). The first guest felt episode 1 was over-cut and that it took away from the natural flow. "we want natural flow as much as possible just removing any parts on my side that sound stupid essentially". Cuts are his blunders, redundancies, and fluff that does not help the conversation.
+- **LT2** (founder, 2026-12-29). Clip ideas come to him first, with a title and what each speaks to, before they are cut.
+- **Living tier.** `operations/EPISODE_RUNBOOK.md` section 2 (light touch in place of automatic filler removal), section 3 (ideas first), lessons table.
