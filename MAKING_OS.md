@@ -82,7 +82,7 @@ These accumulated through founder rulings across the traverse. They are permanen
 
 **Words Are Spells.** Cast no bad spells. Avoid fight, enemy, obstacle, overcome, broken, troubled, trouble — unless truly necessary. No fear framing, no shame, no deficiency. Even inside metaphors: "troubled water" was killed for this; "water comes clear by growing still" replaced it. Gentleness is doctrine, not decoration (the vāsanā treatment is the model: the past *suffuses*, never *seizes*).
 
-**Reserved Terms.** *Grace* and *recognition* are spent only at full value, at their home stations. In the Foundation essay, grace appears exactly once, as the culmination of Movement VII. Do not use reserved terms casually ("part of the answer is a grace" was killed). Maintain this ledger for future high-value words as they are canonized.
+**Reserved Terms.** *Grace* and *recognition* are spent only at full value, at their home stations. In the Foundation essay, grace belongs to one passage only, the culmination of Movement VII. Do not use reserved terms casually ("part of the answer is a grace" was killed). Maintain this ledger for future high-value words as they are canonized.
 
 **Paragraph Canon.** Real literary paragraphs. One realization per paragraph: it begins, unfolds, deepens, flowers, completes. No single-line paragraph habit, no aphorism stacking, no paragraph breaks for emphasis, no ChatGPT cadence. Musical rhythm, not visual rhythm: one realization gives birth to the next; connective tissue is sacred. Exception: the pith register (below) may stand as a short paragraph when it is a true door or detonation.
 
@@ -215,7 +215,7 @@ Plus the founding kill-list (permanent): single-line paragraph habit, aphorism s
 - Will is not built the way strength is built. It is found the way water is found beneath the clearing: already there, already moving.
 - Lucidity: the degree to which the dream is known as dreaming while it is being dreamed.
 - Whatever its power, lucidity decides what that power serves.
-- The first word names the nature of the world; the second, the work of a life.
+- The first word names the nature of the world, the second the work of a life.
 - How does reality uniquely wish to become itself through this life?
 - The gold is at once received and still being woven.
 - Faithful, for the gold was never invented, only received; free, for though the gold was given, the weaving was entrusted.
