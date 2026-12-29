@@ -83,6 +83,7 @@ Broader traditions and philosophical ground.
 - Sufism
 - Zen
 - Advaita Vedanta (source note: `ADVAITA_AND_JIVANMUKTI.md`)
+- Nisargadatta Maharaj, of the Navnath line: the bare "I am" as the door, and the letting go of even that. Active in one practice, I Am inquiry. Divergence held: he sees the dream in order to be done with it; Dream Coherence sees it in order to live it awake. Source note: `NISARGADATTA_MAHARAJ.md`.
 - mythological and folkloric traditions
 - Aboriginal Dreaming, held respectfully as witness, not source, and routed through the Indigenous audit
 - Greco-Roman dream incubation and oneirology

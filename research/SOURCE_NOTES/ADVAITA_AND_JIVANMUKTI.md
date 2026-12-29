@@ -17,5 +17,8 @@ Varies across traditions. "Liberated While Living" (Passage VIII) resonates with
 ## Affected canon files
 `LINEAGE_MAP_FORTIFIED.md`, `RIGOR_MAP.md` claim 10, Passage VIII, product files.
 
+## Related note
+Nisargadatta Maharaj is often filed under Advaita, but his line is the Navnath Sampradaya. See `NISARGADATTA_MAHARAJ.md`.
+
 ## Claims requiring primary verification
 All doctrinal summaries above, with named texts (for example Shankara's commentaries, Vidyaranya's Jivanmuktiviveka).
