@@ -2,7 +2,7 @@
 
 ## Status
 
-Governed canon, added 2026-12-27 from the founder's statement of that date, which he called "source code" and left open to improvement. It sits below the Constitution and the Seven Axioms and orients every file beneath them. The founder's words are quoted at the end. Everything else here is Claude's articulation of them, ruled under delegation M2. It is for building from, and is not approved public copy (`operations/CRAFT_AND_CALIBRATION.md` section 3 lists what is).
+Governed canon, added 2026-12-27 from the founder's statement of that date, which he called "source code" and left open to improvement. It sits below the Constitution and the Seven Axioms and orients every file beneath them. The founder's words are quoted at the end, with his addition of 2026-12-29. Everything else here is Claude's articulation of them, ruled under delegation M2. It is for building from, and is not approved public copy (`operations/CRAFT_AND_CALIBRATION.md` section 3 lists what is).
 
 ## The essence
 
@@ -40,6 +40,21 @@ Five relations keep this exact.
 - **Lucidity remains the root of coherence.** A life can be well organized around a dream its owner has never examined. Coherence is lucidity standing, and a life gathered around its song is what that looks like from outside (`canon/LEXICON.md`, Coherence).
 - **The weaving happens among other people.** Their dreams are as real as one's own. This is why waking lucidity differs from a night dream's. One mind holds the scene at night, so lucidity there can look like instant control. The day is shared, so lucidity in it shows as coherence: perception, inner speech, and choice gathering around a vision (`canon/LEXICON.md`, Lucidity). A vision that needs others to be props in it has failed a test (`canon/ONTOLOGY.md`, Shared world and other beings).
 
+## What it looks like: the luminous realm
+
+The founder, 2026-12-29: "ultimately we want to depict 'the luminous realm' this is an invention of dream coherence to show the golden thread weaving the songs of souls in exquisite harmony."
+
+The table above names the parts from inside one life. The luminous realm is the view of them all at once. The songs are the voices, the golden thread is the weaving, the collective dream is the world where it happens, and the luminous realm is that world when the weaving can be seen. Our first public use of the phrase already said where it is: "this world recognized as an expression of awareness" (2026-12-01).
+
+Four things keep it exact.
+
+- **It is here.** "Realm" can suggest a heaven, or a better place than this one. Whatever is made in its name keeps something of this world in it: a hand, cloth, ground, water, a face someone loves.
+- **The songs stay distinct.** Harmony needs difference. A picture of it in which every soul looks alike has lost the subject.
+- **It does not excuse suffering.** To see the world as luminous is no claim that whatever happens belongs or was meant (`canon/ONTOLOGY.md`, Suffering boundary). Some of what is heard is grief, and some of the thread is mending still to be done.
+- **It belongs to no single culture.** We invented the image, so it borrows no tradition's heaven whole. Where a source is used, it is credited.
+
+Its nearest neighbor is Henry Corbin's imaginal world, a place "where the spiritual takes body and the body becomes spiritual" (*Alone with the Alone*, p. 4). The likeness is that both are seen by imagination in its strong sense (`canon/THE_HEART_AND_IMAGINATION.md`). The difference is that Corbin's is a world between the senses and the intellect, real in its own order, and ours is this shared world seen lucidly, offered as poetic disclosure. The luminous realm is not to be attributed to Corbin or to the Sufi teachers he studied.
+
 ## What each strand of the work gives
 
 The combination is the work. No strand is optional and none is the whole.
@@ -71,3 +86,9 @@ Ask of each essay, practice, course, conversation, or tool: **does it help someo
 ## Source: the founder, 2026-12-27
 
 > dream coherence is many things, at it's core it is developing a vision for one's life and turning that vision into reality through the practice of this path. if anything in the canon needs reorientation based on this essence, integrate it accordingly. we are still interested in establishing the worldview, bridging lineages and disciplines to ascertain the nature of reality and it's dreamlike nature, and we are still interested in lucid dreaming and dream recall; it is the combination of all of these things that we ultimately are after, which is coherence of our dream... the song of the soul is each person's distinct dream, the golden thread is weaving that dream into existence, as well as interfacing with the collective dream, and dream coherence is about weaving the golden threads so the song of the soul can shine in its glory, more or less. all of this can be upgraded and improved upon but this is source code.
+
+## Source: the founder, 2026-12-29, on images for the illumination carousel
+
+> these are cool definitely but they shouldn't look distinctly asian... build on this though... it's evoking an interesting dreamscape
+>
+> ultimately we want to depict "the luminous realm" this is an invention of dream coherence to show the golden thread weaving the songs of souls in exquisite harmony

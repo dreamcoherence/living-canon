@@ -33,7 +33,7 @@ The brand still holds the frame. The mark, the aesthetic, the lexicon, the one-r
 
 ## On camera
 
-- The set is the brand: the luminous realm, one warm key light, deep ground, one real object. The set is consistent across recordings so every frame is recognizably Dream Coherence.
+- The set is the brand: the luminous realm (`canon/LEXICON.md`) as a room, one warm key light, deep ground, one real object. The set is consistent across recordings so every frame is recognizably Dream Coherence.
 - The founder speaks from inside the recognition (Voice Axiom 10, 11), not as an authority addressing followers.
 - No guru staging: no robes, altars, or ritual props used as costume.
 - Captions and on-screen text pass the voice gates and `tools/dc_lint.py`.
