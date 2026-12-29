@@ -95,7 +95,7 @@ For any candidate thread, ask: what would count against this? A discernment prac
 These can present as calling and must be distinguished from it:
 
 - compulsion: intensity that is required rather than freely returning;
-- conditioning: the past asking to be lived again (in Foundation's language, the fragrance speaking);
+- conditioning: the past asking to be lived again (in Foundation's language, the fragrance of what has been);
 - fantasy: an image pursued for its gratification rather than its demand on capacity;
 - spiritual bypass: calling used to avoid present obligations, grief, or repair;
 - grandiosity: a calling that inflates the self, requires others to organize around it, arrives with urgency and total certainty, or claims election, a highest timeline, or cosmic specialness.

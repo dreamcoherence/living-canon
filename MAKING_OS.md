@@ -198,32 +198,34 @@ Plus the founding kill-list (permanent): single-line paragraph habit, aphorism s
 - Every moment comes into being for the first and only time.
 - What appears and the awareness in which it appears arise together in a configuration that has never been.
 - Awareness is the everywhere in which every where appears.
-- What has never been arrives dressed as what has; a life made entirely of first times settles into the feeling of again.
-- Familiarity belongs to the imprint; freshness belongs to the world.
+- What has never been arrives dressed as what has, and a life made entirely of first times settles into the feeling of again.
+- Familiarity belongs to the imprint. Freshness belongs to the world.
 - Ideas are woven from what has already appeared, and reality is appearing now.
+- In sleep, the past gives up its threads to a world that has never been.
 - The mountain in a dream is exactly as far away as it looks and made entirely of the looking.
-- A dream never feels like a dream. It feels like this.
-- Only from the far side of waking does the night's world show what it was made of. Within it, it was everything.
+- Until something gives it away, a dream never feels like a dream. It feels like this.
+- Sometimes it takes waking to hear the silence in the next room.
 - A dream met as brute fact is weathered. A dream met as dreaming opens.
 - What is called perception is creation met from within.
-- What it meets enters the life; what it never meets passes by unlived.
-- Vāsanā is not only what a life has inherited; it is what a life is writing.
+- What it meets enters the life. What it never meets passes by unlived.
+- Vāsanā is not only what a life has inherited. It is what a life is writing.
 - Perception, which seemed a window, turns out to be a loom.
-- Practice is not something a life contains. It is something a life becomes.
+- At first, practice is something a life contains. In time, it is something a life becomes.
 - Practice does not create what is deepest within a life. It removes what prevented it from becoming visible.
-- The task ends; the deepening remains.
-- Will is not built the way strength is built. It is found the way water is found beneath the clearing: already there, already moving.
-- Lucidity: the degree to which the dream is known as dreaming while it is being dreamed.
-- Whatever its power, lucidity decides what that power serves.
+- The task ends. The deepening remains.
+- Will is not built the way strength is built. It is found the way water is found beneath the clearing, already there, already moving.
+- Lucidity is the degree to which the dream is known as dreaming while it is being dreamed.
 - The first word names the nature of the world, the second the work of a life.
 - How does reality uniquely wish to become itself through this life?
-- The gold is at once received and still being woven.
-- Faithful, for the gold was never invented, only received; free, for though the gold was given, the weaving was entrusted.
+- A thread can be glimpsed long before it is followed.
+- Faithful, for the gold was never invented, only received. Free, for though the gold was given, the weaving was entrusted.
 - Self-realization is the settling of a life into what it has always been, the way water comes clear by growing still.
 - Effort softens into fidelity.
-- Grace was never occasional; only the noticing was.
-- Within this world, further worlds, as a note holds its overtones; within this life, further life, as the spring is already the sea.
+- Grace was never occasional. Only the noticing was.
+- Within this world, further worlds, as a note holds its overtones. Within this life, further life, as the spring is already the sea.
 - It always has. It always will. What changes is only this, and it changes everything: now it is met.
+
+*(Brought in line with the founder's revision of Foundation, 2026-12-29. Four lines left the essay and are no longer quoted as Foundation: "Only from the far side of waking...", "Whatever its power, lucidity decides...", "The gold is at once received and still being woven", "Practice is not something a life contains...". Craft examples elsewhere in Part I come from the making of the first version and stand as history.)*
 
 **Title convention:** discovered from within the work, never attached to it (the subtitle *is* an essay sentence unfolded). No mystical jargon in titles: no "awakening," "nonduality," "consciousness," "the world as dream." *(See Amendment A5 for the content-class boundary of this convention.)*
 
