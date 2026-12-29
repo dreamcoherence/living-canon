@@ -13,7 +13,7 @@
 - **Dark room films (2026-12-28):** the full film and a 49-second Short on YouTube, Parts 1 and 2 on Instagram and TikTok, the 49 seconds on X.
 - **Dreamt:** the X thread went out 2026-12-28.
 - **Followers, 2026-12-28 (public pages):** Instagram 15, X 10, YouTube 7, TikTok 0.
-- **First numbers (2026-12-24):** 2,741 Shorts views, 79% from two clips that open a question. X averaged about 17 views a post. Log: `strategy/METRICS_DASHBOARD.md`.
+- **Numbers so far (2026-12-29):** Shorts 2,826 views, 76% from two clips. Instagram 1,616, of which the two dark room films drew 860 in about a day. The same clip can lead on one channel and trail on another, so no pattern is settled. X averages about 20 views a post, TikTok about 60. Log: `strategy/METRICS_DASHBOARD.md`.
 - **Website:** redesigned and shipped 2026-12-20, with Foundation at dreamcoherence.com/foundation. The Dialogue page takes a private note to the founder in place of instant booking (2026-12-28). Source: the `dreamcoherence/site` repository.
 - **Seven Nights:** each letter goes at 3:33 PM US Eastern, and Night One the day after signup (2026-12-27). People reach it through the profile link only; no post mentions it (founder, S2, 2026-12-27).
 

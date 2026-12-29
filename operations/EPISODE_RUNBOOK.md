@@ -117,6 +117,7 @@ Rebuilt 2026-12-27 as one tool, `dc.py`, driven by one job file per episode. Run
 
 Machine notes, learned the hard way:
 - Processes started in the background die when a session turn ends. Run long renders inside one turn; `dc.py episode` works in one-minute pieces and picks up where it stopped, so run the same command again. Allow about the length of the episode.
+- Before `dc.py episode`, run it with three or four times named (`dc.py episode JOB.json 4:10 31:00`): the guest alone, both on screen, the warmest light. Open the sheets, guest included. Episode 2 spent a full render on a look that had landed on the guest.
 - Project files reject anything over about 500 MB. Big finals go to Riverside as recording uploads (up to 10 GB, 64 MiB parts, uploaded in parallel). The Drive connector caps at about 7 MB a file, so guest review copies are 720p.
 - Signed upload URLs and tokens live only in `/tmp`. They are never committed.
 

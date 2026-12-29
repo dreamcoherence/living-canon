@@ -62,3 +62,11 @@ $20k+/month.
 - **Reported by a patch pack the founder shared, not checked against X analytics here.** Across 113 published posts, replies under large, rising threads (50,000+ impressions) brought 2,823 of 3,446 mature impressions (82%) and 7 of 8 bookmarks. Replies under smaller accounts averaged 0 to 3.
 - **How to read it.** It supports replies as the lever. It does not say how many replies the 2,823 came from, so one or two hits could explain it. Followers were 10 on this date, so reach has not yet become follows.
 - **Next.** In the Thursday run, log each reply with the size of the parent thread, impressions, profile visits and follows, so the claim can be tested.
+
+### 2026-12-29 (views to date, all channels; via Riverside, read 29 Dec about 23:20 UTC)
+
+- **YouTube Shorts.** 13 posts, 2,826 views. "Knowledge grows the mystery" 1,128 and "When we dream together" 1,024 carry 76%. Two full films: 145 and 11.
+- **Instagram.** 8 Reels, 1,616 views. The two dark room films, about a day old, drew 584 and 276, which is 53%.
+- **TikTok.** 6 posts, 379 views, 27 to 85 each. **X.** 15 posts with a count, 314 views.
+- **Correction to 2026-12-24.** The note that open questions travel furthest rests on two Shorts. "When we dream together" has 1,024 views on Shorts and 42 on Instagram, the fewest of the eight there. The dark room story led Instagram and has 86 on Shorts. How each app hands out views may explain more than the subject does. Moderate.
+- **Missing.** Watch time, the point where people leave, and follows for each post. Riverside does not carry them. They need the founder's signed-in browser.

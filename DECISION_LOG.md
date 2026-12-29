@@ -822,3 +822,13 @@ Everything listed as open above this line is closed unless it appears here.
 - **FE6 a, ruled by Claude under M2** · `canon/GOLDEN_THREAD.md` and `canon/LEXICON.md` (Grace) quote the new words. High.
 - **Living tier.** The content bank's 55 Foundation lines: 25 replaced, 7 repunctuated, 6 retired, 17 unchanged. Foundation carousel plan renumbered. Dreamt epigraph is now "In sleep, the past gives up its threads to a world that has never been." The recognition "the gathering of your life and the gathering of the world are one motion" stands: it is locked on its own in `canon/RECOGNITIONS.md`.
 - **Waiting.** The live Seven Nights letters still hold phrases from the earlier essay. Their rewrite, which holds none, awaits the founder's read.
+
+## 2026-12-29: Film guide taken in
+
+- **Asked (founder, 2026-12-29).** "assimilate best teachings here in our content creation... particularly videos for dream coherence", then "assimilate anything useful from original content to make our aims attained more effectively". Intake: `operations/intake/2026-12-29-ai-film-studio.md`.
+- **Ruled by Claude under M2 (not founder rulings).** No Locked file is touched.
+  - **P1 a** · `.claude/commands/produce.md` step 4 · (none) -> "For any film with pictures over his words, or more than one source: `dc.py draft` first. Watch it, look at the joins sheet, and settle order and pictures before finishing. A picture with no `"why"` comes out." Counter: one more step on a week with no spare hours. It takes seconds, and the dark room films went through six cuts. High.
+  - **P2 a** · same file, step 3 · "Openings, wonder and real scenes have travelled further than advice (Shorts, December 2026)." -> "His own films of something he was living through have travelled furthest on Instagram, and two open questions on Shorts. Read both as hints: the same clip had 1,024 views on Shorts and 42 on Instagram (December 2026)." Counter: the newer films were a day old, so these numbers will move. The line says hint. High on the counts, moderate on the reading.
+  - **P3 a** · `strategy/CHANNEL_GROWTH_ENGINE.md` section 8 · (none) -> patterns in views are hints until about 30 posts have watch time and follows. Counter: 30 is a judgment, and waiting too long is also a choice. Moderate.
+- **Living tier.** `dc.py`: `draft`, `joins`, the episode sample, `not checked` lines, both speakers on the face sheet. `PUBLICATION_QC.md`, `EPISODE_RUNBOOK.md`, the video README, `METRICS_DASHBOARD.md`, `CURRENT_STATE.md`.
+- **Declined.** Seven agent roles, generated landscapes and glowing lines, a silent cut as the foundation, a length fixed in advance.
