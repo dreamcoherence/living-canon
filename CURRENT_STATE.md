@@ -21,7 +21,7 @@
 
 | Stream | State | Governed by |
 |---|---|---|
-| Conversations | Weekly. Episode 2 recorded 2026-12-29 and in the edit, with a light touch (LT1), guests' faces untouched (FC1) and three covers (FC2). It publishes on the founder's go | `operations/EPISODE_RUNBOOK.md` |
+| Conversations | Weekly. Episode 2 recorded 2026-12-29 and in the edit, with a light touch (LT1), guests' faces untouched (FC1) and a main cover with up to two test covers, both people on each (FC2, FC3). The full episode is cleared for Monday 2027-01-04, 11:11 AM Eastern; its clips wait for the founder's go | `operations/EPISODE_RUNBOOK.md` |
 | Dreamt | Adopted. X thread live. Instagram gets one post, a Reel or the carousel; the Reel waits for the founder's four voice takes | `content/drafts/DREAMT_PUBLISHING_KIT_V12.md` |
 | The founder's own films (transmissions) | First set published 2026-12-28. A talk to camera is planned for 2026-12-30 | `.claude/commands/produce.md` |
 | Excavations | On hold (2026-12-29). Eight drafts, none approved; their checked sources serve replies on X | `strategy/EXCAVATIONS.md` |

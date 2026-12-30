@@ -34,3 +34,9 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **BH1, founder ruling.** The founder approved hiding the old public Beehiiv page, and it was set to Private the same evening. Checked signed out: visitors see only a private notice, and the essay text is gone from the page. Signup on dreamcoherence.com was tested afterward: accepted, and the Orientation letter arrived. Known cost: a post on X from 2026-07-25 still links to the old address and now meets the private notice. Beehiiv offers redirects only on a paid plan.
 - **Ruled by Claude under M2.** One row in `operations/CRAFT_AND_CALIBRATION.md` section 7, and status lines in `CURRENT_STATE.md` and `operations/BEEHIIV_SETUP.md`. No Locked file is touched.
 - Added to the open list above: the founder's choice among the second set of lines about them for the About page.
+
+## 2026-12-30: Episode 2, covers and release
+
+- **FC3, founder ruling.** Test covers for a full episode show both people and are "totally different from the original", up to two, or the test is skipped. This replaces the "guest alone, host alone" part of FC2.
+- **EP2-R, founder ruling.** The full episode publishes Monday 2027-01-04 at 11:11 AM Eastern, his exact time and an exception to the 11:30 AM start of the posting window. One line of his own was cut at his word. The clips are not yet cleared.
+- **Ruled by Claude under M2.** The runbook says to check who speaks a line before asking about it, and to transcribe the finished file around any cut inside a sentence. Two rows in `operations/CRAFT_AND_CALIBRATION.md` section 7 and one in `operations/THE_HUMAN_HAND.md` section 6. No Locked file is touched.
