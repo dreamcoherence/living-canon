@@ -905,3 +905,11 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **Founder (2026-12-30).** "revealing feels better than showing... does that work for this context?"
 - **GC21** · `canon/THE_HEART_AND_IMAGINATION.md`, `canon/LEXICON.md` v1.9 -> v1.10, `canon/RIGOR_MAP.md` entry 16 · "showing" -> "revealing". The word is his. Claude checked it against the source and applied it: Corbin's own phrase is that the form "at once reveals Him and veils Him" (p. 154). Counter: the word stands close to "revelation", a message with authority given to someone chosen. So it is kept as a verb, and the entries say so. High.
 - **Added with it, ruled by Claude under M2.** The passage on the veil, the caution on "revelation", and one prohibited phrase in entry 16.
+
+## 2026-12-30: Perfect Nature, in the words of the published guide
+
+- **Founder (2026-12-30, on the meditation guide).** "yes it's now perfect." It is live at dreamcoherence.com/perfect-nature. GC4 said the guide would win if its words differed, and they do.
+- **GC22 a, ruled by Claude under M2, following the guide.** `canon/THE_HEART_AND_IMAGINATION.md` and `canon/LEXICON.md` v1.10 -> v1.11 · "What is already complete in you and is asking to be lived as you" (provisional) -> "It is complete, and it is asking to be lived, in the way that only your life can live it", with awareness named as the light it is, and remembering as what grows. Counter: calling it awareness brings it close to Witness. The Lexicon keeps both: the Witness is how awareness stands toward experience, and perfect nature is the same awareness asking for a life. That distinction is Claude's. High on the wording, moderate on the distinction.
+- **Living tier and pointers.** `practice/PRACTICE_OS.md` (I Am inquiry), `CURRENT_STATE.md`, term collisions, intake.
+- **Closed from the open list of 2026-12-29.** "Showing" for theophanic (now Revealing, GC21), and the wording of Perfect Nature. How people receive the guide stays open.
+- **To watch.** `practice/THREE_BODIES.md` places Perfect Nature inside the spiritual body and the Witness outside all three. With the guide's wording that needs a second look when the founder reacts to that file. It is left as it stands.

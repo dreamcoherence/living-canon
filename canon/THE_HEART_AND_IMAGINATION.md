@@ -55,7 +55,13 @@ The person is never told "you are God" in a way that ends the conversation. In t
 
 An old name, which Suhrawardi took from the Hermetic tradition, for the being who guides a particular soul and is tender toward it. He addresses it as his spiritual father and, in the same breath, as the child of his own thought.
 
-In this work, **your perfect nature is what is already complete in you and is asking to be lived as you.** The song of the soul is how it sounds in time. It is met in the heart, and it leads each person to their own life. It is held as poetic and contemplative disclosure, and it is not offered as a separate being who sends messages. The wording is provisional until the founder has finished the meditation guide of the same name. How it is stewarded in a life: `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`.
+In this work the meaning is set by the founder's meditation guide (dreamcoherence.com/perfect-nature, 2026-12-30). It starts from the light a dream is seen by, which sages have called awareness, and have taught to be whole and divine. **"We call it your perfect nature. It is complete, and it is asking to be lived, in the way that only your life can live it."**
+
+- **It does not grow. Remembering does.** "You have never been without your perfect nature." Practice makes a person steadier in it, and adds nothing to it.
+- **It is received and then given.** The in-breath receives, and the out-breath offers. The guide calls the offering "itself a prayer", which is where this file's Praise begins.
+- **It belongs to everyone and is lived by one.** The light is not anybody's property. The way it is lived is, and the song of the soul is that difference. So the two centers above still hold.
+
+The song of the soul is how it sounds in time. It is met in the heart, and it leads each person to their own life. It is held as poetic and contemplative disclosure, and it is not offered as a separate being who sends messages. That it is divine, and one in all, belongs to the wager. How it is stewarded in a life: `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`.
 
 ## Interpretation
 
