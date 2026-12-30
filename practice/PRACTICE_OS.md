@@ -28,6 +28,8 @@ I Am inquiry, assumption practice, revision, future-state embodiment, self-conce
 
 **The sentence left unfinished.** The same sitting can end before any quality joins. Nisargadatta Maharaj stays with the bare "I am" and never completes it (`research/SOURCE_NOTES/NISARGADATTA_MAHARAJ.md`). Then he points out that even this comes and goes: it was not there in dreamless sleep, and it came back with the morning. Notice that once, without chasing what it might mean, and rest. Choose this form when every quality you reach for feels like one more thing to become. The time, the smallest version, and the caution above are the same.
 
+The founder's fuller form of this, *I Am* on the in-breath and *That* or a name on the out-breath, is in the Perfect Nature guide (dreamcoherence.com/perfect-nature), approved and public since 2026-12-30.
+
 **Living from the end.** Stand inside the scene instead of watching yourself in it. Return to it often. Goddard is plain that frequency matters more than length: a state grows natural by being gone back to. Before you begin, let everyone in the scene off the hook, yourself included. When it feels lived, leave it and rest. Checking for results is the wish again.
 
 **Revision.** In the evening, take one moment of the day that went badly and imagine it again as you wish it had gone, beginning with your own part. Stop when you can picture the other person without tightening, or after five minutes. Smallest version: one sentence you wish you had said. After a gap, begin with today. Its purpose in Goddard is forgiveness. The record of what happened stays true. If someone was harmed, revision prepares the apology and does not stand in for it. Traumatic memory belongs with trained support.
