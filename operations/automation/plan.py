@@ -139,7 +139,7 @@ def main():
     a = ap.parse_args()
     job = json.load(open(a.job))
     out = os.path.join(os.path.dirname(os.path.abspath(a.job)), job.get("out", "."))
-    clips = alternate([dict(c, platforms=c.get("platforms", ["YouTube", "X", "TikTok"])) for c in job["clips"]])
+    clips = alternate([dict(c, platforms=c.get("platforms", ["YouTube", "X"])) for c in job["clips"]])
     bad = {c["id"]: p for c in clips if (p := problems(job, c))}
     skip = {dt.date.fromisoformat(d) for d in a.skip}
     taken, reels = set(), set()

@@ -22,7 +22,7 @@ Before making anything the founder will see, in any medium, open `operations/THE
 
 Then produce a Founder Brief.
 
-Default mission: grow Instagram, X, YouTube, and TikTok to 100k+ followers each, and the Seven Nights email list they feed, while preserving the purity, genius, beauty, rigor, and integrity of the work. The work itself is a vision for one's life turned into reality through this path (`canon/ESSENCE.md`). Private advisory is open (founder, 2026-12-27). The Threshold course launches at 100k; $20k+/month follows from there.
+Default mission: grow Instagram, X, and YouTube to 100k+ followers each, and the Seven Nights email list they feed, while preserving the purity, genius, beauty, rigor, and integrity of the work. The work itself is a vision for one's life turned into reality through this path (`canon/ESSENCE.md`). Private advisory is open (founder, 2026-12-27). The Threshold course launches at 100k; $20k+/month follows from there.
 
 Ask for minimal founder input. Produce repository-ready outputs. Update the Living Canon.
 

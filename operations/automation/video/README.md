@@ -32,7 +32,7 @@ One JSON file per episode or batch, kept in project files at `studio/<job>/job.j
   "clips": [
     {"id": "01", "speaker": "host", "src": "01.mp4", "srt": "01.srt",
      "title": "Hold it like a bird", "cover_title": "Hold it|like a bird", "hook": "Hold it like a bird", "hook_seconds": 5,
-     "caption": "...", "tags": ["presence"], "platforms": ["YouTube", "X", "Instagram", "TikTok"]}
+     "caption": "...", "tags": ["presence"], "platforms": ["YouTube", "X", "Instagram"]}
   ]
 }
 ```

@@ -4,12 +4,12 @@
 
 **Essence.** Developing a vision for one's life and turning it into reality, by becoming lucid in the dream already being lived (founder, 2026-12-27; `canon/ESSENCE.md`). Worldview, lineages, dream recall, and lucid dreaming all serve it.
 
-**Objective.** Next milestone: 10k followers on each channel (founder, 2026-12-27). Long-term: 100k+ followers each on Instagram, X, YouTube and TikTok, and the Seven Nights email list they feed. The Threshold course opens at 100k. Private advisory with the founder is open (founder, 2026-12-27); its details are kept outside this public repository. The founder has 5 hours a week and $250 a month.
+**Objective.** Next milestone: 10k followers on each channel (founder, 2026-12-27). Long-term: 100k+ followers each on Instagram, X and YouTube, and the Seven Nights email list they feed. The Threshold course opens at 100k. Private advisory with the founder is open (founder, 2026-12-27); its details are kept outside this public repository. The founder has 5 hours a week and $250 a month.
 
 **Phase.** First weeks of publishing. The first review window runs 2026-12-16 to 2027-03-25, with a Day 14 baseline read due 2026-12-29 (`strategy/CHANNEL_GROWTH_ENGINE.md` section 8).
 
 **Live**
-- **YouTube:** episode 1 of *Dream Coherence Conversations* (published 2026-12-18) and its 12 Shorts. **X:** the same 12 clips; the account has Premium+. **Instagram:** six of them as Reels. **TikTok:** `@dream.coherence` began 2026-12-28. Nothing more is scheduled there for now.
+- **YouTube:** episode 1 of *Dream Coherence Conversations* (published 2026-12-18) and its 12 Shorts. **X:** the same 12 clips; the account has Premium+. **Instagram:** six of them as Reels. **TikTok:** out (founder, 2026-12-30). `@dream.coherence` ran 2026-12-28 to 29; nothing is scheduled there.
 - **Dark room films (2026-12-28):** the full film and a 49-second Short on YouTube, Parts 1 and 2 on Instagram and TikTok, the 49 seconds on X.
 - **Dreamt:** the X thread went out 2026-12-28.
 - **Followers, 2026-12-28 (public pages):** Instagram 15, X 10, YouTube 7, TikTok 0.
@@ -50,7 +50,7 @@
 
 Dream Coherence has not launched a paid offer. The 10/10 launch did not happen and is retired (founder ruling, 2026-12-15).
 
-**Current objective: grow Instagram, X, YouTube, and TikTok to 100k+ followers each, and grow the email list they feed.** The Threshold course launches when the channels reach 100k. Until then the work is audience and list, not offer. Operating plan: `strategy/CHANNEL_GROWTH_ENGINE.md`. Founder presence: `strategy/FOUNDER_PRESENCE_PROTOCOL.md` (founder-forward voice, brand-held frame).
+**Current objective: grow Instagram, X, and YouTube to 100k+ followers each, and grow the email list they feed.** The Threshold course launches when the channels reach 100k. Until then the work is audience and list, not offer. Operating plan: `strategy/CHANNEL_GROWTH_ENGINE.md`. Founder presence: `strategy/FOUNDER_PRESENCE_PROTOCOL.md` (founder-forward voice, brand-held frame).
 
 ### Baseline, 2026-12-15
 
@@ -58,7 +58,7 @@ Dream Coherence has not launched a paid offer. The 10/10 launch did not happen a
 - X @dreamcoherence: 7 followers. Pinned post links to the Foundation essay on Beehiiv (replaced since; the pinned post of 2026-12-28 links to dreamcoherence.com).
 - YouTube: no channel at @dreamcoherence (handle returned 404). Claimed by the founder 2026-12-15.
 - Riverside Pro set up 2026-12-15 (recording, hosting, clipping; connector linked to Claude).
-- TikTok: not yet confirmed. To claim @dreamcoherence.
+- TikTok: out (founder, 2026-12-30).
 - Site dreamcoherence.com: live, with Seven Nights signup. Seven Nights runs as the owned Resend drip; subscribers are copied to Beehiiv as list of record.
 - Email list size: not yet recorded. First weekly metrics read records it.
 - Founder capacity: 5 hours a week. Budget: $250 a month, spent only where it shows return; scales up on proven return.
@@ -75,7 +75,7 @@ It should launch as a living worldview and practice ecology. The first paid prod
 
 ## Active target
 
-Now: 100k+ followers on each of Instagram, X, YouTube, and TikTok, and email subscribers added per week as the operating north star.
+Now: 100k+ followers on each of Instagram, X, and YouTube, and email subscribers added per week as the operating north star.
 
 After the 100k milestone, build toward $20k+/month through:
 
@@ -124,7 +124,7 @@ The work must be turned into:
 
 ## Open founder decisions
 
-Decided 2026-12-15: primary channels are Instagram, X, YouTube, and TikTok; founder appears on camera; launch waits for 100k.
+Decided 2026-12-15: primary channels are Instagram, X, YouTube, and TikTok (TikTok out, founder, 2026-12-30); founder appears on camera; launch waits for 100k.
 
 - Conversation series name.
 - Paid acquisition test to Seven Nights.

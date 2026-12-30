@@ -5,7 +5,7 @@
 ## As operated, 2026-12-27
 
 - **One route in.** Anything the founder drops in goes through `.claude/commands/produce.md` (`/produce`): it names the lane, the steps, and the single approval. A daily check looks for new Riverside recordings, so an upload is the only signal needed. `operations/automation/plan.py` builds every posting sheet.
-- **Buffer is not connected.** Riverside schedules YouTube, X, Instagram Reels and, since TikTok was connected, `@dream.coherence` (checked 2026-12-27). It cannot post Instagram carousels, and X thread replies take video only.
+- **Buffer is not connected.** Riverside schedules YouTube, X and Instagram Reels. TikTok is out (founder, 2026-12-30). It cannot post Instagram carousels, and X thread replies take video only.
 - **X has Premium+** (checked 2026-12-27): long posts and video up to 10 minutes.
 - **Nothing auto-posts.** G5 allows approved bank lines on X without per-post approval, but the founder rejected canon lines and tightened quotes as X insights on 2026-12-18. The pool stays off unless he reopens it, and every post needs his go (`operations/PUBLICATION_QC.md`).
 - **The recording day moves.** The run stays on Thursday and uses whatever has been recorded.
@@ -42,7 +42,7 @@ A scheduled task wakes the working Claude session every Thursday at 9:41 AM Guay
 1. reads the newest Riverside transcripts through the Riverside connector: the conversation and the week's transmissions (`strategy/CHANNEL_PLAYBOOKS.md` section 6);
 2. ranks 3 to 10 conversation clips (the founder's range) against the rubric (`strategy/CHANNEL_GROWTH_ENGINE.md` section 5) and drafts hooks, captions, titles;
 3. extracts candidate lines into the bank on a branch, and validates;
-4. builds the week: X and Threads from `bank.py pick`, clips for Instagram, YouTube Shorts, TikTok, plus carousels and the Sunday letter;
+4. builds the week: X and Threads from `bank.py pick`, clips for Instagram and YouTube Shorts, plus carousels and the Sunday letter;
 5. makes covers and thumbnails and runs every video through the triple check in `operations/PUBLICATION_QC.md`;
 6. sends the founder one keep-or-cut list in the project thread (about 25 minutes);
 7. after approval, renders in Riverside, loads Buffer at spaced times, marks bank items posted, and merges the bank update.

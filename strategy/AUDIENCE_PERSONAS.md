@@ -8,7 +8,7 @@
 
 **Pick one persona and serve only them.** Focus is how small creators break out. A single named person makes every hook, title and guest choice easier, and a brand that speaks to everyone sounds like no one. The doc's Lucid Builder is a strong pick: it fits the founder's own vocabulary, episode 1 was "Coherence in the Age of Intelligence," and the first guest sits at the AI and complex-systems edge. Spreading across five personas risks a library that feels like five brands. (Moderate to high.)
 
-**Why this file still names more than one.** The objective is 100k followers on each of four platforms, and those platforms hold different people. X skews male and professional; Instagram and TikTok skew younger and more female (moderate; platform demographic reports, 2025 to 2026). A builder-only voice can plausibly reach 100k on X and YouTube. It is unlikely to reach 100k on TikTok. And the founder names three circles, not one (section 2).
+**Why this file still names more than one.** The objective is 100k followers on each of three platforms (TikTok out, founder 2026-12-30), and those platforms hold different people. X skews male and professional; Instagram and TikTok skew younger and more female (moderate; platform demographic reports, 2025 to 2026). A builder-only voice can plausibly reach 100k on X and YouTube. It is unlikely to reach 100k on TikTok. And the founder names three circles, not one (section 2).
 
 **The approach, founder-ruled 2026-12-19: one center, three circles, a blend with distinct nuance per channel.** The founder: "i want them all to be a blend with some distinct nuance ... x is more lucid builder, ig is more manifestor dream people ... but there should be coherence overall." Claude's evaluation of how to do that well:
 
@@ -114,7 +114,7 @@ A blend on every channel, led by one circle (A2, founder-ruled 2026-12-19). Shar
 | **Instagram** | 10% | **45%** | **45%** | T1, T5, T6, T7, T3 | T4 only when it holds the wedge |
 | **YouTube long-form** | Rotates by guest; about equal across a month | | | Set by the guest | None |
 | **YouTube Shorts** | 25% | 30% | **45%** | T3 up, T1, T6 | T3 above 15% |
-| **TikTok** (back in, posted from the web, founder 2026-12-19) | 10% | **45%** | **45%** | T1, T3, T5, T6 | T4 at or under 10% |
+| **TikTok** (out, founder 2026-12-30; kept as a record) | 10% | **45%** | **45%** | T1, T3, T5, T6 | T4 at or under 10% |
 | **Seven Nights and the Sunday letter** | The center | | | All | None |
 
 "Be mindful of who is where" (founder, 2026-12-19): AI and tech skew on X; on Instagram and TikTok it appears only when it holds the wedge.

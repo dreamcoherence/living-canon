@@ -102,6 +102,8 @@ Claude drafts the week's 7 from these, the founder approves them in the weekly p
 
 ## 4. TikTok (mirror, scheduled through Riverside)
 
+**Ended. TikTok is out (founder, 2026-12-30).** Nothing is scheduled there. This section is kept as a record.
+
 **As operated, 2026-12-27.** TikTok is back in (founder, 2026-12-19). The account is `@dream.coherence`, and it is connected in Riverside with public posting available (first posts 2026-12-28). The founder gave Claude ownership of this posting on 2026-12-28, for the episode 1 clips: right clips, right captions, and word to him only when something is blocked. Other clips are scheduled after his go, which meets his first instruction that TikTok be automated. TikTok Studio on his Mac is the fallback. Descriptions stay to one line, and hooks sit below TikTok's top tabs, so its own text does not cover ours.
 
 **Founder condition, 2026-12-16:** TikTok stays only if it runs from the MacBook with no phone work. It does: Buffer publishes to TikTok from the desktop, and tiktok.com/upload accepts uploads from a browser. If Buffer's TikTok publishing ever requires finishing on the phone, TikTok is dropped.
@@ -156,7 +158,7 @@ Fallback ingest when Riverside is not convenient: a Google Drive folder named `D
 | Instagram | 7 Reels (one a day, founder 2026-12-19), 2 carousels, Stories | On-wedge conversation clips (episode 1 used 6 of 12) and the founder's films first; then Dreamt and Voices when ready |
 | YouTube | 1 full episode, 1 highlight cut, up to 12 Shorts | Conversation clips and the founder's films first. The full episode posts only here and on the podcast feed |
 | X | Up to 12 clips, 1 insight a day when there is fresh founder speech, Dreamt, 1 Excavations dig if kept, replies | Conversation, seed walk, `DREAMT_PUBLISHING_KIT_V12.md`, `EXCAVATIONS.md` |
-| TikTok | Every vertical clip | Scheduled through Riverside after the founder's go |
+| TikTok | None | Out (founder, 2026-12-30) |
 | Threads | Not running | Waits for Buffer |
 
 **Timing.** Every post goes out between 11:30 AM and 3:30 PM US Eastern: 11:30, 1:30 and 3:25. One clip per slot with all its platforms, at most three clips a day (`operations/PUBLICATION_QC.md`).
