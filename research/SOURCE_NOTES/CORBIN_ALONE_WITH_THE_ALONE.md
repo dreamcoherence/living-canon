@@ -52,6 +52,7 @@ Parts One and Two and the Epilogue read whole; most of the Introduction; selecte
 |---|---|---|
 | Creation | Creation is essentially a theophany, and the imagination active in a person is the organ of it | 182 to 183 |
 | Veil | The image can grow opaque and trap us in idolatry, or grow transparent | 187 |
+| Reveals and veils | The Beloved can appear only in the figure "which at once reveals Him and veils Him" | 154 |
 | Growing capacity | Each theophany increases the capacity to receive a new one | 207 |
 | Waking and dream | Earthly life is of the same order as visions in dream; the world "consists of 'apparitions' which demand to be interpreted and transcended", by a consciousness "awakened to the true nature of the world" | 208 |
 | The measure of the seer | "the form of every theophany is correlative to the form of the consciousness to which it discloses itself" | 232 |
@@ -63,7 +64,7 @@ Parts One and Two and the Epilogue read whole; most of the Introduction; selecte
 | Perfect Nature | Suhrawardi asks his Perfect Nature to show itself "in the most beautiful (or highest) of theophanies" | 274 |
 | Distinct from Incarnation | A theophany is a recurring event in the soul; Corbin sets it against a single event in history | 276, and note to 111 |
 
-Our word for it is *showing* (`canon/LEXICON.md`). Our plain word is smaller than his: he means God appearing, inside Islam, and we say so when we credit him.
+Our word for it is *revealing*, the founder's choice (`canon/LEXICON.md`). Our plain word is smaller than his: he means God appearing, inside Islam, and we say so when we credit him.
 
 **Where we part from him**
 

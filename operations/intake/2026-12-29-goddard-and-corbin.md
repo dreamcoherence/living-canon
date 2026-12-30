@@ -44,3 +44,5 @@ Steering a named person by imagination. Failure as a defect of consciousness. Il
 ## Correction, 2026-12-29
 
 The founder: "theophanic is the word i meant not theurgy." Finding 5 above answered the wrong word. *Theophanic* is now **showing** (`canon/THE_HEART_AND_IMAGINATION.md`, Showing), and praise stands for glorification alone. The text above is left as the record.
+
+On 2026-12-30 the founder chose **revealing** over showing. The section and the Lexicon entry carry that name.
