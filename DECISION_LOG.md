@@ -894,3 +894,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **EP2-R, founder ruling.** The full episode publishes Monday 2027-01-04 at 11:11 AM Eastern, his exact time and an exception to the 11:30 AM start of the posting window. One line of his own was cut at his word. The clips are not yet cleared.
 - **Ruled by Claude under M2.** The runbook says to check who speaks a line before asking about it, and to transcribe the finished file around any cut inside a sentence. Two rows in `operations/CRAFT_AND_CALIBRATION.md` section 7 and one in `operations/THE_HUMAN_HAND.md` section 6. No Locked file is touched.
 - **Repair.** Pull request 102 (2026-12-29) had replaced this file with only its last section, dropping the 854 lines before it. They are restored word for word from the version just before it, with everything added since kept after them. `tools/canon_audit.sh` now blocks a commit in which an append-only log loses lines.
+
+## 2026-12-30: TikTok out
+
+- **TT1, founder ruling.** "TIKTOK IS OUT." The goal is now 100k followers each on Instagram, X and YouTube, plus the Seven Nights list, with 10k on each as the next milestone. TikTok is gone from the site and from Riverside's schedule. Its sections in the growth engine and playbooks stay as a record, marked ended.
+- **Ruled by Claude under M2.** The channel lists, the targets and `plan.py`'s default platforms follow TT1. `strategy/METRICS_DASHBOARD.md` keeps its past TikTok readings, because it is a log. No Locked file is touched.

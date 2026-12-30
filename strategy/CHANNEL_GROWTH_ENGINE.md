@@ -15,7 +15,7 @@
 - **Who each channel leads with:** `strategy/AUDIENCE_PERSONAS.md` section 3
 - **What the work is for:** `canon/ESSENCE.md`
 
-Four things below no longer hold as written. Paid work no longer waits for 100k: private advisory is open (founder, 2026-12-27), and only the Threshold course waits. TikTok now schedules through Riverside like the other channels. Riverside does the scheduling everywhere, because Buffer is not connected. Seven Nights is reached through the profile link only (founder, S2, 2026-12-27): no post, caption, description, pinned comment or reply mentions it.
+Four things below no longer hold as written. Paid work no longer waits for 100k: private advisory is open (founder, 2026-12-27), and only the Threshold course waits. TikTok is out (founder, 2026-12-30): wherever this file names TikTok as a channel, a target or a cost, read it as removed. The goal is Instagram, X and YouTube. Riverside does the scheduling everywhere, because Buffer is not connected. Seven Nights is reached through the profile link only (founder, S2, 2026-12-27): no post, caption, description, pinned comment or reply mentions it.
 
 This file is the operating plan for that directive. The vision, ontology, voice, aesthetic, and safety canon are unchanged and govern everything here. This file changes what the engine produces and how it is distributed, not what the work is.
 
@@ -114,6 +114,8 @@ Kept, at lower volume, for what they do well: saves, depth, and serving existing
 - Links cost reach on X and, via the API, $0.20 per post. The Seven Nights link goes in the bio only (founder, S2, 2026-12-27).
 
 ### TikTok (fully automated mirror)
+
+**Ended. TikTok is out (founder, 2026-12-30).** Kept as a record.
 
 - Founder directive: in, but automated. Every vertical clip made for Reels and Shorts also posts to TikTok through the scheduler, with captions adapted to the platform. No TikTok-only production and no founder time beyond the weekly approval.
 - Honest limit: TikTok rewards native trends and on-platform engagement more than cross-posted clips (moderate confidence). An automated mirror will grow slower than a tended account. If a clip breaks out there, that is the signal to give it human time.
@@ -303,7 +305,7 @@ The strong case assumes weekly guests with real audiences, founder on camera, 5+
 6. **A human editor, later.** Claude does selection, packaging, and first cuts. At volume, a part-time short-form editor polishes visuals. Budget trigger: when the clip queue outruns review time.
 7. **Safety at scale.** Dream content attracts people in vulnerable states. Comment moderation and the dream exchange need the safety protocol applied from day one.
 8. **Sustainability.** The plan fails most often from founder burnout in months 3 to 6, before results show. The 4-week buffer and batched recording exist for that.
-9. **TikTok** is in (founder, 2026-12-15), fully automated. See section 4.
+9. **TikTok** was in (founder, 2026-12-15) and is out (founder, 2026-12-30).
 
 ---
 

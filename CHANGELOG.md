@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Strategy (2026-12-30, TikTok out)
+
+- TikTok leaves the goal and the channel plan: `CLAUDE.md`, `CURRENT_STATE.md`, the growth engine, the playbooks, the personas, the content engine, the episode runbook's handle line, `CONTENT_AUTOMATION.md`, and `plan.py`'s default platforms. The sections on TikTok stay as a record. Ruling TT1 in `DECISION_LOG.md`.
+
 ### Operations (2026-12-29, the old Beehiiv page)
 
 - The old public Beehiiv page is private. `CURRENT_STATE.md` and `operations/BEEHIIV_SETUP.md` say so. One row added to the taste record. Ruling BH1 in `DECISION_LOG.md`.

@@ -61,7 +61,7 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 5. The raw files, if they want them.
 6. Sharing it together is welcome. Nothing is expected.
 
-**Craft of the invitation.** Name something specific they made and the question it opens. Never claim the founder has read, watched or felt something he has not said. Never pitch the advisory, the course or the list, in the invitation or at any later step. The handle is @dreamcoherence on Instagram, X and YouTube, and @dream.coherence on TikTok.
+**Craft of the invitation.** Name something specific they made and the question it opens. Never claim the founder has read, watched or felt something he has not said. Never pitch the advisory, the course or the list, in the invitation or at any later step. The handle is @dreamcoherence on Instagram, X and YouTube.
 
 **Shape of the 90 minutes.** Arrive (about 15): hello, sound, light, a breath, what they would love to talk about. Talk (50 to 60). Close (about 15): what to point people to, handles, how they like their name, and the permission promise said aloud. The guest may be invited beforehand to bring a dream or an image that has stayed with them. It is optional, and it follows the same permission rule.
 
