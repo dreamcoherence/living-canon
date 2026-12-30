@@ -899,3 +899,9 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **TT1, founder ruling.** "TIKTOK IS OUT." The goal is now 100k followers each on Instagram, X and YouTube, plus the Seven Nights list, with 10k on each as the next milestone. TikTok is gone from the site and from Riverside's schedule. Its sections in the growth engine and playbooks stay as a record, marked ended.
 - **Ruled by Claude under M2.** The channel lists, the targets and `plan.py`'s default platforms follow TT1. `strategy/METRICS_DASHBOARD.md` keeps its past TikTok readings, because it is a log. No Locked file is touched.
+
+## 2026-12-30: Revealing, in place of Showing
+
+- **Founder (2026-12-30).** "revealing feels better than showing... does that work for this context?"
+- **GC21** · `canon/THE_HEART_AND_IMAGINATION.md`, `canon/LEXICON.md` v1.9 -> v1.10, `canon/RIGOR_MAP.md` entry 16 · "showing" -> "revealing". The word is his. Claude checked it against the source and applied it: Corbin's own phrase is that the form "at once reveals Him and veils Him" (p. 154). Counter: the word stands close to "revelation", a message with authority given to someone chosen. So it is kept as a verb, and the entries say so. High.
+- **Added with it, ruled by Claude under M2.** The passage on the veil, the caution on "revelation", and one prohibited phrase in entry 16.

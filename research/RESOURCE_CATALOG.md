@@ -596,7 +596,7 @@ A candidate Coherence Log entry surfaces from this catalog entry: the phrase *th
 
 **What it is.** A study of how prayer, love, and imagination work in Ibn Arabi, with Suhrawardi and Proclus close behind. Scholarship written by someone who is also persuaded.
 
-**What the work takes.** A vision answers as well as being held. The song and the life make each other, like the two focuses of an ellipse. The heart as the organ of imagination. Interpretation as raising. Showing, for his *theophanic*. Praise, for glorification. Developed in `canon/THE_HEART_AND_IMAGINATION.md`.
+**What the work takes.** A vision answers as well as being held. The song and the life make each other, like the two focuses of an ellipse. The heart as the organ of imagination. Interpretation as raising. Revealing, for his *theophanic*. Praise, for glorification. Developed in `canon/THE_HEART_AND_IMAGINATION.md`.
 
 **What it leaves.** The personal Lord of Islam is not turned into a higher self. The imaginal world is not presented as fact.
 

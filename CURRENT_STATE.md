@@ -34,7 +34,7 @@
 **Bottleneck.** The founder's hours. The streams at full cadence need more than the week holds, so conversations and his own films lead, and the rest post when a piece is ready (founder, S1, 2026-12-28; `strategy/CHANNEL_PLAYBOOKS.md` section 6).
 
 **Added to the canon 2026-12-29**
-- Goddard and Corbin from the books, with *theophanic* in the founder's sense, called Showing (GC1 to GC20); the luminous realm (LR1); Nisargadatta (NM1 to NM3); Yoga Vasistha and commitment (SP1 to SP4). Lexicon is at v1.9.
+- Goddard and Corbin from the books, with *theophanic* in the founder's sense, called Revealing (GC1 to GC21); the luminous realm (LR1); Nisargadatta (NM1 to NM3); Yoga Vasistha and commitment (SP1 to SP4). Lexicon is at v1.10.
 - First versions of two separate modalities: `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`. Untested, and he has not reacted to them. Not taught, and not in the course.
 
 **Open for the founder**

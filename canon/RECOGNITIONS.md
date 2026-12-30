@@ -80,7 +80,7 @@ Founder's words, lightly joined, from his statement of the essence. Source and f
 ### From the founder, 2026-12-29
 
 *The glorification of God is the realization of the Self is the awakening of the dream and the dynamic dance of consciousness and the context in which it's creating and communing.*
-Founder's words, on what Corbin is pointing to. It touches the locked position, so it is held here unpromoted. A reading in plain language is in `canon/THE_HEART_AND_IMAGINATION.md`, Showing and Praise.
+Founder's words, on what Corbin is pointing to. It touches the locked position, so it is held here unpromoted. A reading in plain language is in `canon/THE_HEART_AND_IMAGINATION.md`, Revealing and Praise.
 
 ### From the First Threshold handoff, 2026-10-23
 

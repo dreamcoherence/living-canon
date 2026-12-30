@@ -1,6 +1,6 @@
 # Dream Coherence. Lexicon.
 
-**Version 1.9. December 2026. v1.9 (2026-12-29) adds Calibration and Three Bodies, two separate modalities from the founder's direction of that date. v1.8 (2026-12-29) adds Showing, for Corbin's *theophanic*, and corrects Praise, on the founder's correction. v1.7 (2026-12-29) adds Luminous Realm, from the founder's words of that date. v1.6 (2026-12-29) adds Heart, Imagination, Interpretation, Perfect Nature (provisional), and Praise, from the founder's direction to assimilate Goddard and Corbin (`canon/THE_HEART_AND_IMAGINATION.md`). v1.5 (2026-12-27) adds Collective Dream, Golden Thread, Song of the Soul, and Vision, gives Dream its second sense, and says how coherence shows in a life, from the founder's statement of the essence (`canon/ESSENCE.md`); lucidity remains the root of Coherence. Prior note: v1.4 (2026-10-23) integrates The First Threshold handoff: adds Ground, Current, Communion, Standpoint, Person, and Passage; refines Coherence and Lucidity while keeping lucidity as root (founder rulings P1 to P8, 2026-10-23; P9 applied per recommendation, reversible by founder letter; Current remains provisional pending Rigor Map); brings Awareness, Body, Identity, Subtle Body, and Witness into register discipline. Prior note: Version 1.3. June 2026. The working definitions of the key terms the work uses. The standalone reference for content production, course material, the book's glossary, and anyone outside the project trying to understand the work. Crystallizing — terms refine as the work matures. v1.3 re-roots Coherence as graded lucidity, the standing degree of lucidity in the waking dream, with the five domains as where it is raised and their alignment as its signature.**
+**Version 1.10. December 2026. v1.10 (2026-12-30) renames Showing to Revealing, on the founder's word. v1.9 (2026-12-29) adds Calibration and Three Bodies, two separate modalities from the founder's direction of that date. v1.8 (2026-12-29) adds Showing, for Corbin's *theophanic*, and corrects Praise, on the founder's correction. v1.7 (2026-12-29) adds Luminous Realm, from the founder's words of that date. v1.6 (2026-12-29) adds Heart, Imagination, Interpretation, Perfect Nature (provisional), and Praise, from the founder's direction to assimilate Goddard and Corbin (`canon/THE_HEART_AND_IMAGINATION.md`). v1.5 (2026-12-27) adds Collective Dream, Golden Thread, Song of the Soul, and Vision, gives Dream its second sense, and says how coherence shows in a life, from the founder's statement of the essence (`canon/ESSENCE.md`); lucidity remains the root of Coherence. Prior note: v1.4 (2026-10-23) integrates The First Threshold handoff: adds Ground, Current, Communion, Standpoint, Person, and Passage; refines Coherence and Lucidity while keeping lucidity as root (founder rulings P1 to P8, 2026-10-23; P9 applied per recommendation, reversible by founder letter; Current remains provisional pending Rigor Map); brings Awareness, Body, Identity, Subtle Body, and Witness into register discipline. Prior note: Version 1.3. June 2026. The working definitions of the key terms the work uses. The standalone reference for content production, course material, the book's glossary, and anyone outside the project trying to understand the work. Crystallizing — terms refine as the work matures. v1.3 re-roots Coherence as graded lucidity, the standing degree of lucidity in the waking dream, with the five domains as where it is raised and their alignment as its signature.**
 
 The lexicon holds the operational meanings of the terms the work uses. Each term has a Brand Voice definition (for public-facing surfaces) and, where the term needs more precision, a Sovereign Voice definition (for the book and the deepest transmissions). The two are coherent; they differ in density and register, not in meaning.
 
@@ -236,7 +236,7 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 **Brand Voice.** *(2026-12-29.)* Living what you are so fully that it shows where it came from.
 
-**Sovereign Voice.** The work's word for what older traditions called glorification: a person taking part in Showing. The heliotrope turns with the sun, and Proclus heard a hymn in it. It summons nothing and controls nothing. See `canon/THE_HEART_AND_IMAGINATION.md`.
+**Sovereign Voice.** The work's word for what older traditions called glorification: a person taking part in Revealing. The heliotrope turns with the sun, and Proclus heard a hymn in it. It summons nothing and controls nothing. See `canon/THE_HEART_AND_IMAGINATION.md`.
 
 ---
 
@@ -248,11 +248,11 @@ Terms are listed alphabetically. The list is not exhaustive — terms are added 
 
 ---
 
-## Showing
+## Revealing
 
-**Brand Voice.** *(2026-12-29.)* The way the world lets more than itself be seen.
+**Brand Voice.** *(2026-12-29; the founder's word, 2026-12-30.)* The way the world lets more than itself be seen, a little at a time.
 
-**Sovereign Voice.** The work's word for what Corbin, reading Ibn Arabi, calls theophanic. Things and people are met as appearances through which their source shows, each in the measure of the one who sees. What shows is never owned by the one who sees it, and a sign taken for the whole goes dark. It is no private message and no forecast. Poetic disclosure; as metaphysics, a wager (`canon/RIGOR_MAP.md` entry 16). See `canon/THE_HEART_AND_IMAGINATION.md`.
+**Sovereign Voice.** The work's word for what Corbin, reading Ibn Arabi, calls theophanic. Things and people are met as appearances through which their source shows, each in the measure of the one who sees. What is revealed is never owned by the one who sees it, and a sign taken for the whole goes dark. The form that reveals also veils, so there is always more. It is no private message, no forecast, and no revelation given to one person over others. Poetic disclosure; as metaphysics, a wager (`canon/RIGOR_MAP.md` entry 16). See `canon/THE_HEART_AND_IMAGINATION.md`.
 
 ---
 
