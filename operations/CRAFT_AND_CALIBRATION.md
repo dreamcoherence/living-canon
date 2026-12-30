@@ -141,6 +141,8 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 | 2026-12-29 | "The message, the glass, the stone", a ten-minute practice for a stuck situation (Claude's) | "review this before i spend time on it doesn't feel valuable just yet" | Claude's reading: it was sent to him untested, and a desk check would have dropped it. Before a practice reaches him, try it on hard cases, grief included, and take the stories off to see whether anything of ours is left |
 | 2026-12-29 | A 36-second Short cut from an interview that broke off before it finished | "doesn't make the cut we need to have higher standards for the quality of our publications" | One good sentence in weak footage is not a piece. Rank a set by strength, say which ones to hold, and post fewer |
 | 2026-12-29 | First three pairs of lines about the founder for the About page, built on places worked and years of practice | "none of those are good enough... try again" | Claude's reading: they read like a resume. Begin from what they were looking for, in their own words, and leave out credentials that do not serve the reader |
+| 2026-12-30 | Episode 2, six clips offered and four held back, with the reasons given | "I realy like that you're using discernment on the others and saying they don't meet the cut ... we only publish excellence" | Keep ranking a set and naming what is held. It is part of the delivery |
+| 2026-12-30 | Three caption options for one clip | "i like b & c but a perfection wants to emerge between them, try to land it"; for another, "don't repeat song of my soul in the caption as it's the title" | When two options each hold something, write the one they point to. A caption never spends its words repeating the title |
 
 ## 8. Last pass
 

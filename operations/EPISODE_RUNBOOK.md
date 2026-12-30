@@ -92,6 +92,8 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 - Chapters: written from the edited transcript with timestamps checked against the final export, placed in the YouTube description.
 - Hand-correct the SRT for YouTube against the final cut (names, terms of art, sentence capitals).
 
+- **Whose line is it?** Before asking the founder about a sentence, check the per-speaker transcript and say who speaks it. Episode 2 credited one of his own lines to the guest. After a cut inside a sentence, transcribe the finished file around the join: a half sentence can survive an edit that looks right.
+
 ### 3. Clip selection and edits
 
 - Bring the founder the clip ideas first: title, who speaks, length, what it speaks to, and the exact words. Cut after he chooses (founder, 2026-12-29).
@@ -111,7 +113,7 @@ Rebuilt 2026-12-27 as one tool, `dc.py`, driven by one job file per episode. Run
 2. `dc.py clip`: the skin look on the host's face only, nothing on a guest's face (founder, 2026-12-29; `guest_smooth` stays 0), captions, hook, loudness, and the measured part of the QC, in one run. No new look is applied without the A/B/C comparison in the QC file.
 3. `dc.py episode`: the same for the full episode, with the guest untouched, plus podcast audio at -16 LUFS.
 4. `dc.py frames`, then `dc.py cover`: choose by eye from the ranked sheet (smile, relaxed brows, level eyes, square to camera). Never the same frame twice.
-5. `dc.py thumb`: three covers that really differ, for YouTube's thumbnail test (both faces; the guest alone; the host alone, each with its own line of five words or fewer). The first is the default and has to stand by itself, because search, the TV app and the channel page show only that one.
+5. `dc.py thumb`: one main cover, and up to two test covers for YouTube's thumbnail test. Every cover shows both people, and a test cover is totally different from the main one in moment, layout and words; if none is, skip the test (founder, FC3, 2026-12-30). The main cover is the default and has to stand by itself, because search, the TV app and the channel page show only that one.
 6. `listen.py` on the finished episode and every clip, against its captions. Each place it lists is checked by ear or fixed before the founder sees the file. He caught a clipped "blankets" on 2026-12-28: "you can't make those types of issues."
 7. Look at every sheet in `qc/` and listen to the joins. The tool measures; it does not see or hear. Record each pass in the episode record.
 

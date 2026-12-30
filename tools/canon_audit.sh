@@ -90,5 +90,16 @@ opens | sed 's/^/OPEN   /'
 n=$(opens | wc -l | tr -d ' ')
 [ "${n:-0}" -gt 15 ] && echo "WARN   $n open decisions (alarm threshold 15)"
 
+echo "== 7. Append-only logs (BLOCK if they lost lines) =="
+# 2026-12-29: a pull request replaced DECISION_LOG with its last section and passed. Compare with main.
+base=$(git merge-base HEAD origin/main 2>/dev/null)
+[ "$base" = "$(git rev-parse HEAD 2>/dev/null)" ] && git diff --quiet HEAD 2>/dev/null && base=$(git rev-parse HEAD^ 2>/dev/null)
+if [ -z "$base" ]; then echo "WARN   no main to compare with; not checked"; else
+  for f in DECISION_LOG.md COHERENCE_LOG.md CHANGELOG.md; do
+    lost=$(git diff --numstat "$base" -- "$f" | awk '{print $2}')
+    if [ "${lost:-0}" -gt 5 ]; then echo "BLOCK  $f lost $lost lines since main"; block=1; fi
+  done
+fi
+
 echo
 [ $block -eq 1 ] && { echo "RESULT: BLOCK findings present."; exit 1; } || echo "RESULT: no blocking findings."
