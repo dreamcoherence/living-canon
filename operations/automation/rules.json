@@ -2,6 +2,34 @@
  "about": "The founder's standing rulings that a finished piece has to meet. ship.py asks every row that applies. When he corrects something that will come up again, add or change a row here the same day. Rows marked retired are kept for the record.",
  "rules": [
   {
+   "id": "the-bar",
+   "applies": [
+    "film",
+    "episode",
+    "carousel",
+    "page",
+    "letter",
+    "document"
+   ],
+   "rule": "It stands beside the best piece of its kind he has kept. Good for a first try is not the measure.",
+   "ask": "Name the kept piece (for a film, the Ellington film). Put the two side by side. What does that one have that this lacks? If there is an answer, met is false and it goes back.",
+   "since": "2026-12-31",
+   "his_words": "we need A+ material",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "words-first",
+   "applies": [
+    "film"
+   ],
+   "by": "Claude",
+   "rule": "When the words are not his own recording, he sees the script and a test of about ten seconds before a whole film is cut.",
+   "ask": "When did he say yes to the script, and to the look? Quote him. If the words are his own recording, say so.",
+   "since": "2026-12-31",
+   "his_words": "the script needs a lot of work to be on the quality of genius everything we do needs",
+   "home": ".claude/commands/produce.md"
+  },
+  {
    "id": "brand-open-end",
    "applies": [
     "film",
@@ -149,6 +177,21 @@
    "since": "2026-12-30",
    "his_words": "can it be written a little bit more in my voice so it feels natural as i express it",
    "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "no-borrowed-i",
+   "applies": [
+    "page",
+    "letter",
+    "document",
+    "film",
+    "carousel"
+   ],
+   "rule": "No sentence says I or me for him unless he said it and has agreed to it here. Seven Nights has no I or me at all.",
+   "ask": "List every I, me and my that readers would take as his, with where he said it. None: say so.",
+   "since": "2026-12-31",
+   "his_words": "remove all the \"I\" or me lines from the seven nights",
+   "home": "operations/CRAFT_AND_CALIBRATION.md"
   },
   {
    "id": "sound-meets-picture",

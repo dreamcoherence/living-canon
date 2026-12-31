@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-31, lessons daily)
+
+- New `/canon-daily`. Three rows in `operations/automation/rules.json`; script before film in `/produce`; two taste rows. Rulings DL1 and SH2 in `DECISION_LOG.md`.
+
 ### Practice (2026-12-31, Seven Nights letters)
 
 - All nine letters replaced by revision 3, live from site PR 13, with the founder's full review open. Rulings SN1 and SN2 in `DECISION_LOG.md`.

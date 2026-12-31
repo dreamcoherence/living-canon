@@ -87,6 +87,7 @@ Append-only. One row for each piece read closely, and one for each founder react
 | 2026-12-30 | Podcast invitations as plain written emails | Text where he wanted an object | "i want a stylized pdf that people see and go oh that's awesome i want in on that". |
 | 2026-12-31 | The same carousel, the gold thread crossing his reflection | A line drawn over a person | "bring the golden thread below my feet in the reflection so it doesn't obstruct me at all" |
 | 2026-12-31 | The published Ellington film | Our name only at the head of the credits | "it should have been in the opening and at the end". He wants "a subtlety in which dream coherence tags our work throughout" |
+| 2026-12-31 | Solomon's dream, first film: 93 seconds, six silent films, the words on screen, no voice | A careful idea and a clean finish. It passed every question in `ship.py`. Claude named its weak point, that viewers must read the whole story, and showed it anyway | "this doesn't make the cut the script needs a lot of work to be on the quality of genius everything we do needs"; "the clips themselves are a D at best"; "we need A+ material". Correct is not the same as great. The words come first, and the piece is held against the best he has kept |
 
 ## 7. What only he can give
 
