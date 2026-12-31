@@ -990,3 +990,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **DI5 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` · v2.0 -> v3.0. The founder's sentence stands at the head. Added: crossing both ways, with the dream answered by an act and by a return into it; the practice alone, from dusk to dusk; who the interpreter is. Counter: a return can become a way of rewriting an unwelcome dream. So the order is fixed and only one's own part may change. Low to moderate that the return changes how someone lives.
 - **DI6 a, ruled by Claude under M2** · "Interpreter" stays the public word. "The Crossing" stays internal. DI4 stands for public text, and the Nahua audit stays open.
 - No Locked file is touched.
+
+## 2026-12-31: Seven Nights without an "I"
+
+- **SN3, founder ruling, Continuity Protocol.** "remove all the 'I' or me lines from the seven nights to avoid that issue". Live from site PR 14. Every line where the writer says I, me or my is gone, with the signature, in the Orientation, Nights Two, Four and Seven, and the Night After. Night Seven has a new opening, because his words at dawn were its opening. Read as: what the reader says or writes ("this is a dream", "What do I wish to do?") stays. Replaces the first-person part of SN1 and SN2.
+- **Open for the founder.** A full read of the letters is still welcome. No line in them now speaks as him.
