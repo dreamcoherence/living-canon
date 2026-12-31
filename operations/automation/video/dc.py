@@ -675,6 +675,28 @@ def grab(src, t, vf=None):
     return Image.open(io.BytesIO(d)).convert("RGB") if d else None
 
 
+def picture_offset(src, f, fps, at, n=60, k=6):
+    """Frames by which the finished picture runs behind (+) or ahead (-) of its source at a given second,
+    read from movement, so colour, skin and captions do not matter. None when nothing moves."""
+    import numpy as np
+
+    def moves(p):
+        r = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-ss", f"{at:.3f}", "-i", p, "-frames:v", str(n), "-vf",
+                            f"fps={fps},crop=iw*0.7:ih*0.4:iw*0.15:ih*0.2,scale=160:120,format=gray", "-f", "rawvideo", "-"],
+                           capture_output=True).stdout
+        return np.diff(np.frombuffer(r, np.uint8).reshape(-1, 120, 160).astype(np.float32), axis=0)
+    a, b = moves(src), moves(f)
+    m = min(len(a), len(b))
+    if m < 3 * k:
+        return None
+    score = {}
+    for s in range(-k, k + 1):
+        x, y = a[max(0, -s):m - max(0, s)], b[max(0, s):m - max(0, -s)]
+        score[s] = float((x * y).sum() / np.sqrt((x * x).sum() * (y * y).sum() + 1e-9))
+    best = max(score, key=score.get)
+    return best if score[best] > .5 else None
+
+
 def qc(f, src=None, cues=None, hookbox=None, tag=None):
     import numpy as np
     from PIL import Image
@@ -699,6 +721,13 @@ def qc(f, src=None, cues=None, hookbox=None, tag=None):
         fail.append(f"size {p['W']}x{p['H']}")
     if src and probe(src)["frames"] != p["frames"]:
         fail.append(f"{p['frames']} frames, source has {probe(src)['frames']}")
+    if src:         # the sound comes straight from the source, so a late picture is a late mouth
+        long = p["frames"] / eval_fps(p["fps"])
+        off = [picture_offset(src, f, p["fps"], long * x) for x in (.15, .5, .8)]
+        if any(off):
+            fail.append(f"picture and sound out of step, frames late at three points: {off}")
+        elif None in off:
+            look_at.append("too little movement to check picture against sound at every point")
     r = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", f, "-an", "-vf",
                         "scale=320:-2,blackdetect=d=0.15:pix_th=0.06,freezedetect=n=-60dB:d=1", "-f", "null", "-"],
                        capture_output=True, text=True).stderr
