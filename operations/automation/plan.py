@@ -22,6 +22,7 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from dc_lint import lint_text  # noqa: E402
+import ship  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 SLOTS = [dt.time(11, 30), dt.time(13, 30), dt.time(15, 25)]     # founder window, 11:30 AM to 3:30 PM ET
@@ -34,6 +35,9 @@ CHANNEL = "UCshj8aRQ6WJnYAHIK7QLEzw"
 HANDLE = {"YouTube": "@dreamcoherence (Short)", "X": "@dreamcoherence", "Instagram": "@dreamcoherence (Reel)",
           "TikTok": "@dream.coherence"}
 
+
+# One quiet line, strategy/BRAND_PRESENCE.md section 2. "follow": "" in a job or clip leaves it out; other words replace it.
+FOLLOW = "Dream with us."
 
 NO_YES = "no guest permission logged; set guest.approved to the date of their written yes"
 
@@ -66,17 +70,19 @@ def posts_for(job, c):
     g, cap = job.get("guest", {}), c["caption"].strip()
     title = c["title"] + (f" · {g['name']}" if guest else "")
     tags = ["#" + t.lstrip("#") for t in c.get("tags", [])]
+    line = c.get("follow", job.get("follow", FOLLOW)).strip()
+    tagged = [f"{line} @dreamcoherence"] if line and "@dreamcoherence" not in line else [line] if line else []
     out = []
     if "YouTube" in c["platforms"]:
-        out.append(("YouTube", {"youtubeData": dict(channelId=CHANNEL, title=title, description=cap, privacyStatus="public",
-                                                    youtubePlatform="YOUTUBE_SHORTS")}, f"{title}\n{cap}"))
+        out.append(("YouTube", {"youtubeData": dict(channelId=CHANNEL, title=title, description="\n\n".join([cap] + tagged), privacyStatus="public",
+                                                    youtubePlatform="YOUTUBE_SHORTS")}, "\n".join([title, cap] + tagged)))
     if "X" in c["platforms"]:
         tail = ([f"with {g['x']}"] if guest and g.get("x") else []) + ([job["episode_url"]] if job.get("episode_url") else [])
-        t = cap + ("\n\n" + "\n".join(tail) if tail else "")
+        t = "\n\n".join([cap] + ([line] if line else [])) + ("\n\n" + "\n".join(tail) if tail else "")
         out.append(("X", {"xData": {"text": t}}, t))
     if "Instagram" in c["platforms"]:
         t = "\n\n".join([cap] + ([f"with {g['instagram']}"] if guest and g.get("instagram") else [])
-                        + [" ".join(tags[:1] + ["#dreamcoherence"])])
+                        + tagged + [" ".join(tags[:1] + ["#dreamcoherence"])])
         out.append(("Instagram", {"instagramData": {"caption": t, "shareToFeed": True}}, t))
     if "TikTok" in c["platforms"]:
         who = f" with {g.get('tiktok') or g['name']}" if guest else ""
@@ -88,6 +94,19 @@ def posts_for(job, c):
     return out
 
 
+def unchecked(job, item, words):
+    """Every post needs a record that passes ship.py, holding the words that will be posted."""
+    p = item.get("ship") or job.get("ship")
+    if not p:
+        return ["no ship record; run ship.py new, then ship.py check, and name the file in the job as \"ship\""]
+    path = os.path.join(job["_dir"], p)
+    if not os.path.exists(path):
+        return [f"ship record not found: {p}"]
+    bad = [f"ship: {b}" for b in ship.problems(path)]
+    known = {str(v).strip() for v in json.load(open(path)).get("copy", {}).values()}
+    return bad + [f"these words are not in the ship record: {w[:60]}" for w in words if w and w.strip() not in known]
+
+
 def episode_problems(job):
     """The full episode and its announcement wait for the same yes as the clips (runbook 5a)."""
     e, g, bad = job.get("episode", {}), job.get("guest", {}), []
@@ -96,6 +115,7 @@ def episode_problems(job):
     for k in ("title", "description", "announce"):
         if not str(e.get(k, "")).strip():
             bad.append(f"episode.{k} is empty")
+    bad += unchecked(job, e, [e.get("title", ""), e.get("announce", "")])
     if len(e.get("title", "")) > 100:
         bad.append("episode title is over YouTube's 100 characters")
     if g and not g.get("x"):
@@ -109,12 +129,13 @@ def problems(job, c):
     guest = c.get("speaker", "host") != "host"
     if not cap:
         bad.append("no caption")
+    bad += unchecked(job, c, [c["title"], cap])
     if len(cap) > 125:
         bad.append(f"caption is {len(cap)} characters, limit 125")
     if len(c["title"].split()) > 7:
         bad.append("title is over six words")
     everything = " ".join([cap, c["title"], c.get("hook", "")])
-    if re.search(r"seven nights(?! (without|in the dark|alone))|link in bio|full (conversation|episode)|subscribe|follow (me|us)",
+    if re.search(r"seven nights(?! (without|in the dark|alone))|link in bio|full (conversation|episode)|subscribe",
                  everything, re.I):
         bad.append("promotion in clip copy (rulings of 2026-12-17 and S2)")
     if guest and not (g.get("x") and g.get("instagram")):
@@ -138,6 +159,7 @@ def main():
     ap.add_argument("--release", action="store_true", help="put the full episode and its announcement first")
     a = ap.parse_args()
     job = json.load(open(a.job))
+    job["_dir"] = os.path.dirname(os.path.abspath(a.job))
     out = os.path.join(os.path.dirname(os.path.abspath(a.job)), job.get("out", "."))
     clips = alternate([dict(c, platforms=c.get("platforms", ["YouTube", "X"])) for c in job["clips"]])
     bad = {c["id"]: p for c in clips if (p := problems(job, c))}

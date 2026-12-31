@@ -1,0 +1,292 @@
+{
+ "about": "The founder's standing rulings that a finished piece has to meet. ship.py asks every row that applies. When he corrects something that will come up again, add or change a row here the same day. Rows marked retired are kept for the record.",
+ "rules": [
+  {
+   "id": "brand-open-end",
+   "applies": [
+    "film",
+    "episode",
+    "carousel"
+   ],
+   "rule": "Dream Coherence is present at the opening and at the end, as @dreamcoherence or dreamcoherence.com. Quiet, never forced.",
+   "ask": "What does a stranger see at the opening, and at the end? Name both frames or slides. Does it match section 1 of strategy/BRAND_PRESENCE.md?",
+   "since": "2026-12-31",
+   "his_words": "it should have been in the opening and at the end",
+   "home": "strategy/BRAND_PRESENCE.md"
+  },
+  {
+   "id": "follow-invite",
+   "applies": [
+    "film",
+    "episode",
+    "carousel"
+   ],
+   "rule": "One simple, elegant invitation to follow, where it fits. Not blasted.",
+   "ask": "Where is it, in what words? If it is left out of this piece, why?",
+   "since": "2026-12-31",
+   "his_words": "i don't want it blasted i don't want it forced i want elegance and simplicity",
+   "home": "strategy/BRAND_PRESENCE.md",
+   "may_skip": true
+  },
+  {
+   "id": "his-name",
+   "applies": [
+    "film",
+    "episode",
+    "carousel",
+    "page",
+    "document"
+   ],
+   "rule": "His name reads: Brian, founder of Dream Coherence. No last name.",
+   "ask": "Where does his name appear, and how does it read?",
+   "since": "2026-12-30",
+   "his_words": "just Brian, founder of Dream Coherence",
+   "home": "strategy/VOICES.md"
+  },
+  {
+   "id": "only-what-he-named",
+   "applies": [
+    "film",
+    "episode",
+    "carousel",
+    "page",
+    "letter",
+    "document",
+    "talk"
+   ],
+   "rule": "After his notes, change what he named and nothing else.",
+   "ask": "List every difference from the version he last saw. First version: say so.",
+   "since": "2026-12-30",
+   "his_words": "no don't remove stuff the last version was nearly perfect",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "fix-not-report",
+   "applies": [
+    "film",
+    "episode",
+    "carousel",
+    "page",
+    "letter",
+    "document",
+    "talk"
+   ],
+   "rule": "A weak point Claude can name is fixed before he sees the piece. Only what Claude cannot fix is told to him.",
+   "ask": "What was the weakest point, and what was done about it?",
+   "since": "2026-12-28",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "stranger",
+   "applies": [
+    "film",
+    "episode",
+    "carousel",
+    "page",
+    "letter",
+    "document",
+    "talk"
+   ],
+   "rule": "A stranger can follow it: who, where, why.",
+   "ask": "What does someone who has never heard of us understand after ten seconds, or the first two lines?",
+   "since": "2026-12-27",
+   "his_words": "i don't understand what's happening or what the context is",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "not-ai",
+   "applies": [
+    "film",
+    "episode",
+    "carousel",
+    "page",
+    "letter",
+    "document",
+    "talk"
+   ],
+   "rule": "No trace of having been made by AI.",
+   "ask": "Quote the line, or name the moment, most likely to be called AI. What was changed?",
+   "since": "2026-12-27",
+   "his_words": "no vestige or trace of feeling ai created",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "unbreakable",
+   "applies": [
+    "carousel",
+    "page",
+    "letter",
+    "document",
+    "talk"
+   ],
+   "rule": "No claim a skeptic could break. A teaching is said as a teaching.",
+   "ask": "Which absolute words are left (every, always, never), and is each one true?",
+   "since": "2026-12-29",
+   "his_words": "make sure no comments could be said to be false",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "plain-point",
+   "applies": [
+    "page",
+    "letter",
+    "document",
+    "talk"
+   ],
+   "rule": "Every part has a point, said plainly. No riddling or compressed lines.",
+   "ask": "Which line only sounds deep? Say what it means, or say it was cut.",
+   "since": "2026-12-29",
+   "his_words": "everything should have a point",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "his-speech",
+   "applies": [
+    "talk"
+   ],
+   "rule": "Anything he will speak starts from his own dictated words.",
+   "ask": "Which recording or note is it built from? Quote three of his phrases that are in it.",
+   "since": "2026-12-30",
+   "his_words": "can it be written a little bit more in my voice so it feels natural as i express it",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "sound-meets-picture",
+   "applies": [
+    "film"
+   ],
+   "rule": "What is seen belongs to what is heard at that moment. No picture that could sit under another sentence, and none used twice.",
+   "ask": "For each picture over a voice: the words it serves. Point to the list.",
+   "since": "2026-12-30",
+   "his_words": "when the piano comes in that's when we start to see him playing",
+   "home": "strategy/VOICES.md"
+  },
+  {
+   "id": "moving-pictures",
+   "applies": [
+    "film"
+   ],
+   "rule": "Over a voice, moving film before stills, and the strongest film we can find.",
+   "ask": "Any stills? Which clip is weakest, and what was tried in its place?",
+   "since": "2026-12-30",
+   "his_words": "make them more compelling, evocative, more beautiful, dreamlike",
+   "home": "strategy/VOICES.md"
+  },
+  {
+   "id": "joins",
+   "applies": [
+    "film",
+    "episode"
+   ],
+   "rule": "Joins are smooth, most of all in and out of him speaking. A slow passage stays whole. No clipped word.",
+   "ask": "Was every join watched and heard on the finished file? What did listen.py list, and what was done?",
+   "since": "2026-12-30",
+   "his_words": "just make the clips smoother. Just the transition, especially when I'm talking",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "no-dates",
+   "applies": [
+    "film",
+    "carousel"
+   ],
+   "rule": "No dates on screen.",
+   "ask": "Checked in labels, credits and cover?",
+   "since": "2026-12-29",
+   "home": "DECISION_LOG.md"
+  },
+  {
+   "id": "faces",
+   "applies": [
+    "film",
+    "episode"
+   ],
+   "rule": "A guest's face is never touched. His own is clear, shine-free, bronze, natural.",
+   "ask": "Which faces were treated? Point to the before-and-after sheet.",
+   "since": "2026-12-29",
+   "his_words": "nothing needs to be done to ... any guests face",
+   "home": "DECISION_LOG.md"
+  },
+  {
+   "id": "off-his-body",
+   "applies": [
+    "carousel"
+   ],
+   "rule": "Nothing drawn or set over him.",
+   "ask": "Is any line, mark or word over his body or face?",
+   "since": "2026-12-31",
+   "his_words": "so it doesn't obstruct me at all",
+   "home": "operations/THE_HUMAN_HAND.md"
+  },
+  {
+   "id": "cover",
+   "applies": [
+    "film",
+    "episode",
+    "carousel"
+   ],
+   "rule": "Cover, title and caption are shown to him together. Test covers of an episode show both people.",
+   "ask": "Which cover, and does it promise what the piece gives?",
+   "since": "2026-12-30",
+   "his_words": "totally different from the original",
+   "home": "DECISION_LOG.md"
+  },
+  {
+   "id": "caption",
+   "applies": [
+    "film",
+    "episode",
+    "carousel"
+   ],
+   "rule": "The caption is short, opens on his words or a true detail, and never repeats the title.",
+   "ask": "Whose words open it? What does it say that the title does not?",
+   "since": "2026-12-30",
+   "his_words": "don't repeat song of my soul in the caption as it's the title",
+   "home": "operations/CRAFT_AND_CALIBRATION.md"
+  },
+  {
+   "id": "held-back",
+   "applies": [
+    "film",
+    "carousel"
+   ],
+   "rule": "We publish only excellence. A set is ranked, and what is weaker is held.",
+   "ask": "What was held back, and why?",
+   "since": "2026-12-30",
+   "his_words": "we only publish excellence",
+   "home": "operations/CRAFT_AND_CALIBRATION.md"
+  },
+  {
+   "id": "privacy",
+   "applies": [
+    "film",
+    "episode",
+    "carousel",
+    "page",
+    "letter",
+    "document",
+    "talk"
+   ],
+   "rule": "Nothing that locates his home, and nothing on family, health, substances, money or a third person's story, unless he said yes to that exact moment.",
+   "ask": "What was looked for, and what came out? Describe cuts in the thread, never here.",
+   "since": "2026-12-27",
+   "home": ".claude/commands/produce.md"
+  },
+  {
+   "id": "essence",
+   "applies": [
+    "film",
+    "episode",
+    "carousel",
+    "page",
+    "letter",
+    "document",
+    "talk"
+   ],
+   "rule": "It helps someone hear their song, see it as a vision, or bring it into the world. Wonder and beauty count.",
+   "ask": "Which one, and at what moment in the piece?",
+   "since": "2026-12-27",
+   "home": "canon/ESSENCE.md"
+  }
+ ]
+}

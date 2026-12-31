@@ -173,7 +173,7 @@ A stranger finds an episode by the guest's name or by its question. Someone who 
 
 ### 6. Scheduling and publication
 
-`operations/automation/plan.py` applies everything in this section and writes both the sheet the founder approves and the exact Riverside calls. Do not place posts by hand. For a conversation, run it with `--release`: the full episode takes 11:30, its X announcement is on the sheet, the clips start at 1:30, and all of it is refused until the guest's yes is logged.
+`operations/automation/plan.py` applies everything in this section and writes both the sheet the founder approves and the exact Riverside calls. Do not place posts by hand. Each file and its words need a passing `ship.py` record first (`PUBLICATION_QC.md`, last section). For a conversation, run it with `--release`: the full episode takes 11:30, its X announcement is on the sheet, the clips start at 1:30, and all of it is refused until the guest's yes is logged.
 
 Cadence (founder rulings 2026-12-19):
 - **Window:** every post goes out between 11:30 AM and 3:30 PM US Eastern (same clock as Guayaquil, UTC-5). Riverside posts up to five minutes late, so the last slot is 3:25 PM.

@@ -1,6 +1,6 @@
 # Voices: other people on the dreamlike nature of reality
 
-**Version 1.2, 2026-12-27. Living tier. Working register.** Founder request (2026-12-27): "clips of amazing people expressing their excellence in the context of dreams and coherence." Founder ruling the same day (VO1): one a week, cleared voices first. The name is Claude's working name.
+**Version 1.3, 2026-12-31. Living tier. Working register.** Founder request (2026-12-27): "clips of amazing people expressing their excellence in the context of dreams and coherence." Founder ruling the same day (VO1): one a week, cleared voices first. The name is Claude's working name.
 
 ## 0. Theme and look (founder direction, 2026-12-27)
 
@@ -16,7 +16,7 @@ In his words: "curate amazing 'dreammates' or dream artists or coherent dreamers
 
 Someone who only talks about dreams, however well, belongs in Excavations. Kennedy fails the second point and is kept as the possible opener for the look. Bach fails it too.
 
-**Look, third version.** The founder on the second Kennedy cut (2026-12-27): "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence". Every plate in that cut was real. One gold ink, feathered edges, a glow, a push-in on every cut and large animated capitals had turned them into one generated-looking texture. Those are out. What replaces them, awaiting his reaction:
+**Look, third version.** The founder on the second Kennedy cut (2026-12-27): "it's close but it's still obviously ai and the image from the moon should be removed. it needs to be distinctly human and dream coherence". Every plate in that cut was real. One gold ink, feathered edges, a glow, a push-in on every cut and large animated capitals had turned them into one generated-looking texture. Those are out. What replaced them:
 
 - Real film of the speaker where it exists, moving, from the same days if possible. Say in the post caption when it is not the same event.
 - Few shots, held. Hard cuts. No zoom, tint, blur, glow, drop shadow or added grain.
@@ -25,7 +25,18 @@ Someone who only talks about dreams, however well, belongs in Excavations. Kenne
 - Each image answers the exact words it sits under. If it could sit under another sentence, find another image.
 - The whole phrase stands still below the picture in EB Garamond, sentence case. Only the turn may use Fraunces Italic. No word-by-word animation.
 - One breath of plain Night before the turn.
-- Closing credit on Night with the mark: "Duke Ellington, dreaming." then place and year.
+- Closing credit on Night with the mark. No dates (founder, 2026-12-29).
+
+**What the first published film taught (2026-12-30).** "What happens when we have dreammates?" went out on Instagram, X and YouTube: 2:09, six voices, his own among them, Ellington opening and closing. It is the working model for a longer Voice, and where it differs from section 3 the film wins.
+
+- Several voices can carry one idea, if each answers the one before.
+- Moving film throughout. Photographs in a frame were turned down. Old silent cinema gave the "dreamlike, expansive, mysterious and mythical and also numinous" pictures he asked for. Everything black and white, him the only color.
+- We see someone play when we hear them play. His note: "when the piano comes in that's when we start to see him playing in the imagery".
+- Joins are smoothest around him speaking. The first sample was "too fragmented".
+- His name reads "just Brian, founder of Dream Coherence".
+- When a version is nearly right, change only what he names: "slight polish nothing drastic".
+- The caption is short, opens on his spoken question and turns to the viewer. His own last edit: "The piano is his medium... what is yours?" The YouTube title is his question first, then the names people search.
+- **What it lacked.** Our name stood only at the head of the closing credits. He wanted it at the opening and at the end, as @dreamcoherence or dreamcoherence.com, and a quiet invitation to follow (2026-12-31).
 
 ## 1. What it is
 
@@ -43,6 +54,8 @@ Someone else's own recorded voice, saying what they saw. The founder's example i
 A page of other people's clips can hurt growth. Since 2026-04-30 Instagram stops recommending accounts that mostly post work they did not make or materially change, and captions, borders or a credit do not count as change ([announcement](https://creators.instagram.com/blog/rewarding-original-creators-on-instagram)). So Voices stays at one a week and **replaces** a conversation clip; it never adds a Reel place.
 
 ## 3. The form
+
+For a single voice. The longer film with several voices follows section 0.
 
 1. 12 to 30 seconds, one unbroken passage. No splice that joins two separate thoughts. If it needs a cut to work, choose another passage.
 2. Captions follow the voice word for word. No hook and no music. The closing credit follows section 0.
@@ -72,7 +85,7 @@ Fair use is a defence, not a permission, and does not stop an automatic claim. W
 | Tenzin Wangyal Rinpoche, 2017 | [19:17](https://www.youtube.com/watch?v=i8mMzPXKUzs&t=1157s) | CC BY. Needs the original file from Ligmincha |
 | Nida Chenagtsang, 2018 | [7:28](https://www.youtube.com/watch?v=7jFXYGm_wkI&t=448s) | CC BY. Weakest: hard to follow, and he warns minutes later about psychosis |
 | David Lynch, Brisbane, 2015 | [29:37](https://www.youtube.com/watch?v=jGd6lnYTTY8&t=1777s) | Ask QAGOMA, then his estate. Strongest passage found |
-| Duke Ellington, CBC, 1964 | The founder's example | Ask CBC and the estate |
+| Duke Ellington, CBC, 1964 | The founder's example | Published 2026-12-30 inside the film described in section 0 |
 | Stephen LaBerge, 2010 | [2:41](https://www.youtube.com/watch?v=Mo_cB21vnFk&t=161s) | Ask Science and Nonduality |
 | Rupert Spira, 2012 | [1:28](https://www.youtube.com/watch?v=S53mwl13u24&t=88s) | Ask his organization |
 | Christopher Nolan, Princeton, 2015 | [15:01](https://www.youtube.com/watch?v=QoWEhQlS9yY&t=901s) | Ask Princeton and his representatives |

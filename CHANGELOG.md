@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-31, one check for every piece)
+
+- New: `operations/automation/rules.json` (his standing rulings as one list) and `operations/automation/ship.py` (asks them of a finished piece, and refuses it). `plan.py` needs a passing record and allows a quiet invitation to follow. `PUBLICATION_QC.md`, `/produce`, `/canon-capture`, `/canon-weekly`, `CLAUDE.md`, the runbook and `strategy/VOICES.md` v1.3 follow. Rulings BR1, BR2, VO3 and SH1 in `DECISION_LOG.md`.
+
 ### Strategy (2026-12-30, TikTok out)
 
 - TikTok leaves the goal and the channel plan: `CLAUDE.md`, `CURRENT_STATE.md`, the growth engine, the playbooks, the personas, the content engine, the episode runbook's handle line, `CONTENT_AUTOMATION.md`, and `plan.py`'s default platforms. The sections on TikTok stay as a record. Ruling TT1 in `DECISION_LOG.md`.

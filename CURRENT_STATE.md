@@ -25,11 +25,13 @@
 | Dreamt | Adopted. X thread live. Instagram gets one post, a Reel or the carousel; the Reel waits for the founder's four voice takes | `content/drafts/DREAMT_PUBLISHING_KIT_V12.md` |
 | The founder's own films (transmissions) | First set published 2026-12-28. A talk to camera is planned for 2026-12-30 | `.claude/commands/produce.md` |
 | Excavations | On hold (2026-12-29). Eight drafts, none approved; their checked sources serve replies on X | `strategy/EXCAVATIONS.md` |
-| Voices | Adopted 2026-12-27, one a week in place of a conversation clip. The film that opens with Duke Ellington is the first post of 2027, on January 2, once he approves it (FP1) | `strategy/VOICES.md` |
+| Voices | Adopted 2026-12-27, one a week in place of a conversation clip. The film that opens with Duke Ellington was published 2026-12-30 on Instagram, X and YouTube, ahead of its January 2 date | `strategy/VOICES.md` |
 | Illumination carousel, for the turn of the year | In progress. Two quotations chosen, the rest and the look await him. Its picture is the luminous realm (`canon/ESSENCE.md`) | `strategy/CONTENT_ENGINE.md` |
 | One Question, Foundation carousels | Waiting (S1). Not started | `strategy/CONTENT_ENGINE.md` |
 | Daily X insight | Waiting for fresh founder speech. Canon-line versions rejected 2026-12-18 | `strategy/CHANNEL_PLAYBOOKS.md` section 3 |
 | Golden artifacts | Retired 2026-12-20 | `strategy/GOLDEN_ARTIFACTS.md` |
+
+**How the work learns (since 2026-12-31).** His standing rulings are one list, `operations/automation/rules.json`. `ship.py` asks each of them about every finished piece before he sees it and again before it is published. A lasting correction goes into the list the same day (`operations/PUBLICATION_QC.md`, last section).
 
 **Bottleneck.** The founder's hours. The streams at full cadence need more than the week holds, so conversations and his own films lead, and the rest post when a piece is ready (founder, S1, 2026-12-28; `strategy/CHANNEL_PLAYBOOKS.md` section 6).
 
