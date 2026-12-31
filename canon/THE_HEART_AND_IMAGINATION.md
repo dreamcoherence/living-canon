@@ -74,7 +74,7 @@ Ibn Arabi tells of a man who was given a cup of milk in a dream and made himself
 - **A seer, with no decree.** Blake wrote in the margin of a book that a prophet says "If you go on So, the result is So," and that a prophet is "a Seer not an Arbitrary Dictator." An interpreter may say where a road appears to lead. The person can still turn, and is told so.
 - The dreamer decides whether a reading is true. The interpreter offers.
 - An image is never used up. Like a score, it is played again, and it gives something else in another year.
-- Waking life can be read the same way. One asks what it is giving one to know.
+- Waking life can be read the same way. One asks what it is giving one to know. How to read a dream with another person, and carry the question into their day: `practice/DREAM_INTERPRETATION.md` (untested, 2026-12-31).
 - **Raise your own. Never assign.** Goddard tells of a soldier killed in Korea whose burial was refused at home because he was an Indian, and who was then buried at Arlington with full honors. The burial "had to be refused," he says, for the man to have the hero's death he dreamed of. That is a reading used to excuse a wrong. Nobody's suffering is read to them as a meaning they chose (`canon/ONTOLOGY.md`, Suffering boundary).
 
 ## Revealing
