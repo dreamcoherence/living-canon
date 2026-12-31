@@ -5,8 +5,9 @@
 
 Writes SCHEDULE.md (what the founder approves) and schedule.json (the exact
 arguments for Riverside's social_upload_create) into the job's "out" folder.
---daily is the rhythm for conversation clips since 2026-12-31: one clip a day, X at
-9:30 AM and Shorts and Reels at 6 PM. With --release the clips start the day after.
+--daily is the rhythm for conversation clips since 2026-12-31: two clips a day. The first
+goes to X at 9 AM and to Shorts and Reels at noon, the second to X at 11 AM and to Shorts
+and Reels at 6 PM. With --release the clips start the day after.
 Nothing is posted from here. QUEUE.json is the saved output of Riverside's
 social_list_uploads for the same weeks, so new posts never land on taken slots.
 
@@ -28,7 +29,7 @@ import ship  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 SLOTS = [dt.time(11, 30), dt.time(13, 30), dt.time(15, 25)]     # founder window, 11:30 AM to 3:30 PM ET
-DAILY = {"X": dt.time(9, 30)}, dt.time(18, 0)                   # --daily: X, then everything else (TM1, 2026-12-31)
+DAILY = {dt.time(12, 0): dt.time(9, 0), dt.time(18, 0): dt.time(11, 0)}   # --daily: Shorts and Reels hour -> X hour (TM2, 2026-12-31)
 FIXED_HOLIDAYS = {(12, 24), (12, 25), (1, 1), (7, 4)}
 STUDIO = "6b21a20fb146ee2a5725ab77"
 # Dream Coherence accounts only. The founder's personal Instagram is also connected in Riverside and is never a target.
@@ -160,7 +161,7 @@ def main():
     ap.add_argument("--skip", nargs="*", default=[])
     ap.add_argument("--queue")
     ap.add_argument("--release", action="store_true", help="put the full episode and its announcement first")
-    ap.add_argument("--daily", action="store_true", help="one clip a day at the evening hours of TM1")
+    ap.add_argument("--daily", action="store_true", help="two clips a day at the hours of TM2")
     a = ap.parse_args()
     job = json.load(open(a.job))
     job["_dir"] = os.path.dirname(os.path.abspath(a.job))
@@ -169,7 +170,7 @@ def main():
     bad = {c["id"]: p for c in clips if (p := problems(job, c))}
     skip = {dt.date.fromisoformat(d) for d in a.skip}
     taken, reels = set(), set()
-    clip_slots = [DAILY[1]] if a.daily else SLOTS
+    clip_slots = list(DAILY) if a.daily else SLOTS
     if a.queue:
         q = json.load(open(a.queue))
         for u in q.get("uploads", q.get("items", q)) if isinstance(q, dict) else q:
@@ -191,8 +192,8 @@ def main():
     while left:
         if not holiday(day) and day not in skip:
             for s in [s for s in clip_slots if (day, s) not in taken][:a.per_day]:
-                # next clip in order, unless it needs a Reel and today already has one
-                c = next((c for c in left[:2] if "Instagram" not in c["platforms"] or day not in reels), None)
+                # next clip in order, unless it needs a Reel and today already has one (--daily allows two)
+                c = next((c for c in left[:2] if a.daily or "Instagram" not in c["platforms"] or day not in reels), None)
                 if c:
                     left.remove(c)
                     slots.append((dt.datetime.combine(day, s, ET), c))
@@ -216,7 +217,7 @@ def main():
     for t, c in slots:
         md += [f"## {t:%a %b} {t.day}, {t:%I:%M %p} · {c['title']}".replace(", 0", ", "), ""]
         for plat, data, text in posts_for(job, c):
-            at = dt.datetime.combine(t.date(), DAILY[0].get(plat, t.time()), ET) if a.daily else t
+            at = dt.datetime.combine(t.date(), DAILY[t.time()], ET) if a.daily and plat == "X" else t
             md += [f"**{plat}** {HANDLE[plat]}, public" + (f", {at:%I:%M %p}" if a.daily else ""), *(f"> {l}" for l in text.split("\n")), ""]
             call = dict(platform=plat, studioId=STUDIO, platformAccountId=ACCOUNTS[plat], scheduledAt=at.isoformat(),
                         sessionId=c.get("session", "UPLOAD FIRST"), **data)

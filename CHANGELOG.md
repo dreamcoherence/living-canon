@@ -6,6 +6,10 @@
 
 - New `/canon-daily`. Three rows in `operations/automation/rules.json`; script before film in `/produce`; two taste rows. Rulings DL1 and SH2 in `DECISION_LOG.md`.
 
+### Operations (2026-12-31, clips in three days)
+
+- A conversation's clips now run Monday to Wednesday, two a day (`plan.py --daily`). This replaces the one-a-day rhythm below. Rulings RW2 and TM2 in `DECISION_LOG.md`.
+
 ### Practice (2026-12-31, Seven Nights letters)
 
 - All nine letters replaced by revision 3, live from site PR 13, with the founder's full review open. Rulings SN1 and SN2 in `DECISION_LOG.md`.
