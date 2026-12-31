@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Practice (2026-12-31, Seven Nights letters)
+
+- All nine letters replaced by revision 3, live from site PR 13, with the founder's full review open. Rulings SN1 and SN2 in `DECISION_LOG.md`.
+
 ### Operations (2026-12-31, when a conversation goes out)
 
 - Full episodes go up on the weekend and clips run one a day at new hours, as a two-week trial (`plan.py --daily`). `dc.py` draws @dreamcoherence on clips and on the closing card. Rulings RW1 and TM1 in `DECISION_LOG.md`.
