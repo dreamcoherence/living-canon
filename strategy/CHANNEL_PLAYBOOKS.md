@@ -59,6 +59,7 @@
 
 - **Times, US Eastern:** 9:00 AM, 12:15 PM and 3:25 PM. X discounts an author's later posts inside one viewer's sitting, not across a day, so the gap matters more than the count (moderate). Clips and films count toward the three. On conversation clip days (9:00 and 11:00 AM) one more goes at 3:25 PM.
 - **What an original is:** a documented dream, a study, a maker's own words, or something he said on tape. The story carries it. Not every post ends on a question. Nothing composed as wisdom.
+- **Who is speaking (DK1, 2026-12-31):** about one original in six lets a stranger see who is here and what is being made. It is his recorded words, or a plain fact about work under way, such as a conversation just recorded. No credentials, no life story, no "I" he has not said. When there is nothing true and fresh to say, it is skipped. Read it with the others on 14 January, by profile visits and follows. Moderate to low: it rests on two weeks of our own films and one practitioner's advice.
 - **Quality:** three to five days are drafted ahead as one set, checked with `ship.py new post`, and approved with one "go". If fewer than three pass, fewer go out, and he is told.
 - **Replies:** up to 20 a day plus his bookmarks, about 12 to mid-size peers and 8 to larger conversations still growing. Posted by hand (`operations/CONTENT_AUTOMATION.md`).
 - **Counterargument.** 38 posts in one week brought no followers, so three originals will not grow the account alone. They give a stranger who arrives from a reply a reason to stay. Moderate.

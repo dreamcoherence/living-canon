@@ -1028,3 +1028,11 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **XD2 a, ruled by Claude under M2.** Times: 9:00 AM, 12:15 PM, 3:25 PM US Eastern. The first sits outside the founder's 11:30 to 3:30 window of 2026-12-19, as the conversation clips do, so that the three stand more than three hours apart. Counter: the hour is a small lever, and the gap rests on readings of X's code by others. Open for him to change.
 - **XD3 a, ruled by Claude under M2** · `operations/CONTENT_AUTOMATION.md` · The approval rule for AI replies has changed at X, and automatic replies to strangers are still closed. Replies stay hand-posted.
 - No Locked file is touched.
+
+## 2026-12-31: Dan Koe on personal brand, intake
+
+- **Founder.** "assimilate insights of this post into our work". Report: `operations/intake/2026-12-31-koe-personal-brand.md`.
+- **DK1 a, ruled by Claude under M2** · `strategy/CHANNEL_PLAYBOOKS.md` section 3 · (none) -> "Who is speaking": about one X original in six shows who is here and what is being made, from his recorded words or plain facts. Counter: the evidence is two weeks of films, not text posts. Moderate to low. Read on 14 January.
+- **DK2 a, ruled by Claude under M2** · `strategy/CONTENT_ENGINE.md` section 6 · (none) -> "One idea, several questions". Counter: One Question is waiting (S1), so it may sit unused. Moderate.
+- **DK3, open for the founder.** Six ideas to be known by, listed in the report. Not applied anywhere.
+- G8, X1 and S1 stand. No Locked file is touched.
