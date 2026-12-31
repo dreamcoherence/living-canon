@@ -79,6 +79,7 @@ Append-only. One row for each piece read closely, and one for each founder react
 | 2026-12-29 | Lines about the founder, first set | A list of jobs and institutions | "none of those are good enough" |
 | 2026-12-29 | Episode 2, first copy | The skin treatment landed on the guest | "nothing needs to be done to... any guests face". For his own: "clear and shine-free... like bronze and beautiful and natural" |
 | 2026-12-30 | Episode 2, covers: a real shared laugh on the main one, one person alone on each test cover | The laugh is theirs, caught between sentences | "great work picking the photos"; test covers "should be of both ... and totally different from the original". Remade so |
+| 2026-12-31 | Seven Nights letters, revision 2 | Clean by the tools, 0 to 6 marks per 100. Four letters in a row built the same way, on someone else's life, with nobody speaking | "it feels like ai wrote it". Check a set for its repeated shape as well as its sentences, and ask who is speaking. Remade in the first person, one recognition to a letter. Waiting for his read |
 
 ## 7. What only he can give
 

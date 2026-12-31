@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-31, the Seven Nights lesson)
+
+- Two rows in `CRAFT_AND_CALIBRATION.md` section 7 and one in `THE_HUMAN_HAND.md` section 6: the founder's reactions to revisions 1 and 2 of the Seven Nights letters. The live letters are unchanged.
+
 ### Strategy (2026-12-30, TikTok out)
 
 - TikTok leaves the goal and the channel plan: `CLAUDE.md`, `CURRENT_STATE.md`, the growth engine, the playbooks, the personas, the content engine, the episode runbook's handle line, `CONTENT_AUTOMATION.md`, and `plan.py`'s default platforms. The sections on TikTok stay as a record. Ruling TT1 in `DECISION_LOG.md`.
