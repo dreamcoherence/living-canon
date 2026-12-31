@@ -143,6 +143,10 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 | 2026-12-29 | First three pairs of lines about the founder for the About page, built on places worked and years of practice | "none of those are good enough... try again" | Claude's reading: they read like a resume. Begin from what they were looking for, in their own words, and leave out credentials that do not serve the reader |
 | 2026-12-30 | Episode 2, six clips offered and four held back, with the reasons given | "I realy like that you're using discernment on the others and saying they don't meet the cut ... we only publish excellence" | Keep ranking a set and naming what is held. It is part of the delivery |
 | 2026-12-30 | Three caption options for one clip | "i like b & c but a perfection wants to emerge between them, try to land it"; for another, "don't repeat song of my soul in the caption as it's the title" | When two options each hold something, write the one they point to. A caption never spends its words repeating the title |
+| 2026-12-30 | Caption for the film that opens with Ellington | He finished it himself: "The piano is his medium... what is yours?" in place of a note on where the piano came from | Short, opens on his spoken question, turns to the viewer. A source note belongs in the credits |
+| 2026-12-30 | Meditation guide, final words | "i absolutely love it this is amazing work"; "yes it's now perfect" | One story to a paragraph with the reader inside it. Trivia and anything slightly clunky went |
+| 2026-12-31 | Seven Nights letters, second full set | "it feels like ai wrote it"; he wants "a novel, distinct, enlightened transmission from the essence of dream coherence" | Claude's own grade is not evidence. A letter goes to him when the line most likely to be called AI has been found and rewritten |
+| 2026-12-31 | "No promos" in clip copy, applied to following us | "i don't want it blasted i don't want it forced i want elegance and simplicity" | A quiet invitation to follow @dreamcoherence is now part of the work. Selling in clip copy still is not |
 
 ## 8. Last pass
 

@@ -79,6 +79,13 @@ Append-only. One row for each piece read closely, and one for each founder react
 | 2026-12-29 | Lines about the founder, first set | A list of jobs and institutions | "none of those are good enough" |
 | 2026-12-29 | Episode 2, first copy | The skin treatment landed on the guest | "nothing needs to be done to... any guests face". For his own: "clear and shine-free... like bronze and beautiful and natural" |
 | 2026-12-30 | Episode 2, covers: a real shared laugh on the main one, one person alone on each test cover | The laugh is theirs, caught between sentences | "great work picking the photos"; test covers "should be of both ... and totally different from the original". Remade so |
+| 2026-12-31 | Podcast invitation as a PDF, first design | One Thomas Cole painting in its own color through every page, the guest's name in its sky, two people laughing in a real recording | "it's a solid draft"; "you got a nice shot of me and him where we look really good and happy". Asked that the copy make a guest feel it is "a valuable use of my time". The twenty plain emails before it: "this is not what i want" |
+| 2026-12-30 | The film that opens with Ellington, versions 15 to 18, then published | Moving film, Ellington's own piano, silent cinema between the voices | "overall it's really solid now"; the clips in between "feel weak... make them more compelling, evocative, more beautiful, dreamlike, expansive, mysterious and mythical and also numinous"; "just make the clips smoother... especially when I'm talking". One version trimmed his shot while smoothing: "no don't remove stuff the last version was nearly perfect... slight polish nothing drastic" |
+| 2026-12-30 | Script for a talk to camera, draft 4 | One image carried it. The sentences were Claude's | "this is great but can it be written a little bit more in my voice so it feels natural as i express it?" Start from his own dictated note and keep his phrases |
+| 2026-12-30 | The turn of the year carousel, revised quotations | Found lines, each with its source | "i actually love your selection" |
+| 2026-12-30 | Podcast invitations as plain written emails | Text where he wanted an object | "i want a stylized pdf that people see and go oh that's awesome i want in on that". |
+| 2026-12-31 | The same carousel, the gold thread crossing his reflection | A line drawn over a person | "bring the golden thread below my feet in the reflection so it doesn't obstruct me at all" |
+| 2026-12-31 | The published Ellington film | Our name only at the head of the credits | "it should have been in the opening and at the end". He wants "a subtlety in which dream coherence tags our work throughout" |
 
 ## 7. What only he can give
 

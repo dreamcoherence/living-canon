@@ -1,6 +1,6 @@
 # Brand presence and the invitation to follow
 
-**Version 1.0, 2026-12-31. Living tier.** Founder direction (2026-12-31): every piece should carry Dream Coherence quietly, at the opening and at the end, with an elegant invitation to follow, "not blasted, not forced," so people who watch become people who follow. This file sets the specifics. They were ruled by Claude under M2 (BP1 in `DECISION_LOG.md`), and the follow line's wording waits for the founder's pick (BP2).
+**Version 1.0, 2026-12-31. Living tier.** Founder direction (2026-12-31): every piece should carry Dream Coherence quietly, at the opening and at the end, with an elegant invitation to follow ("i don't want it blasted i don't want it forced i want elegance and simplicity"), so people who watch become people who follow. This file sets the specifics. They were ruled by Claude under M2 (BP1 in `DECISION_LOG.md`), and the follow line's wording waits for the founder's pick (BP2).
 
 ## 1. What each piece carries
 

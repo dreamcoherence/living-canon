@@ -14,7 +14,7 @@ If no input is named, find it: list Riverside recordings and compare them with `
 | An idea or theme, no words of his yet | **Seed.** Never write the insight for him | Two or three questions for the deck that would draw it out of him |
 | Someone else's clip or post | **Clips of others.** Note the source, the speaker and the rights before touching the file. Follow `strategy/VOICES.md` | A sourced package, or a reason to pass |
 | A dream-born creation, or a metaphysics question | **Dreamt** or **Excavations.** Their own files | Drafts for his keep. Never automated |
-| A correction from him | **Rule.** It goes in the governing file the same day | The rule, and the piece fixed |
+| A correction from him | **Rule.** It goes in the governing file the same day, and into `operations/automation/rules.json` if it will come up again, so the next piece is asked about it | The rule, and the piece fixed |
 
 If it fits two lanes, take the one that uses more of his own voice. Say which lane you took in one line; do not ask.
 
@@ -48,14 +48,17 @@ Founder, 2026-12-27: nothing we make may carry a "vestige or trace of feeling AI
 - For each public line, point to where he said it. A line nobody said needs a reason to exist.
 - If it could have come from anyone, or says less than the silence would, hold it back. Tell him what was held and why, in one line.
 
+**Then the record, whatever tool made the piece.** `python3 operations/automation/ship.py new KIND ship.json FILE`, answer every question from the finished file, then `ship.py check ship.json`. He sees nothing that does not pass (`operations/PUBLICATION_QC.md`, last section).
+
 ## 8. One approval
 Send one message: the clips, the covers, the sheet, and the one thing most likely to be wrong. His "go" covers the sheet exactly as shown. Anything cut from a conversation, his own clips included, also waits for the guest's written yes (`guest.approved`, the date it came; runbook section 5a).
 
 ## 9. After "go"
+0. Put his words and the date in the record's `go`, and run `ship.py check ship.json --ship`. If anything changed since he saw it, it stops here.
 1. Upload finals and covers to Riverside, put their ids in the job file, run `plan.py` again, and send `schedule.json` as it stands.
 2. Read the queue back and check every row against the sheet.
 3. Save finals, covers, job file and sheet to project files `studio/<job>/`. Add the recording ids to `studio/intake.json`.
 4. Add bank lines (`operations/automation/bank.py validate`).
-5. Seven days on, pull views into the job record, and write down what they teach.
+5. Seven days on, pull views into the job record, and write down what they teach. The same day he reacts, his words go in the taste record; the numbers can wait, his words cannot.
 
 **Never automated:** posting without his go, replies, likes, follows, messages, or contacting anyone.

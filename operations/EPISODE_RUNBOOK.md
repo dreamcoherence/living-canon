@@ -44,7 +44,7 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 | Step | Claude | Founder |
 |---|---|---|
 | Choose | Keeps a researched shortlist: audience read on the person's own page, why now, the question only they can answer, the route in | Picks names |
-| Invite | Drafts a short email with one opening that could only have been written to this person, and a link to the invitation page | Approves and sends each one |
+| Invite | Makes a designed four-page PDF for this one person: their name on the cover, the founder's note and one question, what they leave with, the reply. The note is written only from what the founder says about them. Design and build script: project files `studio/guests/invitation-pdf/` | Gives a sentence or two on each person: how he knows them, what he most wants to ask. Approves and sends each one |
 | Follow up | Drafts one note after ten days and one more two weeks later, then rests the name for six months | Sends |
 | Book | On a yes, drafts the confirmation and the calendar invite: 90 minutes, one guest link, time in both time zones | Approves. An invite notifies the guest |
 | Meet first | Offers a short call when the guest does not know the founder | Has the call if wanted |
@@ -61,7 +61,7 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 5. The raw files, if they want them.
 6. Sharing it together is welcome. Nothing is expected.
 
-**Craft of the invitation.** Name something specific they made and the question it opens. Never claim the founder has read, watched or felt something he has not said. Never pitch the advisory, the course or the list, in the invitation or at any later step. The handle is @dreamcoherence on Instagram, X and YouTube.
+**Craft of the invitation.** Lead with what the guest leaves with, then the time it takes, then the promises. Show real people from real episodes, with their permission, and add faces as guests are published. Name something specific they made and the question it opens. Never claim the founder has read, watched or felt something he has not said. Never pitch the advisory, the course or the list, in the invitation or at any later step. The handle is @dreamcoherence on Instagram, X and YouTube.
 
 **Shape of the 90 minutes.** Arrive (about 15): hello, sound, light, a breath, what they would love to talk about. Talk (50 to 60). Close (about 15): what to point people to, handles, how they like their name, and the permission promise said aloud. The guest may be invited beforehand to bring a dream or an image that has stayed with them. It is optional, and it follows the same permission rule.
 
@@ -173,7 +173,7 @@ A stranger finds an episode by the guest's name or by its question. Someone who 
 
 ### 6. Scheduling and publication
 
-`operations/automation/plan.py` applies everything in this section and writes both the sheet the founder approves and the exact Riverside calls. Do not place posts by hand. For a conversation, run it with `--release`: the full episode takes 11:30, its X announcement is on the sheet, the clips start at 1:30, and all of it is refused until the guest's yes is logged.
+`operations/automation/plan.py` applies everything in this section and writes both the sheet the founder approves and the exact Riverside calls. Do not place posts by hand. Each file and its words need a passing `ship.py` record first (`PUBLICATION_QC.md`, last section). For a conversation, run it with `--release`: the full episode takes 11:30, its X announcement is on the sheet, the clips start at 1:30, and all of it is refused until the guest's yes is logged.
 
 Cadence (founder rulings 2026-12-19):
 - **Window:** every post goes out between 11:30 AM and 3:30 PM US Eastern (same clock as Guayaquil, UTC-5). Riverside posts up to five minutes late, so the last slot is 3:25 PM.
