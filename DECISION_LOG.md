@@ -991,6 +991,13 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **DI6 a, ruled by Claude under M2** · "Interpreter" stays the public word. "The Crossing" stays internal. DI4 stands for public text, and the Nahua audit stays open.
 - No Locked file is touched.
 
+## 2026-12-31: Lessons enter the canon every day
+
+- **DL1, founder ruling.** "yes lessons need to be assimilated into the canon daily." Applied as `/canon-daily`, a run at the end of each day, and a Daily line in `operations/CANON_SYNC_PROTOCOL.md`.
+- **SH2 a, ruled by Claude under M2.** The first film to go through `ship.py` passed all of its questions, and he called the clips "a D at best". The questions asked whether faults were absent, never whether the piece was great. Three rows added to `rules.json`: hold it beside the best he has kept, show the script and a short test before cutting a whole film, and put no "I" in his mouth. Counter: Claude still judges the comparison, and Claude's own grades have run high. So the row asks what the kept piece has that this one lacks, and any answer sends it back. Moderate to low confidence that this alone lifts quality; seeing the script early should save the most.
+- **On the "I" lines.** The Seven Nights letters themselves are changed and logged by the work that owns them.
+- No Locked file is touched.
+
 ## 2026-12-31: Conversation clips in three days
 
 - **RW2, founder ruling.** "make the clips to follow public monday through wednesday, assimilate them into the best timeline according to that window". Episode 2's six clips move from Monday to Saturday to January 4, 5 and 6. The episode stays on Sunday, January 3, 11:11 AM.

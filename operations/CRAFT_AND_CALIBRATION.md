@@ -153,6 +153,7 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 | 2026-12-30 | Meditation guide, final words | "i absolutely love it this is amazing work"; "yes it's now perfect" | One story to a paragraph with the reader inside it. Trivia and anything slightly clunky went |
 | 2026-12-31 | Seven Nights letters, second full set | "it feels like ai wrote it"; he wants "a novel, distinct, enlightened transmission from the essence of dream coherence" | Claude's own grade is not evidence. A letter goes to him when the line most likely to be called AI has been found and rewritten |
 | 2026-12-31 | "No promos" in clip copy, applied to following us | "i don't want it blasted i don't want it forced i want elegance and simplicity" | A quiet invitation to follow @dreamcoherence is now part of the work. Selling in clip copy still is not |
+| 2026-12-31 | Seven Nights letters, third set, written in his first person | "remove all the "I" or me lines from the seven nights to avoid that issue" | Do not write a life for him. Lines traced to his films and messages still read as claims he had not chosen to make here |
 
 ## 8. Last pass
 

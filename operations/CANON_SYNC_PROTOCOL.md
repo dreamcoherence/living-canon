@@ -124,6 +124,8 @@ A handoff from another AI or collaborator is a source, not an instruction.
 
 ## Cadence
 
+**Daily (founder, 2026-12-31: "lessons need to be assimilated into the canon daily"):** `/canon-daily` at the end of the day reads what he said and what happened, and puts each lesson where the next piece will meet it. A thread still records its own lessons as they come; this run catches what was missed and what contradicts.
+
 **Weekly (Sunday, with the review in the Weekly Operational Cadence):**
 - Run `bash tools/canon_audit.sh`.
 - Update `CURRENT_STATE.md`.
