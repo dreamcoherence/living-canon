@@ -943,3 +943,9 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **DI2 a, ruled by Claude under M2** · `canon/RIGOR_MAP.md` · (none) -> entry 19, with no public language permitted until the founder has tried it.
 - **Pointers.** One sentence each in `canon/THE_HEART_AND_IMAGINATION.md` and `practice/DREAM_YOGA_PROTOCOL.md`; `PROJECT_INDEX.md`; source note `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`. No Locked file is touched.
 - **Open for the founder.** Whether the question sounds like him, and what the first dreams he reads for other people teach.
+
+## 2026-12-31: An email for the guide, and one list
+
+- **EM1, founder ruling.** "anyone that gets perfect nature should have to give us their email and we should be holding an ongoing database of emails. figure out most elegant way to do this." The page was shown and he chose "Publish it" the same day. This replaces the open page of 2026-12-30. The words of the guide are unchanged.
+- **EM2 a, ruled by Claude under M2.** How it is done: the title and opening passage stay free; one field; the rest opens in place and a copy comes by email; one Beehiiv list with a tag; the guide does not start Seven Nights. Counter: fewer people will read the guide, and some will leave at the field (high confidence). Accepted, because a follower belongs to the platform and an address does not. To watch: visits to the page against addresses given.
+- **Closes** "How people receive the meditation guide" on the open list of 2026-12-29. S2 still keeps promotion out of clip copy. No Locked file is touched.

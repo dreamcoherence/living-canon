@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-31, an email for the guide)
+
+- Perfect Nature opens for an email address, and all addresses go to one list. `CURRENT_STATE.md` and `operations/BEEHIIV_SETUP.md` say how. Rulings EM1 and EM2 in `DECISION_LOG.md`.
+
 ### Operations (2026-12-31, the Seven Nights lesson)
 
 - Two rows in `CRAFT_AND_CALIBRATION.md` section 7 and one in `THE_HUMAN_HAND.md` section 6: the founder's reactions to revisions 1 and 2 of the Seven Nights letters. The live letters are unchanged.
