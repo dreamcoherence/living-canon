@@ -29,7 +29,7 @@ To read a dream is to raise it toward what it means, and then bring one thing ba
 - **Smallest version.** The brightest image, copied out by hand.
 - **After a gap.** Begin with the last dream you remember, however old.
 
-Leave symbol dictionaries closed and make no forecast from it. A dream about another person is read for what it shows the dreamer. When someone else helps with the reading, they offer, and the dreamer says what is true. Keep the image. It will give something else next year.
+Leave symbol dictionaries closed and make no forecast from it. A dream about another person is read for what it shows the dreamer. When someone else helps with the reading, they offer, and the dreamer says what is true. Keep the image. It will give something else next year. Reading for someone else has its own file, `practice/DREAM_INTERPRETATION.md`.
 
 ## Stage 2: Day Lucidity
 
