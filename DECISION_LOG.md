@@ -998,6 +998,11 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **On the "I" lines.** The Seven Nights letters themselves are changed and logged by the work that owns them.
 - No Locked file is touched.
 
+## 2026-12-31: The dream question, tried on ordinary dreams
+
+- **DI7 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` v3.0 -> v3.1, `canon/RIGOR_MAP.md` entry 19 · A wider question, "How did you live in there?", goes before "What did you go along with?", with five answers and a next question for each. The narrow question had found nothing in seven of fourteen ordinary dreams. Counter: five branches are harder to hold in mind than one question, and the trial is one dreamer judged by one reader. Moderate. On trial until the founder reacts.
+- **Correction.** Scott Sparrow's method is closer to ours than DI1 said, and is credited so.
+
 ## 2026-12-31: Conversation clips in three days
 
 - **RW2, founder ruling.** "make the clips to follow public monday through wednesday, assimilate them into the best timeline according to that window". Episode 2's six clips move from Monday to Saturday to January 4, 5 and 6. The episode stays on Sunday, January 3, 11:11 AM.

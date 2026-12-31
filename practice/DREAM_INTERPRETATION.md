@@ -1,6 +1,6 @@
 # Interpreting a Dream
 
-**Version 3.0, 2026-12-31. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5). For building from. Not approved public copy, and not taught.**
+**Version 3.1, 2026-12-31. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7). For building from. Not approved public copy, and not taught.**
 
 This is for reading someone else's dream with them. For reading your own in the morning, see `practice/DREAM_YOGA_PROTOCOL.md`, Reading a dream. The doctrine behind both is `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation. Sources: `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`.
 
@@ -18,9 +18,23 @@ Then the same question is asked of the day.
 
 It belongs to this work because it is lucidity used as a way of reading. A lucid dreamer has caught the thing they were going along with (`canon/LEXICON.md`, Lucidity). It is also where Goddard's assumption can be found: what is assumed without noticing is what a person lives from.
 
+### A wider question to ask first, on trial
+
+"What did you go along with?" was tried on fourteen consecutive dreams of one woman in a public archive. It opened four, half worked on three, and found nothing in seven, or would have spoiled something good. So a wider question comes first: **How did you live in there?**
+
+| In the dream, they | Then ask |
+|---|---|
+| Went along | With what? Where is that happening by day? |
+| Ran, or hid | What were you keeping away from? |
+| Watched | What did you see that you would love to be able to do? What kept you on the bank? |
+| Stood up | Where does the day need that from you? |
+| Were glad | What was it like? Where is there room for more of it? |
+
+Ask it where the night and the day disagree most. When they agree, act. The founder has not reacted to this change.
+
 ### Three depths
 
-1. **What did you go along with?** The strange thing nobody in the dream objected to. Ask it every time.
+1. **What did you go along with?** The strange thing nobody in the dream objected to. Ask it when the wider question leads there.
 2. **Who did you take yourself to be?** Late, guilty, eleven years old, and never doubted. Goddard's assumption, and what Ruiz calls an agreement. Ask it once the first has landed.
 3. **What were you seeing it by?** The eyes were shut and the room was dark, and the dream was lit. Brihadaranyaka 4.3.9 says the dreamer dreams "by his own light". That the dream is lit is something anyone can notice. That this light is the Self is the Upanishad's teaching, and is offered as one. Ask it only of someone ready to sit with it, and let it go unanswered.
 
@@ -54,13 +68,15 @@ The order is fixed: hear the dream before answering it. A return that only flatt
 - **Hear it twice.** They tell it, then tell it again. Notice what is added. Give it back in their words, with nothing of yours, until they say that is it.
 - **Ask what kind of dream it is.** See the table. The person usually has a view.
 - **Go back in.** Stop at the place with the most charge. What is underfoot, and where is it felt in the body? Say whatever comes, then return to the dream. Then see it from someone else's place in it.
-- **Ask the question.** If it is unclear: "What was strange that nobody mentioned? What did you never think of doing?" Then, if they wish, ask it of the day.
+- **Ask the question.** On trial: begin with "How did you live in there?" and follow the table above. If they went along with something and cannot see it: "What was strange that nobody mentioned? What did you never think of doing?" Then, if they wish, ask it of the day.
 - **Wait, then say one thing.** One sentence, offered as yours. "Tell me where it's wrong." Daniel sat silent an hour before a hard reading (Daniel 4:19).
 - **Give it something to do.** One act this week, small, reversible, and theirs to choose. And one place to go back into tonight, awake, and what they will do there. Then wish the dream well.
 - **Watch the next few dreams.** If the same thing returns, it has not been heard yet.
 - **Stopping point.** They have corrected the sentence, and there is one act or none.
 - **Smallest version.** Hear it twice, ask the question, say one sentence.
 - **After a gap.** Begin with whatever dream comes next.
+
+**Over a month.** The first meeting stops after going back in, before the question is asked, so that an early reading does not steer the week's dreams. The person takes home one question, written by hand, and keeps the same one for seven nights. The second meeting is the whole practice, opened by the latest dream. Returning to a dream at night begins only after it.
 
 ## Five kinds of dream
 
@@ -118,4 +134,4 @@ Nobody is read who is in crisis, barely sleeping, or has a history of psychosis 
 
 ## Register
 
-That dreamers mostly accept what waking would question is an ordinary finding, with exceptions. That the thing accepted at night shows something accepted by day is practice-testable and unproven (`canon/RIGOR_MAP.md` entry 19). Nearest neighbor: Scott Sparrow's FiveStar Method, which also looks at the dreamer's assumptions and responses. Say "ours". Never "first".
+That dreamers mostly accept what waking would question is an ordinary finding, with exceptions. That the thing accepted at night shows something accepted by day is practice-testable and unproven (`canon/RIGOR_MAP.md` entry 19). Nearest neighbor: Scott Sparrow's FiveStar Method, which looks at the dreamer's assumptions and habitual responses, asks for alternatives, relives the dream, and carries the new response into the day. That is most of the shape used here, and he is credited. Say "ours". Never "first".

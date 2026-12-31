@@ -80,7 +80,14 @@ Freud was read directly (Brill's translation, Project Gutenberg 66048). The rest
 | Norbu, *Dream Yoga* (Shambhala excerpt) | Dreams of clarity generally come in early morning |
 | PMC11623913 (review) | About 30% do not respond to imagery rehearsal. Influence over ordinary dreams is debated |
 
-Neither book was read whole. **Left with their teachers:** obsidian mirror gazing, masks, animal nahuals, breath counts, seed syllables, guardians. Predecessors for going back into a dream: Jung's active imagination, imagery rehearsal, Robert Moss (unread).
+Neither book was read whole. **Left with their teachers:** obsidian mirror gazing, masks, animal nahuals, breath counts, seed syllables, guardians. Predecessors for going back into a dream: Jung's active imagination, imagery rehearsal, Robert Moss.
+
+### Neighbors and trials, read later the same day
+
+- Sparrow on chronic dream ego responses (*International Journal of Dream Research*, 12128): identify the response, weigh its effect, trace its origin, discuss alternatives, relive the dream, apply it. Some responses protect, and some come from family ideals. Closer to our practice than first said.
+- Moss, "Dream reentry" (mossdreams.blogspot.com, 2025) and *Nine Keys*: return to one scene, wide awake, with an intention; act on the dream.
+- Hill et al. 2001 (*Dreaming* 11:2; 105 volunteer clients, one session each): reading a dream as waking life or as parts of oneself did equally well; pleasant dreams gave more insight. Kolchakian and Hill 2002 (40 couples): gains were similar from one's own dream and a partner's. Malinowski and Pinto 2021 (29 people): a dream gave more exploration and insight than an event, 7.54 against 7.09.
+- Trial of our question on fourteen dreams from DreamBank series "b", in shortened form, judged by Claude without the dreamer: four, three, seven. One dreamer and one judge, so it is weak evidence.
 
 ## Entered
 
