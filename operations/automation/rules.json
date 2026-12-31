@@ -9,7 +9,8 @@
     "carousel",
     "page",
     "letter",
-    "document"
+    "document",
+    "post"
    ],
    "rule": "It stands beside the best piece of its kind he has kept. Good for a first try is not the measure.",
    "ask": "Name the kept piece (for a film, the Ellington film). Put the two side by side. What does that one have that this lacks? If there is an answer, met is false and it goes back.",
@@ -80,7 +81,8 @@
     "page",
     "letter",
     "document",
-    "talk"
+    "talk",
+    "post"
    ],
    "rule": "After his notes, change what he named and nothing else.",
    "ask": "List every difference from the version he last saw. First version: say so.",
@@ -97,7 +99,8 @@
     "page",
     "letter",
     "document",
-    "talk"
+    "talk",
+    "post"
    ],
    "rule": "A weak point Claude can name is fixed before he sees the piece. Only what Claude cannot fix is told to him.",
    "ask": "What was the weakest point, and what was done about it?",
@@ -113,7 +116,8 @@
     "page",
     "letter",
     "document",
-    "talk"
+    "talk",
+    "post"
    ],
    "rule": "A stranger can follow it: who, where, why.",
    "ask": "What does someone who has never heard of us understand after ten seconds, or the first two lines?",
@@ -130,7 +134,8 @@
     "page",
     "letter",
     "document",
-    "talk"
+    "talk",
+    "post"
    ],
    "rule": "No trace of having been made by AI.",
    "ask": "Quote the line, or name the moment, most likely to be called AI. What was changed?",
@@ -145,7 +150,8 @@
     "page",
     "letter",
     "document",
-    "talk"
+    "talk",
+    "post"
    ],
    "rule": "No claim a skeptic could break. A teaching is said as a teaching.",
    "ask": "Which absolute words are left (every, always, never), and is each one true?",
@@ -185,7 +191,8 @@
     "letter",
     "document",
     "film",
-    "carousel"
+    "carousel",
+    "post"
    ],
    "rule": "No sentence says I or me for him unless he said it and has agreed to it here. Seven Nights has no I or me at all.",
    "ask": "List every I, me and my that readers would take as his, with where he said it. None: say so.",
@@ -291,7 +298,8 @@
    "id": "held-back",
    "applies": [
     "film",
-    "carousel"
+    "carousel",
+    "post"
    ],
    "rule": "We publish only excellence. A set is ranked, and what is weaker is held.",
    "ask": "What was held back, and why?",
@@ -308,7 +316,8 @@
     "page",
     "letter",
     "document",
-    "talk"
+    "talk",
+    "post"
    ],
    "rule": "Nothing that locates his home, and nothing on family, health, substances, money or a third person's story, unless he said yes to that exact moment.",
    "ask": "What was looked for, and what came out? Describe cuts in the thread, never here.",
@@ -324,12 +333,25 @@
     "page",
     "letter",
     "document",
-    "talk"
+    "talk",
+    "post"
    ],
    "rule": "It helps someone hear their song, see it as a vision, or bring it into the world. Wonder and beauty count.",
    "ask": "Which one, and at what moment in the piece?",
    "since": "2026-12-27",
    "home": "canon/ESSENCE.md"
+  },
+  {
+   "id": "something-real",
+   "applies": [
+    "post"
+   ],
+   "by": "Claude",
+   "rule": "Every text post is attached to something real: his recorded words, a documented source, the post it quotes, or a practice someone can do tonight. No freestanding wisdom.",
+   "ask": "For each post, name the real thing and where it is. A post with none is held. A day may end with no post.",
+   "since": "2026-12-31",
+   "his_words": "not deep or interesting enough to post",
+   "home": "operations/CRAFT_AND_CALIBRATION.md"
   }
  ]
 }
