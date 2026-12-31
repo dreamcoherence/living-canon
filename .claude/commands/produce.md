@@ -31,6 +31,7 @@ Look for the moment that is happening, not the moment that is explained. His own
 - Two speakers, or layouts: cut in Riverside (Cut mode only), captions off, export 1080p at 48 kHz.
 - He is alone: export the recording once, then list the pieces to keep under `"cut"` in the job file. Trim pauses to about half a second, but leave the silences that carry the moment. Phone video in daylight: `"skin": 0.5`, and `"light"` on backlit pieces.
 - Correct the transcript text by ear and sense. Add every new mishearing to `operations/automation/video/terms.json`.
+- **Words that are not his own recording: script first.** He sees the script and about ten seconds of the look before a whole film is cut (2026-12-31, the first Solomon film).
 - For any film with pictures over his words, or more than one source: `dc.py draft` first. Watch it, look at the joins sheet, and settle order and pictures before finishing. A picture with no `"why"` comes out.
 - `python3 operations/automation/video/dc.py setup`, then `clip`, `frames`, `cover`. Look at every sheet in `qc/`. PASS means the measured rules hold; the eye and ear still decide.
 
