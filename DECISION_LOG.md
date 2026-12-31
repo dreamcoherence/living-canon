@@ -983,3 +983,10 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **DI3 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` · v1.0 -> v2.0. Kept: the question, the weight on hearing, the cases where it changes, the limits. Added: three depths of the question, asking before sleep, five kinds of dream, going back in, the blessing, the Irma case. Counter: a synthesis of many masters tends toward mush, and more technique has not been shown to help. So one question runs it, and the smallest version is three things. Moderate. Untested, and the founder has not reacted.
 - **DI4 a, ruled by Claude under M2** · The practice is not called Toltec, and the Nahua material stays in the source note while its audit is open. "The Crossing" is an internal working name.
 - Rigor Map 19 stands, with no public language permitted. No Locked file is touched.
+
+## 2026-12-31: The dream method, third version
+
+- **Founder (2026-12-31).** "by toltect i meant nahua"; go "as close to the source of that wisdom as possible"; "same thing with tibetan dream yoga"; "essentially we interpret dreams to learn how to live our dreams better."
+- **DI5 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` · v2.0 -> v3.0. The founder's sentence stands at the head. Added: crossing both ways, with the dream answered by an act and by a return into it; the practice alone, from dusk to dusk; who the interpreter is. Counter: a return can become a way of rewriting an unwelcome dream. So the order is fixed and only one's own part may change. Low to moderate that the return changes how someone lives.
+- **DI6 a, ruled by Claude under M2** · "Interpreter" stays the public word. "The Crossing" stays internal. DI4 stands for public text, and the Nahua audit stays open.
+- No Locked file is touched.
