@@ -161,7 +161,7 @@ Fallback ingest when Riverside is not convenient: a Google Drive folder named `D
 | TikTok | None | Out (founder, 2026-12-30) |
 | Threads | Not running | Waits for Buffer |
 
-**Timing.** Every post goes out between 11:30 AM and 3:30 PM US Eastern: 11:30, 1:30 and 3:25. One clip per slot with all its platforms, at most three clips a day (`operations/PUBLICATION_QC.md`).
+**Timing.** Conversation clips, since 2026-12-31: one a day, X at 9:30 AM, Shorts and Reels at 6:00 PM US Eastern, a two-week trial (TM1). Every other post goes out between 11:30 AM and 3:30 PM US Eastern: 11:30, 1:30 and 3:25. One clip per slot with all its platforms, at most three clips a day (`operations/PUBLICATION_QC.md`).
 
 **What leads (founder, S1, 2026-12-28: "Conversations and your own films").** The series do not all fit at full cadence, so Reel places fill in this order:
 1. Conversation clips and the founder's own films. In a week without enough of them, the order moves on; nothing weak is posted to hold a place.

@@ -175,6 +175,8 @@ A stranger finds an episode by the guest's name or by its question. Someone who 
 
 `operations/automation/plan.py` applies everything in this section and writes both the sheet the founder approves and the exact Riverside calls. Do not place posts by hand. Each file and its words need a passing `ship.py` record first (`PUBLICATION_QC.md`, last section). For a conversation, run it with `--release`: the full episode takes 11:30, its X announcement is on the sheet, the clips start at 1:30, and all of it is refused until the guest's yes is logged.
 
+**Rhythm since 2026-12-31 (founder, times by Claude, TM1):** the full episode goes up on the weekend, Sunday late morning, with its X post right after. Then one clip a day from Monday: X at 9:30 AM, Shorts and Reels at 6:00 PM. `plan.py --release --daily` writes it. The window, the slots and the two-a-day spread below apply to everything else, and come back for clips if the trial fails.
+
 Cadence (founder rulings 2026-12-19):
 - **Window:** every post goes out between 11:30 AM and 3:30 PM US Eastern (same clock as Guayaquil, UTC-5). Riverside posts up to five minutes late, so the last slot is 3:25 PM.
 - **One clip per slot**, with all of that clip's platforms in the same slot, so two clips never compete.
@@ -191,6 +193,7 @@ Release day:
 Mechanics (Riverside MCP):
 - `social_upload_create` with `sessionId` (uploaded final) and `thumbnailMediaId` (cover) for YouTube and Instagram. X takes no thumbnail.
 - `social_update_upload` changes a scheduled post in place: `scheduledAt` to move it, `publishNow` to post it at once, `xData.text` or `instagramData.caption` to change copy. It keeps the cover. Use it rather than cancelling and re-creating.
+- It can swap the video of a post made from an edit: send the new edit's id as `clipId` once its export has finished. A small change to a finished hour (a name on the closing card) needs no new upload: clone the edit, lay the changed seconds over it with `editing_insert_overlay`, export, swap.
 - It cannot swap the video of a `sessionId` post. To replace a file: upload the new final as a recording, create the post again with the same copy, time, and cover, confirm it reads SCHEDULED, then cancel the old upload.
 - `social_list_uploads` with the studio and production ids finds every post; read the `editable` and `cancellable` flags, not the status.
 - A live post cannot be edited or deleted through Riverside. The founder deletes it on the platform.
