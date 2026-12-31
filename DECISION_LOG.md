@@ -929,6 +929,13 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **SH1 a, ruled by Claude under M2.** `operations/automation/rules.json` holds his standing rulings as one list, and `operations/automation/ship.py` asks each of them about a finished piece before he sees it and again before it is published. `plan.py` needs a passing record. Lines in `PUBLICATION_QC.md`, `/produce` and `plan.py` that forbade BR1 and BR2 are changed. Counter: a checklist can be ticked without looking, and a longer one more easily. So a bare tick is refused, an unmet ruling needs his own words to pass, and only what will come up again earns a row. It also depends on whoever publishes running it. Moderate confidence that it holds; the first test is the next five pieces.
 - **Added with it.** Ten rows in the two taste records, `strategy/VOICES.md` v1.3. No Locked file is touched.
 
+## 2026-12-31: Brand presence and the follow invitation
+
+- **Founder direction.** Dream Coherence should quietly mark every piece at the opening and the end, with an elegant invitation to follow, "i don't want it blasted i don't want it forced i want elegance and simplicity", so that viewers become followers. This loosens the earlier "no promos" copy rule for the follow line only.
+- **BP1, ruled by Claude under M2.** The specifics are in `strategy/BRAND_PRESENCE.md`: the handle in the house type for the first and last 3 seconds; no end card on short clips; the handle on closing credits and long-form end cards; one follow line per caption; the measure is follows per 1,000 views.
+- **BP2, open (not applied by this change).** The follow line's wording (A "Dream with us." or B "Follow to become lucid within the dream of life."). A runs until he chooses.
+- **SH1, corrected the same day, ruled by Claude under M2.** `ship.py` stopped a page for naming Seven Nights. S2 covers posts, captions, descriptions, comments and replies, not our own pages and letters, so the check now applies to films, episodes and carousels only. Counter: a page can still oversell; the last look and the founder catch that. High.
+
 ## 2026-12-31: The art of interpreting dreams, first version
 
 - **Founder (2026-12-31).** "we are going to cultivate this capacity for night time dreams ... start to build out our mastery of that art".

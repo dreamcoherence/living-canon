@@ -77,7 +77,7 @@ def problems(path, ship=False):
     text = "\n".join(str(v) for v in words.values())
     if "\u2014" in text:
         bad.append("em dash in the copy")
-    if PROMO.search(text):
+    if kind in PUBLISHED_WITH_COPY and PROMO.search(text):    # S2 covers posts; pages and letters may offer Seven Nights
         bad.append("promotion in the copy (S2 and the ruling of 2026-12-17). A quiet invitation to follow is allowed")
     res = lint_text(text)
     bad += [f"lint: {x}" for x in (res[0] if isinstance(res, tuple) else res)]
