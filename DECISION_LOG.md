@@ -919,6 +919,7 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **Founder (2026-12-30).** On the written email invitations: "this is not what i want... i want a stylized pdf that people see and go oh that's awesome i want in on that... and i will share the context for each invite that can then be assimilated accordingly". On the first PDF (2026-12-31): "yes it's pretty good ... it's a solid draft", with a request that the copy make it "a valuable use of my time".
 - **GI1 a, ruled by Claude under M2, applying his words.** `operations/EPISODE_RUNBOOK.md`, Before the recording · the invite step, a short email with a link -> a designed PDF for one person, its note written only from the context he gives. Counter: some people do not open attachments from strangers, so the message that carries it still has to stand alone in two or three lines. Moderate.
 - **Living tier.** One reading in `operations/THE_HUMAN_HAND.md` section 6. The final design still awaits his yes.
+
 ## 2026-12-31: Our name on the work, and one check for every piece
 
 - **BR1, founder ruling.** Every piece carries Dream Coherence at the opening and at the end, as @dreamcoherence or dreamcoherence.com, with "a subtlety in which dream coherence tags our work throughout". Said of the film published the evening before, whose only mark stood at the head of the closing credits.
