@@ -1021,3 +1021,10 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **SH3 a, ruled by Claude under M2** · `operations/automation/ship.py`, `rules.json`, `operations/PUBLICATION_QC.md` · Text posts had no kind, so a batch drafted by any tool could reach the queue without being asked a single ruling. Added the kind `post` and one row, `something-real`, from the working rule in `operations/CRAFT_AND_CALIBRATION.md` section 1. The founder asked for quality control on drafted X posts the same day. Counter: Claude still answers its own questions, so this catches the missing source and the borrowed "I", not dullness. His go stays the last gate. Moderate.
 - Replies are drafts only and are posted by hand, as before. No Locked file is touched.
+
+## 2026-12-31: Three originals a day on X
+
+- **XD1, founder ruling.** "ensure we have 3 original posts going out each day and ensure they are all amazing". `strategy/CHANNEL_PLAYBOOKS.md` sections 3 and 6. Replaces one insight a day.
+- **XD2 a, ruled by Claude under M2.** Times: 9:00 AM, 12:15 PM, 3:25 PM US Eastern. The first sits outside the founder's 11:30 to 3:30 window of 2026-12-19, as the conversation clips do, so that the three stand more than three hours apart. Counter: the hour is a small lever, and the gap rests on readings of X's code by others. Open for him to change.
+- **XD3 a, ruled by Claude under M2** · `operations/CONTENT_AUTOMATION.md` · The approval rule for AI replies has changed at X, and automatic replies to strangers are still closed. Replies stay hand-posted.
+- No Locked file is touched.

@@ -53,6 +53,17 @@
 
 ## 3. X
 
+### As operated since 2026-12-31: three originals a day
+
+**Founder ruling, 2026-12-31:** "ensure we have 3 original posts going out each day and ensure they are all amazing." It replaces the one insight a day and every other X volume in this file.
+
+- **Times, US Eastern:** 9:00 AM, 12:15 PM and 3:25 PM. X discounts an author's later posts inside one viewer's sitting, not across a day, so the gap matters more than the count (moderate). Clips and films count toward the three. On conversation clip days (9:00 and 11:00 AM) one more goes at 3:25 PM.
+- **What an original is:** a documented dream, a study, a maker's own words, or something he said on tape. The story carries it. Not every post ends on a question. Nothing composed as wisdom.
+- **Quality:** three to five days are drafted ahead as one set, checked with `ship.py new post`, and approved with one "go". If fewer than three pass, fewer go out, and he is told.
+- **Replies:** up to 20 a day plus his bookmarks, about 12 to mid-size peers and 8 to larger conversations still growing. Posted by hand (`operations/CONTENT_AUTOMATION.md`).
+- **Counterargument.** 38 posts in one week brought no followers, so three originals will not grow the account alone. They give a stranger who arrives from a reply a reason to stay. Moderate.
+- **Review:** Thursdays, by follows and profile visits, then replies, then views. First full reading 14 January 2027.
+
 ### What the algorithm rewards
 
 X open-sourced its ranking system in 2026. Readings of the code agree on direction but not on exact weights; xAI redacted some numbers (Tech Times). **Robust conclusions (moderate):** predicted replies, quotes, and shares outrank likes by a wide margin; mutes, blocks, reports, and "not interested" weigh very heavily against a post; repeat posts from one author decay in a feed; replies between mutual follows count more. **Uncertain (low):** a new-author boost for small accounts in a post's first two hours; native video carrying little ranking weight on its own.
@@ -157,7 +168,7 @@ Fallback ingest when Riverside is not convenient: a Google Drive folder named `D
 |---|---|---|
 | Instagram | 7 Reels (one a day, founder 2026-12-19), 2 carousels, Stories | On-wedge conversation clips (episode 1 used 6 of 12) and the founder's films first; then Dreamt and Voices when ready |
 | YouTube | 1 full episode, 1 highlight cut, up to 12 Shorts | Conversation clips and the founder's films first. The full episode posts only here and on the podcast feed |
-| X | Up to 12 clips, 1 insight a day when there is fresh founder speech, Dreamt, 1 Excavations dig if kept, replies | Conversation, seed walk, `DREAMT_PUBLISHING_KIT_V12.md`, `EXCAVATIONS.md` |
+| X | 3 originals a day, clips and films included (founder, 2026-12-31; section 3), and replies | Conversation, seed walk, `DREAMT_PUBLISHING_KIT_V12.md`, `EXCAVATIONS.md` |
 | TikTok | None | Out (founder, 2026-12-30) |
 | Threads | Not running | Waits for Buffer |
 

@@ -14,6 +14,12 @@
 
 Where the sections below differ, this block wins.
 
+## Replies on X, checked again 2026-12-31
+
+- **Written approval.** X's developer guidelines dropped the approval requirement for apps that post AI replies on 17 November 2026. The Help Center page still asks for it. The two disagree (moderate: read in secondhand reports and a stored copy of the change).
+- **It does not open the door to strangers.** Automated replies still go only to people who engaged first. Since 23 February 2026 the self-serve API refuses a reply unless the author mentioned or quoted the account. Only Enterprise is exempt, from $50,000 a month. Scripting the website risks permanent suspension.
+- **So the rule stands:** Claude and Grok find and draft, the founder posts. X staff are reported to call that a writing aid, and to ask that replies to people who have not engaged be written by the person. X's code is also reported to hold a label for machine-made text that can limit an account. A draft is a start, and he changes it before he sends it (moderate to low; vendor reports of staff posts).
+
 ## The strongest counterargument
 
 The founder asked for Claude to reply on X for him. X's automation rules (help.x.com, checked 2026-12-15) say that **AI reply bots require X's prior written approval**, that replies triggered by keyword searches are not permitted, and that automated replies go only to people who asked for contact first, one per interaction, with an opt-out. An unapproved reply bot risks the account, and replies are the one place the founder's real presence builds the relationship that grows X. So: **Claude drafts replies; the founder posts them.** (High confidence on the rule text; X can change it.)
