@@ -990,3 +990,9 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **DI5 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` · v2.0 -> v3.0. The founder's sentence stands at the head. Added: crossing both ways, with the dream answered by an act and by a return into it; the practice alone, from dusk to dusk; who the interpreter is. Counter: a return can become a way of rewriting an unwelcome dream. So the order is fixed and only one's own part may change. Low to moderate that the return changes how someone lives.
 - **DI6 a, ruled by Claude under M2** · "Interpreter" stays the public word. "The Crossing" stays internal. DI4 stands for public text, and the Nahua audit stays open.
 - No Locked file is touched.
+
+## 2026-12-31: Conversation clips in three days
+
+- **RW2, founder ruling.** "make the clips to follow public monday through wednesday, assimilate them into the best timeline according to that window". Episode 2's six clips move from Monday to Saturday to January 4, 5 and 6. The episode stays on Sunday, January 3, 11:11 AM.
+- **TM2 a, ruled by Claude on the founder's instruction** · `operations/PUBLICATION_QC.md`, `operations/EPISODE_RUNBOOK.md` section 6, `strategy/CHANNEL_PLAYBOOKS.md` section 6, `operations/automation/plan.py --daily` · TM1's one clip a day, X at 9:30 AM, Shorts and Reels at 6:00 PM -> two clips a day: X at 9:00 and 11:00 AM, Shorts and Reels at 12:00 and 6:00 PM US Eastern. Basis: the same Buffer studies as TM1, taking the two best separate hours on each channel. This sets aside "one Reel a day" (founder, 2026-12-19) for conversation clips, because five Reels do not fit in three days otherwise. Counter: two clips on one day compete for the same small audience, and the hour itself is a small lever (low to moderate confidence). The trial is still read after two weeks.
+- No Locked file is touched.
