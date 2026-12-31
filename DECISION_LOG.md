@@ -953,3 +953,10 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **EM1, founder ruling.** "anyone that gets perfect nature should have to give us their email and we should be holding an ongoing database of emails. figure out most elegant way to do this." The page was shown and he chose "Publish it" the same day. This replaces the open page of 2026-12-30. The words of the guide are unchanged.
 - **EM2 a, ruled by Claude under M2.** How it is done: the title and opening passage stay free; one field; the rest opens in place and a copy comes by email; one Beehiiv list with a tag; the guide does not start Seven Nights. Counter: fewer people will read the guide, and some will leave at the field (high confidence). Accepted, because a follower belongs to the platform and an address does not. To watch: visits to the page against addresses given.
 - **Closes** "How people receive the meditation guide" on the open list of 2026-12-29. S2 still keeps promotion out of clip copy. No Locked file is touched.
+
+## 2026-12-31: Who we are, what we do, how we do it
+
+- **Founder (2026-12-31), on the three framing lines.** "there's a lot that's great there yes i don't see anything to change in there specifically". On dream interpretation: "the dream interpretation is how we distinguish ourselves".
+- **FR1, founder ruling.** `operations/CRAFT_AND_CALIBRATION.md` section 3 · (none) -> four rows: what it is, what we do, how, and what the founder does. They stand beside the approved description, hero and signature and replace none of them. Counter: "answer" can sound passive to someone who builds things; "with their lives" carries the weight.
+- **FR2, founder ruling a, decision card.** The new Dialogue and About pages are published (site PR 7).
+- **FR3, ruled by Claude under M2.** From the revised Foundation: an old longing can be the past asking to be lived again, and the difference is often heard "only as a life begins to answer". So the oldest wish is not assumed to be the truest, and a first real step is part of the listening. Moderate.
