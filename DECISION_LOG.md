@@ -1033,3 +1033,10 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **DI8 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` v3.1 -> v3.2, `research/SOURCE_NOTES/DREAM_INTERPRETERS.md` · From sources the founder sent and what checking them turned up: one word kept beside each dream and read after ten; "What does the moment before look like, by day?" for a dream that returns; the feeling at each turn; an optional intention at the return; and a doctor first for anyone who acts out dreams in sleep. Counter: the method grows with each source, and it was meant to hold one question. So these are small additions inside steps that exist. Moderate. On trial until the founder reacts.
 - No Locked file is touched.
+
+## 2026-12-31: The first X originals, rejected
+
+- **XD4, founder ruling.** "the seven originals suck they don't make the cut". All seven are dropped and none was scheduled. Recorded in `operations/CRAFT_AND_CALIBRATION.md` section 7.
+- **XD5 a, ruled by Claude under M2** · `strategy/CHANNEL_PLAYBOOKS.md` section 3, `operations/automation/rules.json` (`ours-not-trivia`) · An original starts from his unscripted speech. Famous dream stories are no longer the default, and a new direction is shown as three posts, not seven. Counter: this rests on Claude's reading of one rejection, and it depends on fresh recordings. Three a day waits until he keeps some.
+- **XD6 a, ruled by Claude under M2** · `operations/CONTENT_AUTOMATION.md` · Written down: how bookmarks, replies and results change the next work. Counter: untested, since no batch and no numbers have come through it yet.
+- No Locked file is touched.

@@ -352,6 +352,17 @@
    "since": "2026-12-31",
    "his_words": "not deep or interesting enough to post",
    "home": "operations/CRAFT_AND_CALIBRATION.md"
+  },
+  {
+   "id": "ours-not-trivia",
+   "applies": [
+    "post"
+   ],
+   "by": "Claude",
+   "rule": "An original comes from him or says how we see. A true story or study about someone else, with a question or tip at the end, is trivia however well sourced.",
+   "ask": "For each post, quote the line only Dream Coherence would say, and where he said it. If any well-read account could have posted it, it is held.",
+   "since": "2026-12-31",
+   "his_words": "the seven originals suck they don't make the cut"
   }
  ]
 }

@@ -154,6 +154,7 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 | 2026-12-31 | Seven Nights letters, second full set | "it feels like ai wrote it"; he wants "a novel, distinct, enlightened transmission from the essence of dream coherence" | Claude's own grade is not evidence. A letter goes to him when the line most likely to be called AI has been found and rewritten |
 | 2026-12-31 | "No promos" in clip copy, applied to following us | "i don't want it blasted i don't want it forced i want elegance and simplicity" | A quiet invitation to follow @dreamcoherence is now part of the work. Selling in clip copy still is not |
 | 2026-12-31 | Seven Nights letters, third set, written in his first person | "remove all the "I" or me lines from the seven nights to avoid that issue" | Do not write a life for him. Lines traced to his films and messages still read as claims he had not chosen to make here |
+| 2026-12-31 | First seven originals for X: checked true stories about other people (a postman's stone, a guitarist's tape, a sleeping student, a Nobel laureate's note) and two pieces of dream research, most ending on a question or a tip | "the seven originals suck they don't make the cut" | Claude's reading: trivia about dreams with a question attached, the same shape the Seven Nights letters failed on. Nothing in them came from him or said how we see. True and sourced is where a post starts. The next ones start from his unscripted speech |
 
 ## 8. Last pass
 
