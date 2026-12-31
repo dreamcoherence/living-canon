@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Voice (2026-12-31, who, what and how)
+
+- Four approved lines added to `operations/CRAFT_AND_CALIBRATION.md` section 3. Rulings FR1 to FR3 in `DECISION_LOG.md`.
+
 ### Strategy (2026-12-31, follow line ruled)
 
 - The follow line is "Dream with us." Ruling BP2 in `DECISION_LOG.md`.

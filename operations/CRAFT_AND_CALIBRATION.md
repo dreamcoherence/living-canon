@@ -42,6 +42,10 @@ Use the approved words for the surface. Do not compose a new definition where on
 | Where it leads | The freedom it leads to is not an exit. It is the freedom to live this dream awake, and to dream it well. | Locked |
 | The central question | How does reality uniquely wish to become itself through this life? | Locked |
 | The name | The first word names the nature of the world, the second the work of a life. | Locked (Foundation, revised 2026-12-29) |
+| What it is | Dream Coherence is a practice for living awake in the dream of your life. | Founder saw nothing to change, 2026-12-31; live on About |
+| What we do | We help people find the dream that is theirs, and answer it with their lives. | Same |
+| How | Wake up. Listen. Answer. | Same; not yet on a page |
+| What the founder does | Brian interprets dreams: the ones you have at night, and the one you are living. | Published on his yes, 2026-12-31 |
 
 **The shape of the idea, for conversation and for briefing others** (Claude's working explanation, not approved copy):
 
