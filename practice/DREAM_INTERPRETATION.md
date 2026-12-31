@@ -1,6 +1,6 @@
 # Interpreting a Dream
 
-**Version 3.1, 2026-12-31. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7). For building from. Not approved public copy, and not taught.**
+**Version 3.2, 2026-12-31. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7, DI8). For building from. Not approved public copy, and not taught.**
 
 This is for reading someone else's dream with them. For reading your own in the morning, see `practice/DREAM_YOGA_PROTOCOL.md`, Reading a dream. The doctrine behind both is `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation. Sources: `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`.
 
@@ -32,6 +32,10 @@ It belongs to this work because it is lucidity used as a way of reading. A lucid
 
 Ask it where the night and the day disagree most. When they agree, act. The founder has not reacted to this change.
 
+**Over many dreams.** Keep the one word beside each dream, and after ten, read down the page. Roesler's studies of dreams in therapy found a movement from being threatened or stuck toward acting and meeting people where the work went well; a later single case found none. It is noticed, never graded.
+
+**When a dream returns.** Ask what happens just before the part that repeats, and then: "What does the moment before look like, by day?" It finds the place where a person can still turn. A returning nightmare still follows the table below.
+
 ### Three depths
 
 1. **What did you go along with?** The strange thing nobody in the dream objected to. Ask it when the wider question leads there.
@@ -51,9 +55,9 @@ A method made from everybody's best can also turn to mush. So one question runs 
 - **Cue.** The day is over.
 - **Dusk, set the day down.** Find one moment where you went along with something. See it and leave it. Write one question for the night by hand.
 - **Night, if you become lucid.** Stop. Look at what you were running from or going along with. Ask it what it wants, then do what you had not thought of doing.
-- **Dawn, carry it over.** Tell it to yourself whole before deciding what it means. Ask the question. Write one sentence.
-- **Day, answer with an act.** Small, before dark. Once, when something has hold of you: "This is a dream." Then ask what you are going along with. The day's consequences stay real.
-- **Dusk again, answer inside.** Eyes closed, return to where the dream stopped or where you went along, and do what you did not do. Change only your own part.
+- **Dawn, carry it over.** Tell it to yourself whole, with what you felt at each turn, before deciding what it means. Ask the question. Write one sentence.
+- **Day, answer with an act.** Small, before dark. Once, when something has hold of you: "This is a dream." Then ask what you are going along with. The day's consequences stay real. If the words wear out: look out of a window and keep feeling the chair.
+- **Dusk again, answer inside.** Eyes closed, return to where the dream stopped or where you went along, and do what you did not do. Change only your own part. If lucidity is wanted, end with "Next time, I'll know I'm dreaming."
 - **Stopping point.** One act done, one return made, then sleep.
 - **Smallest version.** One sentence at dawn, one act.
 - **After a gap.** Begin at tonight's dusk.
@@ -67,7 +71,7 @@ The order is fixed: hear the dream before answering it. A return that only flatt
 - **See the person.** Look at them before asking for the dream. Joseph notices two sad faces in a prison before he hears a word (Genesis 40:6 to 7).
 - **Hear it twice.** They tell it, then tell it again. Notice what is added. Give it back in their words, with nothing of yours, until they say that is it.
 - **Ask what kind of dream it is.** See the table. The person usually has a view.
-- **Go back in.** Stop at the place with the most charge. What is underfoot, and where is it felt in the body? Say whatever comes, then return to the dream. Then see it from someone else's place in it.
+- **Go back in.** Stop at the place with the most charge. What is underfoot, where is it felt in the body, and what was felt just before? Say whatever comes, then return to the dream. Then see it from someone else's place in it.
 - **Ask the question.** On trial: begin with "How did you live in there?" and follow the table above. If they went along with something and cannot see it: "What was strange that nobody mentioned? What did you never think of doing?" Then, if they wish, ask it of the day.
 - **Wait, then say one thing.** One sentence, offered as yours. "Tell me where it's wrong." Daniel sat silent an hour before a hard reading (Daniel 4:19).
 - **Give it something to do.** One act this week, small, reversible, and theirs to choose. And one place to go back into tonight, awake, and what they will do there. Then wish the dream well.
@@ -130,8 +134,8 @@ The word is interpreter, and the practice is the crossing. "Crosser" was conside
 
 An interpreter who is never corrected can be wrong for a lifetime. For each dream, without a name, keep four lines: what was added at the second telling; what they went along with; the sentence and its correction; and, a week later, what stayed with them. After ten, a blind test: from a written dream, each person receives two short readings with the images removed, one theirs and one written for somebody else, and picks. If they cannot tell, the readings are too general.
 
-Nobody is read who is in crisis, barely sleeping, or has a history of psychosis or mania, unless their own clinician is content with it.
+Nobody is read who is in crisis, barely sleeping, or has a history of psychosis or mania, unless their own clinician is content with it. Anyone who kicks, punches or shouts out their dreams while asleep is asked to see a doctor first: it can be an early sign of Parkinson's or a related illness, and it is not ours to say.
 
 ## Register
 
-That dreamers mostly accept what waking would question is an ordinary finding, with exceptions. That the thing accepted at night shows something accepted by day is practice-testable and unproven (`canon/RIGOR_MAP.md` entry 19). Nearest neighbor: Scott Sparrow's FiveStar Method, which looks at the dreamer's assumptions and habitual responses, asks for alternatives, relives the dream, and carries the new response into the day. That is most of the shape used here, and he is credited. Say "ours". Never "first".
+That dreamers mostly accept what waking would question is an ordinary finding, with exceptions. That the thing accepted at night shows something accepted by day is practice-testable and unproven (`canon/RIGOR_MAP.md` entry 19). Nearest neighbor: Scott Sparrow's FiveStar Method, which looks at the dreamer's assumptions and habitual responses, asks for alternatives, relives the dream, and carries the new response into the day. That is most of the shape used here, and he is credited. Christian Roesler's patterns of what the dreamer does in a dream are close to our five answers, and he is credited too. Say "ours". Never "first".

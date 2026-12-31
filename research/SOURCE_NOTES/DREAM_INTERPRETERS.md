@@ -89,6 +89,18 @@ Neither book was read whole. **Left with their teachers:** obsidian mirror gazin
 - Hill et al. 2001 (*Dreaming* 11:2; 105 volunteer clients, one session each): reading a dream as waking life or as parts of oneself did equally well; pleasant dreams gave more insight. Kolchakian and Hill 2002 (40 couples): gains were similar from one's own dream and a partner's. Malinowski and Pinto 2021 (29 people): a dream gave more exploration and insight than an event, 7.54 against 7.09.
 - Trial of our question on fourteen dreams from DreamBank series "b", in shortened form, judged by Claude without the dreamer: four, three, seven. One dreamer and one judge, so it is weak evidence.
 
+### Four talks and an article the founder sent, 2026-12-31
+
+Heard through their transcripts, which are automatic.
+
+- HealthyGamerGG (a psychiatrist), "What Your Dreams Are Actually Trying To Tell You": write the feeling at each step and ask where it is felt by day; ask what an object means to this dreamer. Source of "the moment before". His cases are recalled and unchecked. In another he takes the dreamer's role in the dream as given, where we would ask about it.
+- Rahul Jandial with Jay Shetty: reflect on the strongly felt dream that stays into the day, and let the others go; keep still on waking; dreams do not foretell. Acting dreams out in sleep can come years before Parkinson's. Checked: of 1,280 patients with this sleep disorder, 28 percent had developed parkinsonism or dementia after 3.6 years on average, and 73.5 percent of those followed for twelve (*Brain*, 2019).
+- Duncan Clarke, "Everything We Know About Dreams": LaBerge's method of returning to a remembered dream with an intention; Evan Thompson's point that a lucid dream is not always the better one. He says divorced people who recovered were active in their dreams, after Cartwright. A second account supports longer and richer dreams; the "active" part was not confirmed.
+- Theosophical Society, a talk on Gurdjieff: attention kept on the window and the chair together, and alarm clocks one learns to sleep through. Guarded by `GURDJIEFF_SELF_REMEMBERING.md`.
+- Mission Local, 2026-12-24, on dream technology in San Francisco: Sandy Pepper, a Jungian analyst, wants someone in the real world to share the dream with.
+- Found while checking: Roesler, *International Journal of Dream Research* 13(1), 2020: fifteen cases, 206 dreams, five patterns by how much the dreamer does. Against it: one man, 217 dreams, no significant link with outcome (PMC11351299).
+- Teeth dreams went with tension in the teeth on waking (r = 0.21) and not with distress, in 210 students (Rozen and Soffer-Dudek, 2018). A weak link, and a reason to ask about the body.
+
 ## Entered
 
 `practice/DREAM_INTERPRETATION.md`; `canon/RIGOR_MAP.md` entry 19. Not found in the commentaries opened: any note on the repeated verb. Assume scholars have seen it, and claim no discovery.
