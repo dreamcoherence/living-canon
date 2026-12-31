@@ -16,6 +16,7 @@
 ### Practice (2026-12-31, Seven Nights letters)
 
 - All nine letters replaced by revision 3, live from site PR 13, with the founder's full review open. Rulings SN1 and SN2 in `DECISION_LOG.md`.
+- The same day, every first-person line of the writer removed (site PR 14). Ruling SN3.
 
 ### Operations (2026-12-31, when a conversation goes out)
 

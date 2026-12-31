@@ -1011,3 +1011,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 ## 2026-12-31: Day 14 readout
 
 - **DR1, ruled by Claude under M2.** The Day 14 baseline readout goes into `strategy/CHANNEL_GROWTH_ENGINE.md` section 8, with no numbers. From now on the weekly numbers are kept in private project files, and the public weekly log gets a pointer instead. This is an interim choice, open for the founder. It changes no rule about what to make.
+
+## 2026-12-31: Seven Nights without an "I"
+
+- **SN3, founder ruling, Continuity Protocol.** "remove all the 'I' or me lines from the seven nights to avoid that issue". Live from site PR 14. Every line where the writer says I, me or my is gone, with the signature, in the Orientation, Nights Two, Four and Seven, and the Night After. Night Seven has a new opening, because his words at dawn were its opening. Read as: what the reader says or writes ("this is a dream", "What do I wish to do?") stays. Replaces the first-person part of SN1 and SN2.
+- **Open for the founder.** His full read of the letters. No line in them now speaks as him.
