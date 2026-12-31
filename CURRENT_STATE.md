@@ -31,7 +31,7 @@
 | Daily X insight | Waiting for fresh founder speech. Canon-line versions rejected 2026-12-18 | `strategy/CHANNEL_PLAYBOOKS.md` section 3 |
 | Golden artifacts | Retired 2026-12-20 | `strategy/GOLDEN_ARTIFACTS.md` |
 
-**How the work learns (since 2026-12-31).** His standing rulings are one list, `operations/automation/rules.json`. `ship.py` asks each of them about every finished piece before he sees it and again before it is published. A lasting correction goes into the list the same day (`operations/PUBLICATION_QC.md`, last section).
+**How the work learns (since 2026-12-31).** His standing rulings are one list, `operations/automation/rules.json`. `ship.py` asks each of them about every finished piece before he sees it and again before it is published. A lasting correction goes into the list the same day (`operations/PUBLICATION_QC.md`, last section). At the end of each day `/canon-daily` gathers whatever the day taught.
 
 **Bottleneck.** The founder's hours. The streams at full cadence need more than the week holds, so conversations and his own films lead, and the rest post when a piece is ready (founder, S1, 2026-12-28; `strategy/CHANNEL_PLAYBOOKS.md` section 6).
 
