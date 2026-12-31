@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Strategy (2026-12-31, follow line ruled)
+
+- The follow line is "Dream with us." Ruling BP2 in `DECISION_LOG.md`.
+
 ### Operations (2026-12-31, the Seven Nights lesson)
 
 - Two rows in `CRAFT_AND_CALIBRATION.md` section 7 and one in `THE_HUMAN_HAND.md` section 6: the founder's reactions to revisions 1 and 2 of the Seven Nights letters. The live letters are unchanged.
