@@ -26,7 +26,7 @@
 | The founder's own films (transmissions) | First set published 2026-12-28. A talk to camera is planned for 2026-12-30 | `.claude/commands/produce.md` |
 | Excavations | On hold (2026-12-29). Eight drafts, none approved; their checked sources serve replies on X | `strategy/EXCAVATIONS.md` |
 | Voices | Adopted 2026-12-27, one a week in place of a conversation clip. The film that opens with Duke Ellington was published 2026-12-30 on Instagram, X and YouTube, ahead of its January 2 date | `strategy/VOICES.md` |
-| Illumination carousel, for the turn of the year | In progress. Two quotations chosen, the rest and the look await him. Its picture is the luminous realm (`canon/ESSENCE.md`) | `strategy/CONTENT_ENGINE.md` |
+| Illumination carousel, for the turn of the year | First set finished with his photograph and caption; he posted it as a reel 2026-12-31. A second set of twenty is ready for him to post as photos | `strategy/CONTENT_ENGINE.md` |
 | One Question, Foundation carousels | Waiting (S1). Not started | `strategy/CONTENT_ENGINE.md` |
 | Daily X insight | Waiting for fresh founder speech. Canon-line versions rejected 2026-12-18 | `strategy/CHANNEL_PLAYBOOKS.md` section 3 |
 | Golden artifacts | Retired 2026-12-20 | `strategy/GOLDEN_ARTIFACTS.md` |
