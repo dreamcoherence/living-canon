@@ -92,6 +92,7 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 - Chapters: written from the edited transcript with timestamps checked against the final export, placed in the YouTube description.
 - Hand-correct the SRT for YouTube against the final cut (names, terms of art, sentence capitals).
 
+- **Mouths and words.** `dc.py qc` compares a finished file with the edit it came from. An edit assembled outside `dc.py` also has to be compared once with each speaker's own recording, because a late picture there passes every later check. Episode 2's hour runs one frame late (0.04 seconds, below what people notice) and was left as it was; two frames or more is fixed before anything is shown.
 - **Whose line is it?** Before asking the founder about a sentence, check the per-speaker transcript and say who speaks it. Episode 2 credited one of his own lines to the guest. After a cut inside a sentence, transcribe the finished file around the join: a half sentence can survive an edit that looks right.
 
 ### 3. Clip selection and edits
