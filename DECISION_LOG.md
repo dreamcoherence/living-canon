@@ -1028,3 +1028,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **XD2 a, ruled by Claude under M2.** Times: 9:00 AM, 12:15 PM, 3:25 PM US Eastern. The first sits outside the founder's 11:30 to 3:30 window of 2026-12-19, as the conversation clips do, so that the three stand more than three hours apart. Counter: the hour is a small lever, and the gap rests on readings of X's code by others. Open for him to change.
 - **XD3 a, ruled by Claude under M2** · `operations/CONTENT_AUTOMATION.md` · The approval rule for AI replies has changed at X, and automatic replies to strangers are still closed. Replies stay hand-posted.
 - No Locked file is touched.
+
+## 2026-12-31: Four talks and an article for the dream method
+
+- **DI8 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` v3.1 -> v3.2, `research/SOURCE_NOTES/DREAM_INTERPRETERS.md` · From sources the founder sent and what checking them turned up: one word kept beside each dream and read after ten; "What does the moment before look like, by day?" for a dream that returns; the feeling at each turn; an optional intention at the return; and a doctor first for anyone who acts out dreams in sleep. Counter: the method grows with each source, and it was meant to hold one question. So these are small additions inside steps that exist. Moderate. On trial until the founder reacts.
+- No Locked file is touched.
