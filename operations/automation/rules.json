@@ -13,7 +13,7 @@
     "post"
    ],
    "rule": "It stands beside the best piece of its kind he has kept. Good for a first try is not the measure.",
-   "ask": "Name the kept piece (for a film, the Ellington film). Put the two side by side. What does that one have that this lacks? If there is an answer, met is false and it goes back.",
+   "ask": "Name the kept piece (for a film, the Ellington film). Put the two side by side. What does that one have that this lacks? If there is an answer, met is false and it goes back. \"It is a different kind of piece\" is not an answer.",
    "since": "2026-12-31",
    "his_words": "we need A+ material",
    "home": "operations/THE_HUMAN_HAND.md"
@@ -84,8 +84,8 @@
     "talk",
     "post"
    ],
-   "rule": "After his notes, change what he named and nothing else.",
-   "ask": "List every difference from the version he last saw. First version: say so.",
+   "rule": "After his notes, change what he named and nothing else. An idea he did not ask for is offered in words or as a second file, never put into his cut.",
+   "ask": "List every difference from the version he last saw. Is any of it something he did not ask for? Then met is false. First version: say so.",
    "since": "2026-12-30",
    "his_words": "no don't remove stuff the last version was nearly perfect",
    "home": "operations/THE_HUMAN_HAND.md"
@@ -176,12 +176,13 @@
   {
    "id": "his-speech",
    "applies": [
-    "talk"
+    "talk",
+    "film"
    ],
-   "rule": "Anything he will speak starts from his own dictated words.",
-   "ask": "Which recording or note is it built from? Quote three of his phrases that are in it.",
-   "since": "2026-12-30",
-   "his_words": "can it be written a little bit more in my voice so it feels natural as i express it",
+   "rule": "Anything he will speak starts from his own dictated words, and on film he is speaking, not reading. Only what he said well stays in.",
+   "ask": "A talk: which recording is it built from? Quote three of his phrases in it. A film of him: which take, and is he reading in any of it? Quote the least well said sentence still in it. He does not speak in this film: say so.",
+   "since": "2026-12-31",
+   "his_words": "it's really obvious i'm reading a script right now",
    "home": "operations/THE_HUMAN_HAND.md"
   },
   {
@@ -217,9 +218,9 @@
     "film"
    ],
    "rule": "Over a voice, moving film before stills, and the strongest film we can find.",
-   "ask": "Any stills? Which clip is weakest, and what was tried in its place?",
-   "since": "2026-12-30",
-   "his_words": "make them more compelling, evocative, more beautiful, dreamlike",
+   "ask": "Any stills? Name the three weakest clips and what was tried in place of each. A reason to keep a weak one is not an answer: if it is weak, met is false.",
+   "since": "2026-12-31",
+   "his_words": "not on the level of enchantment and mythic and ethereal that we need to be",
    "home": "strategy/VOICES.md"
   },
   {
@@ -228,8 +229,8 @@
     "film",
     "episode"
    ],
-   "rule": "Joins are smooth, most of all in and out of him speaking. A slow passage stays whole. No clipped word.",
-   "ask": "Was every join watched and heard on the finished file? What did listen.py list, and what was done?",
+   "rule": "Joins are smooth, most of all in and out of him speaking. A slow passage stays whole. No clipped word. At a cut in someone talking to camera, the eyes are on the lens on both sides, and nothing is put there to hide the cut.",
+   "ask": "Was every join watched on the finished file, frame by frame? Where are the eyes before and after each one? What did listen.py list, and what was done?",
    "since": "2026-12-30",
    "his_words": "just make the clips smoother. Just the transition, especially when I'm talking",
    "home": "operations/THE_HUMAN_HAND.md"
@@ -288,7 +289,7 @@
     "episode",
     "carousel"
    ],
-   "rule": "The caption is short, opens on his words or a true detail, and never repeats the title.",
+   "rule": "A film's caption is short, opens on his words or a true detail, and never repeats the title. A carousel's may run long when he writes it.",
    "ask": "Whose words open it? What does it say that the title does not?",
    "since": "2026-12-30",
    "his_words": "don't repeat song of my soul in the caption as it's the title",
@@ -351,7 +352,8 @@
    "ask": "For each post, name the real thing and where it is. A post with none is held. A day may end with no post.",
    "since": "2026-12-31",
    "his_words": "not deep or interesting enough to post",
-   "home": "operations/CRAFT_AND_CALIBRATION.md"
+   "home": "operations/CRAFT_AND_CALIBRATION.md",
+   "retired": "2026-12-31, merged into ours-not-trivia"
   },
   {
    "id": "ours-not-trivia",
@@ -359,10 +361,11 @@
     "post"
    ],
    "by": "Claude",
-   "rule": "An original comes from him or says how we see. A true story or study about someone else, with a question or tip at the end, is trivia however well sourced.",
-   "ask": "For each post, quote the line only Dream Coherence would say, and where he said it. If any well-read account could have posted it, it is held.",
+   "rule": "Every text post is attached to something real, and it comes from him or says how we see. A true story or study about someone else, with a question or tip at the end, is trivia however well sourced. No freestanding wisdom.",
+   "ask": "For each post: the real thing behind it and where it is, and the line only Dream Coherence would say. If any well-read account could have posted it, it is held. A day may end with no post.",
    "since": "2026-12-31",
-   "his_words": "the seven originals suck they don't make the cut"
+   "his_words": "the seven originals suck they don't make the cut",
+   "home": "operations/CRAFT_AND_CALIBRATION.md"
   }
  ]
 }

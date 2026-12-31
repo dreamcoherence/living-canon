@@ -1040,3 +1040,12 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **XD5 a, ruled by Claude under M2** · `strategy/CHANNEL_PLAYBOOKS.md` section 3, `operations/automation/rules.json` (`ours-not-trivia`) · An original starts from his unscripted speech. Famous dream stories are no longer the default, and a new direction is shown as three posts, not seven. Counter: this rests on Claude's reading of one rejection, and it depends on fresh recordings. Three a day waits until he keeps some.
 - **XD6 a, ruled by Claude under M2** · `operations/CONTENT_AUTOMATION.md` · Written down: how bookmarks, replies and results change the next work. Counter: untested, since no batch and no numbers have come through it yet.
 - No Locked file is touched.
+
+## 2026-12-31: First daily run, what the day's films taught
+
+- **SP1, founder rulings on a film of him talking.** "it's really obvious i'm reading a script right now so we don't want that"; "don't do the dark screen that's too much"; no transition "where i am looking away from the camera"; "if there's something i said that wasn't perfectly articulated it shouldn't be in the film". Applied in `operations/automation/rules.json` (`his-speech`, `joins`).
+- **SP2 a, ruled by Claude under M2** · `.claude/commands/produce.md` · He is given beats in his own phrases, not a script to read. Counter: he asked for a perfect script to read straight through, and one recording is thin evidence. But the read takes were the ones he turned down. Moderate. He can still ask for a script.
+- **SH4 a, ruled by Claude under M2** · `rules.json` · Three cuts of one talk and two of the Harrison film passed `ship.py` and were sent back. The records show why. The bar was met by calling the piece a different kind of thing. Weak clips were named and then excused. An addition he had not asked for was written down and still marked as met. Joins were measured by pose, never by gaze. Each of those answers now counts as not met. Counter: harder questions can still be answered generously by the same hand that made the piece. Moderate to low confidence.
+- **Merged:** `something-real` into `ours-not-trivia`. The older row accepted any documented source, which is how seven well-sourced posts passed and were rejected. 25 rows are active.
+- **Caption rule narrowed.** Short is for films. His own caption for the carousel runs long, and he called the finished piece perfect.
+- No Locked file is touched.

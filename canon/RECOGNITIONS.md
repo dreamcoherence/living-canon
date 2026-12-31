@@ -82,6 +82,11 @@ Founder's words, lightly joined, from his statement of the essence. Source and f
 *The glorification of God is the realization of the Self is the awakening of the dream and the dynamic dance of consciousness and the context in which it's creating and communing.*
 Founder's words, on what Corbin is pointing to. It touches the locked position, so it is held here unpromoted. A reading in plain language is in `canon/THE_HEART_AND_IMAGINATION.md`, Revealing and Praise.
 
+### From the founder, 2026-12-31
+
+*The heart is the nexus, imagination is the vehicle of creation, it's all a dream, all God.*
+Founder's words, on what the lines gathered for the turn of the year carousel have in common. "All God" touches the locked position, so it is held here unpromoted. The heart as nexus is already in `canon/ESSENCE.md`.
+
 ### From the First Threshold handoff, 2026-10-23
 
 *Drawn from the 2026-10-23 First Threshold handoff. These lines were drafted in collaboration with AI and do not enter Locked until they pass the Rigor Map, the voice gate, and founder resonance. Lines marked [held elsewhere] are already stated in identity canon and need not be promoted here.*

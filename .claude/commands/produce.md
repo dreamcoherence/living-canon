@@ -32,6 +32,8 @@ Look for the moment that is happening, not the moment that is explained. His own
 - He is alone: export the recording once, then list the pieces to keep under `"cut"` in the job file. Trim pauses to about half a second, but leave the silences that carry the moment. Phone video in daylight: `"skin": 0.5`, and `"light"` on backlit pieces.
 - Correct the transcript text by ear and sense. Add every new mishearing to `operations/automation/video/terms.json`.
 - **Words that are not his own recording: script first.** He sees the script and about ten seconds of the look before a whole film is cut (2026-12-31, the first Solomon film).
+- **When he will speak it, give him beats, not a script to read.** Three to five short prompts in his own phrases, then let him talk. Cut from the take where he is talking. If a passage has to be word for word, such as scripture, he reads that passage only.
+- **Him to camera, alone:** choose the few longest passages he said well, before saving any single line. Every line saved adds a cut. Join only where his eyes are on the lens on both sides. If two passages will not join cleanly, drop one.
 - For any film with pictures over his words, or more than one source: `dc.py draft` first. Watch it, look at the joins sheet, and settle order and pictures before finishing. A picture with no `"why"` comes out.
 - `python3 operations/automation/video/dc.py setup`, then `clip`, `frames`, `cover`. Look at every sheet in `qc/`. PASS means the measured rules hold; the eye and ear still decide.
 
