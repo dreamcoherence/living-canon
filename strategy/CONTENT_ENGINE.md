@@ -100,6 +100,7 @@ The founder's 5 hours cannot grow, so the engine raises the yield of each minute
 - **Why it works.** A question asked in the audience's own words is the hook; the founder's answer is the seeing. It fits the founder-forward ruling (G1), the proof-of-human moment, and Reels and Shorts, which reward a strong first line and watch time (CHANNEL_PLAYBOOKS sections 1 and 2; moderate).
 - **Cadence.** 3 answers a week, recorded in one 10-minute sitting, inside the transmissions block of the 5 hours.
 - **Deck.** `content/drafts/ENGINE_BODY_01.md` part B: 35 questions. Claude refreshes it monthly from the comments and the zeitgeist map.
+- **One idea, several questions (DK2, 2026-12-31).** When one idea is alive for him, Claude brings it as four questions, and he answers whichever ones open: *When did you first see this?* (experience) · *Where do you notice it in ordinary life?* (observation) · *What changes when someone sees it?* (importance) · *How would a person try it tonight?* (practice). Each answer is its own piece. Never asked in a form that needs him to tell viewers what is wrong with them.
 
 ---
 

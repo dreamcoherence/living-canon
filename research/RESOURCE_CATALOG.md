@@ -660,6 +660,20 @@ A candidate Coherence Log entry surfaces from this catalog entry: the phrase *th
 
 ---
 
+## 20. Dan Koe, "How to build a personal brand as an introvert" (X article, 2026-12-31)
+
+**Source.** https://x.com/thedankoe/status/2138661934849540135. Read in full; the linked course was not. Secondary, one practitioner's advice, no data given. It promotes his own software.
+
+**What the work takes.** A stranger needs to learn who is speaking before a good line matters. One idea can be opened from several sides, which here become questions for the founder. Loved voices return to a few ideas.
+
+**What it leaves.** The enemy, the harsh truth, the fear of being left behind, post templates, and selling from the start.
+
+**Handling.** Strategy craft only. Not cited in public work. Position level E. Routed to `strategy/CHANNEL_PLAYBOOKS.md` section 3 and `strategy/CONTENT_ENGINE.md` section 6. Intake: `operations/intake/2026-12-31-koe-personal-brand.md`.
+
+**Date entered.** 2026-12-31.
+
+---
+
 ## Discarded
 
 ### Wallace (Gomde 2014) — "great encompassment" as affirmation rhyme
