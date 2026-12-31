@@ -1,10 +1,12 @@
 # Interpreting a Dream
 
-**Version 2.0, 2026-12-31. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3). For building from. Not approved public copy, and not taught.**
+**Version 3.0, 2026-12-31. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5). For building from. Not approved public copy, and not taught.**
 
 This is for reading someone else's dream with them. For reading your own in the morning, see `practice/DREAM_YOGA_PROTOCOL.md`, Reading a dream. The doctrine behind both is `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation. Sources: `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`.
 
-The work is to make a night and a day meet. The reading is finished when the person has something to do, or knows there is nothing to do.
+> "we interpret dreams to learn how to live our dreams better" (founder, 2026-12-31)
+
+The work is to make a night and a day meet, and to cross both ways. The dream comes up into the day and is heard. Then it is answered twice: by day with an act, and by night back inside the dream. The reading is finished when the person has something to do, or knows there is nothing to do.
 
 ## The question
 
@@ -30,7 +32,21 @@ A clever reading may not be what helps. In one trial of 88 sessions, offering in
 
 A method made from everybody's best can also turn to mush. So one question runs it, each teacher has one job at one moment, and the smallest version keeps three things.
 
-## The practice
+## The practice alone: one night and one day
+
+- **Cue.** The day is over.
+- **Dusk, set the day down.** Find one moment where you went along with something. See it and leave it. Write one question for the night by hand.
+- **Night, if you become lucid.** Stop. Look at what you were running from or going along with. Ask it what it wants, then do what you had not thought of doing.
+- **Dawn, carry it over.** Tell it to yourself whole before deciding what it means. Ask the question. Write one sentence.
+- **Day, answer with an act.** Small, before dark. Once, when something has hold of you: "This is a dream." Then ask what you are going along with. The day's consequences stay real.
+- **Dusk again, answer inside.** Eyes closed, return to where the dream stopped or where you went along, and do what you did not do. Change only your own part.
+- **Stopping point.** One act done, one return made, then sleep.
+- **Smallest version.** One sentence at dawn, one act.
+- **After a gap.** Begin at tonight's dusk.
+
+The order is fixed: hear the dream before answering it. A return that only flatters has skipped a step. Where the dead are present, nothing is changed. A recurring nightmare follows the table below. Nobody else in the dream is made to do anything.
+
+## The practice with someone
 
 - **Cue.** Someone has brought a dream and wants it read.
 - **Ask before sleep** (when there is a night ahead). One question, on paper, by the bed. For help, never for a forecast.
@@ -40,7 +56,7 @@ A method made from everybody's best can also turn to mush. So one question runs 
 - **Go back in.** Stop at the place with the most charge. What is underfoot, and where is it felt in the body? Say whatever comes, then return to the dream. Then see it from someone else's place in it.
 - **Ask the question.** If it is unclear: "What was strange that nobody mentioned? What did you never think of doing?" Then, if they wish, ask it of the day.
 - **Wait, then say one thing.** One sentence, offered as yours. "Tell me where it's wrong." Daniel sat silent an hour before a hard reading (Daniel 4:19).
-- **Give it something to do.** One act this week, small, reversible, and theirs to choose. Then wish the dream well.
+- **Give it something to do.** One act this week, small, reversible, and theirs to choose. And one place to go back into tonight, awake, and what they will do there. Then wish the dream well.
 - **Watch the next few dreams.** If the same thing returns, it has not been heard yet.
 - **Stopping point.** They have corrected the sentence, and there is one act or none.
 - **Smallest version.** Hear it twice, ask the question, say one sentence.
@@ -89,6 +105,10 @@ The question is never put to an illness, a loss, or something that was done to a
 - Let a fee, or a person's standing, sweeten the reading. The Talmud's Bar Hedya gave good readings to the man who paid and grief to the man who did not (Berakhot 56a).
 
 A hadith says a dream flutters over a person until it is interpreted, and then it settles, so it is told only to one who loves or one who has judgment (Abu Dawud 5020). What is said over a dream has weight.
+
+## Who the interpreter is
+
+The word is interpreter, and the practice is the crossing. "Crosser" was considered and set aside, because it is heard as someone who double-crosses. The interpreter gives the dream back like a mirror before adding anything, helps it be carried whole into the day, can wait for the next dream, and is needed less as time goes on (Synesius: each their own interpreter).
 
 ## Learning it
 

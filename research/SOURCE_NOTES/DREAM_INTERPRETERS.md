@@ -62,8 +62,25 @@ Freud was read directly (Brill's translation, Project Gutenberg 66048). The rest
 - *Temicnamictiani*, an interpreter of dreams, and *temicnamictia*, in Molina's dictionary; *temicamatl*, a book of dreams, in Motolinia. Read through Alessandro Lupo's study (Siena, pp. 209 to 225), who takes the first as one who makes dreams meet, probably by matching them to known meanings. That is not our sense of meeting night with day.
 - True and false dreams were distinguished. No dream book survives.
 - "We only come to dream": *Cantares mexicanos*, attributed to Tochihuitzin Coyolchiuhqui. The attribution is not certain.
-- No dream teaching was found that can be traced to the Toltecs of Tula. Ruiz and Sergio Magana are modern teachers. Magana says his lineage is oral and that some of its dates are not accepted by anthropologists. Most scholars hold Castaneda's don Juan to be largely or wholly invented. Do not call the practice Toltec.
+- No dream teaching was found that can be traced to the Toltecs of Tula. Ruiz and Sergio Magana are modern teachers. Magana says his lineage is oral and that some of its dates are not accepted by anthropologists. Do not call the practice Toltec in public.
+- The founder means the Nahua inheritance by the word (2026-12-31), and there is ground for it: *toltecatl* also meant an artisan, and *toltecayotl* is reported from Molina as an art of living (through Wikipedia; check Molina).
 - Senoi dream theory is not used. Domhoff shows the Senoi did not practise it.
+
+### Third version: the two wells (2026-12-31)
+
+| Source | Taken |
+|---|---|
+| Nahua sage (*tlamatini*), Codice Matritense, tr. Leon-Portilla (through IEP and Dussel) | "a big torch that does not smoke", "a mirror perforated on both sides"; helps others assume a face |
+| Maffie, "Aztec Philosophy" (IEP) | Life on earth is dreamlike because of how we perceive it, an epistemological claim |
+| Knab, *The Dialogue of Earth and Sky* (publisher's description) | Healers in San Martin Zinacapan learn to tell a dream so it can be carried "on one's back" into waking, then interpret |
+| Lupo, p. 220 n. 62 | In Naupan a frightening dream is told promptly, which is said to stop it coming true |
+| Magana, adapted chapter (Reality Sandwich, with permission of Hay House), interview (Spirit of Change, 2013) | "if you don't fix how you dream, you will never be able to fix how you live"; sowing dreams; life told to a mirror (last from a summary only) |
+| Ruiz (miguelruiz.com) | The smoky mirror |
+| Wangyal, *Tibetan Yogas of Dream and Sleep*, chapter excerpt (Matheson Trust); Lion's Roar; Stanford talk (automatic transcript) | Meaning in ordinary dreams is projected; dreams of clarity seem given; day and night train each other; five-minute evening review; changing a dream; a teacher may wait for a student's dream; "what is below the meaning" (through McFarlane) |
+| Norbu, *Dream Yoga* (Shambhala excerpt) | Dreams of clarity generally come in early morning |
+| PMC11623913 (review) | About 30% do not respond to imagery rehearsal. Influence over ordinary dreams is debated |
+
+Neither book was read whole. **Left with their teachers:** obsidian mirror gazing, masks, animal nahuals, breath counts, seed syllables, guardians. Predecessors for going back into a dream: Jung's active imagination, imagery rehearsal, Robert Moss (unread).
 
 ## Entered
 
