@@ -5,6 +5,9 @@
 ### Operations (2026-12-31, one check for every piece)
 
 - New: `operations/automation/rules.json` (his standing rulings as one list) and `operations/automation/ship.py` (asks them of a finished piece, and refuses it). `plan.py` needs a passing record and allows a quiet invitation to follow. `PUBLICATION_QC.md`, `/produce`, `/canon-capture`, `/canon-weekly`, `CLAUDE.md`, the runbook and `strategy/VOICES.md` v1.3 follow. Rulings BR1, BR2, VO3 and SH1 in `DECISION_LOG.md`.
+### Strategy (2026-12-31, brand presence)
+
+- `strategy/BRAND_PRESENCE.md` added: the handle at the opening and the close, the follow line per platform, and how it is measured. Rulings BP1 and BP2 in `DECISION_LOG.md`.
 
 ### Strategy (2026-12-30, TikTok out)
 
