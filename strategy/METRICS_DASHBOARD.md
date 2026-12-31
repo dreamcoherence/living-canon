@@ -70,3 +70,7 @@ $20k+/month.
 - **TikTok.** 6 posts, 379 views, 27 to 85 each. **X.** 15 posts with a count, 314 views.
 - **Correction to 2026-12-24.** The note that open questions travel furthest rests on two Shorts. "When we dream together" has 1,024 views on Shorts and 42 on Instagram, the fewest of the eight there. The dark room story led Instagram and has 86 on Shorts. How each app hands out views may explain more than the subject does. Moderate.
 - **Missing.** Watch time, the point where people leave, and follows for each post. Riverside does not carry them. They need the founder's signed-in browser.
+
+### 2026-12-31 (weekly run)
+
+- From this week on, the numbers are kept in the project's private files, not in this public repo (Claude's interim choice, 2026-12-31, until the founder rules otherwise). The findings are in `CHANNEL_GROWTH_ENGINE.md` section 8, under the Day 14 readout.
