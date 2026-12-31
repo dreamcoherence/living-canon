@@ -8,6 +8,8 @@ Applies to: every video, clip, cover, thumbnail, caption file, and post before i
 
 > "This should be standard operating procedure that there is a triple check to determine every aspect: sound, lighting, additional elements (transcripts / titles / etc) are all perfectly situated and embedded and fitting our goal of world class publication." (founder, 2026-12-17)
 
+**One record for every piece (since 2026-12-31).** Before the founder sees anything, `operations/automation/ship.py` asks each standing ruling in `operations/automation/rules.json` about it, and refuses until all are answered and met. The same record is checked again before publishing. See the last section.
+
 Earlier standing rules this procedure carries (founder, 2026-12-16):
 
 - Nothing is shown or published until it passes QC.
@@ -37,10 +39,10 @@ Each piece passes three separate checks. Each check is done on the rendered expo
 - [ ] Resolution matches the master: 1080×1920 for vertical, 1920×1080 or 3840×2160 for long form. The frame count matches the source edit.
 - [ ] Color and light: neutral skin, true surfaces, measured contrast. Check against the source at the same frame.
 - [ ] Skin cleanup is checked at face crop, before and after. It should be visibly cleaner, with beard, eyes, glasses, hair, and background untouched. Nothing waxy.
-- [ ] No name labels, timestamps, clock, watermark, or editor overlay anywhere.
+- [ ] No name labels in the middle of a piece, timestamps, clock, editor overlay, or another tool's watermark. Our own name is different: a quiet @dreamcoherence or dreamcoherence.com belongs at the opening and at the end (founder, 2026-12-31).
 - [ ] Stills at the first frame, the middle, the last frame, and every segment join. For the joins, open `qc/<id>-joins.jpg`, or run `dc.py joins FILE.mp4` on a film cut elsewhere. Look across each pair for light, colour, size of the figure and direction of movement.
 - [ ] Read the `not checked` lines. Each one is done by eye or ear, or named to the founder. It is never reported as passed.
-- [ ] Long form only: the title sting and the end card both render.
+- [ ] Long form: the title sting and the end card both render. Everything shorter: Dream Coherence can be read at the opening and at the end. A name at the head of a credits list is not enough.
 
 ### Pass 3: Words and placement
 
@@ -95,7 +97,7 @@ Library rule: covers keep one grid, one palette, and one type system, so the pro
 The bar the founder chose: "Hold life like a bird: firmly enough to carry it, gently enough that it stays." It works because it has one concrete image, one turn, and something the reader can practise, all in under 80 characters.
 
 - **One caption per clip, on every platform.** X adds the episode link, which counts as 23 characters, so keep the caption at 125 characters or less. Instagram adds two hashtags. The YouTube Short title is separate, and Matthew's Short titles end with " · Matthew Pirkowski".
-- **Content only.** No promos or links in clip copy: no Seven Nights, no "link in bio", no "watch the full conversation", and no credit or series tag lines. The series line appears once, in the full-episode description.
+- **Content only.** No promos or links in clip copy: no Seven Nights, no "link in bio", no "watch the full conversation", and no credit or series tag lines. One simple invitation to follow @dreamcoherence is welcome where it fits, never forced (founder, 2026-12-31). The series line appears once, in the full-episode description.
 - **Stand-alone transmission.** The line must land for someone who never plays the clip, and still point at what the clip says. Start from the speaker's own words in the clip (the transcript), then compress. Don't summarize the clip, and don't overfit to it.
 - **Cut every word that only pads.** Rejected patterns:
   - abstraction and fluff ("the art is", "always", "from there");
@@ -140,3 +142,16 @@ Each published piece gets a line in the episode's production record. The line ho
 - the publication date, kept separate from the approval.
 
 Approval, publication, and results are recorded as separate statuses.
+
+## The record every piece carries
+
+Why it exists: on 2026-12-30 a film was made with its own scripts and handed straight to posting. It went past `dc.py` and `plan.py`, so nobody was asked whether it carried our name at the opening, and it did not. The rule about the mark was written down in one file. A rule in a file is not a check.
+
+1. `python3 operations/automation/ship.py new film studio/<piece>/ship.json <finished file>` writes one question for each ruling that applies, and makes a sheet of the first and last seconds. Kinds: film, episode, carousel, page, letter, document, talk.
+2. For each question set `met` to true or false and write what you saw, with the time, slide or line. Put the title, the caption and any other public words in `copy`. If a ruling is not met, fix the piece. Only his own words excuse it (`his_ok`).
+3. `ship.py check <ship.json>` before he sees it. It remembers the exact files and words he is shown.
+4. After his go, put his words and the date in `go`, and run `ship.py check <ship.json> --ship` immediately before publishing or scheduling. If a file or a caption changed since he saw it, it stops.
+5. Whoever publishes asks for that pass, also when another thread hands the piece over. `plan.py` will not build a clean sheet without it.
+6. When he corrects something that will come up again, change `rules.json` the same day, with his words and the file the rule lives in. The next piece of any kind is then asked about it. A note about one piece goes in the taste record only.
+
+Its limit: the record proves that someone answered, not that they saw well. The eye and the ear still decide.
