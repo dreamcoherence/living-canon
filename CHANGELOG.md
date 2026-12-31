@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2026-12-31, the Seven Nights lesson)
+
+- Two rows in `CRAFT_AND_CALIBRATION.md` section 7 and one in `THE_HUMAN_HAND.md` section 6: the founder's reactions to revisions 1 and 2 of the Seven Nights letters. The live letters are unchanged.
+
 ### Operations (2026-12-31, one check for every piece)
 
 - New: `operations/automation/rules.json` (his standing rulings as one list) and `operations/automation/ship.py` (asks them of a finished piece, and refuses it). `plan.py` needs a passing record and allows a quiet invitation to follow. `PUBLICATION_QC.md`, `/produce`, `/canon-capture`, `/canon-weekly`, `CLAUDE.md`, the runbook and `strategy/VOICES.md` v1.3 follow. Rulings BR1, BR2, VO3 and SH1 in `DECISION_LOG.md`.
