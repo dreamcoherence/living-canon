@@ -913,3 +913,9 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **Living tier and pointers.** `practice/PRACTICE_OS.md` (I Am inquiry), `CURRENT_STATE.md`, term collisions, intake.
 - **Closed from the open list of 2026-12-29.** "Showing" for theophanic (now Revealing, GC21), and the wording of Perfect Nature. How people receive the guide stays open.
 - **To watch.** `practice/THREE_BODIES.md` places Perfect Nature inside the spiritual body and the Witness outside all three. With the guide's wording that needs a second look when the founder reacts to that file. It is left as it stands.
+
+## 2026-12-31: Brand presence and the follow invitation
+
+- **Founder direction.** Dream Coherence should quietly mark every piece at the opening and the end, with an elegant invitation to follow, "not blasted, not forced", so that viewers become followers. This loosens the earlier "no promos" copy rule for the follow line only.
+- **BP1, ruled by Claude under M2.** The specifics are in `strategy/BRAND_PRESENCE.md`: the handle in the house type for the first and last 3 seconds; no end card on short clips; the handle on closing credits and long-form end cards; one follow line per caption; the measure is follows per 1,000 views.
+- **BP2, open for the founder.** The follow line's wording (A "Dream with us." or B "Follow to become lucid within the dream of life."). A runs until he chooses.

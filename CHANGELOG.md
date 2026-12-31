@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Strategy (2026-12-31, brand presence)
+
+- `strategy/BRAND_PRESENCE.md` added: the handle at the opening and the close, the follow line per platform, and how it is measured. Rulings BP1 and BP2 in `DECISION_LOG.md`.
+
 ### Strategy (2026-12-30, TikTok out)
 
 - TikTok leaves the goal and the channel plan: `CLAUDE.md`, `CURRENT_STATE.md`, the growth engine, the playbooks, the personas, the content engine, the episode runbook's handle line, `CONTENT_AUTOMATION.md`, and `plan.py`'s default platforms. The sections on TikTok stay as a record. Ruling TT1 in `DECISION_LOG.md`.
