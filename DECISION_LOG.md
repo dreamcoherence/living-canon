@@ -913,3 +913,9 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **Living tier and pointers.** `practice/PRACTICE_OS.md` (I Am inquiry), `CURRENT_STATE.md`, term collisions, intake.
 - **Closed from the open list of 2026-12-29.** "Showing" for theophanic (now Revealing, GC21), and the wording of Perfect Nature. How people receive the guide stays open.
 - **To watch.** `practice/THREE_BODIES.md` places Perfect Nature inside the spiritual body and the Witness outside all three. With the guide's wording that needs a second look when the founder reacts to that file. It is left as it stands.
+
+## 2026-12-31: How guests are invited
+
+- **Founder (2026-12-30).** On the written email invitations: "this is not what i want... i want a stylized pdf that people see and go oh that's awesome i want in on that... and i will share the context for each invite that can then be assimilated accordingly". On the first PDF (2026-12-31): "yes it's pretty good ... it's a solid draft", with a request that the copy make it "a valuable use of my time".
+- **GI1 a, ruled by Claude under M2, applying his words.** `operations/EPISODE_RUNBOOK.md`, Before the recording · the invite step, a short email with a link -> a designed PDF for one person, its note written only from the context he gives. Counter: some people do not open attachments from strangers, so the message that carries it still has to stand alone in two or three lines. Moderate.
+- **Living tier.** One reading in `operations/THE_HUMAN_HAND.md` section 6. The final design still awaits his yes.
