@@ -34,6 +34,37 @@
 - "All dreams follow the mouth" is a claim about power over outcomes. We take from it only that a reading affects the person who hears it.
 - Aristotle was arguing that most such dreams are coincidences.
 
+## Added for the second version (2026-12-31)
+
+Freud was read directly (Brill's translation, Project Gutenberg 66048). The rest was read in excerpts or through others, as marked.
+
+| Source | Taken | Left |
+|---|---|---|
+| Freud, *The Interpretation of Dreams* | Asks for a second telling and starts where the words change. Say what comes, without judging it. The Irma dream and his pages on it. A dream has a point where it is "unfathomable" | That a dream is always a disguised wish |
+| Jung, *Man and His Symbols*; CW 8, 16, 18 (excerpts) | "Let's get back to your dream. What does the dream say?" Great dreams; the series; what attitude it answers | Compensation as a law. Domhoff finds no systematic support and more continuity with waking life |
+| Perls (through O'Mahony, iahip.org) | See the dream from each figure in it | That every figure is only the dreamer |
+| Hillman (through aworkinglibrary.com) | An interpretation can replace the dream | Keeping it out of the day |
+| Johnson, *Inner Work* (through a review) | A small act done with the body | |
+| Ibn Arabi, *Fusus*, chapter of Isaac (web translation) | Interpretation carries the form seen into another form | Fixed meanings |
+| Quran 12:43 | The king's verb for interpreting is from the root ayn-ba-ra, to cross (corpus.quran.com; Wiktionary) | |
+| Berakhot 55b (through Wikipedia) | Three friends answer that the dream is good and may it be good | The decree from heaven |
+| Tenzin Wangyal Rinpoche (Lion's Roar) | By day, "Is this a dream?" | |
+| Brihadaranyaka 4.3.9 to 10 (Max Muller) | The dreamer dreams by their own light and makes the roads and horses | |
+| Synesius, *On Dreams* 12 (livius.org) | Night books beside day books; each their own interpreter | Divination |
+| Ruiz, *The Four Agreements* (excerpts) | Agreements; "the mind dreams twenty-four hours a day" | His account of Toltec history |
+| Dream incubation: Northwestern, 2026, 20 people (news release) | Puzzles that appeared in dreams were solved 42% against 17%. Sound cues were used, and cause is not shown | |
+
+### Nahua sources, and the word Toltec
+
+**Not public prose.** `research/BOUNDARIES/INDIGENOUS_WITNESS_AND_LANGUAGE.md` still holds the Nahua audit open, and this note does not close it.
+
+- People and period: Nahua of central Mexico, sixteenth-century sources, and present-day Nahua of the Sierra Norte de Puebla.
+- *Temicnamictiani*, an interpreter of dreams, and *temicnamictia*, in Molina's dictionary; *temicamatl*, a book of dreams, in Motolinia. Read through Alessandro Lupo's study (Siena, pp. 209 to 225), who takes the first as one who makes dreams meet, probably by matching them to known meanings. That is not our sense of meeting night with day.
+- True and false dreams were distinguished. No dream book survives.
+- "We only come to dream": *Cantares mexicanos*, attributed to Tochihuitzin Coyolchiuhqui. The attribution is not certain.
+- No dream teaching was found that can be traced to the Toltecs of Tula. Ruiz and Sergio Magana are modern teachers. Magana says his lineage is oral and that some of its dates are not accepted by anthropologists. Most scholars hold Castaneda's don Juan to be largely or wholly invented. Do not call the practice Toltec.
+- Senoi dream theory is not used. Domhoff shows the Senoi did not practise it.
+
 ## Entered
 
 `practice/DREAM_INTERPRETATION.md`; `canon/RIGOR_MAP.md` entry 19. Not found in the commentaries opened: any note on the repeated verb. Assume scholars have seen it, and claim no discovery.

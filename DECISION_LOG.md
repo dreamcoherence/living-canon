@@ -976,3 +976,10 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **Counter.** Someone partway through the week gets the last letters of the new set after the first letters of the old one. They still make sense alone (moderate confidence).
 - **To undo.** The earlier letters are `netlify/functions/letters-content.js` at site commit ed80bef.
 - **Open for the founder.** Read the nine letters, first the lines that say "I".
+
+## 2026-12-31: The dream method, second version
+
+- **Founder (2026-12-31).** "creating our methodology... pull from the toltecs and jung and freud and find all the greatest dream interpretation techniques and perspectives and get esoteric and mystical and practical with it and let's build our methodology first".
+- **DI3 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` · v1.0 -> v2.0. Kept: the question, the weight on hearing, the cases where it changes, the limits. Added: three depths of the question, asking before sleep, five kinds of dream, going back in, the blessing, the Irma case. Counter: a synthesis of many masters tends toward mush, and more technique has not been shown to help. So one question runs it, and the smallest version is three things. Moderate. Untested, and the founder has not reacted.
+- **DI4 a, ruled by Claude under M2** · The practice is not called Toltec, and the Nahua material stays in the source note while its audit is open. "The Crossing" is an internal working name.
+- Rigor Map 19 stands, with no public language permitted. No Locked file is touched.
