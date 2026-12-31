@@ -6,7 +6,7 @@
   ship.py check OUT.json --ship               before it is published: his go is in it, and the files are the ones he saw
   ship.py rules                               the rulings and the files they live in
 
-KIND: film, episode, carousel, page, letter, document or talk. The rulings are in
+KIND: film, episode, carousel, page, letter, document, talk or post (a day's text posts, one file). The rulings are in
 rules.json. Adding a row there changes what the next piece is asked, whoever makes it.
 
 A set cut from one recording can share one record: name every file, and give copy a
@@ -27,8 +27,8 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, "tools"))
 from dc_lint import lint_text  # noqa: E402
 
-KINDS = ["film", "episode", "carousel", "page", "letter", "document", "talk"]
-PUBLISHED_WITH_COPY = {"film", "episode", "carousel"}
+KINDS = ["film", "episode", "carousel", "page", "letter", "document", "talk", "post"]
+PUBLISHED_WITH_COPY = {"film", "episode", "carousel", "post"}
 PROMO = re.compile(r"seven nights(?! (without|in the dark|alone))|link in bio|subscribe", re.I)
 
 
@@ -125,7 +125,7 @@ def main():
             sys.exit(f"{out} exists. Edit it, or name another file")
         base = os.path.dirname(os.path.abspath(out))
         rec = dict(kind=kind, files=[os.path.relpath(os.path.abspath(f), base) for f in files],
-                   copy=dict(title="", caption=""), conversation=False, guest_yes="",
+                   copy={"post 1": ""} if kind == "post" else dict(title="", caption=""), conversation=False, guest_yes="",
                    answers={r["id"]: dict(rule=r["rule"], ask=r["ask"], met=None, answer="") for r in rules(kind)},
                    go=dict(date="", words=""))
         json.dump(rec, open(out, "w"), indent=1, ensure_ascii=False)

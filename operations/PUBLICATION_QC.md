@@ -147,7 +147,7 @@ Approval, publication, and results are recorded as separate statuses.
 
 Why it exists: on 2026-12-30 a film was made with its own scripts and handed straight to posting. It went past `dc.py` and `plan.py`, so nobody was asked whether it carried our name at the opening, and it did not. The rule about the mark was written down in one file. A rule in a file is not a check.
 
-1. `python3 operations/automation/ship.py new film studio/<piece>/ship.json <finished file>` writes one question for each ruling that applies, and makes a sheet of the first and last seconds. Kinds: film, episode, carousel, page, letter, document, talk.
+1. `python3 operations/automation/ship.py new film studio/<piece>/ship.json <finished file>` writes one question for each ruling that applies, and makes a sheet of the first and last seconds. Kinds: film, episode, carousel, page, letter, document, talk, post. A day's text posts for X share one record: one file, and one entry in `copy` for each post (2026-12-31).
 2. For each question set `met` to true or false and write what you saw, with the time, slide or line. Put the title, the caption and any other public words in `copy`. If a ruling is not met, fix the piece. Only his own words excuse it (`his_ok`).
 3. `ship.py check <ship.json>` before he sees it. It remembers the exact files and words he is shown.
 4. After his go, put his words and the date in `go`, and run `ship.py check <ship.json> --ship` immediately before publishing or scheduling. If a file or a caption changed since he saw it, it stops.
