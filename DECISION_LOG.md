@@ -1003,6 +1003,15 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **DI7 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` v3.0 -> v3.1, `canon/RIGOR_MAP.md` entry 19 · A wider question, "How did you live in there?", goes before "What did you go along with?", with five answers and a next question for each. The narrow question had found nothing in seven of fourteen ordinary dreams. Counter: five branches are harder to hold in mind than one question, and the trial is one dreamer judged by one reader. Moderate. On trial until the founder reacts.
 - **Correction.** Scott Sparrow's method is closer to ours than DI1 said, and is credited so.
 
+## 2026-12-31: Conversation clips in three days
+
+- **RW2, founder ruling.** "make the clips to follow public monday through wednesday, assimilate them into the best timeline according to that window". Episode 2's six clips move from Monday to Saturday to January 4, 5 and 6. The episode stays on Sunday, January 3, 11:11 AM.
+- **TM2 a, ruled by Claude on the founder's instruction** · `operations/PUBLICATION_QC.md`, `operations/EPISODE_RUNBOOK.md` section 6, `strategy/CHANNEL_PLAYBOOKS.md` section 6, `operations/automation/plan.py --daily` · TM1's one clip a day, X at 9:30 AM, Shorts and Reels at 6:00 PM -> two clips a day: X at 9:00 and 11:00 AM, Shorts and Reels at 12:00 and 6:00 PM US Eastern. Basis: the same Buffer studies as TM1, taking the two best separate hours on each channel. This sets aside "one Reel a day" (founder, 2026-12-19) for conversation clips, because five Reels do not fit in three days otherwise. Counter: two clips on one day compete for the same small audience, and the hour itself is a small lever (low to moderate confidence). The trial is still read after two weeks.
+- No Locked file is touched.
+## 2026-12-31: Day 14 readout
+
+- **DR1, ruled by Claude under M2.** The Day 14 baseline readout goes into `strategy/CHANNEL_GROWTH_ENGINE.md` section 8, with no numbers. From now on the weekly numbers are kept in private project files, and the public weekly log gets a pointer instead. This is an interim choice, open for the founder. It changes no rule about what to make.
+
 ## 2026-12-31: Seven Nights without an "I"
 
 - **SN3, founder ruling, Continuity Protocol.** "remove all the 'I' or me lines from the seven nights to avoid that issue". Live from site PR 14. Every line where the writer says I, me or my is gone, with the signature, in the Orientation, Nights Two, Four and Seven, and the Night After. Night Seven has a new opening, because his words at dawn were its opening. Read as: what the reader says or writes ("this is a dream", "What do I wish to do?") stays. Replaces the first-person part of SN1 and SN2.

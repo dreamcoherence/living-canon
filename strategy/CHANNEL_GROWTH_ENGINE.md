@@ -272,6 +272,13 @@ Claude runs these in the Friday metrics read. The founder sees one line per chan
 | 63 | 2027-02-16 | Expand only what keeps working on new material |
 | 100 | 2027-03-25 | Full readout per channel: totals, pace, practice evidence, cost, and what earns the next window |
 
+**Day 14 readout (taken in the 2026-12-31 weekly run; the numbers are in private project files).**
+
+- *Channels.* All three grew from the baseline. None will reach 10k on its current trailing pace. Required pace is more than twice trailing pace on all three, so if that holds on Jan 7 the distribution trigger fires. TikTok is out of the plan (ruling TT1).
+- *Formats.* So far, finished films with a story or a found voice (the dark room films, the Ellington Voices film) earn nearly all the follows we can trace to a post. Short advice clips earn almost none. This is a hint, not a rule, until about 30 posts have watch time. Views mostly reflect how each app gives out reach, not the subject.
+- *Distribution.* At this scale, organic volume alone cannot close the gap. Guests, Collabs and reposts carry the plan (section 1), and none of them has been used yet. Roger's episode (Jan 3) is the first test of a guest repost.
+- *Reading for Day 35.* Follows per 1,000 views by format on Roger's clips against episode 1, and the two-week timing trial (TM1).
+
 
 ---
 
