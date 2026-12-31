@@ -193,7 +193,7 @@ Release day:
 Mechanics (Riverside MCP):
 - `social_upload_create` with `sessionId` (uploaded final) and `thumbnailMediaId` (cover) for YouTube and Instagram. X takes no thumbnail.
 - `social_update_upload` changes a scheduled post in place: `scheduledAt` to move it, `publishNow` to post it at once, `xData.text` or `instagramData.caption` to change copy. It keeps the cover. Use it rather than cancelling and re-creating.
-- It can swap the video of a post made from an edit: send the new edit's id as `clipId` once its export has finished. A small change to a finished hour (a name on the closing card) needs no new upload: clone the edit, lay the changed seconds over it with `editing_insert_overlay`, export, swap.
+- It can swap the video of a post made from an edit: send the new edit's id as `clipId` once its export has finished. A small change to a finished hour (a name on the closing card) needs no new upload: clone the edit, lay the changed seconds over it with `editing_insert_overlay`, set it to full size with `modify_scale` (it goes in at 90% and the card visibly shrinks), export, look at the join on the rendered file, swap.
 - It cannot swap the video of a `sessionId` post. To replace a file: upload the new final as a recording, create the post again with the same copy, time, and cover, confirm it reads SCHEDULED, then cancel the old upload.
 - `social_list_uploads` with the studio and production ids finds every post; read the `editable` and `cancellable` flags, not the status.
 - A live post cannot be edited or deleted through Riverside. The founder deletes it on the platform.
