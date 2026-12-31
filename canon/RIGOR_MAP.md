@@ -253,7 +253,8 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Strongest counterargument:** Accepting the absurd may be only how a dreaming brain works, the same for everyone, so it says nothing about this person. And offering readings at all has not been shown to help more than listening does.
 - **Support:** Reduced reflection in ordinary dreams; people's lasting concerns recur in their dreams (Domhoff). Sparrow's method works with the dreamer's assumptions. `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`.
 - **Where it breaks:** In grief, in trauma, and wherever the question becomes a charge of blindness. If people cannot tell their own reading from one written for a stranger, the claim has failed in our hands.
-- **Confidence:** High that the question gets people to look again. Low to moderate that what it finds is particular to them.
+- **Trial, 2026-12-31:** On fourteen dreams of one person it opened four and found nothing in seven. It is not a question for every dream.
+- **Confidence:** Moderate that the question gets people to look again. Low to moderate that what it finds is particular to them.
 - **Refined claim:** Asking what was gone along with, in a dream and then in a day, is a good way to notice an assumption.
 - **Ethics and safety:** Moderate to high. Suggestion, dependence, crisis, other people's privacy.
 - **Permitted public language:** none yet. It waits for the founder's trial.
