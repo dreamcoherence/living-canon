@@ -18,7 +18,7 @@ Begin every session by reading:
 
 Before writing anything public (post, reply, caption, page, email, practice), or explaining what Dream Coherence is, also read `operations/CRAFT_AND_CALIBRATION.md`.
 
-Before making anything the founder will see, in any medium, open `operations/THE_HUMAN_HAND.md`; for images, film and layout also `MAKING_OS.md` B5 to B8. Before showing it, give it the last look in section 5. No trace of machine making is a standing rule (founder, 2026-12-27).
+Before making anything the founder will see, in any medium, open `operations/THE_HUMAN_HAND.md`; for images, film and layout also `MAKING_OS.md` B5 to B8. Before showing it, give it the last look in section 5. No trace of machine making is a standing rule (founder, 2026-12-27). Then run `python3 operations/automation/ship.py` on it: it asks every standing ruling in `operations/automation/rules.json`, and a piece that does not pass is not shown, scheduled or published, whatever tool made it. When he corrects something that will come up again, add it to `rules.json` the same day.
 
 Then produce a Founder Brief.
 
