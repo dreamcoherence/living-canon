@@ -1,8 +1,10 @@
 # Interpreting a Dream
 
-**Version 1.0, 2026-12-31. Governed. First version, untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1). For building from. Not approved public copy, and not taught.**
+**Version 2.0, 2026-12-31. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3). For building from. Not approved public copy, and not taught.**
 
 This is for reading someone else's dream with them. For reading your own in the morning, see `practice/DREAM_YOGA_PROTOCOL.md`, Reading a dream. The doctrine behind both is `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation. Sources: `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`.
+
+The work is to make a night and a day meet. The reading is finished when the person has something to do, or knows there is nothing to do.
 
 ## The question
 
@@ -14,27 +16,57 @@ Then the same question is asked of the day.
 
 It belongs to this work because it is lucidity used as a way of reading. A lucid dreamer has caught the thing they were going along with (`canon/LEXICON.md`, Lucidity). It is also where Goddard's assumption can be found: what is assumed without noticing is what a person lives from.
 
+### Three depths
+
+1. **What did you go along with?** The strange thing nobody in the dream objected to. Ask it every time.
+2. **Who did you take yourself to be?** Late, guilty, eleven years old, and never doubted. Goddard's assumption, and what Ruiz calls an agreement. Ask it once the first has landed.
+3. **What were you seeing it by?** The eyes were shut and the room was dark, and the dream was lit. Brihadaranyaka 4.3.9 says the dreamer dreams "by his own light". That the dream is lit is something anyone can notice. That this light is the Self is the Upanishad's teaching, and is offered as one. Ask it only of someone ready to sit with it, and let it go unanswered.
+
+Each is then asked of the day.
+
 ## The strongest objection
 
 A clever reading may not be what helps. In one trial of 88 sessions, offering interpretations made no overall difference compared with mostly holding back. So the weight here is on hearing and asking, and the reading is one sentence.
 
+A method made from everybody's best can also turn to mush. So one question runs it, each teacher has one job at one moment, and the smallest version keeps three things.
+
 ## The practice
 
 - **Cue.** Someone has brought a dream and wants it read.
+- **Ask before sleep** (when there is a night ahead). One question, on paper, by the bed. For help, never for a forecast.
 - **See the person.** Look at them before asking for the dream. Joseph notices two sad faces in a prison before he hears a word (Genesis 40:6 to 7).
 - **Hear it twice.** They tell it, then tell it again. Notice what is added. Give it back in their words, with nothing of yours, until they say that is it.
+- **Ask what kind of dream it is.** See the table. The person usually has a view.
+- **Go back in.** Stop at the place with the most charge. What is underfoot, and where is it felt in the body? Say whatever comes, then return to the dream. Then see it from someone else's place in it.
 - **Ask the question.** If it is unclear: "What was strange that nobody mentioned? What did you never think of doing?" Then, if they wish, ask it of the day.
 - **Wait, then say one thing.** One sentence, offered as yours. "Tell me where it's wrong." Daniel sat silent an hour before a hard reading (Daniel 4:19).
-- **Give it something to do.** One act this week, small, reversible, and theirs to choose.
+- **Give it something to do.** One act this week, small, reversible, and theirs to choose. Then wish the dream well.
+- **Watch the next few dreams.** If the same thing returns, it has not been heard yet.
 - **Stopping point.** They have corrected the sentence, and there is one act or none.
-- **Smallest version.** Hear it twice, and ask the question.
+- **Smallest version.** Hear it twice, ask the question, say one sentence.
 - **After a gap.** Begin with whatever dream comes next.
+
+## Five kinds of dream
+
+| Kind | How it is known | What to do |
+|---|---|---|
+| Leftovers | Yesterday, shuffled, with little feeling | Enjoy it. Do not make it mean something |
+| Working | Something in it bothers them | The whole practice |
+| Great | Rare, and remembered for years | Do not shrink it to a message. Set beside it an old story in which the same thing happens. Let it take months |
+| Visit | Someone who has died is there | Ask what it was like to be with them, and stop there unless they want to go on |
+| Wound | The same nightmare again | No interpretation. See the table further down |
+
+The sorting is ours. That each master is mostly right about one kind is a working guess, of moderate confidence.
 
 ## The case it is built from
 
 Genesis gives Pharaoh's dream as it happened and again as he tells it. In the telling he adds that when the thin cattle had eaten the fat, "it could not be known that they had eaten them" (41:21). Joseph answers that "the plenty shall not be known in the land" (41:31), with the same Hebrew verb. The wise men had been told the dream too (41:8, 41:24). Joseph gives the king his own detail back.
 
 Pharaoh's part in the dream is to stand on the bank and watch. Joseph's counsel gives him something to do. The echo of the verb is in the text. This reading of the bank is ours.
+
+## A second case: Freud's dream of Irma, 1895
+
+Freud reproaches a patient at a party, and she answers, "If you only knew what pains I now have." He and other doctors examine her and discuss her. In the dream as he wrote it, nobody answers her and she does not speak again. Freud reads a wish to be cleared of blame, and that reading stands. Ours adds what he went along with: her words went unanswered. In the dream he also feels the bad place in his own shoulder. The sentence would be, "She told you how much it hurts, and everyone in the room had an answer except to her." He cannot correct it, so it illustrates the practice and is no evidence for it.
 
 ## Where the question changes
 
