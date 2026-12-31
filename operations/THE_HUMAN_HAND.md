@@ -79,6 +79,7 @@ Append-only. One row for each piece read closely, and one for each founder react
 | 2026-12-29 | Lines about the founder, first set | A list of jobs and institutions | "none of those are good enough" |
 | 2026-12-29 | Episode 2, first copy | The skin treatment landed on the guest | "nothing needs to be done to... any guests face". For his own: "clear and shine-free... like bronze and beautiful and natural" |
 | 2026-12-30 | Episode 2, covers: a real shared laugh on the main one, one person alone on each test cover | The laugh is theirs, caught between sentences | "great work picking the photos"; test covers "should be of both ... and totally different from the original". Remade so |
+| 2026-12-31 | Podcast invitation as a PDF, first design | One Thomas Cole painting in its own color through every page, the guest's name in its sky, two people laughing in a real recording | "it's a solid draft"; "you got a nice shot of me and him where we look really good and happy". Asked that the copy make a guest feel it is "a valuable use of my time". The twenty plain emails before it: "this is not what i want" |
 
 ## 7. What only he can give
 
