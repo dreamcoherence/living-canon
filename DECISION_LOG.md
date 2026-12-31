@@ -947,3 +947,9 @@ Everything listed as open above this line is closed unless it appears here. Clos
 ## 2026-12-31: The follow line
 
 - **BP2, founder ruling a.** Captions end with "Dream with us." (Instagram and YouTube add "@dreamcoherence"; X does not). The founder chose it on a decision card. `strategy/BRAND_PRESENCE.md` section 2 now records it as ruled; `plan.py` already uses it.
+
+## 2026-12-31: An email for the guide, and one list
+
+- **EM1, founder ruling.** "anyone that gets perfect nature should have to give us their email and we should be holding an ongoing database of emails. figure out most elegant way to do this." The page was shown and he chose "Publish it" the same day. This replaces the open page of 2026-12-30. The words of the guide are unchanged.
+- **EM2 a, ruled by Claude under M2.** How it is done: the title and opening passage stay free; one field; the rest opens in place and a copy comes by email; one Beehiiv list with a tag; the guide does not start Seven Nights. Counter: fewer people will read the guide, and some will leave at the field (high confidence). Accepted, because a follower belongs to the platform and an address does not. To watch: visits to the page against addresses given.
+- **Closes** "How people receive the meditation guide" on the open list of 2026-12-29. S2 still keeps promotion out of clip copy. No Locked file is touched.

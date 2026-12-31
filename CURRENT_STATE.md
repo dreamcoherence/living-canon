@@ -37,7 +37,7 @@
 
 **Added to the canon 2026-12-29**
 - Goddard and Corbin from the books, with *theophanic* in the founder's sense, called Revealing (GC1 to GC21); the luminous realm (LR1); Nisargadatta (NM1 to NM3); Yoga Vasistha and commitment (SP1 to SP4). Lexicon is at v1.11.
-- The Perfect Nature meditation guide is approved and live at dreamcoherence.com/perfect-nature (founder, 2026-12-30). Its words set the canon's (GC22).
+- The Perfect Nature meditation guide is approved and live at dreamcoherence.com/perfect-nature (founder, 2026-12-30). Since 2026-12-31 its opening is free to read and the rest opens for an email address, with a copy sent by email; the Practice page links to it. Its words set the canon's (GC22).
 - First versions of two separate modalities: `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`. Untested, and he has not reacted to them. Not taught, and not in the course.
 
 **Open for the founder**
