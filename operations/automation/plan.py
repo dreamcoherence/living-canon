@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
 """Turn a finished job into a posting sheet that already obeys the standing rules.
 
-  plan.py JOB.json --start 2026-12-30 [--per-day 2] [--skip 2027-01-01 ...] [--queue QUEUE.json] [--release]
+  plan.py JOB.json --start 2026-12-30 [--per-day 2] [--skip 2027-01-01 ...] [--queue QUEUE.json] [--release] [--daily]
 
 Writes SCHEDULE.md (what the founder approves) and schedule.json (the exact
 arguments for Riverside's social_upload_create) into the job's "out" folder.
+--daily is the rhythm for conversation clips since 2026-12-31: one clip a day, X at
+9:30 AM and Shorts and Reels at 6 PM. With --release the clips start the day after.
 Nothing is posted from here. QUEUE.json is the saved output of Riverside's
 social_list_uploads for the same weeks, so new posts never land on taken slots.
 
@@ -26,6 +28,7 @@ import ship  # noqa: E402
 
 ET = ZoneInfo("America/New_York")
 SLOTS = [dt.time(11, 30), dt.time(13, 30), dt.time(15, 25)]     # founder window, 11:30 AM to 3:30 PM ET
+DAILY = {"X": dt.time(9, 30)}, dt.time(18, 0)                   # --daily: X, then everything else (TM1, 2026-12-31)
 FIXED_HOLIDAYS = {(12, 24), (12, 25), (1, 1), (7, 4)}
 STUDIO = "6b21a20fb146ee2a5725ab77"
 # Dream Coherence accounts only. The founder's personal Instagram is also connected in Riverside and is never a target.
@@ -157,6 +160,7 @@ def main():
     ap.add_argument("--skip", nargs="*", default=[])
     ap.add_argument("--queue")
     ap.add_argument("--release", action="store_true", help="put the full episode and its announcement first")
+    ap.add_argument("--daily", action="store_true", help="one clip a day at the evening hours of TM1")
     a = ap.parse_args()
     job = json.load(open(a.job))
     job["_dir"] = os.path.dirname(os.path.abspath(a.job))
@@ -165,13 +169,14 @@ def main():
     bad = {c["id"]: p for c in clips if (p := problems(job, c))}
     skip = {dt.date.fromisoformat(d) for d in a.skip}
     taken, reels = set(), set()
+    clip_slots = [DAILY[1]] if a.daily else SLOTS
     if a.queue:
         q = json.load(open(a.queue))
         for u in q.get("uploads", q.get("items", q)) if isinstance(q, dict) else q:
             when = u.get("targetDate") or u.get("scheduledAt")
             if when and u.get("status") != "FAILED":
                 t = dt.datetime.fromisoformat(when.replace("Z", "+00:00")).astimezone(ET)
-                taken |= {(t.date(), s) for s in SLOTS if abs((t - dt.datetime.combine(t.date(), s, ET)).total_seconds()) < 3600}
+                taken |= {(t.date(), s) for s in {*SLOTS, *clip_slots} if abs((t - dt.datetime.combine(t.date(), s, ET)).total_seconds()) < 3600}
                 if u.get("platform") == "INSTAGRAM":        # one Reel a day
                     reels.add(t.date())
     day, left, slots = dt.date.fromisoformat(a.start), list(clips), []
@@ -181,9 +186,11 @@ def main():
             day += dt.timedelta(1)
         release, ep_bad = dt.datetime.combine(day, SLOTS[0], ET), episode_problems(job)
         taken.add((day, SLOTS[0]))
+    if a.release and a.daily:
+        day += dt.timedelta(1)
     while left:
         if not holiday(day) and day not in skip:
-            for s in [s for s in SLOTS if (day, s) not in taken][:a.per_day]:
+            for s in [s for s in clip_slots if (day, s) not in taken][:a.per_day]:
                 # next clip in order, unless it needs a Reel and today already has one
                 c = next((c for c in left[:2] if "Instagram" not in c["platforms"] or day not in reels), None)
                 if c:
@@ -209,8 +216,9 @@ def main():
     for t, c in slots:
         md += [f"## {t:%a %b} {t.day}, {t:%I:%M %p} · {c['title']}".replace(", 0", ", "), ""]
         for plat, data, text in posts_for(job, c):
-            md += [f"**{plat}** {HANDLE[plat]}, public", *(f"> {l}" for l in text.split("\n")), ""]
-            call = dict(platform=plat, studioId=STUDIO, platformAccountId=ACCOUNTS[plat], scheduledAt=t.isoformat(),
+            at = dt.datetime.combine(t.date(), DAILY[0].get(plat, t.time()), ET) if a.daily else t
+            md += [f"**{plat}** {HANDLE[plat]}, public" + (f", {at:%I:%M %p}" if a.daily else ""), *(f"> {l}" for l in text.split("\n")), ""]
+            call = dict(platform=plat, studioId=STUDIO, platformAccountId=ACCOUNTS[plat], scheduledAt=at.isoformat(),
                         sessionId=c.get("session", "UPLOAD FIRST"), **data)
             if plat in ("YouTube", "Instagram"):
                 call["thumbnailMediaId"] = c.get("cover_media", "UPLOAD FIRST")

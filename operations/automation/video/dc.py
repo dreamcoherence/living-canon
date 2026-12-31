@@ -85,12 +85,14 @@ def setup():
             os.replace(f"{HOME}/{name}.part", f"{HOME}/{name}")
     from fontTools.ttLib import TTFont
     from fontTools.varLib.instancer import instantiateVariableFont
-    out = f"{HOME}/fonts/DCGaramondSB.ttf"
-    if not os.path.exists(out):
-        f = instantiateVariableFont(TTFont(f"{HOME}/EBGaramond.ttf"), {"wght": 600})
+    for fam, w in (("DCGaramondSB", 600), ("DCGaramondMD", 500)):
+        out = f"{HOME}/fonts/{fam}.ttf"
+        if os.path.exists(out):
+            continue
+        f = instantiateVariableFont(TTFont(f"{HOME}/EBGaramond.ttf"), {"wght": w})
         for rec in f["name"].names:
             if rec.nameID in (1, 4, 6, 16):
-                rec.string = "DCGaramondSB"
+                rec.string = fam
             if rec.nameID in (2, 17):
                 rec.string = "Regular"
         f["OS/2"].usWeightClass = 400
@@ -205,7 +207,9 @@ def recaption(cues):
     return out
 
 
-def write_ass(cues, path):
+def write_ass(cues, path, handle=None):
+    """handle: (length of the clip, y). "@dreamcoherence" for the first and last three seconds
+    (strategy/BRAND_PRESENCE.md). Drawn here, not as another looped picture: that froze the opening second."""
     ts = lambda t: f"{int(t // 3600)}:{int(t // 60 % 60):02}:{t % 60:05.2f}"
     with open(path, "w", encoding="utf-8") as f:
         f.write("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n"
@@ -213,10 +217,14 @@ def write_ass(cues, path):
                 "SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, "
                 "Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding\n"
                 "Style: DC,DCGaramondSB,60,&H00FFFFFF,&H00FFFFFF,&H201A0E0A,&H60000000,0,0,0,0,100,100,0.3,0,1,"
-                f"2.6,1.4,2,40,60,{1920 - CAP_BOTTOM},1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, "
+                f"2.6,1.4,2,40,60,{1920 - CAP_BOTTOM},1\n"
+                "Style: Name,DCGaramondMD,52,&H26E2EEF4,&H26E2EEF4,&H701A0E0A,&H70000000,0,0,0,0,100,100,0.6,0,1,"
+                "1.6,1,5,0,0,0,1\n\n[Events]\nFormat: Layer, Start, End, Style, Name, "
                 "MarginL, MarginR, MarginV, Effect, Text\n")
         for s, e, lines in cues:
             f.write(f"Dialogue: 0,{ts(s)},{ts(e)},DC,,0,0,0,,{{\\blur0.4}}" + "\\N".join(lines) + "\n")
+        for s, e in ((0, 3), (handle[0] - 3, handle[0])) if handle else ():
+            f.write(f"Dialogue: 1,{ts(s)},{ts(e)},Name,,0,0,0,,{{\\pos(540,{handle[1]})\\fad(400,400)\\blur1.2}}@dreamcoherence\n")
 
 
 def caption_problems(cues):
@@ -325,7 +333,7 @@ def thumb(frame, title, number, out):
 def cards(job):
     """Sting (5 s), end card (20 s, for the YouTube end screen) and vertical end frame (1.5 s)."""
     import cairosvg
-    from PIL import Image, ImageDraw
+    from PIL import Image, ImageDraw, ImageFont
     out = f"{job['out']}/brand"
     os.makedirs(out, exist_ok=True)
 
@@ -347,6 +355,8 @@ def cards(job):
                                              (820, f"with {job['guest_first']}", ital)] if job.get("guest_first")
                  else [(690, "Conversations", fraunces(134, 300))])
     end = card(1920, 1080, 416, 420, 605, [(725, "Live the dream awake", ital)])
+    d = ImageDraw.Draw(end)      # strategy/BRAND_PRESENCE.md section 1
+    d.text((960, 812), "@dreamcoherence", font=ImageFont.truetype(f"{HOME}/fonts/DCGaramondMD.ttf", 38), fill="#D2CDC4", anchor="ms")
     tall = card(1080, 1920, 900, 460, 1115, [])
     for name, im, dur in (("sting", sting, 5), ("endcard", end, 20), ("endframe", tall, 1.5)):
         im.save(f"{out}/{name}.png")
@@ -562,7 +572,8 @@ def finish_clip(job, c):
         assemble(job, c, W)
     cues = recaption(read_srt(c["srt"])) if not c.get("captions_final") else \
         [[s, e, two_lines(t.split()) or sys.exit(f"caption too long at {s}s")] for s, e, t in read_srt(c["srt"])]
-    write_ass(cues, f"{W}/captions.ass")
+    p = probe(c["src"])     # founder, 2026-12-31: our name at the opening and the close, never pushed
+    write_ass(cues, f"{W}/captions.ass", job.get("handle", True) and (p["frames"] / eval_fps(p["fps"]), c.get("handle_y", 300)))
     write_srt(cues, f"{job['out']}/{cid}.srt")
     box, secs = None, float(c.get("hook_seconds", 5))
     if c.get("hook"):
@@ -854,7 +865,7 @@ def main(a):
             if not a[2:] or c["id"] in a[2:]:
                 draft(job, c)
         return
-    if not os.path.exists(f"{HOME}/fonts/DCGaramondSB.ttf"):
+    if not os.path.exists(f"{HOME}/fonts/DCGaramondMD.ttf"):
         setup()
     sys.path.insert(0, HERE)
     if a[0] == "captions":
