@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Strategy (2026-12-31, follow line ruled)
+
+- The follow line is "Dream with us." Ruling BP2 in `DECISION_LOG.md`.
+
 ### Operations (2026-12-31, an email for the guide)
 
 - Perfect Nature opens for an email address, and all addresses go to one list. `CURRENT_STATE.md` and `operations/BEEHIIV_SETUP.md` say how. Rulings EM1 and EM2 in `DECISION_LOG.md`.

@@ -17,11 +17,11 @@ Placement check: y = 300 clears Instagram's top bar and the right-hand buttons, 
 
 ## 2. The follow line
 
-It is one short line at the end of the caption, an invitation rather than a demand, in the language of the work. These are the candidates for the founder's pick (BP2). The recommended one is used until he chooses.
+It is one short line at the end of the caption, an invitation rather than a demand, in the language of the work. The founder chose A (BP2, 2026-12-31). B is kept for the record.
 
 | | Instagram | X | YouTube Shorts |
 |---|---|---|---|
-| A (recommended) | Dream with us. @dreamcoherence | Dream with us. | Dream with us. @dreamcoherence |
+| A (ruled, BP2, 2026-12-31) | Dream with us. @dreamcoherence | Dream with us. | Dream with us. @dreamcoherence |
 | B | Follow @dreamcoherence to become lucid within the dream of life. | Follow to become lucid within the dream of life. | Follow @dreamcoherence to become lucid within the dream of life. |
 
 Still blocked in copy: "subscribe", "link in bio", "smash", any promise of results, any mention of Seven Nights.
