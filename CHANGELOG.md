@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Strategy (2026-12-31, Day 14 readout)
+
+- Weekly metrics and the Day 14 baseline readout. Ruling DR1.
+
 ### Practice (2026-12-31, Seven Nights letters)
 
 - All nine letters replaced by revision 3, live from site PR 13, with the founder's full review open. Rulings SN1 and SN2 in `DECISION_LOG.md`.
