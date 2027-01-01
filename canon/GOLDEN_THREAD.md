@@ -61,7 +61,7 @@ Noticing is where discernment begins, not where it ends. Conditioning, compulsio
 
 ## Which part of the life has been left out
 
-A thread that seems lost has sometimes only been dropped by one of the three bodies. The days are full and the calling is silent; or it is heard and has no picture; or it is seen clearly and nothing is done. `practice/THREE_BODIES.md` gives the reading, and one small correction a week.
+A thread that seems lost has sometimes only been dropped by one of the three bodies. The days are full and the calling is silent; or it is heard and has no picture; or it is seen clearly and nothing is done. `practice/THREE_BODIES.md` gives the reading, and one small correction a month.
 
 ## Commitment
 

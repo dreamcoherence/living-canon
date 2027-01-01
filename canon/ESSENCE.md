@@ -62,7 +62,7 @@ The founder's own synthesis of the practice is in `practice/THE_PRAXIS.md`: wake
 Two ways of working came from the founder's direction of 2026-12-29. They are separate, and either can be used without the other.
 
 - **Chakra calibration** asks where a person is looking from. Seven parts of one nature take their turn at the same vision, beginning and ending in the heart, so that it becomes a vision the whole person can live (`practice/CHAKRA_CALIBRATION.md`).
-- **The three bodies** ask where a life is going. The spirit knows, the dream shows, the body does, and what the body lives goes back up the same way. Each day it is carried across, and each week one small correction is made (`practice/THREE_BODIES.md`).
+- **The three bodies** ask where a life is going. The spirit knows, the dream shows, the body does, and what the body lives goes back up the same way. Each night and morning it is carried across, and each new moon one small correction is made, or none (`practice/THREE_BODIES.md`).
 
 Both leave the song alone. What is corrected is our hearing of it, the picture, and the next act. That is the sense in which a person stewards their perfect nature: nothing is added to it, and the way is kept open.
 

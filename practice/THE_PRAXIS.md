@@ -47,7 +47,7 @@ Nobody does all of this at once. Each belongs to its moment, and a person may be
 | Dusk | Set the day down. Find one moment you went along with, and write one question for the night | `practice/DREAM_INTERPRETATION.md`, The practice alone |
 | Dawn | Tell the dream to yourself whole, then ask the questions | The same |
 | Once in the day | Say inwardly, "This is a dream." Then meet something alive | Below |
-| You know what is alive and cannot move | Rest in the heart, find which center holds, and ask it what it would like from today | `practice/CHAKRA_CALIBRATION.md` |
+| You know what is alive and cannot move | Rest in the heart, find which of the seven powers holds, and ask it what it is holding. Go to its partner across the heart, then look for one act that uses both | `practice/CHAKRA_CALIBRATION.md` |
 | New moon | Of the body, the dream and the spirit: what were you carrying, where are you now, where is that taking you? Changing nothing is a full answer | `practice/THREE_BODIES.md` |
 
 The seven centers and the three bodies are two separate things and are never made into one map (founder, 2026-12-29). The dusk and dawn here are the only nightly practice. Where another file gives its own line at night and act in the morning, this is kept in its place.

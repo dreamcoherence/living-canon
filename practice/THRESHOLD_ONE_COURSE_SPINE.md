@@ -90,7 +90,7 @@ The eight modules are the **teaching architecture**. The Tenzin Wangyal foundati
 
 **Book.** Reality Coherence (Ch10), where waking and the field cohere; the golden-thread material; the dharma piece; the felt-sense of synchronicity and the thread. Named structurally back in Chapter 2 (the reader as prism) and unfolded here as lived.
 
-**Practice.** Tracking the thread; the felt-sense of synchronicity; articulating one's dharma as a vision and bringing it into the week (`practice/PRACTICE_OS.md`, Vision and thread); living from the thread. Candidate, untested: the weekly correction (`practice/THREE_BODIES.md`).
+**Practice.** Tracking the thread; the felt-sense of synchronicity; articulating one's dharma as a vision and bringing it into the week (`practice/PRACTICE_OS.md`, Vision and thread); living from the thread. Candidate, untested: the new moon reading (`practice/THREE_BODIES.md`).
 
 **Lineage.** Corbin's *mundus imaginalis* and the Sufi journey of the soul. Goddard on living from a vision, Corbin on being answered by it (`canon/THE_HEART_AND_IMAGINATION.md`). The Vedantic *sutratma* (the thread-self). The alchemical *fil d'or*. Jung's individuation and the Self.
 

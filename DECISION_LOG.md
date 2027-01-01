@@ -1118,6 +1118,17 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **SN4, founder ruling, Continuity Protocol.** Asked whether two fixes to Night Seven should go live: "yes be more intuitive about this". Asked whether the Night After may say "in the mountains" and leave the place out: "sure keep making it better it still feels like ai slop". Read by Claude as: a fix to a line he has marked, or to the same fault elsewhere in the letters, goes live without a card, and he is told after. A new letter, a new practice or a change to the offer still goes to him first. Counter: letters can then drift from what he has read, so every change is also made in the working document.
 - **Applied (site PRs 15 and 16).** The four marked passages in Night Seven, the place name, and about twenty phrases with the same fault in all nine letters: riddles, callbacks to earlier letters, invented particulars.
 - **Open.** His verdict on the set is still "ai slop". The line edits remove a fault. They do not settle that.
+- No Locked file is touched.
+
+## 2027-01-01: The seven as powers, and the three bodies through time
+
+- **CB7, founder direction (2026-12-31 and 2027-01-01).** "seven wheels of power, to harness that, to create balance/wholeness/harmony through them... and then to the three body framework to determine past/present/future and all else that comes out of the metaphor of the three body problem becoming a three body solution or framework or opportunity". And, on joining the praxis, the dream reading, and these practices: "27 & 28 & 29 can merge yes?" The ruling that the two stay separate stands (CB1, CB2). He has not commented on the wording below.
+- **CB8 a, ruled by Claude under M2** · `practice/CHAKRA_CALIBRATION.md` v1.0 -> v1.1 · Each center named as a power, six of them paired across the heart, and the act of the bearing uses both of a pair. "Nobody reads another person's centers here, aloud or silently" -> a guess is turned into a plain question the person can say no to. Counter: the word power invites inflation, so the story of the king's wheel goes with it; and the pairs are ours alone. Moderate.
+- **CB9 a, ruled by Claude under M2** · `practice/THREE_BODIES.md` v1.0 -> v1.1 · "The dream is where the other two meet" -> at night it is; in an act the body is in the middle, in silence the spirit. Each body is read for what it carries, where it is, and where that takes it. His word "determine" is not adopted for the future, which is read a short way only. Moderate to high.
+- **CB10 a, ruled by Claude under M2** · same file · the nightly line and morning act removed in favor of `practice/DREAM_INTERPRETATION.md`, The practice alone. Two versions of one practice helped nobody. High.
+- **CB11 a, ruled by Claude under M2** · same file · weekly correction -> each new moon, with "no correction" a full answer · Counter: closer checking helps people keep a goal (Harkin et al. 2016), so the nightly look back stays. Moderate.
+- **CB12 a, ruled by Claude under M2** · `canon/LEXICON.md` v1.12, `canon/RIGOR_MAP.md` 17 and 18, `canon/ESSENCE.md`, `canon/GOLDEN_THREAD.md`, `practice/PRACTICE_OS.md`, one row of `practice/THE_PRAXIS.md`, `practice/THRESHOLD_ONE_COURSE_SPINE.md`, `operations/SAFETY_AND_RED_TEAMING.md`, `CURRENT_STATE.md`, two source notes · brought into step with the above. High.
+- No Locked file is touched.
 
 ## 2027-01-01: the dream method takes the merged framework's wording
 
