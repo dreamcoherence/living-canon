@@ -94,6 +94,7 @@ Append-only. One row for each piece read closely, and one for each founder react
 | 2026-12-31 | George Harrison on going inside yourself, first cut (0:47) | An unbroken passage of his voice, over a diver from a 1916 film. His face never seen | "a good first start but the clips can be better"; make them "mythic and mystical and miraculous and enchanting and also aligned with every beat" |
 | 2026-12-31 | The same film, second cut (1:00) | Beatlemania at the opening, painted undersea sets, a soft home movie. Claude had named the weak clips and given reasons to keep them | "some clips/images/videos that are awful and not on the level of enchantment and mythic and ethereal that we need to be". He wants more of the man himself, the opening on change, "a more whole and complete version" |
 | 2026-12-31 | The turn of the year carousel, finished, and a second set of twenty | His own photograph and caption, found lines in an order that says something, engravings lit from within | Of the first: "fantastic work... it's perfect". Of the second: "well curated and ordered". The images are to be "super dialed and amazing and luminous and enchanting and aligned" |
+| 2027-01-01 | Podcast invitations as PDFs, one page written for each guest | The look held. The words on the guest's page still read as written | "this is like me talking to them, inviting them on, and then it's going to be like a really sweet, gracious conversation"; guests should "really feel touched and seen" |
 
 ## 7. What only he can give
 
