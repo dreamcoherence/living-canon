@@ -57,6 +57,8 @@ Its nearest neighbor is Henry Corbin's imaginal world, a place "where the spirit
 
 ## How it is steered
 
+The founder's own synthesis of the practice is in `practice/THE_PRAXIS.md`: wake up inside the dream, find the one that is yours, build it from the heart outward, follow the golden thread, go back over it every night.
+
 Two ways of working came from the founder's direction of 2026-12-29. They are separate, and either can be used without the other.
 
 - **Chakra calibration** asks where a person is looking from. Seven parts of one nature take their turn at the same vision, beginning and ending in the heart, so that it becomes a vision the whole person can live (`practice/CHAKRA_CALIBRATION.md`).
