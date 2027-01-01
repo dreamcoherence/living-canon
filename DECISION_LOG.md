@@ -1140,3 +1140,15 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **DI12 a, ruled by Claude under M2 on the founder's word "27 & 28 & 29 can merge yes?"** · `practice/DREAM_INTERPRETATION.md` v3.5 -> v4.0, after `practice/THE_PRAXIS.md` v2.0 · The pair "What did you go along with? What in it is alive?" replaces the wider question and its five answers (DI7 withdrawn). Choosing comes at the answer, and love decides whether an act is done. Two dreams added where nobody is asked what they went along with: illness, death or harm in the dream, and doing something that shames them. Counter: the evidence is Claude's own judgment of archive dreams, and nobody has been read this way. Low to moderate.
 - No Locked file is touched.
+
+## 2027-01-01: Foundation, five final edits
+
+- **Asked (founder, 2027-01-01).** "review final edits on foundation and upgrade that accordingly", with a PDF of proposed edits.
+- **Ruled a (founder, 2027-01-01).** "if something is better we integrate and assimilate it so ship it if it's better", in answer to the five edits shown old beside new with a recommendation to make them all. Locked text, by Continuity Protocol.
+  - **FE7 a** · `canon/FOUNDATION_ESSAY_I_LOCKED.md`, paragraph 13 · "A familiar face appears, and" -> "A familiar face appears at the door, and". Counter: the dream before it has rooms too, so the door helps without settling that this is waking life. Moderate.
+  - **FE8 a** · paragraph 21 · "deepen the very faculty it calls upon" -> "deepen the faculty it calls upon". Counter: small enough to leave. High.
+  - **FE9 a** · paragraph 22 · "So can discernment, the capacity for play, the power of devotion, the faculty of love." -> "So can discernment, and play, and devotion, and love." Counter: the old line says outright that these are capacities. Moderate to high.
+  - **FE10 a** · paragraph 23 · "With lucidity, the dreaming can become an art." -> "The dreaming can become an art." Counter: the cause is no longer named in the line; the scene before it shows it. Moderate.
+  - **FE11 a** · paragraph 28 · "In the light of lucidity, discernment begins" -> "Discernment begins". Counter: a light echo of paragraph 24 is lost. High.
+- **Not applied.** The PDF's four close calls, paragraphs 12, 14, 18 and 29. Claude recommended leaving them.
+- No protected line in `MAKING_OS.md` section 6 changes. The same text goes live at dreamcoherence.com/foundation (site pull request 18).

@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Canon (2027-01-01, Foundation, five final edits)
+
+- Five small edits to the Foundation essay, in paragraphs 13, 21, 22, 23 and 28. Rulings FE7 to FE11 in `DECISION_LOG.md`.
+
 ### Practice (2027-01-01, one framework)
 
 - `practice/THE_PRAXIS.md` v2.0 joins the praxis, the dream reading and the practices in one framework, led by one breath. Pointers updated in `canon/ESSENCE.md`, `practice/PRACTICE_OS.md`, `PROJECT_INDEX.md` and `CURRENT_STATE.md`. Rulings PX4 to PX7 in `DECISION_LOG.md`.
