@@ -52,16 +52,16 @@ Founder direction, 2026-12-27: "basically just need to book guest, do some light
 | Light prep | One private page, two days ahead: the heart of it, who they are, six questions, where to be careful, the close | Reads it in five minutes |
 | Studio check | When the invite is made, and again the day before: open the invite's link in a browser that is not signed in to Riverside. It must read "Welcome to" the studio. "This studio is not live yet" means it is a host link, and the guest would be shut out. The invite carries one link only, with no Google Meet beside it | Nothing, unless something fails |
 
-**What every guest is promised.** The words are on the invitation page (`invitation.html` in `dreamcoherence/site`). Change them there first, then here.
+**What every guest is promised.** The words a guest reads are in the PDF invitation (kept with the guest files, outside this repository). The invitation page (`invitation.html` in `dreamcoherence/site`) must say the same before it is published.
 
 1. 60 to 90 minutes of their time. 90 are booked, about 50 to 60 are conversation, and the start and close are spacious.
 2. Nothing is posted without their permission. They see the episode and every clip first, and anything they would rather leave out comes out.
-3. Roughly 2 to 12 clips, depending on the conversation, theirs to use.
+3. 2 to 6 clips of them, theirs to share on their own pages. We share them on ours too (founder, 2027-01-01). The conversation may yield more clips than that in all.
 4. They are tagged in everything they appear in, and we point to whatever they choose.
 5. The raw files, if they want them.
-6. Sharing it together is welcome. Nothing is expected.
+6. We say plainly that a repost would be appreciated (founder, 2027-01-01). It is asked once and never pressed.
 
-**Craft of the invitation.** Lead with what the guest leaves with, then the time it takes, then the promises. Show real people from real episodes, with their permission, and add faces as guests are published. Name something specific they made and the question it opens. Never claim the founder has read, watched or felt something he has not said. Never pitch the advisory, the course or the list, in the invitation or at any later step. The handle is @dreamcoherence on Instagram, X and YouTube.
+**Craft of the invitation.** Lead with what the guest leaves with, then the time it takes, then the promises. Show real people from real episodes, with their permission, and add faces as guests are published. Name something specific they said or made and ask the one question it opens. Research each guest until that question could only be for them. It should sound like the founder talking to them, sweet and gracious, and say in plain words that he would love to have them on (founder, 2027-01-01). Never claim the founder has read, watched or felt something he has not said. Never pitch the advisory, the course or the list, in the invitation or at any later step. The handle is @dreamcoherence on Instagram, X and YouTube.
 
 **Shape of the 90 minutes.** Arrive (about 15): hello, sound, light, a breath, what they would love to talk about. Talk (50 to 60). Close (about 15): what to point people to, handles, how they like their name, and the permission promise said aloud. The guest may be invited beforehand to bring a dream or an image that has stayed with them. It is optional, and it follows the same permission rule.
 
@@ -198,7 +198,7 @@ Mechanics (Riverside MCP):
 - It cannot swap the video of a `sessionId` post. To replace a file: upload the new final as a recording, create the post again with the same copy, time, and cover, confirm it reads SCHEDULED, then cancel the old upload.
 - `social_list_uploads` with the studio and production ids finds every post; read the `editable` and `cancellable` flags, not the status.
 - A live post cannot be edited or deleted through Riverside. The founder deletes it on the platform.
-- Riverside cannot send Instagram Collab invites. If the founder wants the guest as collaborator, he adds it in the app when the Reel posts.
+- **Collab with the guest.** Riverside cannot send the invites, so the founder adds them by hand. Instagram: in the phone app, on each Reel the guest speaks in, Edit > Tag people > Invite collaborators. It can be done after the Reel is up, and the guest has to accept. YouTube: on the full episode, in Studio. A Collab is better than the guest uploading a copy, because a copy splits the views.
 - Log every upload id in the episode's `SCHEDULE_LOG.md` in project files, and keep the public preview page in step.
 
 ### 7. After release (the next day)

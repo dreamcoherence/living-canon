@@ -1098,6 +1098,14 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **RW3, founder ruling, decision card.** "Move it to Saturday at 11:11 AM". The full episode moves from Sunday, January 3 to Saturday, January 2. The clips stay on January 4 to 6. Sunday late morning stays the default for later episodes.
 - No Locked file is touched.
 
+## 2027-01-01: What a guest is promised, and sharing it together
+
+- **GI1, founder ruling.** `operations/EPISODE_RUNBOOK.md` · "Roughly 2 to 12 clips" -> 2 to 6 clips of the guest, for their own pages, which we share on ours too. Nothing they do not want published is published: "It's just to make them look good."
+- **GI2, founder ruling.** Same file · "Sharing it together is welcome. Nothing is expected." -> we say a repost would be appreciated.
+- **GI3, founder ruling.** Same file, and `operations/THE_HUMAN_HAND.md` section 6 · The invitation sounds like him talking to the guest, and each guest is researched until the question is right for them.
+- **GI4 a, ruled by Claude under M2** · `operations/EPISODE_RUNBOOK.md` step 6 · The steps for an Instagram Collab and a YouTube collaboration are written down. Counter: a small guest brings few new viewers, and each invite costs the founder a minute by hand. The cost is small enough to do it every time. Moderate.
+- No Locked file is touched.
+
 ## 2027-01-01: The seven as powers, and the three bodies through time
 
 - **CB7, founder direction (2026-12-31 and 2027-01-01).** "seven wheels of power, to harness that, to create balance/wholeness/harmony through them... and then to the three body framework to determine past/present/future and all else that comes out of the metaphor of the three body problem becoming a three body solution or framework or opportunity". And, on joining the praxis, the dream reading, and these practices: "27 & 28 & 29 can merge yes?" The ruling that the two stay separate stands (CB1, CB2). He has not commented on the wording below.
