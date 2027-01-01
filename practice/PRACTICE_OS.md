@@ -103,6 +103,10 @@ A sitting that lets a vision ask for something (`canon/THE_HEART_AND_IMAGINATION
 
 Leave it aside while sleep is short, or when images are arriving with orders in them (`operations/SAFETY_AND_RED_TEAMING.md`).
 
+## The whole practice at once
+
+`practice/THE_PRAXIS.md` holds the founder's synthesis in five movements, with a table of where to begin. Each movement points back to the practices here and in the other files.
+
 ## Two modalities with their own files
 
 Both are first versions of 2026-12-29, untested: the founder tries them before they are taught. They are separate and are not merged.
