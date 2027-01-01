@@ -1162,3 +1162,7 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **PX8, founder ruling.** On "Answer it with love, creation and prayer": "feel weak here we don't want to end on prayer... the top line needs to feel sexier more compelling". Withdrawn from `practice/THE_PRAXIS.md` and `canon/ESSENCE.md`, and the settled "Wake up. Listen. Answer." stands in its place until he keeps a new one. The jobs of love, creation and prayer inside an answer (PX6) stay, since he spoke of the top line. Counter: he may have meant those too, and the section is easy to remove if so. Moderate. Logged in `operations/CRAFT_AND_CALIBRATION.md` section 7.
 - No Locked file is touched.
+
+## 2027-01-01: The first X original he kept
+
+- **XD12, founder ruling.** Of three posts written from the canon: "1 is the only that makes the cut. it's still not at the level we want but it's okay". The dream conversation is kept and the other two are dropped. Recorded in `operations/CRAFT_AND_CALIBRATION.md` section 7. Claude's reading, that an X original should begin with the dream itself, rests on one post and is not made a rule.
