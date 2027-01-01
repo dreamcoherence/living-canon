@@ -5,6 +5,9 @@
 ### Practice (2027-01-01, the praxis)
 
 - New `practice/THE_PRAXIS.md`: the founder's synthesis in five movements, with pointers from `canon/ESSENCE.md`, `practice/PRACTICE_OS.md` and `PROJECT_INDEX.md`. Rulings PX1 to PX3 in `DECISION_LOG.md`.
+### Operations (2027-01-01, no place names)
+
+- Time-zone place names replaced with UTC-5. Ruling PN1.
 
 ### Operations (2026-12-31, first daily run)
 

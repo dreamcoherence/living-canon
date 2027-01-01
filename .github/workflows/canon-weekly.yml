@@ -1,7 +1,7 @@
 name: canon-weekly
 on:
   schedule:
-    - cron: "0 13 * * 0"   # Sundays 13:00 UTC = 08:00 Ecuador
+    - cron: "0 13 * * 0"   # Sundays 13:00 UTC = 08:00 UTC-5
   workflow_dispatch:
 permissions:
   contents: read

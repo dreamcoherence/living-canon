@@ -185,7 +185,7 @@ Fallback ingest when Riverside is not convenient: a Google Drive folder named `D
 
 YouTube at 12 Shorts to 2 long-form is far above the 25 to 40% range in the only large study (correlational). Revisit at month 3 with our own numbers.
 
-### The weekly rhythm (Guayaquil time)
+### The weekly rhythm (UTC-5)
 
 **The recording day moves** with the guest (16 December was a Wednesday, 29 December is a Tuesday). The episode's own days count from the recording, per `operations/EPISODE_RUNBOOK.md`. The Thursday run stays on Thursday and works with whatever has been recorded. Buffer is not connected, so "loads Buffer" below means scheduling through Riverside.
 

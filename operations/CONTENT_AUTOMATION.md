@@ -43,7 +43,7 @@ The founder asked for Claude to reply on X for him. X's automation rules (help.x
 
 ### 2. The weekly queue (scheduled, Thursday)
 
-A scheduled task wakes the working Claude session every Thursday at 9:41 AM Guayaquil time, the morning after the Wednesday conversation. It:
+A scheduled task wakes the working Claude session every Thursday at 9:41 AM UTC-5, the morning after the Wednesday conversation. It:
 
 1. reads the newest Riverside transcripts through the Riverside connector: the conversation and the week's transmissions (`strategy/CHANNEL_PLAYBOOKS.md` section 6);
 2. ranks 3 to 10 conversation clips (the founder's range) against the rubric (`strategy/CHANNEL_GROWTH_ENGINE.md` section 5) and drafts hooks, captions, titles;
