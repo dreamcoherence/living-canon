@@ -59,6 +59,7 @@
 
 - **Times, US Eastern:** 9:00 AM, 12:15 PM and 3:25 PM. X discounts an author's later posts inside one viewer's sitting, not across a day, so the gap matters more than the count (moderate). Clips and films count toward the three. On conversation clip days (9:00 and 11:00 AM) one more goes at 3:25 PM.
 - **What an original is (changed 2026-12-31, after he rejected the first seven):** something he said unscripted, on tape or in a voice note, kept close to his words. A documented story or a study is allowed only when it carries a view that is ours; a remarkable fact with a question after it is not a post. Nothing composed as wisdom.
+- **Voice (founder, 2027-01-01):** "try to avoid i and my statements on x... it should be content that resonates with the masses and the people we are trying to bring into our orbit". So no "I", "me" or "my" in posts or replies. His recorded thought is turned toward the reader: what he does at night becomes what you could do tonight. Captions on clips of him speaking keep his spoken words.
 - **New directions come in threes.** After a rejected set, he sees three posts, not seven. Volume returns when he keeps some.
 - **Quality:** three to five days are drafted ahead as one set, checked with `ship.py new post`, and approved with one "go". If fewer than three pass, fewer go out, and he is told.
 - **Replies:** up to 20 a day plus his bookmarks, about 12 to mid-size peers and 8 to larger conversations still growing. Posted by hand (`operations/CONTENT_AUTOMATION.md`).

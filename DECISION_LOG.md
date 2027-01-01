@@ -1049,3 +1049,10 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **Merged:** `something-real` into `ours-not-trivia`. The older row accepted any documented source, which is how seven well-sourced posts passed and were rejected. 25 rows are active.
 - **Caption rule narrowed.** Short is for films. His own caption for the carousel runs long, and he called the finished piece perfect.
 - No Locked file is touched.
+
+## 2027-01-01: X faces the reader
+
+- **XD7, founder ruling.** "try to avoid i and my statements on x... it should be content that resonates with the masses and the people we are trying to bring into our orbit". Applied in `strategy/CHANNEL_PLAYBOOKS.md` section 3, `operations/CRAFT_AND_CALIBRATION.md` sections 4 and 7, and `operations/automation/rules.json` (`x-faces-the-reader`).
+- **XD8 a, ruled by Claude under M2** · The rule also covers "we" and "our" in replies, and leaves captions on clips of him speaking alone, where the words are his own on tape. Counter: he said "try to avoid", which is softer than never. Open for him to change.
+- **XD9, founder ruling.** "you have the capacity to fetch that yourself just do those things don't bog me down with minutae". `operations/CONTENT_AUTOMATION.md`: he is no longer asked for an analytics export.
+- No Locked file is touched.
