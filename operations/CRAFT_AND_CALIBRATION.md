@@ -76,6 +76,7 @@ Replies are the growth lever on X (`strategy/CHANNEL_PLAYBOOKS.md` section 3), a
 7. Read the post and the reply together. Every "this" and "it" must point at something. Match their register: plain or playful is often right.
 8. Speak from the work. In a live reply, do not lean on a name, a book or a tradition to carry the point. If the thought belongs to someone, credit them or leave it out. This is for replies only: Dreamt, Excavations, Voices, guest tags and credited Goddard lines keep their sources.
 9. It lands on the first read, in plain English. Do not hand the author a tidy summary of their own post.
+10. No "I", "me", "my", "we" or "our" (founder, 2027-01-01, for X). Speak about the thing itself or to "you", so it matters to everyone reading the thread.
 
 **A long reply** is for the rare piece that is already asking our question, by someone who could become a peer, a collaborator or a guest. One published case so far (section 7), so treat this as a model to test.
 
@@ -158,6 +159,7 @@ Earlier rows: `strategy/GOLDEN_ARTIFACTS.md` section 9 (X insights, poem cards, 
 | 2026-12-31 | Script for a talk to camera, made to be read straight through | "it's not good enough"; "make it clearer, simpler, more lucid and profound and an enlightened transmission, simplify it to the essence and make it resonate". Then, on film: "it's really obvious i'm reading a script" | Give him a few beats in his own phrases, not a text. The best lines came when he put it down |
 | 2026-12-31 | Caption for the turn of the year carousel | He wrote it himself across three rounds, asking "what do you think about this" and "how is it best conveyed", and kept it long | When he writes, be his editor: name the lines to protect, cut a repeated ending, check the facts, and give the exact fix instead of an option |
 | 2027-01-01 | Four lines of Night Seven, live: "Neither of them has ever been in this morning before."; "the sun on the wall"; "Someone was awake to write them..."; "This is their handwriting." | "this isn't clear"; "bad reference"; "this isn't landing"; "not tracking what you're saying" | Each was a riddle: a callback to an earlier letter, or the reader called "someone". Say it plainly to "you". A letter makes sense on its own |
+| 2027-01-01 | Three posts for X from his unscripted talk, two of them in the first person | "try to avoid i and my statements on x... it should be content that resonates with the masses and the people we are trying to bring into our orbit" | On X, turn his thought to face the reader. His own story stays in films, where his face is there to carry it |
 
 ## 8. Last pass
 

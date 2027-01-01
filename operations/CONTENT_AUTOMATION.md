@@ -101,7 +101,7 @@ One loop, run by the thread that owns X. It starts when the first batch and the 
 1. **In.** Posts found for replies, and the founder's bookmarks. A bookmark is a sign of his taste as well as a post to answer.
 2. **Sorted.** Each bookmark gets one use: a reply, a quote post, a seed for a film, talk or guest, or a note on why it works. The notes name the move (how it opens, what it risks, what it leaves open), never wording to copy.
 3. **Out.** Replies by his hand, originals on his "go".
-4. **Read.** His edits and passes at each sitting. Views, profile visits and follows on Thursdays, from his analytics export.
+4. **Read.** His edits and passes at each sitting. Views, profile visits and follows on Thursdays, gathered by Claude. He is not asked to fetch numbers (founder, 2027-01-01).
 5. **Changed.** Thursdays: the brief for the tool that finds posts, the list of accounts, and one thing to try next. What he keeps or rejects goes to `CRAFT_AND_CALIBRATION.md` section 7 the same day.
 6. **Carried across.** A post that earns follows is offered as a clip, a carousel or a question for a guest. A film or episode that lands gives X its next originals.
 
