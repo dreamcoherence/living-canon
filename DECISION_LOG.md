@@ -1097,3 +1097,9 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **RW3, founder ruling, decision card.** "Move it to Saturday at 11:11 AM". The full episode moves from Sunday, January 3 to Saturday, January 2. The clips stay on January 4 to 6. Sunday late morning stays the default for later episodes.
 - No Locked file is touched.
+
+## 2027-01-01: Seven Nights, fixes go live as they are made
+
+- **SN4, founder ruling, Continuity Protocol.** Asked whether two fixes to Night Seven should go live: "yes be more intuitive about this". Asked whether the Night After may say "in the mountains" and leave the place out: "sure keep making it better it still feels like ai slop". Read by Claude as: a fix to a line he has marked, or to the same fault elsewhere in the letters, goes live without a card, and he is told after. A new letter, a new practice or a change to the offer still goes to him first. Counter: letters can then drift from what he has read, so every change is also made in the working document.
+- **Applied (site PRs 15 and 16).** The four marked passages in Night Seven, the place name, and about twenty phrases with the same fault in all nine letters: riddles, callbacks to earlier letters, invented particulars.
+- **Open.** His verdict on the set is still "ai slop". The line edits remove a fault. They do not settle that.
