@@ -312,10 +312,10 @@
     "episode",
     "carousel"
    ],
-   "rule": "A film's caption is short, opens on his words or a true detail, and never repeats the title. A carousel's may run long when he writes it.",
-   "ask": "Whose words open it? What does it say that the title does not?",
-   "since": "2026-12-30",
-   "his_words": "don't repeat song of my soul in the caption as it's the title",
+   "rule": "A film's caption gives the reader something to recognize in themselves. It does not tell them what the clip says, and it never repeats the title. A carousel's may run long when he writes it.",
+   "ask": "Is any line a summary of the clip (\"then he talks about\")? Then met is false. What does the reader recognize that the clip did not say?",
+   "since": "2027-01-01",
+   "his_words": "then he talks about... that's a waste of space / don't repeat song of my soul in the caption as it's the title",
    "home": "operations/CRAFT_AND_CALIBRATION.md"
   },
   {

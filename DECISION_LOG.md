@@ -1176,3 +1176,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **GI6, founder ruling.** `operations/EPISODE_RUNBOOK.md`, `operations/THE_HUMAN_HAND.md` section 6 · "the invitations feel flat / fake they should really feel seen for their work go to their ig". Refines GI5: the page names one thing the guest made and published, and why it belongs in the conversation. Biography and old interviews stay off it.
 - No Locked file is touched.
+
+## 2027-01-01: A caption does not summarize its clip
+
+- **CP1, founder ruling.** `operations/automation/rules.json` (caption), `operations/CRAFT_AND_CALIBRATION.md` section 7 · on three film captions: "then he talks about... that's a waste of space"; "make everything we do sing with profound insight and expansive enlightened transmission". A caption gives the reader something to recognize in themselves. The earlier line that it opens on his words or a true detail is withdrawn as a requirement; that part is Claude's reading.
+- No Locked file is touched.

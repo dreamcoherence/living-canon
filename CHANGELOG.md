@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2027-01-01, captions)
+
+- The caption rule in `operations/automation/rules.json` now refuses a caption that summarizes its clip. His words are in `operations/CRAFT_AND_CALIBRATION.md` section 7 and ruling CP1 in `DECISION_LOG.md`.
+
 ### Canon (2027-01-01, Foundation, five final edits)
 
 - Five small edits to the Foundation essay, in paragraphs 13, 21, 22, 23 and 28. Rulings FE7 to FE11 in `DECISION_LOG.md`.
