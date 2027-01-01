@@ -202,6 +202,18 @@
    "home": "operations/CRAFT_AND_CALIBRATION.md"
   },
   {
+   "id": "x-faces-the-reader",
+   "applies": [
+    "post"
+   ],
+   "by": "founder",
+   "rule": "Posts and replies on X have no I, me or my. They speak to the many people we want to draw in.",
+   "ask": "Search for I, me, my, we and our. Then say who beyond his friends would stop on it, and why it is about them.",
+   "since": "2027-01-01",
+   "his_words": "try to avoid i and my statements on x... it should be content that resonates with the masses and the people we are trying to bring into our orbit",
+   "home": "strategy/CHANNEL_PLAYBOOKS.md"
+  },
+  {
    "id": "sound-meets-picture",
    "applies": [
     "film"
