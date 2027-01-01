@@ -1171,3 +1171,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **GI5, founder ruling.** `operations/EPISODE_RUNBOOK.md`, `operations/THE_HUMAN_HAND.md` section 6 · "make them feel less invasive right now it feels like we're been spying on them". Supersedes the part of GI3 that had each page built on a detail only that guest would know. The page names the work a guest puts forward and asks one open question.
 - No Locked file is touched.
+
+## 2027-01-01: Seen for the work
+
+- **GI6, founder ruling.** `operations/EPISODE_RUNBOOK.md`, `operations/THE_HUMAN_HAND.md` section 6 · "the invitations feel flat / fake they should really feel seen for their work go to their ig". Refines GI5: the page names one thing the guest made and published, and why it belongs in the conversation. Biography and old interviews stay off it.
+- No Locked file is touched.
