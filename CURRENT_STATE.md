@@ -33,6 +33,8 @@
 
 **How the work learns (since 2026-12-31).** His standing rulings are one list, `operations/automation/rules.json`. `ship.py` asks each of them about every finished piece before he sees it and again before it is published. A lasting correction goes into the list the same day (`operations/PUBLICATION_QC.md`, last section). At the end of each day `/canon-daily` gathers whatever the day taught.
 
+**Everything published is read again every week (since 2027-01-01).** The list is `operations/TOUCHPOINTS.md`, the method `.claude/commands/touchpoints-weekly.md`. Wednesdays, so the findings reach Thursday's brief.
+
 **Bottleneck.** The founder's hours. The streams at full cadence need more than the week holds, so conversations and his own films lead, and the rest post when a piece is ready (founder, S1, 2026-12-28; `strategy/CHANNEL_PLAYBOOKS.md` section 6).
 
 **Added to the canon 2026-12-29**

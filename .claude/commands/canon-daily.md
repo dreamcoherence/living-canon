@@ -18,6 +18,8 @@ One run a day, about fifteen minutes, one pull request. If the day taught nothin
    | A change of plan or aim | `CURRENT_STATE.md` and the strategy file |
    | Private, or about a guest or a client | Project memory only. This repository is public |
 
+   When he turns something down, also search what is already live for the same pattern, and note it for `/touchpoints-weekly`.
+
 4. **Check first whether a thread already recorded it.** Sharpen that entry; never write a second one.
 5. **Look for contradictions.** Where today's words disagree with an older line, the newer words win: change the old line and log it. Locked text waits for his letter.
 6. **Take something away.** For each new rule, ask whether an old one can go, or be merged into it. More than about 30 rows and nobody answers them well.
