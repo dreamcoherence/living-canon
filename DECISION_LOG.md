@@ -1129,3 +1129,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **CB11 a, ruled by Claude under M2** · same file · weekly correction -> each new moon, with "no correction" a full answer · Counter: closer checking helps people keep a goal (Harkin et al. 2016), so the nightly look back stays. Moderate.
 - **CB12 a, ruled by Claude under M2** · `canon/LEXICON.md` v1.12, `canon/RIGOR_MAP.md` 17 and 18, `canon/ESSENCE.md`, `canon/GOLDEN_THREAD.md`, `practice/PRACTICE_OS.md`, one row of `practice/THE_PRAXIS.md`, `practice/THRESHOLD_ONE_COURSE_SPINE.md`, `operations/SAFETY_AND_RED_TEAMING.md`, `CURRENT_STATE.md`, two source notes · brought into step with the above. High.
 - No Locked file is touched.
+
+## 2027-01-01: the dream method takes the merged framework's wording
+
+- **DI12 a, ruled by Claude under M2 on the founder's word "27 & 28 & 29 can merge yes?"** · `practice/DREAM_INTERPRETATION.md` v3.5 -> v4.0, after `practice/THE_PRAXIS.md` v2.0 · The pair "What did you go along with? What in it is alive?" replaces the wider question and its five answers (DI7 withdrawn). Choosing comes at the answer, and love decides whether an act is done. Two dreams added where nobody is asked what they went along with: illness, death or harm in the dream, and doing something that shames them. Counter: the evidence is Claude's own judgment of archive dreams, and nobody has been read this way. Low to moderate.
+- No Locked file is touched.
