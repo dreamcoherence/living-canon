@@ -57,7 +57,7 @@ Its nearest neighbor is Henry Corbin's imaginal world, a place "where the spirit
 
 ## How it is steered
 
-The founder's own synthesis of the practice is in `practice/THE_PRAXIS.md`: wake up inside the dream, find the one that is yours, build it from the heart outward, follow the golden thread, go back over it every night.
+The founder's own synthesis of the practice is in `practice/THE_PRAXIS.md`: wake up in the dream, listen for what is alive, answer it with love, creation and prayer. Closer up it has five movements: wake up inside the dream, find the one that is yours, build it from the heart outward, follow the golden thread, go back over it every night.
 
 Two ways of working came from the founder's direction of 2026-12-29. They are separate, and either can be used without the other.
 

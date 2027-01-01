@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Practice (2027-01-01, one framework)
+
+- `practice/THE_PRAXIS.md` v2.0 joins the praxis, the dream reading and the practices in one framework, led by one breath. Pointers updated in `canon/ESSENCE.md`, `practice/PRACTICE_OS.md`, `PROJECT_INDEX.md` and `CURRENT_STATE.md`. Rulings PX4 to PX7 in `DECISION_LOG.md`.
+
 ### Operations (2027-01-01, episode 2 a day sooner)
 
 - Episode 2 is booked for Saturday, January 2, 11:11 AM. Its clips stay January 4 to 6. Ruling RW3 in `DECISION_LOG.md`.
