@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2027-01-01, no place names)
+
+- Time-zone place names replaced with UTC-5. Ruling PN1.
+
 ### Operations (2026-12-31, first daily run)
 
 - Six questions in `operations/automation/rules.json` made harder, two post rows merged into one, beats instead of a script in `/produce`, eight taste rows, one Candidate recognition. Rulings SP1, SP2 and SH4 in `DECISION_LOG.md`.

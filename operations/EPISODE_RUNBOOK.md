@@ -179,7 +179,7 @@ A stranger finds an episode by the guest's name or by its question. Someone who 
 **Rhythm since 2026-12-31 (founder, times by Claude, TM2):** the full episode goes up on the weekend, Sunday late morning, with its X post right after. Then two clips a day for three days, Monday to Wednesday. The first goes to X at 9:00 AM and to Shorts and Reels at 12:00 PM, the second to X at 11:00 AM and to Shorts and Reels at 6:00 PM. Put the strongest clip first, and give an evening hour to a clip that speaks of tonight or tomorrow. `plan.py --release --daily` writes it. The window, the slots and the two-a-day spread below apply to everything else, and come back for clips if the trial fails.
 
 Cadence (founder rulings 2026-12-19):
-- **Window:** every post goes out between 11:30 AM and 3:30 PM US Eastern (same clock as Guayaquil, UTC-5). Riverside posts up to five minutes late, so the last slot is 3:25 PM.
+- **Window:** every post goes out between 11:30 AM and 3:30 PM US Eastern (UTC-5). Riverside posts up to five minutes late, so the last slot is 3:25 PM.
 - **One clip per slot**, with all of that clip's platforms in the same slot, so two clips never compete.
 - **Alternate voices:** host, guest, host, guest.
 - **At most three clips a day** (11:30, 1:30, 3:25), and one Instagram Reel a day.

@@ -1049,3 +1049,7 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **Merged:** `something-real` into `ours-not-trivia`. The older row accepted any documented source, which is how seven well-sourced posts passed and were rejected. 25 rows are active.
 - **Caption rule narrowed.** Short is for films. His own caption for the carousel runs long, and he called the finished piece perfect.
 - No Locked file is touched.
+
+## 2027-01-01: No place names in public
+
+- **PN1, founder direction.** Brian (2027-01-01): "we don't want any places named that don't have to be stay private as much as possible". Place references in files are replaced with "UTC-5". Earlier log entries stay as written, because the logs are append-only. Applied as the coordinator's call under this direction.
