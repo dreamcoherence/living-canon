@@ -41,7 +41,7 @@
 - First versions of two separate modalities: `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`. Untested, and he has not reacted to them. Not taught, and not in the course.
 
 **Added to the canon 2027-01-01**
-- His synthesis of the praxis, in five movements: `practice/THE_PRAXIS.md`. The ideas are his. The names and wording are Claude's and open to him.
+- His synthesis of the praxis: `practice/THE_PRAXIS.md`, since 2027-01-01 the one framework for the praxis, the dream reading and the practices. The ideas are his. The names and wording are Claude's and open to him. `DREAM_INTERPRETATION.md` is still to be brought to its wording. `CHAKRA_CALIBRATION.md` (seven powers, in pairs) and `THREE_BODIES.md` (read each new moon) are at v1.1 and in step with it, still untested. Lexicon is at v1.12.
 
 **Open for the founder**
 - Everything still open is in the latest reconciled list in `DECISION_LOG.md` (2026-12-29).

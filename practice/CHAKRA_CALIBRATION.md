@@ -53,7 +53,7 @@ The heart is the power to love. This is what balance means here. Nobody needs se
 - **Look.** Go to the root and come up, one breath in each place. Ask, "Flowing, or holding?" Take the first answer. "I can't tell" is an answer.
 - **Return** to the heart, and bring with you the one center that held the most.
 - **Ask it** what it is holding.
-- **Go to its partner** for two breaths, and come back to the heart. Choose one act that uses both powers, small, that harms nobody and can be undone. A root braced about money borrows the crown's open question: open the statement, read it, decide nothing today. A throat that has rehearsed a call since Sunday borrows a beginning: dial before the speech is ready. If the heart is the one holding, do something kind that the other person will never find out about.
+- **Go to its partner** for two breaths, and come back to the heart. Choose one act that uses both powers, small, that can be undone. Hold it up to love first, as in `practice/THE_PRAXIS.md`: an act that harms someone is left, whatever two powers it uses. A root braced about money borrows the crown's open question: open the statement, read it, decide nothing today. A throat that has rehearsed a call since Sunday borrows a beginning: dial before the speech is ready. If the heart is the one holding, do something kind that the other person will never find out about.
 - **When it is all holding,** as in grief or illness, leave the partner out. A hand on the chest is the whole practice, and nothing needs correcting.
 - **Stopping point.** The thing has a time, or there is nothing, and you get up. Three minutes.
 - **Smallest version.** A hand on the chest, and "Where am I looking from?"

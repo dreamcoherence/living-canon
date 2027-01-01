@@ -105,7 +105,7 @@ Leave it aside while sleep is short, or when images are arriving with orders in 
 
 ## The whole practice at once
 
-`practice/THE_PRAXIS.md` holds the founder's synthesis in five movements, with a table of where to begin. Each movement points back to the practices here and in the other files.
+`practice/THE_PRAXIS.md` is the one framework that joins the praxis, the dream reading and the practices below, with what belongs to which moment and a table of where to begin. Each movement points back to the practices here and in the other files.
 
 ## Two modalities with their own files
 
