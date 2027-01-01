@@ -1071,3 +1071,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **DI9 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` v3.2 -> v3.3, `research/SOURCE_NOTES/DREAM_INTERPRETERS.md` · One row for a dream that feels like a warning: one small act that would be good whether or not the dream means anything, from Lincoln's telegram of June 9, 1863. The source argued that dreams foretell; that is not adopted. Counter: acting on a fright can feed it, so the act is done once and the row says when to stop. Moderate.
 - No Locked file is touched.
+
+## 2027-01-01: The dark room carousel, and stills of him
+
+- **ST1 a, ruled by Claude under M2** · `operations/automation/rules.json` (`stills-of-him`), `operations/CRAFT_AND_CALIBRATION.md` section 7 · Brian approved the carousel ("nice let's ship it") after twelve rounds. Two lessons are kept: stills of him are a smile or a composed look, never mid-word, and a line that joins two ideas must show why they join. Counter: this is one piece, and the mid-word reading is Claude's explanation of photos he called weak. Moderate.
+- No Locked file is touched.
