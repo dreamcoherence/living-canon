@@ -1166,3 +1166,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 ## 2027-01-01: The first X original he kept
 
 - **XD12, founder ruling.** Of three posts written from the canon: "1 is the only that makes the cut. it's still not at the level we want but it's okay". The dream conversation is kept and the other two are dropped. Recorded in `operations/CRAFT_AND_CALIBRATION.md` section 7. Claude's reading, that an X original should begin with the dream itself, rests on one post and is not made a rule.
+
+## 2027-01-01: Research stays off the invitation
+
+- **GI5, founder ruling.** `operations/EPISODE_RUNBOOK.md`, `operations/THE_HUMAN_HAND.md` section 6 · "make them feel less invasive right now it feels like we're been spying on them". Supersedes the part of GI3 that had each page built on a detail only that guest would know. The page names the work a guest puts forward and asks one open question.
+- No Locked file is touched.
