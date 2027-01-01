@@ -1,6 +1,6 @@
 # Interpreting a Dream
 
-**Version 4.0, 2027-01-01. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7, DI8, DI9, DI10, DI11, DI12). For building from. Not approved public copy, and not taught.**
+**Version 4.1, 2027-01-01. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7, DI8, DI9, DI10, DI11, DI12, DI13). For building from. Not approved public copy, and not taught.**
 
 This is for reading someone else's dream with them. For reading your own in the morning, see `practice/DREAM_YOGA_PROTOCOL.md`, Reading a dream. The doctrine behind both is `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation. Sources: `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`.
 
@@ -66,7 +66,7 @@ The order is fixed: hear the dream before answering it. A return that only flatt
 - **Go back in.** Stop at the place with the most charge. What is underfoot, where is it felt in the body, and what was felt just before? Say whatever comes, then return to the dream. Then see it from someone else's place in it.
 - **Ask the two questions.** If they went along with something and cannot see it: "What was strange that nobody mentioned? What did you never think of doing?" Then, if they wish, ask it of the day.
 - **Wait, then say one thing.** One sentence, offered as yours. "Tell me where it's wrong." Daniel sat silent an hour before a hard reading (Daniel 4:19). First check that the sentence holds something they did not already know (Robert Johnson). If it does not, wait.
-- **Give it something to do.** One act this week, small, reversible, and theirs to choose. Where something plain is owed, an apology or a bill, that is the act. Where nothing is, let it be something small done with the body, for the dream (Johnson sent a monk to look at the bark of ten trees). Ask "Do you choose it?" first. Then love decides whether the act is done: who pays for it, have they been asked, and does it take care of the dreamer too (`practice/THE_PRAXIS.md`, Love, creation and prayer). And one place to go back into tonight, awake, and what they will do there. Then wish the dream well.
+- **Give it something to do.** One act this week, small, reversible, and theirs to choose. Where something plain is owed, an apology or a bill, that is the act. Where nothing is, let it be something small done with the body, for the dream (Johnson sent a monk to look at the bark of ten trees). Ask "Do you choose it?" first. Before it is done: who pays for it, have they been asked, and does it take care of the dreamer too? And one place to go back into tonight, awake, and what they will do there. Then wish the dream well.
 - **Watch the next few dreams.** If the same thing returns, it has not been heard yet.
 - **Stopping point.** They have corrected the sentence, and there is one act or none.
 - **Smallest version.** Hear it twice, ask the question, say one sentence.

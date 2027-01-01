@@ -1152,3 +1152,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
   - **FE11 a** · paragraph 28 · "In the light of lucidity, discernment begins" -> "Discernment begins". Counter: a light echo of paragraph 24 is lost. High.
 - **Not applied.** The PDF's four close calls, paragraphs 12, 14, 18 and 29. Claude recommended leaving them.
 - No protected line in `MAKING_OS.md` section 6 changes. The same text goes live at dreamcoherence.com/foundation (site pull request 18).
+
+## 2027-01-01: love, creation and prayer leave the dream method
+
+- **DI13, founder ruling.** "love creation and prayer feel weak here we don't want to end on prayer yes we want life to be a living prayer we'll get to that but the top line needs to feel sexier more compelling". Applied to `practice/DREAM_INTERPRETATION.md` v4.0 -> v4.1: the three are no longer named there. The check on an act stays in plain words, since the trial needed it: who pays for it, and have they been asked? The two questions stay until the new essence brief is settled. `practice/THE_PRAXIS.md` is changed by the thread that writes that brief.
+- No Locked file is touched.
