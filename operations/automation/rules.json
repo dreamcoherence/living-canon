@@ -271,6 +271,17 @@
    "home": "DECISION_LOG.md"
   },
   {
+   "id": "stills-of-him",
+   "applies": [
+    "carousel"
+   ],
+   "rule": "A still of him from a recording is never caught mid-word or blank. It is a smile or a composed, pensive look, and two stills on one slide differ.",
+   "ask": "If he is in it: name the weakest still and say why it stays. If he is not in it: say so.",
+   "since": "2027-01-01",
+   "his_words": "smiling is great, beautiful pensive is also welcome",
+   "home": "operations/CRAFT_AND_CALIBRATION.md"
+  },
+  {
    "id": "off-his-body",
    "applies": [
     "carousel"
