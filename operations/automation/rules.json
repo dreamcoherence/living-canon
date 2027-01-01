@@ -384,8 +384,8 @@
     "post"
    ],
    "by": "Claude",
-   "rule": "Every text post is attached to something real, and it comes from him or says how we see. A true story or study about someone else, with a question or tip at the end, is trivia however well sourced. No freestanding wisdom.",
-   "ask": "For each post: the real thing behind it and where it is, and the line only Dream Coherence would say. If any well-read account could have posted it, it is held. A day may end with no post.",
+   "rule": "Every text post carries one recognition from the canon, begun in something everyone has lived, and the reader has it while reading. Trimmed speech, a canon line cut short, advice, and a true story with a question or tip at the end have all been rejected.",
+   "ask": "For each post: the recognition, the canon file it comes from, and the line where the reader has it. If it advises, explains, or any well-read account could have posted it, it is held. A day may end with no post.",
    "since": "2026-12-31",
    "his_words": "the seven originals suck they don't make the cut",
    "home": "operations/CRAFT_AND_CALIBRATION.md"

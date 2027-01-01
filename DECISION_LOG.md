@@ -1087,6 +1087,12 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **DI11 a, ruled by Claude under M2 on the founder's word "these too"** · `practice/DREAM_INTERPRETATION.md` v3.4 -> v3.5, `research/SOURCE_NOTES/DREAM_INTERPRETERS.md` · When nothing plain is owed, the act is a small physical one done for the dream; the one sentence should hold something the person did not know; a known person in a dream is asked about both as themselves and as part of the dreamer, and never explained away to someone being mistreated. Counter: an act with no link to the dream may be empty, so the plain act comes first. Moderate.
 - No Locked file is touched.
 
+## 2027-01-01: X originals are written from the canon
+
+- **XD10, founder ruling.** On three posts trimmed from his talk, shown with three example replies: "None of these are good enough. It's clearly AI." He asks for writing that goes "much deeper into the canon of dream coherence" and is "super evocative", "timeless, pure, crystallized consciousness moving through the pointing of the great way". Recorded in `operations/CRAFT_AND_CALIBRATION.md` section 7.
+- **XD11 a, ruled by Claude under M2** · `strategy/CHANNEL_PLAYBOOKS.md` section 3 and `operations/automation/rules.json` (`ours-not-trivia`) · "something he said unscripted, kept close to his words" and "Nothing composed as wisdom" -> one recognition from the canon, written new, that the reader has while reading. This reverses XD4 to XD6 where they made his recorded speech the required source. Counter: composed lines have failed more often than anything else, on cards and in the first X insights, and this opens that door again. It is opened because he asked for it, and the next three posts are its test. Low to moderate.
+- No Locked file is touched.
+
 ## 2027-01-01: Episode 2 goes out a day sooner
 
 - **RW3, founder ruling, decision card.** "Move it to Saturday at 11:11 AM". The full episode moves from Sunday, January 3 to Saturday, January 2. The clips stay on January 4 to 6. Sunday late morning stays the default for later episodes.
