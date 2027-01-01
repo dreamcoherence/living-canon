@@ -1,7 +1,7 @@
 # Foundation
 ### *The Nature of the World and the Work of a Life*
 
-**Foundation · Status: LOCKED, final form. Revised by the founder 2026-12-29 (FE1); earlier text in `archive/superseded/`.**
+**Foundation · Status: LOCKED, final form. Revised by the founder 2026-12-29 (FE1) and 2027-01-01 (FE7 to FE11); earlier text in `archive/superseded/`.**
 **The root essay of Dream Coherence. Foundation establishes the ground; the eight Passages of The First Threshold build from it without reperforming its argument or reusing its signature imagery as principal material (Architectural Law, 2026-10-23). Changes only via Continuity Protocol (old → new proposal, founder ruling). Voice and process law: `MAKING_OS.md`.**
 
 ---
@@ -30,7 +30,7 @@ Waking life loses nothing in this recognition. Its laws keep their word. Fire wa
 
 The wager made here is that their intimacy goes all the way down. The world does not stand somewhere apart, finished and waiting to be noticed. It opens within awareness and rises with the beholding of it, the way a wave rises only as water. What is called perception is creation met from within. World and awareness arise as one event, and every life is included in the arising. No single mind invents the mountain. Two strangers passing on a mountain path can each tell the other what lies ahead.
 
-Every life is borne on the currents of the world and entrusted with some of their motion. A dream met as brute fact is weathered. A dream met as dreaming opens. A familiar face appears, and before a word is spoken the next ten minutes of an old quarrel have already been lived. To catch the mind in the act of dreaming them is to arrive again before the first word.
+Every life is borne on the currents of the world and entrusted with some of their motion. A dream met as brute fact is weathered. A dream met as dreaming opens. A familiar face appears at the door, and before a word is spoken the next ten minutes of an old quarrel have already been lived. To catch the mind in the act of dreaming them is to arrive again before the first word.
 
 Much can turn on where attention comes to rest. What it meets enters the life. What it never meets passes by unlived. Wherever it dwells, experience gathers and deepens, and what is beheld with care confides more of itself. Sometimes a person comes to the end of everything they meant to say, finds someone still listening, and begins.
 
@@ -46,11 +46,11 @@ The richest yield of a craft, a conversation, or a single breath is the deepenin
 
 So every practice lives by return. At first it takes discipline to walk back to the task. Somewhere along the way the task begins to call on its own, and the returning turns to desire, and desire, at its fullest, opens into play. Play asks nothing of the moment but the moment itself, and a moment so met proves bottomless. Beneath discipline and play alike runs something older than effort. Will is not built the way strength is built. It is found the way water is found beneath the clearing, already there, already moving.
 
-Practice of this kind keeps its own measure. A single moment, fully met, can turn a life. Even the most patient awakening is gathered from such moments, one meeting at a time. The material of practice is always arriving, and each encounter can deepen the very faculty it calls upon.
+Practice of this kind keeps its own measure. A single moment, fully met, can turn a life. Even the most patient awakening is gathered from such moments, one meeting at a time. The material of practice is always arriving, and each encounter can deepen the faculty it calls upon.
 
-A child’s first word may be remembered for years. Who remembers the first time that child listened so well that someone else found words? The apprenticeship in listening can last a lifetime. The imagination can be educated as finely as the ear. So can discernment, the capacity for play, the power of devotion, the faculty of love.
+A child’s first word may be remembered for years. Who remembers the first time that child listened so well that someone else found words? The apprenticeship in listening can last a lifetime. The imagination can be educated as finely as the ear. So can discernment, and play, and devotion, and love.
 
-Attention has been at work from the beginning. When it turns from what appears to the appearing itself, from the woven to the weaving, another faculty comes to light. Lucidity is the degree to which the dream is known as dreaming while it is being dreamed. Imagination can give a dreamer wings and still leave the dreamer fleeing. Then, in midflight, it dawns that this is a dream. The dreamer can turn and meet the pursuer. And the wings are still there. With lucidity, the dreaming can become an art. What that art will serve is a question for discernment.
+Attention has been at work from the beginning. When it turns from what appears to the appearing itself, from the woven to the weaving, another faculty comes to light. Lucidity is the degree to which the dream is known as dreaming while it is being dreamed. Imagination can give a dreamer wings and still leave the dreamer fleeing. Then, in midflight, it dawns that this is a dream. The dreamer can turn and meet the pursuer. And the wings are still there. The dreaming can become an art. What that art will serve is a question for discernment.
 
 To cultivate lucidity across the whole of experience, through waking and dreaming and the depths of sleep, through work and love and the making of things, is to practice Dream Coherence. The first word names the nature of the world, the second the work of a life. In the light of lucidity a life can gather. Days come to belong to one another, acts come to embody understanding, and the dreaming holds together as one dream.
 
@@ -60,7 +60,7 @@ A calling can be heard in the work that feels less like effort than remembering,
 
 The past, too, can sing. Some longings carry the fragrance of what has been, asking to be lived again. Yet a longing as old as childhood may belong to the future. Often the difference becomes audible only as a life begins to answer. The longing to teach has much to learn from the first pupil. And as discernment ripens, the question of what to make of a life gives way to a more intimate one. How does reality uniquely wish to become itself through this life, the one it will never live twice?
 
-Something of the answer is already woven into the life that asks. In the light of lucidity, discernment begins to trace a strand of gold through the years, sometimes through the very years that seemed a detour. A thread can be glimpsed long before it is followed. And a vision of a life may at first reach no further than tomorrow morning.
+Something of the answer is already woven into the life that asks. Discernment begins to trace a strand of gold through the years, sometimes through the very years that seemed a detour. A thread can be glimpsed long before it is followed. And a vision of a life may at first reach no further than tomorrow morning.
 
 For years the potter has worked alone. This morning she sets a second stool beside the wheel. In the turn of a pupil’s wrist she recognizes her own teacher’s hand. And the clay rises into a shape she has never seen.
 
