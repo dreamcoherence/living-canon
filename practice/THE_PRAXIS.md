@@ -1,10 +1,10 @@
 # The Praxis
 
-**Version 2.0, 2027-01-01. Governed. One framework, merged at the founder's word: his praxis, the dream reading, and the three practices ("27 & 28 & 29 can merge yes?"). The quoted words are his. The one breath, the questions, the five names, and the wording around his quotes are Claude's, ruled in under M2 (`DECISION_LOG.md`, PX1 to PX7). He has not ruled on that wording, and his own replaces it wherever he gives it. Untested: nobody has been taken through it yet. Not public copy.**
+**Version 2.0, 2027-01-01. Governed. One framework, merged at the founder's word: his praxis, the dream reading, and the three practices ("27 & 28 & 29 can merge yes?"). The quoted words are his. The questions, the five names, and the wording around his quotes are Claude's, ruled in under M2 (`DECISION_LOG.md`, PX1 to PX8). He has not ruled on that wording, and his own replaces it wherever he gives it. Untested: nobody has been taken through it yet. Not public copy.**
 
-## The one breath
+## The whole of it
 
-**Wake up in the dream. Listen for what is alive. Answer it with love, creation and prayer.**
+**Wake up. Listen. Answer.**
 
 This is the whole practice. Everything below says it more slowly. The steps of each part live in the files named and are not repeated here.
 

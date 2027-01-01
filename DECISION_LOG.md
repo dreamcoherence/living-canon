@@ -1157,3 +1157,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **DI13, founder ruling.** "love creation and prayer feel weak here we don't want to end on prayer yes we want life to be a living prayer we'll get to that but the top line needs to feel sexier more compelling". Applied to `practice/DREAM_INTERPRETATION.md` v4.0 -> v4.1: the three are no longer named there. The check on an act stays in plain words, since the trial needed it: who pays for it, and have they been asked? The two questions stay until the new essence brief is settled. `practice/THE_PRAXIS.md` is changed by the thread that writes that brief.
 - No Locked file is touched.
+
+## 2027-01-01: The praxis loses its top line
+
+- **PX8, founder ruling.** On "Answer it with love, creation and prayer": "feel weak here we don't want to end on prayer... the top line needs to feel sexier more compelling". Withdrawn from `practice/THE_PRAXIS.md` and `canon/ESSENCE.md`, and the settled "Wake up. Listen. Answer." stands in its place until he keeps a new one. The jobs of love, creation and prayer inside an answer (PX6) stay, since he spoke of the top line. Counter: he may have meant those too, and the section is easy to remove if so. Moderate. Logged in `operations/CRAFT_AND_CALIBRATION.md` section 7.
+- No Locked file is touched.
