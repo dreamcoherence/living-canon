@@ -1,6 +1,6 @@
 # Interpreting a Dream
 
-**Version 3.3, 2027-01-01. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7, DI8, DI9). For building from. Not approved public copy, and not taught.**
+**Version 3.4, 2027-01-01. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7, DI8, DI9, DI10). For building from. Not approved public copy, and not taught.**
 
 This is for reading someone else's dream with them. For reading your own in the morning, see `practice/DREAM_YOGA_PROTOCOL.md`, Reading a dream. The doctrine behind both is `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation. Sources: `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`.
 
@@ -30,7 +30,7 @@ It belongs to this work because it is lucidity used as a way of reading. A lucid
 | Stood up | Where does the day need that from you? |
 | Were glad | What was it like? Where is there room for more of it? |
 
-Ask it where the night and the day disagree most. When they agree, act. The founder has not reacted to this change.
+If nothing comes: "What does the dream bring that your day leaves out?" This is Jung's compensation kept as a question, since the evidence for it as a law is weak. Ask it where the night and the day disagree most. When they agree, act. The founder has not reacted to this change.
 
 **Over many dreams.** Keep the one word beside each dream, and after ten, read down the page. Roesler's studies of dreams in therapy found a movement from being threatened or stuck toward acting and meeting people where the work went well; a later single case found none. It is noticed, never graded.
 
@@ -88,7 +88,7 @@ The order is fixed: hear the dream before answering it. A return that only flatt
 |---|---|---|
 | Leftovers | Yesterday, shuffled, with little feeling | Enjoy it. Do not make it mean something |
 | Working | Something in it bothers them | The whole practice |
-| Great | Rare, and remembered for years | Do not shrink it to a message. Set beside it an old story in which the same thing happens. Let it take months |
+| Great | Rare, and remembered for years | Do not shrink it to a message. Set beside it an old story in which the same thing happens. Carry it: give it a page, and add whatever the day brings that belongs there. Let it take months |
 | Visit | Someone who has died is there | Ask what it was like to be with them, and stop there unless they want to go on |
 | Wound | The same nightmare again | No interpretation. See the table further down |
 
@@ -131,9 +131,11 @@ A hadith says a dream flutters over a person until it is interpreted, and then i
 
 The word is interpreter, and the practice is the crossing. "Crosser" was considered and set aside, because it is heard as someone who double-crosses. The interpreter gives the dream back like a mirror before adding anything, helps it be carried whole into the day, can wait for the next dream, and is needed less as time goes on (Synesius: each their own interpreter).
 
+The interpreter is read too. Jung, stuck with a patient, dreamed of her on a tower so high that he had to bend his head back, and concluded that he had been looking down on her. He told her, and the treatment moved. Before a sitting, ask how you have been seeing this person. If you dream of them, read yourself first. Whether to tell them is a matter of judgment, and the dream is no evidence about them.
+
 ## Learning it
 
-An interpreter who is never corrected can be wrong for a lifetime. For each dream, without a name, keep four lines: what was added at the second telling; what they went along with; the sentence and its correction; and, a week later, what stayed with them. After ten, a blind test: from a written dream, each person receives two short readings with the images removed, one theirs and one written for somebody else, and picks. If they cannot tell, the readings are too general.
+An interpreter who is never corrected can be wrong for a lifetime. For each dream, without a name, keep four lines: what was added at the second telling; what they went along with; the sentence and its correction; and, a week later, what stayed with them. The feeling that a reading "clicks" is worth noticing and is no proof, since a general remark can click with almost anyone. After ten, a blind test: from a written dream, each person receives two short readings with the images removed, one theirs and one written for somebody else, and picks. If they cannot tell, the readings are too general.
 
 Nobody is read who is in crisis, barely sleeping, or has a history of psychosis or mania, unless their own clinician is content with it. Anyone who kicks, punches or shouts out their dreams while asleep is asked to see a doctor first: it can be an early sign of Parkinson's or a related illness, and it is not ours to say.
 
