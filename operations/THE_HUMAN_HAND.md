@@ -96,6 +96,7 @@ Append-only. One row for each piece read closely, and one for each founder react
 | 2026-12-31 | The turn of the year carousel, finished, and a second set of twenty | His own photograph and caption, found lines in an order that says something, engravings lit from within | Of the first: "fantastic work... it's perfect". Of the second: "well curated and ordered". The images are to be "super dialed and amazing and luminous and enchanting and aligned" |
 | 2027-01-01 | Podcast invitations as PDFs, one page written for each guest | The look held. The words on the guest's page still read as written | "this is like me talking to them, inviting them on, and then it's going to be like a really sweet, gracious conversation"; guests should "really feel touched and seen" |
 | 2027-01-01 | The same invitations, rewritten around details from each guest's interviews and past | Claude took "seen" to mean showing what it had found | "make them feel less invasive right now it feels like we're been spying on them". Research chooses the question. It does not go on the page |
+| 2027-01-01 | The same invitations, with every detail taken out | One line that could describe anyone in the field, then a general question | "the invitations feel flat / fake they should really feel seen for their work". What someone made and published is theirs to be praised for. Their past is not ours to recite |
 
 ## 7. What only he can give
 
