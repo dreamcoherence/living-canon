@@ -8,6 +8,7 @@
 
 ### Practice (2027-01-01, one framework)
 
+- The top line on love, creation and prayer is withdrawn at the founder's word (PX8).
 - `practice/THE_PRAXIS.md` v2.0 joins the praxis, the dream reading and the practices in one framework, led by one breath. Pointers updated in `canon/ESSENCE.md`, `practice/PRACTICE_OS.md`, `PROJECT_INDEX.md` and `CURRENT_STATE.md`. Rulings PX4 to PX7 in `DECISION_LOG.md`.
 
 ### Operations (2027-01-01, episode 2 a day sooner)
