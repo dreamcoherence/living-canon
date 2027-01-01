@@ -1,6 +1,6 @@
 # Interpreting a Dream
 
-**Version 3.2, 2026-12-31. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7, DI8). For building from. Not approved public copy, and not taught.**
+**Version 3.3, 2027-01-01. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7, DI8, DI9). For building from. Not approved public copy, and not taught.**
 
 This is for reading someone else's dream with them. For reading your own in the morning, see `practice/DREAM_YOGA_PROTOCOL.md`, Reading a dream. The doctrine behind both is `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation. Sources: `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`.
 
@@ -110,6 +110,7 @@ Freud reproaches a patient at a party, and she answers, "If you only knew what p
 |---|---|
 | Someone who has died is alive in it | Do not correct what they went along with. Ask what it was like to be with them |
 | A nightmare that keeps returning | No interpretation. Rehearsing a new ending while awake is a tested method. If it replays something that happened, it belongs with a trauma therapist |
+| It frightened them, and it feels like a warning | It is no forecast. Ask: "What small thing would you be glad you'd done, even if the dream means nothing?" Once, and then let it go. Lincoln, June 9, 1863: "Think you had better put 'Tad's' pistol away. I had an ugly dream about him." If they feel they must keep doing it, stop, and suggest help with anxiety |
 | Another person betrays them, or loves them | They went along with knowing it. It is no evidence about that person |
 | It says they are chosen | Ask how the other people in the dream were doing. Watch for lost sleep and certainty (`operations/SAFETY_AND_RED_TEAMING.md`) |
 | They want it to decide | It cannot. Ask the question of each choice |

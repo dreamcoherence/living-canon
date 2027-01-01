@@ -101,6 +101,16 @@ Heard through their transcripts, which are automatic.
 - Found while checking: Roesler, *International Journal of Dream Research* 13(1), 2020: fifteen cases, 206 dreams, five patterns by how much the dreamer does. Against it: one man, 217 dreams, no significant link with outcome (PMC11351299).
 - Teeth dreams went with tension in the teeth on waking (r = 0.21) and not with distress, in 210 students (Rozen and Soffer-Dudek, 2018). A weak link, and a reason to ask about the body.
 
+### "Dreams Are Real" (Metaphysical, YouTube), sent by the founder 2027-01-01
+
+Argues that dreams foretell and carry telepathy. Read through its transcript.
+
+- Kept: Lincoln's telegram to Mary Lincoln, June 9, 1863, about Tad's pistol. Its wording was checked in a collected edition of his writings.
+- Lincoln's dream of a vessel moving toward an indefinite shore is reported by Gideon Welles from the cabinet meeting of April 14, 1865. Lincoln took it for good news, so it is a story about misreading as much as foresight.
+- Not used: the dream of his own body in the White House. It rests on Ward Hill Lamon, in a book of 1895. The Fehrenbachers doubt it: its dates conflict, and nobody mentioned it at the time.
+- Dream telepathy: a 2017 review of 50 studies found a small average effect (0.20), above chance, shrinking over the decades, and not clearly lost in better studies. Attempts to repeat the strongest results have often failed. Unsettled. We claim nothing from it, and the rule against foretelling stands.
+- The Gateway report and the Chinese "psychic children" accounts were not checked and are not used.
+
 ## Entered
 
 `practice/DREAM_INTERPRETATION.md`; `canon/RIGOR_MAP.md` entry 19. Not found in the commentaries opened: any note on the repeated verb. Assume scholars have seen it, and claim no discovery.

@@ -1066,3 +1066,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 ## 2027-01-01: No place names in public
 
 - **PN1, founder direction.** Brian (2027-01-01): "we don't want any places named that don't have to be stay private as much as possible". Place references in files are replaced with "UTC-5". Earlier log entries stay as written, because the logs are append-only. Applied as the coordinator's call under this direction.
+
+## 2027-01-01: A frightening dream, answered
+
+- **DI9 a, ruled by Claude under M2** · `practice/DREAM_INTERPRETATION.md` v3.2 -> v3.3, `research/SOURCE_NOTES/DREAM_INTERPRETERS.md` · One row for a dream that feels like a warning: one small act that would be good whether or not the dream means anything, from Lincoln's telegram of June 9, 1863. The source argued that dreams foretell; that is not adopted. Counter: acting on a fright can feed it, so the act is done once and the row says when to stop. Moderate.
+- No Locked file is touched.
