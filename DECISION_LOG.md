@@ -1081,3 +1081,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **DI10 a, ruled by Claude under M2 on the founder's word "assimilate"** · `practice/DREAM_INTERPRETATION.md` v3.3 -> v3.4, `research/SOURCE_NOTES/DREAM_INTERPRETERS.md` · A great dream is carried and added to; the interpreter asks how they have been seeing the person; one fallback question, "What does the dream bring that your day leaves out?"; a reading that clicks is not thereby true. Counter: most of the source was already held, and a fallback question is one more thing to remember. It is used only when nothing comes. Moderate.
 - No Locked file is touched.
+
+## 2027-01-01: two more videos on Jung's method
+
+- **DI11 a, ruled by Claude under M2 on the founder's word "these too"** · `practice/DREAM_INTERPRETATION.md` v3.4 -> v3.5, `research/SOURCE_NOTES/DREAM_INTERPRETERS.md` · When nothing plain is owed, the act is a small physical one done for the dream; the one sentence should hold something the person did not know; a known person in a dream is asked about both as themselves and as part of the dreamer, and never explained away to someone being mistreated. Counter: an act with no link to the dream may be empty, so the plain act comes first. Moderate.
+- No Locked file is touched.

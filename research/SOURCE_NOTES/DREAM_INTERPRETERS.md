@@ -121,6 +121,16 @@ An essay built from quotations. Read through its transcript.
 - **The yogi in the chapel,** after his illness in 1944 (*Memories, Dreams, Reflections*, by way of a site of Jung quotations): "He has a dream, and I am it." Jung read the yogi as the self, imagining his earthly life. Our divergence stands (`canon/LINEAGE_MAP_FORTIFIED.md`): for us the life being dreamed is affirmed, and is no lesser thing to wake from. Check the wording in the book before print.
 - **Not adopted:** dreams that diagnose the body (a worry about the body goes to a doctor); the mountaineer who fell after dreaming of stepping into the air, as proof of warning (one case, told afterward); fixed rules such as "a neglectful father will dream that his children hate him"; the "click" as a test of truth; Mendeleev's table as a dream, for which we have no primary source.
 
+### Two more on Jung's method, sent by the founder 2027-01-01
+
+Both read through their transcripts: "The Language of Dreams" (True Sage), a summary of Jung with James Hall's *Jungian Dream Interpretation*; "Decoding Dreams & Unlocking Your Unconscious Potential with Carl Jung" (Third Eye Drops), which follows Robert A. Johnson's *Inner Work*. The books themselves were not read for this.
+
+- **Already held:** compensation, great dreams, the series, amplification, association, and the act by day.
+- **New, kept:** Johnson's ritual, a small physical act for the dream when nothing plain is owed, with the monk and the bark of ten trees (quoted in the second video; page not checked). His test that a reading should show something not already known (also in a written summary of the book).
+- **Kept as a question:** whether a person in a dream is that person or a part of the dreamer. Jung allowed both, by the first video's account. Johnson leans strongly to the second. Hill et al. 2001, above, found the two ways of working did equally well. Selterman's diary study (61 students, two weeks) found jealousy in dreams of a partner followed by more conflict the next day; it cannot show cause.
+- **Jung on forecasts** (letter to Erna Asbeck, 7 May 1947, *Letters* 1, 460 to 461, by way of a site of Jung quotations): "Precognitive dreams can be recognized and verified as such only when the precognized event has actually happened." It supports the rule against foretelling.
+- **Not adopted:** lists of what houses, cars, snakes and deaths stand for; the anima and animus as the opposite sex, and the shadow as the same sex; that dreams never tell us anything good about ourselves, since some people in our trial stood up or were glad; choosing the association that "clicks" as proof.
+
 ## Entered
 
 `practice/DREAM_INTERPRETATION.md`; `canon/RIGOR_MAP.md` entry 19. Not found in the commentaries opened: any note on the repeated verb. Assume scholars have seen it, and claim no discovery.

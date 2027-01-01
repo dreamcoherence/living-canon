@@ -1,6 +1,6 @@
 # Interpreting a Dream
 
-**Version 3.4, 2027-01-01. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7, DI8, DI9, DI10). For building from. Not approved public copy, and not taught.**
+**Version 3.5, 2027-01-01. Governed. Working name, internal: The Crossing. Untested: nobody has been read this way yet, and the founder has not reacted to it. Drafted by Claude on the founder's direction to cultivate the capacity for night-time dreams; ruled in under M2 (`DECISION_LOG.md`, DI1, DI3, DI5, DI7, DI8, DI9, DI10, DI11). For building from. Not approved public copy, and not taught.**
 
 This is for reading someone else's dream with them. For reading your own in the morning, see `practice/DREAM_YOGA_PROTOCOL.md`, Reading a dream. The doctrine behind both is `canon/THE_HEART_AND_IMAGINATION.md`, Interpretation. Sources: `research/SOURCE_NOTES/DREAM_INTERPRETERS.md`.
 
@@ -73,8 +73,8 @@ The order is fixed: hear the dream before answering it. A return that only flatt
 - **Ask what kind of dream it is.** See the table. The person usually has a view.
 - **Go back in.** Stop at the place with the most charge. What is underfoot, where is it felt in the body, and what was felt just before? Say whatever comes, then return to the dream. Then see it from someone else's place in it.
 - **Ask the question.** On trial: begin with "How did you live in there?" and follow the table above. If they went along with something and cannot see it: "What was strange that nobody mentioned? What did you never think of doing?" Then, if they wish, ask it of the day.
-- **Wait, then say one thing.** One sentence, offered as yours. "Tell me where it's wrong." Daniel sat silent an hour before a hard reading (Daniel 4:19).
-- **Give it something to do.** One act this week, small, reversible, and theirs to choose. And one place to go back into tonight, awake, and what they will do there. Then wish the dream well.
+- **Wait, then say one thing.** One sentence, offered as yours. "Tell me where it's wrong." Daniel sat silent an hour before a hard reading (Daniel 4:19). First check that the sentence holds something they did not already know (Robert Johnson). If it does not, wait.
+- **Give it something to do.** One act this week, small, reversible, and theirs to choose. Where something plain is owed, an apology or a bill, that is the act. Where nothing is, let it be something small done with the body, for the dream (Johnson sent a monk to look at the bark of ten trees). And one place to go back into tonight, awake, and what they will do there. Then wish the dream well.
 - **Watch the next few dreams.** If the same thing returns, it has not been heard yet.
 - **Stopping point.** They have corrected the sentence, and there is one act or none.
 - **Smallest version.** Hear it twice, ask the question, say one sentence.
@@ -112,6 +112,7 @@ Freud reproaches a patient at a party, and she answers, "If you only knew what p
 | A nightmare that keeps returning | No interpretation. Rehearsing a new ending while awake is a tested method. If it replays something that happened, it belongs with a trauma therapist |
 | It frightened them, and it feels like a warning | It is no forecast. Ask: "What small thing would you be glad you'd done, even if the dream means nothing?" Once, and then let it go. Lincoln, June 9, 1863: "Think you had better put 'Tad's' pistol away. I had an ugly dream about him." If they feel they must keep doing it, stop, and suggest help with anxiety |
 | Another person betrays them, or loves them | They went along with knowing it. It is no evidence about that person |
+| Someone they know is in it | Ask both: "What is going on between you two? Is there anything of you in them?" They say which. Never tell a person who is being mistreated that the other is only a part of themselves. If it left them jealous or angry, the first act is not to take it out on that person |
 | It says they are chosen | Ask how the other people in the dream were doing. Watch for lost sleep and certainty (`operations/SAFETY_AND_RED_TEAMING.md`) |
 | They want it to decide | It cannot. Ask the question of each choice |
 | Nothing in it is odd | "I don't hear anything yet" |
