@@ -1076,3 +1076,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **ST1 a, ruled by Claude under M2** · `operations/automation/rules.json` (`stills-of-him`), `operations/CRAFT_AND_CALIBRATION.md` section 7 · Brian approved the carousel ("nice let's ship it") after twelve rounds. Two lessons are kept: stills of him are a smile or a composed look, never mid-word, and a line that joins two ideas must show why they join. Counter: this is one piece, and the mid-word reading is Claude's explanation of photos he called weak. Moderate.
 - No Locked file is touched.
+
+## 2027-01-01: Jung, by way of Academy of Ideas
+
+- **DI10 a, ruled by Claude under M2 on the founder's word "assimilate"** · `practice/DREAM_INTERPRETATION.md` v3.3 -> v3.4, `research/SOURCE_NOTES/DREAM_INTERPRETERS.md` · A great dream is carried and added to; the interpreter asks how they have been seeing the person; one fallback question, "What does the dream bring that your day leaves out?"; a reading that clicks is not thereby true. Counter: most of the source was already held, and a fallback question is one more thing to remember. It is used only when nothing comes. Moderate.
+- No Locked file is touched.

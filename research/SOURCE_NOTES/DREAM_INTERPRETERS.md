@@ -111,6 +111,16 @@ Argues that dreams foretell and carry telepathy. Read through its transcript.
 - Dream telepathy: a 2017 review of 50 studies found a small average effect (0.20), above chance, shrinking over the decades, and not clearly lost in better studies. Attempts to repeat the strongest results have often failed. Unsettled. We claim nothing from it, and the rule against foretelling stands.
 - The Gateway report and the Chinese "psychic children" accounts were not checked and are not used.
 
+### "Carl Jung and the Psychology of Dreams" (Academy of Ideas, YouTube), sent by the founder 2027-01-01
+
+An essay built from quotations. Read through its transcript.
+
+- **Already held:** great dreams, the series, amplification, and doubt about compensation as a law.
+- **New, kept:** von Franz on how Jung carried his dreams and added to them (the video's quotation, from her *Dreams*; not checked in the book). Compensation as a question: what does the dream bring that the day leaves out?
+- **New, found while checking:** Jung's dream of his patient on the tower (*Memories, Dreams, Reflections*, p. 133, as reported by Caifang Zhu, *Behavioral Sciences* 3(4), 2013). The improvement is Jung's own report.
+- **The yogi in the chapel,** after his illness in 1944 (*Memories, Dreams, Reflections*, by way of a site of Jung quotations): "He has a dream, and I am it." Jung read the yogi as the self, imagining his earthly life. Our divergence stands (`canon/LINEAGE_MAP_FORTIFIED.md`): for us the life being dreamed is affirmed, and is no lesser thing to wake from. Check the wording in the book before print.
+- **Not adopted:** dreams that diagnose the body (a worry about the body goes to a doctor); the mountaineer who fell after dreaming of stepping into the air, as proof of warning (one case, told afterward); fixed rules such as "a neglectful father will dream that his children hate him"; the "click" as a test of truth; Mendeleev's table as a dream, for which we have no primary source.
+
 ## Entered
 
 `practice/DREAM_INTERPRETATION.md`; `canon/RIGOR_MAP.md` entry 19. Not found in the commentaries opened: any note on the repeated verb. Assume scholars have seen it, and claim no discovery.
