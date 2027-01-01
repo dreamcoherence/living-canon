@@ -66,6 +66,8 @@ def problems(path, ship=False):
             bad.append(f"{r['id']}: not answered. {r['rule']} {r['ask']}")
         elif a["met"] is False and not r.get("may_skip") and not str(a.get("his_ok", "")).strip():
             bad.append(f"{r['id']}: not met. {r['rule']} Fix it, or put his own words allowing it in his_ok")
+        elif r.get("not_met_if") and re.search(r["not_met_if"], a["answer"], re.I) and not str(a.get("his_ok", "")).strip():
+            bad.append(f"{r['id']}: marked met, but the answer excuses it. Replace the weak part, or put his own words in his_ok")
     files = [os.path.join(base, f) for f in rec.get("files", [])]
     if not files:
         bad.append("no files named")

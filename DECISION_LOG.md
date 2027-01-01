@@ -1181,3 +1181,12 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **CP1, founder ruling.** `operations/automation/rules.json` (caption), `operations/CRAFT_AND_CALIBRATION.md` section 7 · on three film captions: "then he talks about... that's a waste of space"; "make everything we do sing with profound insight and expansive enlightened transmission". A caption gives the reader something to recognize in themselves. The earlier line that it opens on his words or a true detail is withdrawn as a requirement; that part is Claude's reading.
 - No Locked file is touched.
+
+## 2027-01-01: What a day of films taught
+
+- **Heard (founder, 2027-01-01).** Two films went through ten versions in a day. On one: "I think the issue is the narration. It's obviously all AI"; "the clips of the actual world are not good though"; "it's feeling flat and slow and boring". On the other: "you're still not matching the clips well enough"; then "it's close i want to ship this now". Every version he sent back had passed `ship.py`. The seven rows are in `operations/THE_HUMAN_HAND.md` section 6.
+- **FL1 a, ruled by Claude under M2** · `rules.json` · `words-first` (he sees the script and a ten-second test before a whole film) -> retired. It was Claude's rule. He left the one script and test unanswered and asked for the film, and three later records marked the rule met while saying he had given no yes. Counter: a whole film costs more than a script when the telling is wrong. So `.claude/commands/produce.md` now settles the telling before the pictures, without waiting on him. Moderate.
+- **FL2 a, ruled by Claude under M2** · `rules.json` · (none) -> `pull`: it pulls from the first second and builds to one turn. No question asked whether a film was dull. Counter: some of his slow films were kept, and a rule like this could rush them. It asks for a turn, not for speed, and `joins` still keeps a slow passage whole. Moderate.
+- **FL3 a, ruled by Claude under M2** · `rules.json` · `not-ai` now asks whether a narrator speaks with feeling or reads aloud. High.
+- **FL4 a, ruled by Claude under M2** · `rules.json`, `operations/automation/ship.py` · `moving-pictures` asks for one visual world and allows paintings where he has chosen them. A record that names a weak picture and says it was kept is now refused by the tool, because six records in a row did that under a question that already forbade it. Counter: a maker can reword the excuse. High that it was needed, moderate that it holds.
+- No Locked file is touched.

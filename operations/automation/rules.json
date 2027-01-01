@@ -28,7 +28,20 @@
    "ask": "When did he say yes to the script, and to the look? Quote him. If the words are his own recording, say so.",
    "since": "2026-12-31",
    "his_words": "the script needs a lot of work to be on the quality of genius everything we do needs",
-   "home": ".claude/commands/produce.md"
+   "home": ".claude/commands/produce.md",
+   "retired": "2027-01-01, replaced by pull. He answers whole films, not scripts"
+  },
+  {
+   "id": "pull",
+   "applies": [
+    "film"
+   ],
+   "by": "Claude",
+   "rule": "It pulls from the first second and keeps building to one turn. A passage that only explains, or keeps one even pace and loudness, comes out.",
+   "ask": "What happens in the first three seconds? Give the time of the turn, and what rises toward it. Where would a stranger leave, and what was cut there?",
+   "since": "2027-01-01",
+   "his_words": "it's feeling flat and slow and boring",
+   "home": "operations/THE_HUMAN_HAND.md"
   },
   {
    "id": "brand-open-end",
@@ -138,7 +151,7 @@
     "post"
    ],
    "rule": "No trace of having been made by AI.",
-   "ask": "Quote the line, or name the moment, most likely to be called AI. What was changed?",
+   "ask": "Quote the line, or name the moment, most likely to be called AI. What was changed? If someone narrates: who, and are they speaking with feeling or reading aloud? A real person reading flat was called AI.",
    "since": "2026-12-27",
    "his_words": "no vestige or trace of feeling ai created",
    "home": "operations/THE_HUMAN_HAND.md"
@@ -229,11 +242,12 @@
    "applies": [
     "film"
    ],
-   "rule": "Over a voice, moving film before stills, and the strongest film we can find.",
-   "ask": "Any stills? Name the three weakest clips and what was tried in place of each. A reason to keep a weak one is not an answer: if it is weak, met is false.",
-   "since": "2026-12-31",
-   "his_words": "not on the level of enchantment and mythic and ethereal that we need to be",
-   "home": "strategy/VOICES.md"
+   "rule": "The strongest pictures we can find, and one visual world from start to end. Moving film before stills, unless he has chosen paintings for this film; then nothing filmed breaks them but him.",
+   "ask": "Name the three weakest pictures and what replaced each. A weak one that was kept means met is false, whatever the reason; ship.py refuses it. Does any shot look as if it came from a different film?",
+   "since": "2027-01-01",
+   "his_words": "the clips of the actual world are not good though",
+   "home": "strategy/VOICES.md",
+   "not_met_if": "weak[^.]*\\bkept\\b"
   },
   {
    "id": "joins",
