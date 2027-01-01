@@ -28,13 +28,13 @@ Life answers, and so does the next dream, and it begins again.
 
 ## Love, creation and prayer
 
-They are how an answer is known to be a good one. An act is held up to each. A small act may have only one of the three. If it has none, another act is looked for.
+They do three different jobs in an answer. Love decides whether the act is done. Creation helps to find it. Prayer is the way of doing it.
 
-| | His words (founder, 2027-01-01) | Ask of the act |
+| | His words (founder, 2027-01-01) | Its job |
 |---|---|---|
-| Love | "attends to what is with presence, it cares for the wholeness and dignity and harmony of the world and all the beings comprising it" | Who does this take care of? Who pays for it, and have they been asked? |
-| Creation | "expands the possibilities for what we can experience, it opens the numinous playspace for inspiration to augment the unfolding of consciousness" | What can happen now that could not before? |
-| Prayer | "the reverence for the process, it brings you into the moment with consideration of what was, what will be, and anchors you in gratitude and attunement with the highest" | What are you thankful for as you do it? |
+| Love | "attends to what is with presence, it cares for the wholeness and dignity and harmony of the world and all the beings comprising it" | Who does this take care of, and does that include you? Who pays for it, and have they been asked? If love says no, another act is looked for |
+| Creation | "expands the possibilities for what we can experience, it opens the numinous playspace for inspiration to augment the unfolding of consciousness" | When no act comes: what could happen here that could not before? |
+| Prayer | "the reverence for the process, it brings you into the moment with consideration of what was, what will be, and anchors you in gratitude and attunement with the highest" | Stop before beginning, and give thanks for something |
 
 Prayer is there "so that your love and creation can emanate from the remembrance of the holiness that is." The three are not assigned to the practices one by one.
 
@@ -80,7 +80,7 @@ It is easy to answer the question too fast, with something one was taught to wan
 ### 3. Build it from the heart outward
 
 - **His words:** "I want to start actually in my heart, and I want to ripple out from there, creating coherence at different boundaries along the way." The boundaries he names are the emotional body, the physical body, home, family, community, and ecology.
-- **Do:** Find the innermost place that is not holding yet, and work there. Ask of each piece whether there is love, creation or prayer in it, as above. Rework whatever has none of the three.
+- **Do:** Find the innermost place that is not holding yet, and work there. Ask of each piece whether there is love, creation or prayer in it, as above. Rework whatever has none of the three. An act needs love in any case.
 - **Ask:** What is the closest place to you where this is not true yet?
 - **A limit.** The heart comes first in attention. Nobody has to be finished inside before they are useful to anyone.
 - **More:** `canon/THE_HEART_AND_IMAGINATION.md`; `practice/CHAKRA_CALIBRATION.md`.
@@ -145,8 +145,8 @@ What looks like ours is the join: the two questions asked of a night and a day a
 
 - That a pictured wish leaves a different feeling behind it than another is something anyone can check. That the feeling shows which wish is one's own is practice-testable and unproven.
 - "A dream within them" is poetic disclosure, as the song of the soul is (`canon/ESSENCE.md`, Register and limits).
-- The two questions were tried on nine dreams from a public archive. By Claude's own judgment they opened five, half opened two, and found nothing in two. No dreamer was there to correct it.
+- The questions were tried on nineteen dreams from a public archive, in two rounds. By Claude's own judgment they opened nine, half opened seven, and failed on three. No dreamer was there to correct it.
 - This adds no doctrine, and replaces no sequence. The five stages in `practice/PRACTICE_OS.md` are kinds of training; the five movements are what the training is used for.
-- Care: when someone is in crisis, barely sleeping, or finding messages in everything, leave movements 2 and 4 aside, and the meeting in the day. Nobody is asked what they went along with in an illness, a death, or harm done to them. The exceptions for a dream of the dead, a returning nightmare and a great dream are in `practice/DREAM_INTERPRETATION.md` (`operations/SAFETY_AND_RED_TEAMING.md`).
+- Care: when someone is in crisis, barely sleeping, or finding messages in everything, leave movements 2 and 4 aside, and the meeting in the day. Nobody is asked what they went along with in an illness, a death, or harm done to them, by day or in the dream, or in a dream of doing something that shames them: dreaming it is neither doing it nor wanting it. An urge that is also there by day, or a person at risk, belongs with a professional. The exceptions for a dream of the dead, a returning nightmare and a great dream are in `practice/DREAM_INTERPRETATION.md` (`operations/SAFETY_AND_RED_TEAMING.md`).
 
 ◯
