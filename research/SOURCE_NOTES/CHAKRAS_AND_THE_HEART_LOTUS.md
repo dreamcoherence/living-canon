@@ -38,6 +38,10 @@ Wallis holds that psychological readings of the chakras begin with Jung, with th
 - Listening to a word from a particular place in oneself (Simnani).
 - An imagined passage through the centers is itself traditional.
 
+## The wheel as power (added 2027-01-01)
+- *Cakra* is also the wheel of a chariot and of the wheel-turning king. Digha Nikaya 26 (tr. Sujato): the wheel recedes, is "not inherited from your father", and appears to the son when he keeps the duties of protection, which cover "beasts and birds" and giving to the penniless. That it bears on the chakras of the body is our reading, and a likeness of word only.
+- Pairs of centers are common in modern teaching and are paired in different ways. Ours mirror across the heart. No premodern source was found.
+
 ## Non-equivalences
 - The petals are not our seven. The lists disagree with one another, so ours is signed as ours.
 - The classical ascent begins at the root. Beginning in the heart is our choice.

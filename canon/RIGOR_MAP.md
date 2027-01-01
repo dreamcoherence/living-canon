@@ -227,20 +227,20 @@ Claim · Register · Strongest counterargument · Support · Where it breaks · 
 - **Strongest counterargument:** The meanings come first and the sensations are found to fit them. A person told that the throat is about truth will feel something there about truth. Three minutes of sitting still and choosing one act may do all the good there is.
 - **Support:** People across cultures place emotions on the body in similar ways (Nummenmaa et al. 2014; Volynets et al. 2019). Premodern texts give changing dispositions to the petals of a lotus at the heart (`research/SOURCE_NOTES/CHAKRAS_AND_THE_HEART_LOTUS.md`). Neither shows that there are seven centers or that they mean what we say.
 - **Where it breaks:** When a center is called blocked or damaged; when one person reads another; when a bodily signal is taken for a verdict (Dunn et al. 2010: such signals help or hinder according to whether they point the right way).
-- **Confidence:** High that asking seven different questions of a vision shows more than asking one. Moderate that placing them in the body helps. Low that the centers exist apart from the practice.
+- **Confidence:** High that asking seven different questions of a vision shows more than asking one. Moderate that the paired powers are useful; the pairs are ours, and others pair them differently. Moderate that placing them in the body helps. Low that the centers exist apart from the practice.
 - **Refined claim:** The centers are seven places to ask from. The answers belong to the person and are tested in the day.
 - **Ethics and safety:** Moderate. Trauma, panic, health anxiety. Any center may be skipped.
 - **Permitted public language:** "Seven places in you from which to look at your life." "We use the chakras to take a bearing."
 - **Prohibited inflation:** "Ancient meanings of the seven chakras." "Your heart chakra is blocked." "Scientifically proven." "The first" or "the only".
 - **Route:** Practice (Chakra Calibration), Lexicon (Calibration). Added 2026-12-29.
 
-## 18. The dream is where the spiritual and the physical body meet
+## 18. At night, the dream is where the spiritual and the physical body meet
 
 - **Register:** Poetic disclosure for the spiritual body; lineage-supported for the dream as the place between; practice-testable for the method.
 - **Strongest counterargument:** This is mind, body, and spirit with a better picture. The dream as the middle is in the Upanishads, in Synesius, and in Fayz Kashani, and the physics is borrowed for its charm. What helps is likely to be the plain half: writing something down each day, one act, and a weekly review.
 - **Support:** The ancestry (`research/SOURCE_NOTES/THREE_BODIES_ANCESTORS.md`). Waking concerns do enter dreams, though modestly (Vallat et al. 2017). Monitoring progress helps goals along, d = 0.40 (Harkin et al. 2016). What people say they want and what moves them are nearly unrelated, rho = .13 (Köllner and Schultheiss 2014), so asking which part of a life has been left out is a fair question.
 - **Where it breaks:** When a dream is given a vote; when three bodies become three substances; when "out of step" becomes a verdict on someone who is ill, poor, or unlucky; when the triad is used as a ladder.
-- **Confidence:** High for the weekly review and the single act. Moderate for the reading of what is missing. Low for the added value of the dream half. No study was found of the whole circle.
+- **Confidence:** High for the regular review and the single act. Low for anything taken from the physics, which is a picture (the three-body figures are checked in the source note; they say nothing about a life). Moderate for the reading of what is missing. Low for the added value of the dream half. No study was found of the whole circle.
 - **Refined claim:** What a person most deeply cares about and what they do each day can lose touch, and an image, slept on or imagined, is one good way for them to meet again.
 - **Ethics and safety:** Moderate to high. Sleep loss, unreality, messages.
 - **Permitted public language:** "The spirit knows, the dream shows, the body does." "The three bodies are old. The way of working with them is ours."

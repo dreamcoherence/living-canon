@@ -33,6 +33,12 @@ Primary in translation: the Upanishads, Synesius, Fayz Kashani. The rest is seco
 ## Historical and doctrinal context
 The Upanishad's order runs inward: waking, dream, dreamless sleep. The Tibetan practice comes back out. Set side by side they give the traffic in both directions, with dream in the middle each time. Setting them side by side is our inference and belongs to neither.
 
+## The physics used as a picture (added 2027-01-01)
+- Hiten: a transfer by the weak stability boundary, worked out by Belbruno and Miller, arriving at the Moon on 2 October 1991; about five months against three days; about 18 percent less delta-v than a Hohmann transfer (NASA NTRS 19930057901, abstract; Wikipedia, Hiten).
+- Figure eight: Chenciner and Montgomery, *Annals of Mathematics* 152 (2000), arXiv math/0011268. Three equal masses; the abstract says the orbit "visits in turns every 'Euler configuration' in which one of the bodies sits at the midpoint of the segment defined by the other two".
+- Limits of prediction: Laskar, arXiv 1209.5996. An error of 15 meters in the Earth's position becomes about 150 meters after 10 million years and 150 million km after 100 million.
+- The three-body problem is deterministic. What fails is prediction, since no measurement is exact. Never say that it shows freedom. All were read through a page tool or in abstract.
+
 ## Translatable contributions
 The dream as the place between, belonging to both sides. Form given to what has none, and meaning found in what was lived.
 
