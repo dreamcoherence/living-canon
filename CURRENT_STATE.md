@@ -33,6 +33,8 @@
 
 **How the work learns (since 2026-12-31).** His standing rulings are one list, `operations/automation/rules.json`. `ship.py` asks each of them about every finished piece before he sees it and again before it is published. A lasting correction goes into the list the same day (`operations/PUBLICATION_QC.md`, last section). At the end of each day `/canon-daily` gathers whatever the day taught.
 
+**Everything published is read again every week (since 2027-01-01).** The list is `operations/TOUCHPOINTS.md`, the method `.claude/commands/touchpoints-weekly.md`. Wednesdays, so the findings reach Thursday's brief.
+
 **Bottleneck.** The founder's hours. The streams at full cadence need more than the week holds, so conversations and his own films lead, and the rest post when a piece is ready (founder, S1, 2026-12-28; `strategy/CHANNEL_PLAYBOOKS.md` section 6).
 
 **Added to the canon 2026-12-29**
@@ -41,7 +43,7 @@
 - First versions of two separate modalities: `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`. Untested, and he has not reacted to them. Not taught, and not in the course.
 
 **Added to the canon 2027-01-01**
-- His synthesis of the praxis, in five movements: `practice/THE_PRAXIS.md`. The ideas are his. The names and wording are Claude's and open to him.
+- His synthesis of the praxis: `practice/THE_PRAXIS.md`, since 2027-01-01 the one framework for the praxis, the dream reading and the practices. The ideas are his. The names and wording are Claude's and open to him. `DREAM_INTERPRETATION.md` is still to be brought to its wording. `CHAKRA_CALIBRATION.md` (seven powers, in pairs) and `THREE_BODIES.md` (read each new moon) are at v1.1 and in step with it, still untested. Lexicon is at v1.12.
 
 **Open for the founder**
 - Everything still open is in the latest reconciled list in `DECISION_LOG.md` (2026-12-29).

@@ -1,8 +1,10 @@
 # Chakra Calibration
 
-**Version 1.0, 2026-12-29. Governed. First version, untested: the founder tries it before it is taught. Drafted by Claude from the founder's direction; ruled in under M2 (`DECISION_LOG.md`, CB1). It is one of two separate modalities. The other is `practice/THREE_BODIES.md`. They are never merged into one map.**
+**Version 1.1, 2027-01-01. Governed. Untested: the founder tries it before it is taught. Drafted by Claude from the founder's direction; ruled in under M2 (`DECISION_LOG.md`, CB1, CB7, CB8). It is one of two separate modalities. The other is `practice/THREE_BODIES.md`. They are never merged into one map.**
 
 The founder, 2026-12-29: "we want to use the chakras as a point of calibration... each chakra orients us to a certain part of our nature."
+
+The founder, 2026-12-31: "i like the chakras as a starting point... seven wheels of power, to harness that, to create balance/wholeness/harmony through them".
 
 ## What it is for
 
@@ -30,13 +32,29 @@ Begin and end in the heart. The words are ours. They are a way of asking, and th
 
 **Holding is not a fault.** A hand that holds may be carrying something. A center that holds has often noticed what the rest of you has not.
 
+## Seven powers, in pairs
+
+*Chakra* is the Sanskrit for wheel, and it was the wheel of a chariot and of a king long before it was a place in the spine. Each of the seven is a power, and six of them pair across the heart, which is the hub.
+
+| Below the heart | Above the heart | The lower one alone | The upper one alone |
+|---|---|---|---|
+| Root: to stay | Crown: to let go | Grips | Drifts |
+| Sacral: to want | Brow: to see | Eats and is still hungry | Pictures it for years |
+| Solar plexus: to begin | Throat: to say | Acts, and people find out afterward | Talks about it |
+
+The heart is the power to love. This is what balance means here. Nobody needs seven wheels turning evenly. A power needs the one across from it.
+
+**Whose power it is.** In a Buddhist story a king's wheel rolls ahead of him and lands come over to him without a fight. When it slips from its place, his son is told that it is "not inherited from your father" (Digha Nikaya 26, tr. Sujato). He has to look after his people, the penniless, and "beasts and birds", and then it may appear. Tell this story wherever the word power is used. It keeps the word from meaning power over somebody.
+
 ## The bearing, daily
 
 - **Cue.** On waking, before a decision, or before sitting with someone.
 - **Rest** in the center of the chest until you are there.
 - **Look.** Go to the root and come up, one breath in each place. Ask, "Flowing, or holding?" Take the first answer. "I can't tell" is an answer.
 - **Return** to the heart, and bring with you the one center that held the most.
-- **Ask it** what it is holding, and what it would like from today. One thing, small, that harms nobody and can be undone.
+- **Ask it** what it is holding.
+- **Go to its partner** for two breaths, and come back to the heart. Choose one act that uses both powers, small, that can be undone. Hold it up to love first, as in `practice/THE_PRAXIS.md`: an act that harms someone is left, whatever two powers it uses. A root braced about money borrows the crown's open question: open the statement, read it, decide nothing today. A throat that has rehearsed a call since Sunday borrows a beginning: dial before the speech is ready. If the heart is the one holding, do something kind that the other person will never find out about.
+- **When it is all holding,** as in grief or illness, leave the partner out. A hand on the chest is the whole practice, and nothing needs correcting.
 - **Stopping point.** The thing has a time, or there is nothing, and you get up. Three minutes.
 - **Smallest version.** A hand on the chest, and "Where am I looking from?"
 - **After a gap.** Begin with today.
@@ -59,7 +77,9 @@ This is no vote. Six parts can be delighted and the seventh right.
 
 ## With another person
 
-They take their own bearing and say it in their own words. The one sitting with them asks and does not tell. Nobody reads another person's centers here, aloud or silently, and nobody is told that a part of them is blocked, wounded, or closed.
+They take their own bearing and say it in their own words. The one sitting with them asks and does not tell, and nobody is told that a part of them is blocked, wounded, or closed.
+
+The centers need not be named at all. What the one sitting with them senses about a power is a guess, and a silent guess never gets corrected, so it is turned into a plain question that the person can say no to, such as "Is there something you've been about to say?" The act comes from their answer.
 
 ## Where it comes from, and what is ours
 
@@ -70,7 +90,7 @@ Two old sources stand close to what we do.
 - In the Narada-parivrajaka Upanishad the self moves about a lotus at the heart, and its leaning changes with the petal it is on: toward sleep, toward cruelty, toward travel, toward peace of mind. At the center it leans to dispassion. So the question "where is the self resting now?" is old, and so is the return to the middle of the heart.
 - The Sufi master Simnani, read through Henry Corbin, gives seven subtle organs, each a prophet "of your being", and tells the traveler to listen to the words addressed to that prophet through that organ. The method of listening from a place is his. His scheme belongs to the Quran and is not to be turned into types of personality.
 
-Among living teachers, Anodea Judith and Lion Goodman already use the chakras to bring a vision into the world (*Creating on Purpose*), from the crown down to the root, one step at each. Daily chakra check-ins exist, and so does going to the heart, asking, and acting (HeartMath). What we have not found elsewhere, after a limited search, is this arrangement: the heart as start and return, holding heard as information, and all seven looking at one standing vision for the sake of the one who hesitates. We call it our own sequence. We do not call it first or unique. Sources: `research/SOURCE_NOTES/CHAKRAS_AND_THE_HEART_LOTUS.md`.
+Among living teachers, Anodea Judith and Lion Goodman already use the chakras to bring a vision into the world (*Creating on Purpose*), from the crown down to the root, one step at each. Daily chakra check-ins exist, and so does going to the heart, asking, and acting (HeartMath). What we have not found elsewhere, after a limited search, is this arrangement: the heart as start and return, holding heard as information, and all seven looking at one standing vision for the sake of the one who hesitates. Pairing the centers is common in modern teaching, and others pair them differently. No old text was found for our pairs, and the single word given to each power is ours. We call it our own sequence. We do not call it first or unique. Sources: `research/SOURCE_NOTES/CHAKRAS_AND_THE_HEART_LOTUS.md`.
 
 ## What it may claim
 

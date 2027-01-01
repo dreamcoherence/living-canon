@@ -1097,3 +1097,46 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **RW3, founder ruling, decision card.** "Move it to Saturday at 11:11 AM". The full episode moves from Sunday, January 3 to Saturday, January 2. The clips stay on January 4 to 6. Sunday late morning stays the default for later episodes.
 - No Locked file is touched.
+
+## 2027-01-01: What a guest is promised, and sharing it together
+
+- **GI1, founder ruling.** `operations/EPISODE_RUNBOOK.md` · "Roughly 2 to 12 clips" -> 2 to 6 clips of the guest, for their own pages, which we share on ours too. Nothing they do not want published is published: "It's just to make them look good."
+- **GI2, founder ruling.** Same file · "Sharing it together is welcome. Nothing is expected." -> we say a repost would be appreciated.
+- **GI3, founder ruling.** Same file, and `operations/THE_HUMAN_HAND.md` section 6 · The invitation sounds like him talking to the guest, and each guest is researched until the question is right for them.
+- **GI4 a, ruled by Claude under M2** · `operations/EPISODE_RUNBOOK.md` step 6 · The steps for an Instagram Collab and a YouTube collaboration are written down. Counter: a small guest brings few new viewers, and each invite costs the founder a minute by hand. The cost is small enough to do it every time. Moderate.
+
+## 2027-01-01: One framework
+
+- **PX4, founder direction.** "27 & 28 & 29 can merge yes?" The numbers were the praxis framework, the dream interpretation method, and the three practices. Read as: make the three one framework. It is no approval of the wording.
+- **PX5 a, ruled by Claude under M2** · `practice/THE_PRAXIS.md` v1.0 -> v2.0 · Led by one breath, "Wake up in the dream. Listen for what is alive. Answer it with love, creation and prayer." Three steps, each asked of night and day; the practices placed by moment; the five movements kept as the same practice closer up. Counter: almost any practice can be described as notice, ask and respond, and a larger file can crowd what it meant to simplify. What is particular here is the dream and the act, and the whole can be said in one breath. Moderate.
+- **PX6 a, ruled by Claude under M2** · love, creation and prayer, in his words of today, get three jobs in an answer: love decides whether the act is done, creation helps find it, prayer is the way of doing it · His praxis already asked for them in each piece of a life. In a first version any one of the three was enough; on ten archive dreams that let a harmful act through, so love is required. The names Heart, Time, Communion, proposed by Claude, are withdrawn. Counter: a one-to-one match of the three words with the three practices was proposed and is set aside, because he has called the three the same thing and a grid would harden them. Moderate.
+- **PX7 a, ruled by Claude under M2** · two nightly practices -> one · The dusk and dawn of the dream practice are kept, and the nightly half of `practice/THREE_BODIES.md` gives way to them. That file and the other two practice files are brought to this wording in pull requests of their own. Counter: until then the files overlap, so the praxis says which one holds. High.
+- No Locked file is touched.
+
+## 2027-01-01: Seven Nights, fixes go live as they are made
+
+- **SN4, founder ruling, Continuity Protocol.** Asked whether two fixes to Night Seven should go live: "yes be more intuitive about this". Asked whether the Night After may say "in the mountains" and leave the place out: "sure keep making it better it still feels like ai slop". Read by Claude as: a fix to a line he has marked, or to the same fault elsewhere in the letters, goes live without a card, and he is told after. A new letter, a new practice or a change to the offer still goes to him first. Counter: letters can then drift from what he has read, so every change is also made in the working document.
+- **Applied (site PRs 15 and 16).** The four marked passages in Night Seven, the place name, and about twenty phrases with the same fault in all nine letters: riddles, callbacks to earlier letters, invented particulars.
+- **Open.** His verdict on the set is still "ai slop". The line edits remove a fault. They do not settle that.
+## 2027-01-01: Everything published is read again each week
+
+- **TP1, founder ruling.** "ADD THIS INTO YOUR SYSTEM TO CONSTANTLY BE IMPROVING ACROSS EVERY TOUCH POINT EVERY WEEK EVALUATE EVER SINGLE THING WE HAVE PUBLISHED AND ALL TOUCH POINTS AND EVOLVE THEM AS YOU EVOLVE IN YOUR CAPACITY TO TRANSMIT ON BEHALF OF DC".
+- **TP2 a, ruled by Claude under M2** · (none) -> `.claude/commands/touchpoints-weekly.md`, `operations/TOUCHPOINTS.md`, pointers in `CLAUDE.md` and `CURRENT_STATE.md` · Each week: grow first, read everything live, order it, raise the weakest three, and keep the old words when the new are not clearly better. Counter: rewriting weekly can wear away words that only needed time, and the same hand judges its own work. So nothing public changes without his yes, and a week with no change is allowed. Moderate.
+- **TP3 a, ruled by Claude under M2** · `.claude/commands/canon-daily.md` · When he turns a pattern down, what is already live is searched for it. The first review found lines on the website that matched patterns on the rejected list. Counter: none of weight. High.
+
+- No Locked file is touched.
+
+## 2027-01-01: The seven as powers, and the three bodies through time
+
+- **CB7, founder direction (2026-12-31 and 2027-01-01).** "seven wheels of power, to harness that, to create balance/wholeness/harmony through them... and then to the three body framework to determine past/present/future and all else that comes out of the metaphor of the three body problem becoming a three body solution or framework or opportunity". And, on joining the praxis, the dream reading, and these practices: "27 & 28 & 29 can merge yes?" The ruling that the two stay separate stands (CB1, CB2). He has not commented on the wording below.
+- **CB8 a, ruled by Claude under M2** · `practice/CHAKRA_CALIBRATION.md` v1.0 -> v1.1 · Each center named as a power, six of them paired across the heart, and the act of the bearing uses both of a pair. "Nobody reads another person's centers here, aloud or silently" -> a guess is turned into a plain question the person can say no to. Counter: the word power invites inflation, so the story of the king's wheel goes with it; and the pairs are ours alone. Moderate.
+- **CB9 a, ruled by Claude under M2** · `practice/THREE_BODIES.md` v1.0 -> v1.1 · "The dream is where the other two meet" -> at night it is; in an act the body is in the middle, in silence the spirit. Each body is read for what it carries, where it is, and where that takes it. His word "determine" is not adopted for the future, which is read a short way only. Moderate to high.
+- **CB10 a, ruled by Claude under M2** · same file · the nightly line and morning act removed in favor of `practice/DREAM_INTERPRETATION.md`, The practice alone. Two versions of one practice helped nobody. High.
+- **CB11 a, ruled by Claude under M2** · same file · weekly correction -> each new moon, with "no correction" a full answer · Counter: closer checking helps people keep a goal (Harkin et al. 2016), so the nightly look back stays. Moderate.
+- **CB12 a, ruled by Claude under M2** · `canon/LEXICON.md` v1.12, `canon/RIGOR_MAP.md` 17 and 18, `canon/ESSENCE.md`, `canon/GOLDEN_THREAD.md`, `practice/PRACTICE_OS.md`, one row of `practice/THE_PRAXIS.md`, `practice/THRESHOLD_ONE_COURSE_SPINE.md`, `operations/SAFETY_AND_RED_TEAMING.md`, `CURRENT_STATE.md`, two source notes · brought into step with the above. High.
+- No Locked file is touched.
+
+## 2027-01-01: the dream method takes the merged framework's wording
+
+- **DI12 a, ruled by Claude under M2 on the founder's word "27 & 28 & 29 can merge yes?"** · `practice/DREAM_INTERPRETATION.md` v3.5 -> v4.0, after `practice/THE_PRAXIS.md` v2.0 · The pair "What did you go along with? What in it is alive?" replaces the wider question and its five answers (DI7 withdrawn). Choosing comes at the answer, and love decides whether an act is done. Two dreams added where nobody is asked what they went along with: illness, death or harm in the dream, and doing something that shames them. Counter: the evidence is Claude's own judgment of archive dreams, and nobody has been read this way. Low to moderate.
+- No Locked file is touched.

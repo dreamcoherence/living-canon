@@ -105,14 +105,14 @@ Leave it aside while sleep is short, or when images are arriving with orders in 
 
 ## The whole practice at once
 
-`practice/THE_PRAXIS.md` holds the founder's synthesis in five movements, with a table of where to begin. Each movement points back to the practices here and in the other files.
+`practice/THE_PRAXIS.md` is the one framework that joins the praxis, the dream reading and the practices below, with what belongs to which moment and a table of where to begin. Each movement points back to the practices here and in the other files.
 
 ## Two modalities with their own files
 
 Both are first versions of 2026-12-29, untested: the founder tries them before they are taught. They are separate and are not merged.
 
 - **Chakra calibration** (`practice/CHAKRA_CALIBRATION.md`). A three-minute bearing from the heart, for the day. Once a month, seven parts of one nature look at the written vision and the one that hesitates is heard.
-- **The three bodies** (`practice/THREE_BODIES.md`). A line at night and an act in the morning, so that spirit and body meet in the dream. Each week, one small correction. It can open the Vision and thread sitting. It also gives a form for two people making one thing.
+- **The three bodies** (`practice/THREE_BODIES.md`). Each new moon, what the three carry, where they are, and where that is taking them, with one small correction or none. It also gives a form for two people making one thing. The nightly half is in `practice/DREAM_INTERPRETATION.md`.
 
 Nobody needs every practice in this file at once. Choose one for the morning and one for the week.
 
