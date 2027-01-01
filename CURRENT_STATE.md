@@ -40,6 +40,9 @@
 - The Perfect Nature meditation guide is approved and live at dreamcoherence.com/perfect-nature (founder, 2026-12-30). Since 2026-12-31 its opening is free to read and the rest opens for an email address, with a copy sent by email; the Practice page links to it. Its words set the canon's (GC22).
 - First versions of two separate modalities: `practice/CHAKRA_CALIBRATION.md` and `practice/THREE_BODIES.md`. Untested, and he has not reacted to them. Not taught, and not in the course.
 
+**Added to the canon 2027-01-01**
+- His synthesis of the praxis, in five movements: `practice/THE_PRAXIS.md`. The ideas are his. The names and wording are Claude's and open to him.
+
 **Open for the founder**
 - Everything still open is in the latest reconciled list in `DECISION_LOG.md` (2026-12-29).
 

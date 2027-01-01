@@ -1049,3 +1049,10 @@ Everything listed as open above this line is closed unless it appears here. Clos
 - **Merged:** `something-real` into `ours-not-trivia`. The older row accepted any documented source, which is how seven well-sourced posts passed and were rejected. 25 rows are active.
 - **Caption rule narrowed.** Short is for films. His own caption for the carousel runs long, and he called the finished piece perfect.
 - No Locked file is touched.
+
+## 2027-01-01: The praxis enters the canon
+
+- **PX1, founder ruling.** "this should be assimilated: your praxis". Read as: bring the five movements into the canon. It is a go to assimilate, and no approval of the wording, which he has not commented on.
+- **PX2 a, ruled by Claude under M2** · (none) -> `practice/THE_PRAXIS.md` v1.0, with pointers in `canon/ESSENCE.md`, `practice/PRACTICE_OS.md`, `PROJECT_INDEX.md` and `CURRENT_STATE.md` · One short file that shows the whole practice and links to the steps elsewhere. Counter: the canon already has five stages, five dream kinds and two modalities, and another five can crowd them. So it restates no practice, and says what it is beside the five stages. Moderate.
+- **PX3 a, ruled by Claude under M2** · second movement, "Find the dream that was there first" -> "Find the dream that is yours" · The draft's name made age the test of a wish. The revised Foundation and FR3 say an old longing can be the past asking to be lived again, and FR1 already says "the dream that is theirs". Counter: his own words in that conversation point to what was there before the world's patterns, so they are quoted in the movement as he said them. Moderate to high.
+- No Locked file is touched.
