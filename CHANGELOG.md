@@ -2,6 +2,10 @@
 
 ## Unreleased, 2026-12-15
 
+### Operations (2027-01-01, episode 2 a day sooner)
+
+- Episode 2 is booked for Saturday, January 2, 11:11 AM. Its clips stay January 4 to 6. Ruling RW3 in `DECISION_LOG.md`.
+
 ### Practice (2027-01-01, the praxis)
 
 - New `practice/THE_PRAXIS.md`: the founder's synthesis in five movements, with pointers from `canon/ESSENCE.md`, `practice/PRACTICE_OS.md` and `PROJECT_INDEX.md`. Rulings PX1 to PX3 in `DECISION_LOG.md`.

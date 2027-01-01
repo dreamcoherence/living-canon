@@ -1086,3 +1086,8 @@ Everything listed as open above this line is closed unless it appears here. Clos
 
 - **DI11 a, ruled by Claude under M2 on the founder's word "these too"** · `practice/DREAM_INTERPRETATION.md` v3.4 -> v3.5, `research/SOURCE_NOTES/DREAM_INTERPRETERS.md` · When nothing plain is owed, the act is a small physical one done for the dream; the one sentence should hold something the person did not know; a known person in a dream is asked about both as themselves and as part of the dreamer, and never explained away to someone being mistreated. Counter: an act with no link to the dream may be empty, so the plain act comes first. Moderate.
 - No Locked file is touched.
+
+## 2027-01-01: Episode 2 goes out a day sooner
+
+- **RW3, founder ruling, decision card.** "Move it to Saturday at 11:11 AM". The full episode moves from Sunday, January 3 to Saturday, January 2. The clips stay on January 4 to 6. Sunday late morning stays the default for later episodes.
+- No Locked file is touched.
